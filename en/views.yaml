@@ -154,6 +154,8 @@ singulars:
     options:
       completeUntilActions: Complete for a number of actions
       numberOfActions: Number of actions
+      depositFirst: Deposit unlocked items first
+      depositFirstDesc: Queues travel to the nearest bank, deposits your unlocked items there, then travels on and starts this.
   queue:
     types:
       traveling: Travelling
@@ -208,7 +210,7 @@ singulars:
         desc: Cancels the pet summoning for this action.
       cancelBankVisit:
         text: Cancel bank visit
-        desc: Walks on without depositing, swapping gear or taking anything out.
+        desc: Travels on without depositing, swapping gear or taking anything out.
     suggestedOptions:
       startActivity: Activity
       startCrafting: Crafting
@@ -223,6 +225,33 @@ singulars:
         onceAllItemsAreCrafted: Once all items are crafted, would you like to do something?
         onceCertainRarityIsCrafted: Once you've crafted a certain rarity or used all materials, would you like to do something?
   autoGear:
+    steps:
+      focus: Focus
+      traveling: Goal
+      extras: Preparation
+      summary: Summary
+      next: Next
+      summaryButton: Summary
+      focusInfo: What your gear is picked for. Balanced suits most activities.
+      useGearSet: Use a gear set
+      useGearSetDesc: Wears one of your gear sets exactly as you saved it
+      gearSetMissing: "Not owned, so not worn: {items}"
+      input: Input
+      consumable: Consumable
+      pet: Pet
+      petEffect: Swapping pets ends your current pet's active effect.
+      choosePet: Choose a pet
+      depositUnlocked: Deposit unlocked items
+      depositDesc: Puts the items you don't need here into the bank. Locked items stay with you.
+      optimizeTravel: Optimize travel
+      optimizeTravelDesc: Travel there in your fastest gear, then switch to your best gear for this when you arrive.
+      xp: "{skill} XP"
+      changes: Changes
+      endDesc:
+        bagFull: Keeps going until your inventory has no room for what you find.
+        actions: Stops after the number of actions you set.
+        steps: Stops once you've taken the steps you set.
+        consumables: Keeps going until the consumable you chose runs out.
     phrases:
       equipAndStart: Equip & start
       equipAndTravel: Equip & travel
@@ -230,12 +259,12 @@ singulars:
       optionsOn: "{count} more options on"
       itemsChange: "{count} items change"
       bankNeeded: What this needs is in the bank, so a bank visit comes first.
-      gearForTheWay: The way there asks for other gear. It is put on for the walk and swapped back when you arrive.
-      noChangesWalk: Your gear already walks this way best. Nothing changes.
+      gearForTheWay: The way there asks for other gear. It is put on for travelling and swapped back when you arrive.
+      noChangesWalk: Your gear is already the best for travelling this way. Nothing changes.
       travelHeader: Travel there, in the gear for the way
-      walk: The walk
-      wayNeedsGear: The way asks for gear you aren't wearing. It is put on for the walk.
-      travelBagShort: Your inventory has no room for the gear taken off for the walk. It stays behind, and your gear is picked again when you arrive.
+      walk: Travelling
+      wayNeedsGear: The way asks for gear you aren't wearing. It is put on for travelling.
+      travelBagShort: Your inventory has no room for the gear taken off for travelling. It stays behind, and your gear is picked again when you arrive.
       headerAt: Equip & start at <object id="{location}"/>
       goal: Goal
       focus: Focus
@@ -245,6 +274,8 @@ singulars:
       summary: Summary
       attributeChanges: Attribute changes
       itemChanges: Item changes
+      attributes: Attributes
+      items: Items
       depositGear: Gear and tools
       noChanges: You're already wearing your best gear for this.
       working: Finding your best gear...
@@ -270,20 +301,20 @@ singulars:
       emptySlot: Empty
     helpPage:
       title: How Equip & start works
-      intro: Equip & start picks the best gear you own for an activity or a craft, puts it on and starts. It takes what it needs out of a bank on the way, and walks there in gear that opens the way.
+      intro: Equip & start picks the best gear you own for an activity or a craft, puts it on and starts. It takes what it needs out of a bank on the way, and travels there in gear that opens the way.
       stepsTitle: What it does
       step1: Pick an activity or a recipe, and press Equip & start under its Start.
       step2: It picks gear from what you wear, carry and keep in the bank, for the focus you chose.
-      step3: When something is only in the bank, it walks to the nearest bank first and takes it out.
-      step4: It walks there, puts the gear on and starts. You see each step in the queue.
+      step3: When something is only in the bank, it travels to the nearest bank first and takes it out.
+      step4: It travels there, puts the gear on and starts. You see each step in the queue.
       focusTitle: The focus
       focusText: Balanced suits most activities. The others push one thing as far as your gear allows, like faster actions, more loot or more XP. The summary shows what the new gear changes.
       bankTitle: The bank
       bankText: Visit a bank first takes out the gear and items the plan needs. You can also leave your inventory there to make room. At a bank, items come straight from it.
       wayTitle: Gear for the way
-      wayText: Some ways ask for gear, like light sources in the dark or diving gear under water. Equip & start puts it on for the walk, from your inventory or a bank, and swaps back to the best gear when you arrive. Turn on Gear for a faster walk to also wear what cuts the walk's steps.
+      wayText: Some ways ask for gear, like light sources in the dark or diving gear under water. Equip & start puts it on for travelling, from your inventory or a bank, and swaps back to the best gear when you arrive. Turn on Gear for faster travel to also wear what cuts the travel steps.
       travelTitle: Travel
-      travelText: Travel on the world map opens the same sheet for the walk alone. Press Travel to go as you are, or let it put on the gear the way asks for.
+      travelText: Travel on the world map opens the same sheet for travelling alone. Press Travel to go as you are, or let it put on the gear the way asks for.
       modesTitle: Simple and Advanced
       modesText: Simple shows the focus, one summary line and the button. Advanced shows every option, like when the activity ends, the bank and extra rules for picking gear. Your choice is remembered.
     help:
@@ -298,9 +329,9 @@ singulars:
       craftAmount: How many to craft. Materials your bag lacks are taken out of the bank.
     goal:
       ends:
-        bagFull: Until your bag is full
+        bagFull: Until your inventory is full
         actions: Complete actions
-        steps: Spend steps
+        steps: Stop after a number of steps
         consumables: Until consumables run out
       short:
         bagFull: Until full
@@ -314,6 +345,9 @@ singulars:
         autoDesc: Picked for your focus, as many as the run takes
         autoNone: None of yours helps here
         amount: How many
+      endsCount:
+        actions: "Complete {count} actions"
+        steps: "Stop after {count} steps"
       actionsAbout: "~{actions} actions"
       fillsFirst: "Your bag fills after about {actions} actions. The activity keeps going, as Always stop when inventory is full is off."
       fullFirst: "Your bag fills after about {actions} actions, which ends the activity first."
@@ -328,8 +362,8 @@ singulars:
         name: Pick a consumable
         desc: Uses the consumable that helps your focus most, as many as the run takes. Tap the row under it to choose one yourself.
       fasterWalk:
-        name: Gear for a faster walk
-        desc: Also wears gear that cuts the walk's steps, not only what the way asks for. More to carry, swapped back when you arrive. Food that counts as diving gear is taken along when you have plenty.
+        name: Gear for faster travel
+        desc: Also wears gear that cuts the travel steps, not only what the way asks for. More to carry, swapped back when you arrive. Food that counts as diving gear is taken along when you have plenty.
       unmet:
         keepBagSpace: No gear you have keeps your bag this big here, so this plan doesn't.
     plan:
@@ -340,7 +374,7 @@ singulars:
       through: "Through {count} stops"
       inGearNow: In the gear you wear now
       inNewGear: In your new gear
-      travelGear: Worn for this walk
+      travelGear: Worn while travelling
       swapHere: Travel gear changes here
       arrivalSwap: your best gear goes on
       routeStart: You start here
@@ -365,7 +399,7 @@ singulars:
         actions: Actions
         steps: Actions in those steps
         consumables: Actions until it runs out
-        bagFull: Actions until your bag is full
+        bagFull: Actions until your inventory is full
       xpAtLeast: "{skill} XP, at least"
       level: "{skill} level"
     outcome:
@@ -750,14 +784,14 @@ singulars:
       madeFirst: Materials made first
     helpPage:
       title: How crafting works
-      intro: Pick a recipe, say how many, and the crafting sheet plans the rest. It takes materials from your bank, crafts the ones you lack first and walks you to a station.
+      intro: Pick a recipe, say how many, and the crafting sheet plans the rest. It takes materials from your bank, crafts the ones you lack first and travels to a station.
       stepsTitle: What it does
       step1: Pick a recipe and set how many to craft.
       step2: Materials come from your inventory, then the bank. Results go into the bank where the station has one.
-      step3: When the station is elsewhere, it walks you there, past a bank first if it needs to take something out.
-      step4: Equip & start also puts on your best gear for each craft, and the gear a way asks for on the walks.
+      step3: When the station is elsewhere, it travels there, past a bank first if it needs to take something out.
+      step4: Equip & start also puts on your best gear for each craft, and the gear a way asks for when travelling.
       coloursTitle: The colours
-      coloursText: <c>Green</c> recipes you can craft where you are. <c>Beige</c> ones the queue can get you to, with a walk, a bank visit or materials crafted first. <c>Red</c> ones you can't yet.
+      coloursText: <c>Green</c> recipes you can craft where you are. <c>Beige</c> ones the queue can get you to, with travelling, a bank visit or materials crafted first. <c>Red</c> ones you can't yet.
       materialsTitle: Materials
       materialsText: Each row shows how many the crafts use on the item, and what your inventory and bank hold, with what will be left after. Normal and Fine are tabs above the rows, each with how many crafts it covers. A swap button picks another material that does the same. A beige row with a hammer is crafted first.
       numberTitle: How many
@@ -765,7 +799,7 @@ singulars:
       planTitle: The plan
       planText: When a craft needs more than your inventory here, the plan lists each step in order, with the steps it takes. It also warns you when the results won't fit in your inventory.
       buttonsTitle: Start and the queue
-      buttonsText: Start in current gear begins now in the gear you wear and replaces your queue. It reads Travel & start when the plan walks. Equip & start does the same in your best gear. Add to queue puts the plan after what is queued.
+      buttonsText: Start in current gear begins now in the gear you wear and replaces your queue. It reads Travel & start when the plan travels. Equip & start does the same in your best gear. Add to queue puts the plan after what is queued.
       optionsTitle: Options
       optionsText: Choose when crafting ends (the number, as many as possible, a quality, until food runs out or a level), food to eat while crafting, whether to use the bank, and whether to craft missing materials first. Fine asks for Fine materials only, and says so when there are not enough.
       modesTitle: Simple and Advanced
@@ -785,7 +819,7 @@ singulars:
       materials: You don't have the materials, even counting the bank and what you could craft first.
       fine: Not enough Fine materials for one craft. Every material must be Fine, from your inventory, the bank or crafted first.
     info:
-      viewDescription: Pick a recipe to craft. <c>Green</c> ones you can make right here, <c>beige</c> ones the queue can get you to (a walk, a bank visit or making the materials first), <c>red</c> ones you can't yet.
+      viewDescription: Pick a recipe to craft. <c>Green</c> ones you can make right here, <c>beige</c> ones the queue can get you to (travelling, a bank visit or making the materials first), <c>red</c> ones you can't yet.
     errors:
       notSameQuality: "Materials must either all be fine or normal"
       noService: "Service requirement is not met"
@@ -2322,7 +2356,7 @@ maps:
       "autoGearDepositGear": Equip & start deposits gear and tools too
       "autoGearKeepBagSpace": Equip & start keeps your bag's space
       "autoGearFewerSwaps": Equip & start swaps less
-      "autoGearFasterWalk": Equip & start wears gear for a faster walk
+      "autoGearFasterWalk": Equip & start wears gear for faster travel
       "autoGearAdvanced": Equip & start shows every option
       "autoGearPickConsumable": Equip & start picks a consumable
     enumSettings:
