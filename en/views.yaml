@@ -173,14 +173,14 @@ singulars:
       petNotFound: "Chosen pet not found, have you retired it?"
       summoningPet: 'Summoning pet <playerPet id="{pet}" />'
       unknownError: Unknown error.
-      bankVisit: Bank visit at <object id="{location}"/>, then wear the best gear
-      bankVisitDeposit: Bank visit at <object id="{location}"/>, deposit your inventory, then wear the best gear
-      gearOnArrival: On arrival, change from travel gear to the best gear
-      gearOnTheWay: Change travel gear for the rest of the way
-      depositOnTheWay: Deposit unlocked items at the first bank on the way
-      depositOnTheWayGear: Deposit unlocked items, spare gear and tools too, at the first bank on the way
+      bankVisit: Bank at <object id="{location}"/>, then wear optimized gear
+      bankVisitDeposit: Bank at <object id="{location}"/>, deposit your inventory, then wear optimized gear
+      gearOnArrival: Change from travel gear to optimized gear
+      gearOnTheWay: Change to travel gear
+      depositOnTheWay: Deposit unlocked items
+      depositOnTheWayGear: Deposit unlocked items, including spare gear and tools
       depositAt: Deposit unlocked items at <object id="{location}"/>
-      depositAtGear: Deposit unlocked items, spare gear and tools too, at <object id="{location}"/>
+      depositAtGear: Deposit unlocked items, including spare gear and tools, at <object id="{location}"/>
     options:
       switchGearSet:
         text: Switch to gear set
@@ -311,7 +311,7 @@ singulars:
         none: No consumable
         title: Consumable
         auto: Best for your focus
-        autoDesc: Picked for your focus, as many as the run takes
+        autoDesc: Chooses the best one that fits your focus
         autoNone: None of yours helps here
         amount: How many
       actionsAbout: "~{actions} actions"
