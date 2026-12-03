@@ -143,6 +143,8 @@ maps:
         viaggio
       "showConnectionIndicator": Mostra l'indicatore della qualità della 
         connessione
+      "haptics": Feedback aptico
+      "askBeforeDownloads": Chiedi prima di scaricare gli aggiornamenti
     leaderboardFilter:
       "everyone": Tutti
       "friends": Amici
@@ -499,11 +501,23 @@ singulars:
       mail: Posta
       claimCosmeticDrop: Riscatta cosmetico
       claimBlueprint: Riscatta progetto
+      recipeLearned: Nuova ricetta imparata
     options:
       expandInventory: Espandi l'inventario
       showMaterials: Mostra materiali
       showGear: Mostra attrezzatura
       showConsumables: Mostra materiali di consumo
+    blueprintLearnedLines:
+      newRecipe: '{name} ha imparato una nuova ricetta!'
+      studied: '{name} ha studiato il progetto da cima a fondo.'
+      clever: Che ingegno, {name}! Una nuova ricetta da provare.
+      notes: '{name} ha annotato ogni singolo dettaglio.'
+      onTheWay: Qualcosa di nuovo è in arrivo, {name}.
+      memorised: '{name} ha imparato a memoria tutti i passaggi.'
+      bright: Un'idea brillante per la prossima creazione di {name}!
+      knowHow: '{name} ha acquisito nuove conoscenze.'
+      makers: Ora gli artigiani di tutto il mondo invidiano {name}.
+      tryIt: "{name} non vede l'ora di provarla!"
   location:
     phrases:
       activities: Attività
@@ -1331,6 +1345,11 @@ singulars:
         finché non premi Conferma. Se chiudi le bacheche con modifiche non 
         confermate, ti verrà chiesto se confermarle o annullarle.
       example: Esempio
+      marksTitle: Simboli sugli oggetti
+      markLocked: Bloccato. Un oggetto bloccato non viene mai consegnato né 
+        prelevato per un incarico.
+      markInUse: In uso per la creazione, l'attività o il cibo attuali.
+      markFavorite: Preferito. L'incarico chiede conferma prima di consegnarlo.
   mainMenu:
     loadingStates:
       awaitingForRemoveConfig: In attesa di configurazione remota
@@ -1410,6 +1429,170 @@ singulars:
     isolates:
       mainIsolate: Processo principale
       workerIsolate: Processo in background
+    newMenu:
+      loadingCharacter: Caricamento di {name}...
+      loginFailed: Accesso non riuscito. Controlla e-mail e password.
+      charactersNotRefreshed: 'Impossibile raggiungere il server: i tuoi personaggi
+        potrebbero non essere aggiornati.'
+      tooManyRequests: Troppe richieste. Riprova tra qualche minuto.
+      play: Gioca
+      steps: '{steps} passi'
+      deleteCharacter: Elimina {name}
+      unsupported: Questa versione del gioco non può mostrare questa schermata. 
+        Aggiorna il gioco per continuare.
+      noAccount: Non hai ancora un account?
+      forgotPassword: Hai dimenticato la password?
+      registerTitle: Crea il tuo account WalkScape
+      emailOnly: E-mail
+      username: Nome utente
+      passwordRule: Almeno {count} caratteri
+      acceptTerms: Accetto i termini di servizio e l'informativa sulla privacy
+      readTerms: Leggili
+      createAccount: Crea account
+      haveAccount: Hai già un account?
+      emailTaken: Esiste già un account con questa e-mail. Accedi oppure 
+        reimposta la password.
+      usernameTaken: Questo nome utente è già in uso. Provane un altro.
+      weakPassword: Questa password è troppo facile da indovinare. Provane una 
+        più lunga.
+      emailInvalid: Controlla il tuo indirizzo e-mail.
+      verifyTitle: Controlla la tua e-mail
+      verifyBody: Abbiamo inviato un link a <hl>{email}</hl>. Aprilo per 
+        verificare il tuo account, poi torna qui.
+      verified: L'ho aperto
+      resend: Invialo di nuovo
+      resent: Inviato di nuovo. Controlla anche la cartella dello spam.
+      notVerified: La tua e-mail non è ancora verificata. Apri il link che ti 
+        abbiamo inviato, poi riprova.
+      verifiedNoAccess: Il tuo account è pronto, ma non ha ancora l'accesso alla
+        Closed Beta.
+      resendNeedsEmail: Accedi con il tuo indirizzo e-mail per ricevere un nuovo
+        link.
+      resetTitle: Reimposta la password
+      resetBody: Scrivi l'e-mail del tuo account e ti invieremo un link per 
+        impostare una nuova password.
+      sendLink: Invia il link
+      resetSent: Abbiamo inviato un link a {email}. È valido per un'ora.
+      backToLogIn: Torna all'accesso
+      resetFailed: Impossibile inviare il link. Puoi reimpostare la password 
+        anche su portal.walkscape.app.
+      tryAgain: Riprova
+      accessNoneTitle: Non fai ancora parte della Closed Beta
+      accessNoneBody: Entra in lista d'attesa, oppure sostieni WalkScape per 
+        giocare subito.
+      accessWaitlistedTitle: Sei in lista d'attesa
+      accessInvitedTitle: Ci sei!
+      accessInvitedBody: Il tuo accesso alla Closed Beta è pronto.
+      accessExpiredTitle: Il tuo accesso alla Closed Beta è terminato
+      accessExpiredBody: Sostieni WalkScape per continuare a giocare, oppure 
+        entra di nuovo in lista d'attesa.
+      applyForBeta: Entra in lista d'attesa
+      redeemCode: Riscatta un codice
+      purchasePending: In attesa dello store...
+      purchaseCompleted: Grazie! Il tuo accesso è pronto.
+      purchaseCancelled: L'acquisto è stato annullato. Non ti è stato addebitato
+        nulla.
+      purchaseFailed: L'acquisto non è andato a buon fine.
+      alreadySupporter: Sostieni già WalkScape. Ripristina i tuoi acquisti per 
+        giocare.
+      restorePurchases: Ripristina acquisti
+      managePurchases: Gestisci abbonamenti
+      deleteAccount: Elimina account
+      deleteAccountTitle: Eliminare il tuo account?
+      deleteAccountBody: 'Questa operazione elimina il tuo account e tutto ciò che
+        contiene, su tutti i dispositivi:'
+      deleteAccountType: Scrivi {word} per eliminare il tuo account.
+      accountDeleted: Il tuo account è stato eliminato. Grazie di aver camminato
+        con noi.
+      languageApplying: Preparazione della lingua {language}...
+      languageFailed: Impossibile scaricare la lingua. Controlla la connessione 
+        e riprova.
+      loadFailed: Impossibile caricare il personaggio. Riprova.
+      languageDownloaded: Su questo dispositivo
+      languageDownloadsWhenPicked: Si scarica quando la scegli
+      translatedPercent: '{percent}%'
+      downloadSize: '{done} / {total}'
+      downloadFiles: '{done} file su {total}'
+      purchaseFailures:
+        unavailable: Gli acquisti su Google Play non sono disponibili su questo 
+          dispositivo o account. Controlla di aver effettuato l'accesso a Google
+          Play e di aver installato WalkScape da Google Play.
+        notResponding: Google Play non risponde in questo momento. Riprova tra 
+          poco.
+        network: Impossibile raggiungere Google Play. Controlla la connessione e
+          riprova.
+        outdated: Questa versione di Google Play non supporta gli abbonamenti. 
+          Aggiorna Google Play e riprova.
+        tierUnavailable: Questo livello non è disponibile per il tuo account o 
+          il tuo paese in questo momento.
+        generic: Si è verificato un problema con questo acquisto. Non ti è stato
+          addebitato nulla. Riprova più tardi oppure contattaci se il problema 
+          si ripete.
+      access:
+        perMonth: al mese
+        perYear: all'anno
+        monthly: Mensile
+        yearly: Annuale
+        renews: Si rinnova finché non lo annulli su Google Play.
+        storeUnreachable: Al momento Google Play non è raggiungibile, quindi i 
+          livelli di sostegno non vengono mostrati. Riprova tra poco.
+        storeEmpty: I livelli di sostegno non sono ancora in vendita su Google 
+          Play.
+        ownedByOtherAccount: Questo abbonamento di Google Play appartiene a un 
+          altro account WalkScape. Accedi a quell'account per usarlo.
+        waitlist:
+          title: Entra in lista d'attesa
+          body: Ti scriveremo un'e-mail quando avrai accesso.
+          joined: Ora sei in lista d'attesa. Riceverai un'e-mail quando avrai 
+            accesso alla Closed Beta.
+          joinedTitle: Sei in lista d'attesa
+          joinedBody: Riceverai un'e-mail quando avrai accesso alla Closed Beta.
+        supporterBenefits: Vantaggi per i sostenitori
+        benefits:
+          instantAccess: Gioca subito
+          title: Il titolo del tuo livello e tutti quelli inferiori
+          discord: Un canale Discord riservato ai sostenitori
+          studio: Sostieni uno studio indipendente finlandese
+      support:
+        body: Il tuo sostegno fa camminare WalkScape. Scegli un livello, con 
+          pagamento mensile o annuale.
+        owned: Sostieni WalkScape come {tier}. Grazie!
+        current: Attuale
+        changeNow: Cambia subito
+        changeAtRenewal: Cambia al rinnovo
+        completed: Grazie per il tuo sostegno a WalkScape!
+        changesAtRenewal: Il nuovo livello inizierà al prossimo rinnovo di 
+          quello attuale.
+        booked: Al rinnovo
+        checking: Verifica dell'acquisto con il server…
+        through:
+          store: Sostieni WalkScape tramite Google Play. Grazie! Qui sotto puoi 
+            cambiare il tuo livello.
+          patreon: Sostieni WalkScape tramite Patreon. Grazie!
+          googlePlay: Sostieni WalkScape tramite Google Play. Grazie!
+          buyMeACoffee: Sostieni WalkScape tramite Buy Me a Coffee. Grazie!
+        otherAccountOwns: Il tuo account Google paga già un livello di sostegno 
+          su un altro account WalkScape.
+        otherGoogleAccount: Il tuo livello è stato acquistato con un altro 
+          account Google. Modificalo o annullalo su Google Play da 
+          quell'account.
+      stepSource:
+        connected: Collegato
+        phoneCounter: Contapassi del telefono
+        phoneCounterInfo: I passi contati dal telefono. Servono a tutte le 
+          fonti.
+        appInfo: Legge i passi che lo smartwatch sincronizza con questa app.
+        devices: Dispositivi
+        devicesLook: Aggiorna le fonti disponibili per vedere da quali 
+          dispositivi arrivano i passi.
+        devicesNone: Nessun dispositivo trovato. Controlla che l'app dello 
+          smartwatch sincronizzi i passi con Health Connect, poi aggiorna di 
+          nuovo.
+      deletionConsequences:
+        characters: Tutti i personaggi e i loro progressi
+        purchases: "Il tuo stato di sostenitore. Eliminare l'account non annulla l'abbonamento
+          di Google Play: annullalo prima su Google Play."
+        name: Il nome del tuo account, che diventerà disponibile per altri
   settings:
     categories:
       dataSource:
@@ -1480,6 +1663,8 @@ singulars:
       gameVersion: Versione del gioco {version}
       updateAvailableSources: Aggiorna sorgenti disponibili
       lastCloudSave: 'Ultimo salvataggio sul server: {lastSave}'
+      manageSupport: Gestisci il tuo sostegno
+      exported: Dati del personaggio copiati negli appunti.
   bank:
     phrases:
       noItemsBank: Nessun elemento nel tuo conto bancario.
@@ -2255,6 +2440,14 @@ singulars:
       offline: Nessuna connessione al server.
       turnOff: Puoi disattivare l'indicatore della qualità della connessione 
         nelle impostazioni.
+    latency: '{ms} ms'
+    short:
+      unknown: Verifica
+      good: Buona
+      degraded: Lenta
+      poor: Molto lenta
+      reconnecting: Riconnessione
+      offline: Offline
   characterCard:
     phrases:
       idle: Accumulo passi... (inattivo)
@@ -2363,3 +2556,62 @@ singulars:
       realm: Tutto il regno parlerà di {name}.
       whoIsThat: Chi è? Ah, è {name}!
       compliments: '{name} riceverà complimenti tutto il giorno.'
+  rules:
+    title: Regole del gioco
+    intro: WalkScape è fatto per chi cammina. Leggi le regole e accettale per 
+      giocare.
+    changed: Le regole del gioco sono cambiate. Leggile e accettale di nuovo.
+    accept: Accetto
+    scrollToAccept: Leggi fino in fondo
+    reportTitle: Segnala un problema
+    reportText: Se noti comportamenti sospetti o contrari alle regole, puoi 
+      segnalarli a noi.
+    joinDiscord: Unisciti al Discord
+    emailTeam: Scrivi un'e-mail agli sviluppatori
+    items:
+      realSteps:
+        title: Solo passi veri
+        text: In WalkScape i passi si generano camminando con le proprie gambe. 
+          Siamo fermamente contrari a qualsiasi metodo per generare passi senza 
+          camminare e ne scoraggiamo la promozione nella nostra comunità 
+          (Reddit, Portal, Discord). Le uniche eccezioni sono le situazioni in 
+          cui la gamba si muove in modo naturale e i movimenti vengono contati 
+          come passi (per esempio in bicicletta), purché il ritmo dei passi sia 
+          abbastanza basso da non permettere abusi.
+      oneDevice:
+        title: 1 dispositivo = 1 account = 1 persona
+        text: Ci aspettiamo che ogni giocatore giochi con un solo account su un 
+          solo dispositivo. Non condividere il tuo dispositivo o il tuo account 
+          con nessun altro. Non è consentito usare emulatori o giocare su più 
+          dispositivi contemporaneamente. Non tenere aperte più istanze del 
+          gioco sullo stesso dispositivo.
+      reportExploits:
+        title: Segnala exploit e comportamenti scorretti
+        text: Non condividere né incoraggiare con gli altri giocatori l'uso di 
+          trucchi o exploit. Se trovi bug gravi o exploit nel gioco, segnalali 
+          al team attraverso i canali ufficiali o contattando direttamente un 
+          membro del team.
+      officialOnly:
+        title: Solo versioni ufficiali
+        text: Gioca solo alle versioni distribuite attraverso i canali 
+          ufficiali. Non provare a creare pacchetti, build o distribuzioni del 
+          gioco per conto tuo, e non scaricare né condividere build non 
+          ufficiali distribuite da altri.
+      playNice:
+        title: Gioca con gentilezza :)
+        text: WalkScape è un gioco social, ambientato in un mondo virtuale ma 
+          con persone reali. Ci aspettiamo che tutti i Camminatori si trattino 
+          con rispetto, nel gioco, sui nostri social o nella vita reale. 
+          Qualsiasi forma di molestia o discriminazione è assolutamente vietata.
+  downloadAsk:
+    title: Scaricare l'aggiornamento?
+    languageTitle: Scaricare la lingua?
+    content: Il gioco deve scaricare <c>{size}</c> di nuovi contenuti.
+    language: Questa lingua va scaricata prima di poterla usare.
+    dontAskAgain: Non chiedere più
+    changeInSettings: Puoi cambiare questa scelta nelle impostazioni.
+    notNow: Non ora
+    download: Scarica
+    neededTitle: Aggiornamento necessario
+    neededText: Questo aggiornamento (<c>{size}</c>) è necessario per giocare. 
+      Scaricalo per continuare.
