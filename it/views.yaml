@@ -109,6 +109,12 @@ maps:
       "language": Lingua
       "stepDataTime": Periodo
       "leaderboardType": Classifiche
+      "achievementFilter": Mostra obiettivi
+      "jobProtectQualityLevel": Proteggi qualità e rarità elevate
+      "jobProtectQualityFrom": Proteggi a partire da
+      "jobProtectKeepLevel": Tieni una riserva
+      "jobProtectKeepCount": Quantità di riserva
+      "jobQualityChoice": Quando più qualità sono adatte
     notificationImportance:
       "high": Emette un suono o vibra
       "low": Nessun suono, nessuna vibrazione e non compare nella barra di 
@@ -169,6 +175,18 @@ maps:
       "private": Privato
       "friends": Solo amici
       "public": Pubblico
+    protectionLevel:
+      "off": Disattivato
+      "warn": Chiedi prima
+      "never": Sempre
+    keepCount:
+      "one": '1'
+      "two": '2'
+      "five": '5'
+      "ten": '10'
+    jobQualityChoice:
+      "alwaysAsk": Chiedi sempre
+      "lowest": Usa la più bassa
   cooldown:
     time:
       "seconds": '{seconds}<c>s</c>'
@@ -381,6 +399,25 @@ singulars:
       totalProgressUnlocks: Progressi totali sbloccati
       collectibles: Collezionabili
       loreItemsCount: Oggetti della storia
+      filterAll: Tutti
+      filterReady: Pronti
+      filterInProgress: In corso
+      filterCompleted: Completati
+      unlocked: Sbloccato
+      emptyReady: Al momento non c'è niente da sbloccare. Completa i requisiti 
+        di un obiettivo e comparirà qui.
+      emptyInProgress: Hai completato tutti gli obiettivi di questa sezione!
+      emptyCompleted: Nessun obiettivo completato per ora. Sbloccane uno e 
+        riscatta le sue ricompense per vederlo qui.
+      skipToEnd: Salta alla fine
+      tapForNext: Tocca per la carta successiva
+      claimAllSummary: '{count} obiettivi sbloccati'
+      claimAllRewards: '{count} ricompense riscattate'
+      achievementPointsLabel: Punti obiettivo
+      achievementFinished: Obiettivo sbloccato
+      achievementProgress: Progressi dell'obiettivo
+      claimInAchievements: Riscattalo in Obiettivi
+      moreRequirements: +{count} altri requisiti
   crafting:
     phrases:
       materials: Materiali
@@ -399,8 +436,7 @@ singulars:
       noServiceRequirements: Nessun requisito di servizio.
       specialRecipes: Ricette speciali
     errors:
-      notSameQuality: I materiali devono essere tutti di qualità eccellente o 
-        normale
+      notSameQuality: I materiali devono essere tutti pregiati o tutti normali
       noService: Requisiti di servizio non soddisfatti
       noMaterials: Mancano i materiali per la creazione
       skillRequirementsNotMet: I requisiti di abilità non sono soddisfatti
@@ -474,7 +510,7 @@ singulars:
       services: Servizi
       noActivites: Nessuna attività disponibile in questa località.
       owner: Proprietario
-      jobs: Lavori
+      jobs: Incarichi
       routes: Percorsi
       jobBoard: Bacheca degli incarichi
       escape: Fuga
@@ -591,6 +627,8 @@ singulars:
         domestici</c> con un nuovo animale domestico
       cosmetics: <bp /><icon i="Wardrobe action"/> <c>{count} cosmetici</c> che 
         possono essere trovati
+      rarePetEggs: <bp /><icon i="Pet egg"/> <c>{count} uova rare di animali 
+        domestici</c> con un nuovo animale domestico
     options:
       completeUntilActions: Completa per una serie di azioni
       numberOfActions: Numero di azioni
@@ -872,6 +910,11 @@ singulars:
       lastsFor: "La durata dell'effetto è di:"
       cannotUseMore: Non puoi usare questa abilità. Potresti essere già sotto 
         l'effetto di questa abilità e supereresti la durata massima.
+      holdToUseAll: Tieni premuto per usarli tutti
+      useAll: Usa tutti
+      useAllInfo: Usa in una volta sola ogni <object id="{keyword}"/> che porti 
+        con te.
+      useAllCompleted: Ti senti più abile.
     info:
       youHaveNoAbilities: <hl>Non hai abilità</hl>. Alcuni equipaggiamenti nel 
         gioco possono conferirti abilità che puoi usare per ottenere benefici 
@@ -978,15 +1021,15 @@ singulars:
       jobInfo: Attività semplici e ripetibili dalle <c>bacheche degli 
         incarichi</c>. Puoi averne {count} in corso contemporaneamente.
     phrases:
-      jobs: Lavori
+      jobs: Incarichi
   jobs:
     phrases:
-      acceptedJobs: Lavori attualmente accettati <chip><c i=0>{count}</c>/<c 
+      acceptedJobs: Incarichi accettati al momento <chip><c i=0>{count}</c>/<c 
         i=1>{maxCount}</c></chip>
       rewards: Ricompense per il completamento
       youMustBeInLocationToCollect: Per ricevere i premi devi trovarti in 
         <object id="{obj}"/>.
-      currentlyAcceptedJobs: Lavori attualmente accettati
+      currentlyAcceptedJobs: Incarichi accettati al momento
       browseJobBoards: Cerca incarichi
       cannotAcceptMore: Non puoi accettare altri incarichi.
       complete: Completa
@@ -1007,7 +1050,7 @@ singulars:
       travelToJobBoard: Viaggia verso <object id="{obj}"/>
       noJobsAvailable: 'Al momento non ci sono incarichi disponibili qui. Nuovi incarichi
         saranno disponibili tra:'
-      availableJobs: Lavori disponibili
+      availableJobs: Incarichi disponibili
       youMustBeInLocation: Per restituire gli oggetti devi trovarti nello stesso
         luogo di <object id="{obj}"/>.
       jobAlreadyAccepted: Hai accettato questo incarico.
@@ -1045,7 +1088,7 @@ singulars:
       rewardLineReputation: '{amount} di reputazione con {name}'
       nothingActionableHere: Al momento non c'è niente da fare qui. Puoi 
         accettare incarichi da qualsiasi bacheca che hai visitato, ma per 
-        consegnarne uno devi trovarti presso la bacheca.
+        consegnarne uno devi trovarti nel luogo della bacheca.
       noJobsMatchFilters: Nessun incarico corrisponde ai filtri. Prova a 
         rimuoverne qualcuno.
       rewardLineCoins: '{amount} monete'
@@ -1085,9 +1128,9 @@ singulars:
         te.
       withdrawOnConfirm: Prelevati alla conferma
       infoAccept: Accetta. Funziona da qualsiasi bacheca che hai visitato.
-      infoHandIn: Consegna. Solo presso la bacheca dell'incarico.
-      infoWithdraw: Accetta e preleva dalla banca gli oggetti mancanti. Compare 
-        presso una banca quando li hai tutti.
+      infoHandIn: Consegna. Solo nel luogo della bacheca degli incarichi.
+      infoWithdraw: Preleva dalla banca gli oggetti richiesti dall'incarico, 
+        senza accettarlo. Compare presso una banca lontana dalla bacheca.
       infoAbandon: Rinuncia all'incarico.
       infoStanding: Il tuo livello con ciascuna fazione.
       infoBank: La tua banca conta solo presso le bacheche che ne hanno una.
@@ -1101,6 +1144,39 @@ singulars:
       weekUnavailable: Non è stato possibile caricare gli incarichi di questa 
         settimana.
       retry: Riprova
+      ready: Pronto
+      chooseWithdraw: Scegli quali oggetti prelevare
+      confirmAndContinue: Conferma e continua
+      bankInCount: Prelevati dalla tua banca quando consegni l'incarico.
+      infoReset: Tempo che manca al rinnovo di tutte le bacheche con nuovi 
+        incarichi.
+      handInAll: Consegna tutti ({count})
+      withdrawAll: Preleva per tutti ({count})
+      lockedJobs: <c>{count}</c> altri incarichi si sbloccano al livello {level}
+        con {faction}.
+      visitToUnlock: Visita {location} per vedere e accettare gli incarichi di 
+        questa bacheca.
+      jobsThisWeek: <c>{count}</c> incarichi questa settimana
+      allBoards: Tutte le bacheche
+      bankHere: Presso questa bacheca la tua banca conta.
+      noBoardHere: Qui non c'è nessuna bacheca degli incarichi. Scegline una per
+        vederne gli incarichi.
+      handInAllLabel: Consegna tutti
+      withdrawAllLabel: Preleva per tutti
+      handedInTitle: Incarichi consegnati
+      readyHereTitle: Pronti da consegnare qui
+      giveUp: Rinuncia
+      dismiss: Ignora
+      finishJobChanges: Prima conferma o annulla le modifiche agli incarichi.
+      readyToComplete: Pronto da completare
+      rewardsPrefix: 'Ricompense:'
+      requiredTitle: Richiesti
+      substitutesTitle: Sostituti
+      rewardNameReputation: Reputazione con {name}
+      rewardNameXp: Esperienza in {name}
+      rewardNameCoins: Monete
+      handInAllTitle: Consegnare {count} incarichi?
+      withdrawAllTitle: Prelevare per {count} incarichi?
     dialogs:
       abandonJob:
         title: Abbandona l'incarico
@@ -1110,6 +1186,8 @@ singulars:
         title: Modifiche non confermate
         text: Le modifiche agli incarichi non sono ancora confermate. Vuoi 
           confermarle prima di chiudere o annullarle?
+        textLeave: Le modifiche agli incarichi non sono ancora confermate. Vuoi 
+          confermarle prima di andartene o annullarle?
     maps:
       rewardKinds:
         "item": Oggetti
@@ -1126,14 +1204,133 @@ singulars:
       notEnoughItems: Non restano abbastanza oggetti per consegnare {job}.
       locationNotVisited: Visita la bacheca degli incarichi prima di accettare 
         {job}.
-      notAtLocation: '{job} può essere consegnato solo presso la sua bacheca degli
-        incarichi.'
+      notAtLocation: '{job} può essere consegnato solo nel luogo della sua bacheca
+        degli incarichi.'
       goalBroken: '{job} richiede un oggetto che non esiste più.'
       counterNotMet: '{job} non è ancora completato.'
       notApplied: Impossibile modificare {job}. Riprova.
       levelTooLow: Raggiungi un livello più alto con la fazione della bacheca 
         per accettare {job}.
       expired: '{job} ha superato il tempo di consegna, quindi è stato ritirato.'
+    protection:
+      warnTitle: Consegnare oggetti protetti?
+      warnWithdrawTitle: Prelevare oggetti protetti?
+      withdrawAnyway: Preleva comunque
+      handInAnyway: Consegna comunque
+      handInAll: Consegna tutto
+      skipThese: Salta questi
+      blockedTitle: Impossibile consegnarlo
+      blockedShort: Protetto
+      blockedLocked: Gli oggetti bloccati non vengono mai consegnati. Sblocca 
+        l'oggetto dai suoi dettagli per consegnarlo.
+      blockedSetting: Le impostazioni della bacheca degli incarichi proteggono 
+        gli oggetti richiesti da questo incarico.
+      openSettings: Apri impostazioni
+      reasonLocked: Bloccato
+      reasonFavourited: Preferito
+      reasonQuality: '{quality} o superiore'
+      reasonKeep: Te ne restano meno di {count}
+      skipProtected: Salta i protetti
+    settings:
+      title: Impostazioni della bacheca degli incarichi
+      protectTitle: Proteggi gli oggetti durante la consegna o il prelievo
+      chooseTitle: Scelta degli oggetti
+      qualityLevelInfo: Impedisce che gli oggetti creati di alta qualità, e gli 
+        altri oggetti di alta rarità, vengano consegnati o prelevati per gli 
+        incarichi. Chiedi prima chiede conferma prima di usarne uno; Sempre li 
+        esclude del tutto.
+      qualityFromInfo: Gli oggetti creati della qualità scelta e di tutte quelle
+        superiori non vengono consegnati per gli incarichi, come impostato 
+        sopra. Vale anche per gli incarichi che richiedono esattamente quella 
+        qualità.
+      keepLevelInfo: Tiene una riserva di ogni oggetto quando consegni o prelevi
+        per gli incarichi. Chiedi prima chiede conferma prima di scendere sotto 
+        la riserva; Sempre blocca la consegna o il prelievo che la 
+        intaccherebbe.
+      keepCountInfo: Quanti esemplari tenere, contando insieme inventario e 
+        banca. Ogni qualità, e gli oggetti pregiati, si contano a parte.
+      qualityChoiceInfo: Quando più qualità potrebbero soddisfare un incarico, 
+        sia in consegna sia in prelievo. Chiedi sempre ti lascia scegliere; Usa 
+        la più bassa prende la qualità più bassa adatta.
+      fixedRules: Gli oggetti bloccati non vengono mai consegnati. Per gli 
+        oggetti preferiti viene sempre chiesta conferma.
+      dismissedTitle: Incarichi ignorati
+      dismissedInfo: Gli incarichi ignorati vengono nascosti dalle bacheche. I 
+        nuovi incarichi di ogni settimana partono visibili.
+      showDismissed: Mostra di nuovo gli incarichi ignorati ({count})
+    help:
+      title: Come funzionano gli incarichi
+      intro: Le bacheche pubblicano nuovi incarichi ogni settimana. Accetta un 
+        incarico, porta ciò che richiede nel luogo della bacheca e ricevi la 
+        paga.
+      stepsTitle: Le basi
+      step1: Accetta un incarico da qualsiasi bacheca che hai visitato. Puoi 
+        averne <c>{count}</c> alla volta.
+      step2: Raccogli gli oggetti. Portali con te, oppure tienili in banca se 
+        nel luogo della bacheca ce n'è una.
+      step3: Vai nel luogo della bacheca e consegna gli oggetti per ricevere le 
+        ricompense.
+      cardTitle: Come leggere un incarico
+      cardAsk: L'oggetto richiesto dall'incarico. Toccalo per vedere dove 
+        trovarlo.
+      cardCount: Quanti ne hai, rispetto a quanti ne richiede l'incarico.
+      cardLabel: La qualità richiesta dall'incarico, oppure <itemTag 
+        tag="fine"/> quando richiede un oggetto pregiato. Le altre qualità non 
+        contano, tranne quelle superiori che l'incarico accetta come sostituti.
+      cardBank: Quanti ne contiene la tua banca. Toccalo per vedere quanti ne 
+        possiedi della qualità richiesta e di ogni sostituto.
+      cardRewards: Cosa offre l'incarico. Tocca l'incarico per vedere tutte le 
+        ricompense e le qualità accettate.
+      cardStrip: "Un bordo verde indica che l'incarico è pronto: puoi consegnarlo
+        alla sua bacheca con quello che hai. Un bordo marrone indica che l'hai accettato,
+        ma servono ancora degli oggetti."
+      qualitiesTitle: Qualità superiori
+      qualitiesText: 'Un incarico che richiede un oggetto creato può accettarne anche
+        una qualità superiore. Per ogni incarico consegna una sola qualità: non puoi
+        mescolarle. Le qualità di cui hai abbastanza esemplari sono spuntate.'
+      fineTitle: Oggetti pregiati
+      fineText: |-
+        Gli oggetti <itemTag tag="fine"/> contano solo per gli incarichi che richiedono oggetti pregiati.
+        <bp/>Li trovi durante la raccolta dei materiali. Per impostazione predefinita la probabilità è di 1 su 100.
+        <bp/><stat s="fineMaterialFind"/> su equipaggiamento e attrezzi aumenta questa probabilità.
+      buttonsTitle: Pulsanti
+      acceptTitle: Accetta
+      accept: Accetta l'incarico. Non serve trovarsi nel luogo della bacheca, 
+        purché tu l'abbia già visitato.
+      handInTitle: Consegna
+      handIn: Consegna gli oggetti nel luogo della bacheca e ritira le 
+        ricompense.
+      withdrawTitle: Preleva
+      withdraw: Preleva dalla banca gli oggetti richiesti dall'incarico, così 
+        puoi portarli nel luogo della bacheca.
+      withdrawSomeTitle: Preleva in parte
+      withdrawSome: Compare al posto di Preleva quando non hai tutto ciò che 
+        serve a un incarico. Preleva quello che c'è in banca, così puoi portarlo
+        nel luogo della bacheca.
+      abandonTitle: Rinuncia
+      abandon: Rinuncia all'incarico e libera il suo slot per un altro.
+      dismissButtonTitle: Ignora
+      dismissButton: Nasconde dalle bacheche un incarico che non hai accettato.
+      locked: "L'incarico richiede oggetti che hai protetto: un oggetto bloccato o
+        uno che le impostazioni della bacheca tengono da parte. Toccalo per vedere
+        il motivo."
+      handInAllText: Consegna in una volta sola tutti gli incarichi pronti 
+        presso questa bacheca. Prima vedi una finestra con gli oggetti che stai 
+        consegnando.
+      dismissedTitle: Incarichi ignorati
+      dismissedText: Ignora un incarico che non ti interessa e verrà nascosto 
+        dalle bacheche. Puoi farlo ricomparire dalle impostazioni della bacheca 
+        degli incarichi.
+      levelsTitle: Livelli di fazione
+      levelsText: Alcuni incarichi richiedono un livello più alto con la fazione
+        della bacheca, ma pagano anche di più. Sono elencati in fondo a ogni 
+        bacheca, raggruppati per livello richiesto. Le bacheche che non hai 
+        visitato restano bloccate finché non ci vai.
+      confirmTitle: Conferma
+      confirmText: Le modifiche compaiono subito, ma non viene inviato nulla 
+        finché non premi Conferma. Se chiudi le bacheche con modifiche non 
+        confermate, ti verrà chiesto se confermarle o annullarle.
+      example: Esempio
   mainMenu:
     loadingStates:
       awaitingForRemoveConfig: In attesa di configurazione remota
@@ -1675,6 +1872,8 @@ singulars:
       chooseABodyType: Scegli un tipo di corporatura
       bodyTypeB: B
       characterName: Nome del personaggio
+      startsOutIn: Il tuo viaggio inizia da <c>{location}</c>.
+      typeAName: Inserisci un nome
   worldMap:
     phrases:
       services: Servizi
@@ -2130,3 +2329,37 @@ singulars:
       superSeriousWalker: Camminatore Super Serio
       cultFollower: Seguace del Culto
       cultLeader: Capo del Culto
+  help:
+    relatedTitle: Vedi anche
+  pfpEditor:
+    buttons:
+      undo: Annulla
+      reset: Ripristina
+      browseAll: Sfoglia tutto
+    help:
+      barber: Cambia acconciatura, viso, colori e pittura facciale. Puoi provare
+        ogni stile e il nuovo look costa {price} monete quando lo acquisti.
+      wardrobe: Indossa gratis i cosmetici che possiedi. Quelli bloccati 
+        mostrano dove trovarli.
+      browse: Toccane uno per provarlo. Quelli bloccati mostrano dove trovarli.
+    sources:
+      shop: Negozio
+      achievement: Obiettivo
+      rewardTrack: Percorso delle ricompense
+    phrases:
+      noneOwned: Non ne possiedi ancora nessuno.
+      browseToFind: Sfoglia per vedere dove trovarli.
+      switchedOff: Attivalo qui sopra per indossarlo e modificarlo.
+      newLook: Nuovo look
+      unsavedLook: Il tuo nuovo look non è ancora salvato.
+    newLookLines:
+      fashion: "{name} è all'ultima moda!"
+      better: '{name} non ha mai avuto un aspetto migliore!'
+      heads: Ovunque passi {name}, tutti si voltano.
+      sharp: Che stile, {name}!
+      runway: '{name} può sfilare in passerella.'
+      mirror: Anche lo specchio è colpito, {name}.
+      trend: '{name} ha appena lanciato una nuova moda.'
+      realm: Tutto il regno parlerà di {name}.
+      whoIsThat: Chi è? Ah, è {name}!
+      compliments: '{name} riceverà complimenti tutto il giorno.'
