@@ -495,7 +495,7 @@ singulars:
   abilities:
     info:
       youHaveNoAbilities: <hl>You have no abilities</hl>. Certain gear in the game can grant you abilities that you can use to gain some instant benefit in the game for a cooldown.
-      abilitiesInfo: Abilities are special actions that you can use to gain instant benefits in the game. Abilities have a cooldown that you must wait for before you can use the ability again.
+      abilitiesInfo: Abilities are special actions that you can use to gain instant benefits in the game. Abilities have a cooldown that you must wait for before you can use the ability again. When you change your pet, the charges its effect has not started yet go back to the ability, and the rest waits for the pet.
     phrases:
       abilities: Abilities
       useAbility: Use ability
@@ -510,6 +510,9 @@ singulars:
       alreadyHere: You are already in <object id="{location}"/>. Ability cannot be used to travel here.
       cannotUseMore: You cannot use this ability. You might be already under the effect of this ability and would exceed the maximum length.
       lastsFor: "Effect lasts for:"
+      effectPaused: Paused until this pet is back.
+      effectPausedReturned: "Paused until this pet is back. Charges returned: {amount}"
+      chargesReturned: "Charges returned: {amount}"
   cooldowns:
     info:
       inputCooldownInfo: 'This ability is charged by using items. One full charge requires <icon i="input" size="16" vp="3.0" />  <hl>{amount}</hl>.'
@@ -1557,6 +1560,31 @@ singulars:
         characters: Every character and its progress
         purchases: Your supporter status. Deleting the account does not cancel a Google Play subscription, so cancel it in Google Play first.
         name: Your account name, which is freed for others
+      news:
+        name: News
+        failed: The news could not be loaded.
+        empty: No news yet.
+        older: Older news
+        important: Important
+        read: Read
+        readMore: Read more
+        saved: Saved news. Not connected.
+        linkTitle: Open this link?
+        linkText: It opens outside the game, in your browser.
+        date: "{day} {month} {year}"
+        months:
+          "1": Jan
+          "2": Feb
+          "3": Mar
+          "4": Apr
+          "5": May
+          "6": Jun
+          "7": Jul
+          "8": Aug
+          "9": Sep
+          "10": Oct
+          "11": Nov
+          "12": Dec
     phrases:
       authenticating: Authenticating...
       chooseCharacter: Choose your character, or create a new one.
@@ -1692,12 +1720,14 @@ singulars:
       idle: Idle
   announcements:
     phrases:
-      unread: Unread
       new: New
-    info:
-      announcementInfo: Here you can find <c>announcements</c> written by the developers. DevBlogs, changelogs and system announcements are a great way to keep yourself updated on the development progress and server downtimes!
-      noAnnouncements: There are no announcements at the moment.
-      noMoreAnnouncements: You have reached the end of the announcements! No more announcements to show.
+  markdown:
+    callouts:
+      note: Note
+      tip: Tip
+      important: Important
+      warning: Warning
+      caution: Caution
   pets:
     phrases:
       pets: Pets
