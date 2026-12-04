@@ -239,7 +239,6 @@ singulars:
       input: Input
       consumable: Consumable
       pet: Pet
-      petEffect: Swapping pets ends your current pet's active effect.
       choosePet: Choose a pet
       depositUnlocked: Deposit unlocked items
       depositDesc: Puts the items you don't need here into the bank. Locked items stay with you.
@@ -351,6 +350,7 @@ singulars:
       actionsAbout: "~{actions} actions"
       fillsFirst: "Your bag fills after about {actions} actions. The activity keeps going, as Always stop when inventory is full is off."
       fullFirst: "Your bag fills after about {actions} actions, which ends the activity first."
+      inputsFirst: Inputs run out after ~{actions} actions.
     niches:
       keepBagSpace:
         name: Keep bag space
@@ -400,6 +400,7 @@ singulars:
         steps: Actions in those steps
         consumables: Actions until it runs out
         bagFull: Actions until your inventory is full
+        inputs: Actions until its inputs run out
       xpAtLeast: "{skill} XP, at least"
       level: "{skill} level"
     outcome:
@@ -417,6 +418,7 @@ singulars:
       missingMaterials: You don't have the materials.
       noBankReachable: What you need is in the bank, and no bank can be reached from here.
       bagFull: Your bag has no room for the materials.
+      gearSetCantDo: This gear set can't do this.
     findGoals:
       chests:
         name: Find chests
