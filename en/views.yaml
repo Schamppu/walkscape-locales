@@ -602,7 +602,10 @@ singulars:
     changed: The game rules have changed. Please read them and accept them again.
     accept: I accept
     scrollToAccept: Read to the end
-    reportOnDiscord: Report on Discord
+    reportTitle: Report issues
+    reportText: If you see suspicious or rule-breaking behaviour, you can report it to us.
+    joinDiscord: Join the Discord
+    emailTeam: Email the dev team
     items:
       realSteps:
         title: Real steps only
@@ -829,7 +832,7 @@ singulars:
   abilities:
     info:
       youHaveNoAbilities: <hl>You have no abilities</hl>. Certain gear in the game can grant you abilities that you can use to gain some instant benefit in the game for a cooldown.
-      abilitiesInfo: Abilities are special actions that you can use to gain instant benefits in the game. Abilities have a cooldown that you must wait for before you can use the ability again.
+      abilitiesInfo: Abilities are special actions that you can use to gain instant benefits in the game. Abilities have a cooldown that you must wait for before you can use the ability again. When you change your pet, the charges its effect has not started yet go back to the ability, and the rest waits for the pet.
     phrases:
       abilities: Abilities
       useAbility: Use ability
@@ -844,6 +847,12 @@ singulars:
       alreadyHere: You are already in <object id="{location}"/>. Ability cannot be used to travel here.
       cannotUseMore: You cannot use this ability. You might be already under the effect of this ability and would exceed the maximum length.
       lastsFor: "Effect lasts for:"
+      effectLeft: "Effect left:"
+      effectFull: The effect is already as long as it can be. Use the ability again once it has run down a little.
+      noCharges: No charges left. Charge the ability to use it.
+      effectPaused: Paused until this pet is back.
+      effectPausedReturned: "Paused until this pet is back. Charges returned: {amount}"
+      chargesReturned: "Charges returned: {amount}"
   cooldowns:
     info:
       inputCooldownInfo: 'This ability is charged by using items. One full charge requires <icon i="input" size="16" vp="3.0" />  <hl>{amount}</hl>.'
@@ -1738,11 +1747,6 @@ singulars:
     phrases:
       noMoreMessages: No more tutorial messages
       youWillGain: You will gain the following item(s) if you select this option.
-  download:
-    phrases:
-      downloadingAssets: Downloading assets...
-      finalizingAssets: Finishing up, please wait...
-      downloadedFileCount: Downloaded <c i=0>{current}</c> of <c i=1>{total}</c> files
   leaderboards:
     phrases:
       show: Show
@@ -1824,7 +1828,19 @@ singulars:
       languageDownloadsWhenPicked: Downloads when picked
       translatedPercent: "{percent}%"
       downloadSize: "{done} / {total}"
-      downloadFiles: "{done} of {total} files"
+      downloadSpeed: "{speed}/s"
+      downloadJoin: "{first} · {second}"
+      downloadEta:
+        fewSeconds: A few seconds left
+        seconds: "About {count} seconds left"
+        underMinute: Less than a minute left
+        minutes: "About {count} min left"
+        hours: "About {count} h left"
+      downloadStatus:
+        waiting: Waiting for the connection…
+        retrying: Connection lost, trying again
+        resuming: Continuing where it left off
+        finishing: Finishing up…
       purchaseFailures:
         unavailable: Google Play purchases aren't available on this device or account. Check you're signed in to Google Play and installed WalkScape from Google Play.
         notResponding: Google Play isn't responding right now. Try again in a moment.
@@ -1868,6 +1884,8 @@ singulars:
           patreon: You support WalkScape through Patreon. Thank you!
           googlePlay: You support WalkScape through Google Play. Thank you!
           buyMeACoffee: You support WalkScape through Buy Me a Coffee. Thank you!
+        otherAccountOwns: Your Google account already pays for a supporter tier on another WalkScape account.
+        otherGoogleAccount: Your tier was bought with another Google account. Change or cancel it in Google Play on that account.
       stepSource:
         connected: Connected
         phoneCounter: Phone step counter
@@ -1880,6 +1898,31 @@ singulars:
         characters: Every character and its progress
         purchases: Your supporter status. Deleting the account does not cancel a Google Play subscription, so cancel it in Google Play first.
         name: Your account name, which is freed for others
+      news:
+        name: News
+        failed: The news could not be loaded.
+        empty: No news yet.
+        older: Older news
+        important: Important
+        read: Read
+        readMore: Read more
+        saved: Saved news. Not connected.
+        linkTitle: Open this link?
+        linkText: It opens outside the game, in your browser.
+        date: "{day} {month} {year}"
+        months:
+          "1": Jan
+          "2": Feb
+          "3": Mar
+          "4": Apr
+          "5": May
+          "6": Jun
+          "7": Jul
+          "8": Aug
+          "9": Sep
+          "10": Oct
+          "11": Nov
+          "12": Dec
     phrases:
       authenticating: Authenticating...
       chooseCharacter: Choose your character, or create a new one.
@@ -2016,12 +2059,14 @@ singulars:
       idle: Idle
   announcements:
     phrases:
-      unread: Unread
       new: New
-    info:
-      announcementInfo: Here you can find <c>announcements</c> written by the developers. DevBlogs, changelogs and system announcements are a great way to keep yourself updated on the development progress and server downtimes!
-      noAnnouncements: There are no announcements at the moment.
-      noMoreAnnouncements: You have reached the end of the announcements! No more announcements to show.
+  markdown:
+    callouts:
+      note: Note
+      tip: Tip
+      important: Important
+      warning: Warning
+      caution: Caution
   pets:
     phrases:
       pets: Pets
