@@ -1416,11 +1416,6 @@ singulars:
     phrases:
       noMoreMessages: No more tutorial messages
       youWillGain: You will gain the following item(s) if you select this option.
-  download:
-    phrases:
-      downloadingAssets: Downloading assets...
-      finalizingAssets: Finishing up, please wait...
-      downloadedFileCount: Downloaded <c i=0>{current}</c> of <c i=1>{total}</c> files
   leaderboards:
     phrases:
       show: Show
@@ -1502,7 +1497,19 @@ singulars:
       languageDownloadsWhenPicked: Downloads when picked
       translatedPercent: "{percent}%"
       downloadSize: "{done} / {total}"
-      downloadFiles: "{done} of {total} files"
+      downloadSpeed: "{speed}/s"
+      downloadJoin: "{first} · {second}"
+      downloadEta:
+        fewSeconds: A few seconds left
+        seconds: "About {count} seconds left"
+        underMinute: Less than a minute left
+        minutes: "About {count} min left"
+        hours: "About {count} h left"
+      downloadStatus:
+        waiting: Waiting for the connection…
+        retrying: Connection lost, trying again
+        resuming: Continuing where it left off
+        finishing: Finishing up…
       purchaseFailures:
         unavailable: Google Play purchases aren't available on this device or account. Check you're signed in to Google Play and installed WalkScape from Google Play.
         notResponding: Google Play isn't responding right now. Try again in a moment.
