@@ -491,12 +491,25 @@ singulars:
       mail: Posti
       claimBlueprint: Avaa piirrokset
       claimCosmeticDrop: Avaa kosmeettinen saalis
+      recipeLearned: Uusi resepti opittu
     options:
       showConsumables: Näytä hyödykkeet
       consenseInventory: Tiivistä reppunäkymä
       expandInventory: Laajenna reppunäkymä
       showMaterials: Näytä materiaalit
       showGear: Näytä varusteet
+    blueprintLearnedLines:
+      newRecipe: '{name} oppi uuden reseptin!'
+      studied: '{name} tutki piirustuksen kannesta kanteen.'
+      clever: Ovelaa, {name}! Uusi resepti kokeiltavaksi.
+      notes: '{name} raapusti tarkkaan ylös joka muistiinpanon.'
+      onTheWay: Jotain uutta on tulossa, {name}.
+      memorised: '{name} on painanut muistiinsa työvaiheet.'
+      bright: '{name} sai loistavan idean seuraavaan valmistusprojektiinsa!'
+      knowHow: '{name} oppi tuoreinta tietotaitoa.'
+      makers: '{name} tietää nyt ammattisaloja, joita käsityöläiset ympäri maailmaa
+        kadehtisivat.'
+      tryIt: '{name} palaa halusta päästä kokeilemaan uutta reseptiä!'
   location:
     phrases:
       activities: Aktiviteetit
@@ -834,6 +847,13 @@ singulars:
       withdrawSome: Näkyy Nosta-painikkeen sijaan, kun sinulla ei ole kaikkia 
         työtehtävän tarvitsemia esineitä. Ottaa pankista ne esineet, mitä 
         sinulla on, jotta voit kantaa ne työtehtävätaulun luo.
+      marksTitle: Esinemerkit
+      markLocked: Lukittu. Lukittua esinettä ei koskaan nosteta tai toimiteta 
+        työtehtävän palautuksessa.
+      markInUse: Käytössä tämänhetkisessä valmistuksessa, aktiviteetissa tai 
+        ruokana.
+      markFavorite: Suosikki. Työtehtävää varten toimitus kysyy varmistuksen 
+        ensin.
     protection:
       warnTitle: Toimitetaanko suojamerkittyjä esineitä?
       handInAnyway: Toimita niistä huolimatta
@@ -1105,7 +1125,9 @@ singulars:
     info:
       abilitiesInfo: Kyvyt ovat erikoistoimintoja, joilla voit saada välittömiä 
         etuja pelissä. Kyvyillä on tietty palautumisaika, joka sinun on 
-        odotettava, ennen kuin voit käyttää kykyä uudelleen.
+        odotettava, ennen kuin voit käyttää kykyä uudelleen. Kun vaihdat 
+        lemmikin toiseen, ne lataukset joiden vaikutus ei ole vielä alkanut 
+        palautuvat kyvylle, ja loput odottavat lemmikkiä.
       youHaveNoAbilities: <hl>Sinulla ei ole kykyjä</hl>. Tietyt pelissä olevat 
         varusteet voivat antaa sinulle kykyjä, joita voit käyttää saadaksesi 
         jonkin välittömän hyödyn pelissä, ja jotka tarvitsevat sen jälkeen 
@@ -1127,6 +1149,10 @@ singulars:
       useAllInfo: Käyttää kaikki repussasi olevat <object 
         id="{keyword}"/>-esineet.
       useAllCompleted: Tunnet olevasi taitavampi.
+      effectPaused: Tauolla, kunnes lemmikki palaa.
+      effectPausedReturned: 'Kyky on tauolla, kunnes lemmikki palaa. Latauksia palautettu:
+        {amount}'
+      chargesReturned: 'Latauksia palautettu: {amount}'
   cooldowns:
     phrases:
       followingMustBeTrueToTick: 'Seuraavien täytyy olla totta jotta palautumisaika
@@ -1272,6 +1298,8 @@ singulars:
         hetkellä vain puhelimen itse laskemat askeleet näkyvät pelissä.
       updateAvailableSources: Päivitä saatavilla olevat lähteet
       lastCloudSave: 'Viimeisin tallennus palvelimella: {lastSave}'
+      manageSupport: Pelin tukemisen asetukset
+      exported: Hahmon tiedot on kopioitu leikepöydälle.
   worldMap:
     phrases:
       activities: Aktiviteetit
@@ -1423,6 +1451,60 @@ singulars:
     isolates:
       mainIsolate: Pääeriö
       workerIsolate: Toimituseriö
+    newMenu:
+      loadingCharacter: Ladataan hahmoa {name}...
+      loginFailed: Sisäänkirjautuminen ei onnistunut. Tarkista 
+        sähöpostiosoitteesi ja salasanasi.
+      charactersNotRefreshed: Palvelimeen ei saatu yhteyttä, joten hahmosi 
+        tiedot saattavat olla vanhentuneet.
+      tooManyRequests: Liian monta pyyntöä. Kokeile uudelleen parin minuutin 
+        päästä.
+      play: Pelaa
+      steps: '{steps} askelta'
+      deleteCharacter: Poista {name}
+      unsupported: Tässä pelin versiossa tätä näkymää ei voida näyttää. Päivitä 
+        peli jatkaaksesi.
+      noAccount: Puuttuuko sinulta tili?
+      forgotPassword: Unohditko salasanasi?
+      registerTitle: Luo oma WalkScape-tili
+      emailOnly: Sähköposti
+      username: Käyttäjätunnus
+      passwordRule: Vähintään {count} merkkiä
+      acceptTerms: Hyväksyn pelin käyttöehdot ja yksityisyydensuojalausekkeet
+      readTerms: Lue ne
+      createAccount: Luo tili
+      haveAccount: Onko sinulla jo tili?
+      emailTaken: Tällä sähköpostilla on jo tili. Kirjaudu sisään, tai vaihda 
+        salasanasi.
+      usernameTaken: Tämä käyttäjätunnus on jo käytössä. Koeta jotakin muuta.
+      weakPassword: Tämä salasana on liian helppo arvata. Koeta pidempää.
+      emailInvalid: Tarkista sähköpostiosoitteesi.
+      verifyTitle: Tarkista sähköpostisi
+      verifyBody: Lähetimme linkin osoitteeseen <hl>{email}</hl>. Avaa se 
+        vahvistaaksesi tilin luonnin, ja palaa sitten tänne peliin.
+      verified: Olen avannut linkin
+      resend: Lähetä se uudelleen
+      resent: Linki on lähetetty uudelleen. Tarkista varmuuden vuoksi myös 
+        roskapostikansio.
+      notVerified: Sähköpostiasi ei ole vielä vahvistettu. Avaa lähettämämme 
+        linkki, ja yritä sitten uudelleen.
+      verifiedNoAccess: Tilisi on valmis, mutta sillä ei vielä ole pääsyä 
+        suljettuun betatestausvaiheeseen.
+      resendNeedsEmail: Kirjaudu sisään sähköpostiosoitteellasi lähettääksesi 
+        uuden linkin.
+      resetTitle: Vaihda salasana
+      resetBody: Kirjoita tilisi sähköpostiosoite, ja lähetämme sinulle linkin, 
+        josta voit asettaa uuden salasanan.
+      sendLink: Lähetä linkki
+      resetSent: Lähetimme linkin osoitteeseen {email}. Linkki on voimassa 
+        tunnin.
+      backToLogIn: Palaa sisäänirjautumiseen
+      resetFailed: Linkin lähettäminen epäonnistui. Voit vaihtaa salasanasi myös
+        osoiteessa portal.walkscape.app.
+      tryAgain: Yritä uudelleen
+      accessNoneTitle: Et ole suljetussa betatestaajaryhmässä vielä
+      accessNoneBody: Liity odotuslistalle, tai tue WalkScapea, jolloin saat 
+        pääsyn välittömästi.
   social:
     phrases:
       manageFriends: Hallitse yhteisöjä
@@ -2435,3 +2517,5 @@ singulars:
     notNow: Ei nyt
     download: Lataa
     neededTitle: Päivitys on tarpeen
+    neededText: Tämä päivitys (<c>{size}</c>) tarvitaan pelin pelaamiseksi. 
+      Lataa se jatkaaksesi.
