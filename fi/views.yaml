@@ -101,6 +101,8 @@ maps:
       'activityInformationOpen': Näytä lisätietoa toiminnasta
       'toggleAgilityXp': Estä ketteryyskokemus matkustamisesta
       "showConnectionIndicator": Näytä yhteyden laadun mittari
+      "haptics": Haptinen värinävaste
+      "askBeforeDownloads": Kysy ennen päivitysten lataamista
     leaderboardFilter:
       'everyone': Kaikki
       'friends': Kaverit
@@ -1505,6 +1507,155 @@ singulars:
       accessNoneTitle: Et ole suljetussa betatestaajaryhmässä vielä
       accessNoneBody: Liity odotuslistalle, tai tue WalkScapea, jolloin saat 
         pääsyn välittömästi.
+      accessWaitlistedTitle: Olet jonotuslistalla
+      accessInvitedTitle: Olet päässyt sisään!
+      accessInvitedBody: Suljetun betan pääsysi on valmis käyttöön.
+      accessExpiredTitle: Suljetun betan pääsysi on päättynyt
+      accessExpiredBody: Tue WalkScapea jatkaaksesi pelaamista, tai liity 
+        jonotuslistalle uudelleen.
+      applyForBeta: Liity jonotuslistalle
+      redeemCode: Lunasta koodi
+      purchasePending: Odotetaan kauppaa...
+      purchaseCompleted: Kiitos! Pääsysi on valmiina käyttöön.
+      purchaseCancelled: Osto peruutettiin. Veloitusta ei ole tehty.
+      purchaseFailed: Osto ei mennyt läpi.
+      alreadySupporter: Tuet WalkScapea jo. Palauta ostoksesi päästäksesi 
+        peliin.
+      restorePurchases: Palauta ostot
+      managePurchases: Hallinnoi tilauksia
+      deleteAccount: Poista tili
+      deleteAccountTitle: Poistetaanko tilisi?
+      deleteAccountBody: 'Tämä toiminto poistaa tilisi ja kaikki sen sisällön, kaikilta
+        laitteilta:'
+      deleteAccountType: Kirjoita {word} poistaaksesi tilisi.
+      accountDeleted: Tilisi on poistettu. Kiitos, että kävelit kanssamme.
+      languageApplying: Kieleksi vaihtuu {language}, valmistellaan näkymiä...
+      languageFailed: Kielen lataaminen epäonnistui. Tarkista verkkoyhteytesi ja
+        yritä uudelleen.
+      loadFailed: Hahmon lataaminen epäonnistui. Yritä uudelleen.
+      languageDownloaded: Tällä laitteella
+      languageDownloadsWhenPicked: Ladataan kun valittu
+      translatedPercent: '{percent}%'
+      downloadSize: '{done} / {total}'
+      downloadSpeed: '{speed}/s'
+      downloadJoin: '{first} · {second}'
+      downloadEta:
+        fewSeconds: Muutama sekunti jäljellä
+        seconds: Noin {count} sekuntia jäljellä
+        underMinute: Alle minuutti jäljellä
+        minutes: Noin {count} minuuttia jäljellä
+        hours: Noin {count} h jäljellä
+      downloadStatus:
+        waiting: Odotetaan yhteyttä…
+        retrying: Yhteys menetettiin, yritetään uudelleen
+        resuming: Jatketaan siitä, mihin jäätiin
+        finishing: Viimeistellään…
+      purchaseFailures:
+        unavailable: Google Play -ostot eivät ole saatavilla tällä laitteella 
+          tai tilillä. Tarkista, että olet kirjautunut sisään Google Play 
+          -tunnuksellasi ja asentanut WalkScapen Google Play -kaupasta.
+        notResponding: Google Play ei vastaa juuri nyt. Yritä hetken kuluttua 
+          uudelleen.
+        network: Google Play -kauppaan ei saatu yhteyttä. Tarkista 
+          verkkoyhteytesi ja yritä uudelleen.
+        outdated: Tämä versio Google Play -kaupasta ei tue tilauksia. Päivitä 
+          Google Play ja yritä uudelleen.
+        tierUnavailable: Tämä taso ei ole saatavilla tilillesi tai maassasi 
+          juuri nyt.
+        generic: Jokin meni vikaan tätä ostosta tehdessä. Veloituksia ei ole 
+          tehty. Yritä uudelleen, tai ota meihin yhteyttä jos virhe ei ota 
+          poistuakseen.
+      access:
+        perMonth: kuukausi
+        perYear: vuosi
+        monthly: Kuukausittainen
+        yearly: Vuotuinen
+        renews: Uusiutuu, kunnes peruutat tilauksen Google Play -kaupassa.
+        storeUnreachable: Google Play -kauppaan ei saatu juuri nyt yhteyttä, 
+          joten tukijatasoja ei voida näyttää. Yritä uudelleen hetken päästä.
+        storeEmpty: Tukijatasot eivät ole vielä myynnissä Google Play -kaupassa.
+        ownedByOtherAccount: Tämä Google Play -tilaus kuuluu toiselle 
+          WalkScape-tilille. Kirjaudu sisään kyseiseen tiliin käyttääksesi sitä.
+        waitlist:
+          title: Liity jonotuslistalle
+          body: Lähetämme sinulle sähköpostia, kun sinut on valittu mukaan.
+          joined: Olet liittynyt jonotuslistalle. Saat sähköpostitse 
+            ilmoituksen, kun sinut on hyväksytty suljetun betan joukkoon 
+            hurjaan.
+          joinedTitle: Olet liittynyt jonotuslistalle
+          joinedBody: Saat sähköpostia, kun sinut on hyväksytty suljetun betan 
+            testaajien joukkoon.
+        supporterBenefits: Tukijan edut
+        benefits:
+          instantAccess: Välitön pääsy pelaamaan
+          title: Saat tukijatasosi tittelin, ja kaikkien alempien tasojen 
+            tittelit
+          discord: Tukijoiden oma Discord-kanava
+          studio: Tuet indie-pelistudiota Suomesta
+      support:
+        body: Tukeminen pitää WalkScapen kävelemässä. Valitse taso ja tukimaksun
+          tilitys kuukausittain tai vuosittain.
+        owned: Tuet WalkScapea {tier}-tasolla. Kiitos tuestasi!
+        current: Nykyinen
+        changeNow: Muuttuu nyt
+        changeAtRenewal: Muuttuu seuraavan uusimisen yhteydessä
+        completed: Kiitos tuestasi WalkScapelle!
+        changesAtRenewal: Uusi tukijatasosi alkaa, kun nykyisen uusinnan aika 
+          tulee.
+        booked: Uusinnan yhteydessä
+        checking: Tarkastetaan ostos palvelimelta…
+        through:
+          store: Tuet WalkScapea Google Play -kaupan kautta. Kiitos! Voit 
+            muuttaa tukijatasoasi alta.
+          patreon: Tuet WalkScapea Patreonin kautta. Kiitos tuestasi!
+          googlePlay: Tuet WalkScapea Google Playn kautta. Kiitos tuestasi!
+          buyMeACoffee: Tuet WalkScapea Buy Me a Coffee -palvelun kautta. Kiitos
+            tuestasi!
+        otherAccountOwns: Google-tilisi maksaa tällä hetkellä tukijatasoa jo 
+          toiselle WalkScape-tilille.
+        otherGoogleAccount: Tukijatasosi on ostettu toisella Google-tilillä. 
+          Muuta tilausta tai peruuta se toiselta Google Play -tililtä.
+      stepSource:
+        connected: Yhteyden muodostus onnistui
+        phoneCounter: Puhelimen askelmittari
+        phoneCounterInfo: Askeleet, joita puhelimesi laskee. Jokainen lähde 
+          tarvitsee sitä.
+        appInfo: Laskee askeleet, jotka kellosi synkronoi sille.
+        devices: Laitteet
+        devicesLook: Päivitä saatavilla olevat askelten lähteet nähdäksesi 
+          laitteet, joista sillä on askelia.
+        devicesNone: Laitteita ei löytynyt. Tarkista, että kellosi lähettää 
+          askeleet Health Connectille, ja päivitä sitten uudelleen.
+      deletionConsequences:
+        characters: Kaikki hahmot ja niiden edistyminen
+        purchases: Tukijatasosi. Tilin poistaminen ei peruuta Google Play 
+          -tilausta, joten peruuta se ensin Google Play -kaupasta.
+        name: Tilisi nimi, joka vapautetaan muiden käyttöön
+      news:
+        name: Uutiset
+        failed: Uutisia ei voitu ladata.
+        empty: Uutisia ei vielä ole.
+        older: Vanhemmat uutiset
+        important: Tärkeä
+        read: Luettu
+        readMore: Lue lisää
+        saved: Tallennetut uutiset. Et ole yhteydessä verkkoon.
+        linkTitle: Avataanko tämä linkki?
+        linkText: Linkki aukeaa pelin ulkopuolella, selaimessasi.
+        date: '{day} {month} {year}'
+        months:
+          "1": Tam
+          "2": Hel
+          "3": Maa
+          "4": Huh
+          "5": Tou
+          "6": Kes
+          "7": Hei
+          "8": Elo
+          "9": Syy
+          "10": Lok
+          "11": Mar
+          "12": Jou
   social:
     phrases:
       manageFriends: Hallitse yhteisöjä
@@ -2344,6 +2495,14 @@ singulars:
       reconnecting: Uudelleenyhdistetään palvelimeen…
       offline: Ei yhteyttä palvelimeen.
       turnOff: Voit poistaa yhteyden laatumittarin näkyvistä asetuksista.
+    latency: '{ms} ms'
+    short:
+      unknown: Tarkastetaan
+      good: Hyvä
+      degraded: Hidas
+      poor: Hyvin hidas
+      reconnecting: Yhdistetään uudelleen
+      offline: Ei yhteyttä
   characterCard:
     phrases:
       idle: Säästää askelia... (joutilas)
@@ -2519,3 +2678,10 @@ singulars:
     neededTitle: Päivitys on tarpeen
     neededText: Tämä päivitys (<c>{size}</c>) tarvitaan pelin pelaamiseksi. 
       Lataa se jatkaaksesi.
+  markdown:
+    callouts:
+      note: Merkintä
+      tip: Vihje
+      important: Tärkeä
+      warning: Varoitus
+      caution: Huomautus
