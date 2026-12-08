@@ -729,6 +729,10 @@ singulars:
       useAllInfo: Używa wszystkich <object id="{keyword}"/>, które masz przy 
         sobie na raz.
       useAllCompleted: Czujesz większe doświadczenie.
+      effectPaused: Wstrzymane do powrotu pupila.
+      effectPausedReturned: 'Wstrzymano do momentu powrotu pupila. Ładunki zwrócone:
+        {amount}'
+      chargesReturned: 'Ładunki zwrócone: {amount}'
   cooldowns:
     phrases:
       followingMustBeTrueToUse: 'Wymagania do użycia nie są spełnione:'
@@ -988,6 +992,18 @@ singulars:
         wyjmujesz do wykonania zleceń. Gra zapyta najpierw nim zejdziesz poniżej
         wartości; zawsze wstrzymuje wręczenie lub wyjęcie, które mogłoby wartość
         przekroczyć.
+      keepCountInfo: Ile zachować, wliczając łącznie te w plecaku i banku. Każda
+        jakość oraz Świetne Przedmioty liczą się osobno.
+      qualityChoiceInfo: Gdy więcej niż jedna jakość może opłacić zlecenie, z 
+        wręczenia lub wyjęcia z banku. Pojawiające się zawsze zapytanie pozwala 
+        ci wybrać - użycie najniższych zawsze wybiera najniższą jakość, która 
+        pasuje.
+      fixedRules: Zablokowane przedmioty nigdy nie są wręczone do zadań. 
+        Ulubione zawsze podlegają najpierw zapytaniu.
+      dismissedTitle: Odrzucone zlecenia
+      dismissedInfo: Odrzucone zlecenia są ukryte z tablic. Każdego tygodnia 
+        nowe zlecenia się pojawiają.
+      showDismissed: Pokaż ponownie {{count}} odrzuconych zleceń
     help:
       fineTitle: Świetne przedmioty
       buttonsTitle: Przyciski
@@ -1007,6 +1023,44 @@ singulars:
         zostają wysłane, dopóki nie naciśniesz przycisku „Potwierdź”. Jeśli 
         zamkniesz panel ogłoszeń, mając niezatwierdzone zmiany, pojawi się 
         pytanie, czy chcesz je potwierdzić, czy odrzucić.
+      title: Jak działają zlecenia
+      intro: Tablice zleceń umieszczają nowe zlecenia tygodniowo. Weź zlecenie, 
+        dostarcz żądane przedmioty do lokacji z tablicą i otrzymaj zapłatę.
+      stepsTitle: Podstawy
+      step1: Weź zlecenie z jakiejkolwiek tablicy, którą dane ci było odwiedzić.
+        Możesz mieć na raz <c>{count}</c> przyjętych zleceń.
+      step2: Zdobądź przedmioty. Przynieś je lub miej je w swoim banku, jeżeli 
+        lokacja z tablicą bank posiada.
+      step3: Udaj się do lokacji z tablicą, wręcz przedmioty i odbierz swoją 
+        nagrodę.
+      cardTitle: Czytanie zlecenia
+      cardAsk: Przedmiot, którego zlecenie oczekuje. Dotknij, by dowiedzieć się 
+        gdzie go znaleźć.
+      cardCount: To jak dużo posiadacz, w porównaniu do tego ile zlecenie 
+        wymaga.
+      cardLabel: Jakość przedmiotu, o który prosi zlecenie lub <itemTag 
+        tag="fine"/>, gdy mowa o Świetnym przedmiocie. Inne jakości się nie 
+        liczą, jedynie lepsze od tych, które zlecenie obejmuje jako zamienniki.
+      cardBank: To jak dużo twój bank posiada przedmiotów. Dotknij, by zobaczyć 
+        jakie jakości są wymagane i jakie są zamienniki.
+      cardRewards: Jak wygląda zapłata. Dotknij zlecenie, by zobaczyć nagrody i 
+        ich ilość w zamian.
+      cardStrip: Zielona otoczka oznacza, że zlecenie jest gotowe. Możesz je 
+        wręczyć na tablicy danego zlecenia. Brązowa otoczka oznacza, że zlecenie
+        wciąż potrzebuje przedmiotów.
+      qualitiesTitle: Lepsze jakości
+      qualitiesText: Zlecenie, które wymaga wytworzonych przedmiotów może 
+        również przyjąć lepsze jakości. Wręcz jedną jakość za całe zlecenie, nie
+        możesz ich mieszać. Jakości, których masz dostatecznie dużo są 
+        oznaczone.
+      fineText: |-
+        <itemTag tag="fine"/> wliczają się do zlecenia tylko, gdy zlecenie prosi o Świetne.
+        <bp/>Znajdź je w trakcie zbierania. Szansa podstawowa na nie to 1 na 100..
+        <bp/><stat s="fineMaterialFind"/> w twoim wyposażeniu zwiększa tę szansę.
+      accept: Akceptuj zlecenie. Nie musisz do przyjęcia zlecenia być w lokacji 
+        z tablicą, jeżeli już została odwiedzona.
+      handInTitle: Wręcz
+      handIn: Wręcz przedmioty na lokacji z tablicą, by odebrać swoje nagrody.
   settings:
     categories:
       notifications:
@@ -2198,3 +2252,63 @@ singulars:
       superSeriousWalker: Super Poważny Dreptacz
       cultFollower: Podążający za Kultem
       cultLeader: Lider Kultu
+  rules:
+    title: Zasady gry
+    intro: WalkScape jest dla dreptaczy. Przeczytaj zasady i zaakceptuj je, by 
+      grać.
+    changed: Zasady gry się zmieniły. Przeczytaj je i zaakceptuj ponownie.
+    accept: Akceptuję
+    scrollToAccept: Przeczytaj do końca
+    reportTitle: Zgłoś problemy
+    reportText: Jeżeli widzisz podejrzane lub łamiące zasady zachowania, możesz 
+      je do nas zgłosić.
+    joinDiscord: Dołącz do Discord
+    emailTeam: Email do autorów
+    items:
+      realSteps:
+        title: Tylko realne kroki
+        text: W WalkScape kroki są generowane przez chodzenie własnymi nogami. 
+          Mocno sprzeciwiamy się wszystkim nie-chodzącym metodom generowania 
+          kroków i odradzamy promowanie metod na naszej społeczności (Discord, 
+          Portal, Reddit). Jedynym wyjątkiem są sytuacje, w których nogi 
+          poruszają się naturalnie w formie liczonej jako kroki (na przykład 
+          jazda rowerem) i tylko wtedy, kiedy liczba kroków na okres jest 
+          uznawana za naturalną.
+      oneDevice:
+        title: 1 urządzenie = 1 konto = 1 osoba
+        text: Oczekujemy, że jeden gracz będzie grać na jednym koncie na jednym 
+          urządzeniu. Nie dziel się swoim urządzeniem lub kontem z innymi. 
+          Używanie emulatorów do grania na wielu urządzeniach w tym samym czasie
+          jest niedozwolone. Nie twórz wielu instancji tej samej gry na jednym 
+          urządzeniu.
+      reportExploits:
+        title: Zgłoś błędy i złe zachowanie
+        text: Nie dziel się oszustwami i nie zachęcaj do nich oraz nie dziel się
+          exploitami z innymi graczami. Jeżeli znajdziesz poważne błędy lub 
+          exploity w grze, zgłoś je autorom poprzez oficjalne kanały zgłoszeń 
+          albo pingując autorów bezpośrednio.
+      officialOnly:
+        title: Tylko oficjalna dystrybucja
+        text: Graj wyłącznie w wersje rozpowszechniane przez oficjalne kanały. 
+          Nie próbuj tworzyć swoich własnych paczek, buildów lub dystrybucji 
+          gry, nie pobieraj i nie udostępniaj nieoficjalnych buildów 
+          rozpowszechnianych przez inne osoby.
+      playNice:
+        title: Graj miło :)
+        text: WalkScape to gra społecznościowa, rozgrywana w wirtualnym świecie,
+          ale z realnymi ludźmi. Oczekujemy, że wszyscy Dreptacze będą 
+          traktowali się z szacunkiem, niezależnie czy w grze, na mediach 
+          społecznościowych, czy w realnym życiu. Wszystkie formy dokuczania lub
+          dyskryminacji są całkowicie niedozwolone.
+  downloadAsk:
+    title: Pobrać aktualizację?
+    languageTitle: Pobrać język?
+    content: Gra wymaga pobrania <c>{size}</c> nowej treści.
+    language: Język musi być pobrany zanim może być użyty.
+    dontAskAgain: Nie pytaj ponownie
+    changeInSettings: Możesz zmienić to w opcjach.
+    notNow: Nie teraz
+    download: Pobierz
+    neededTitle: Wymagana aktualizacja
+    neededText: Ta aktualizacja (<c>{size}</c>) jest wymagana do gry. Pobierz, 
+      by kontunuować.
