@@ -929,13 +929,19 @@ singulars:
       useAllInfo: Usa in una volta sola ogni <object id="{keyword}"/> che porti 
         con te.
       useAllCompleted: Ti senti più abile.
+      effectPaused: In pausa finché questo animale domestico non torna.
+      effectPausedReturned: 'In pausa finché questo animale domestico non torna. Cariche
+        restituite: {amount}'
+      chargesReturned: 'Cariche restituite: {amount}'
     info:
       youHaveNoAbilities: <hl>Non hai abilità</hl>. Alcuni equipaggiamenti nel 
         gioco possono conferirti abilità che puoi usare per ottenere benefici 
         immediati nel gioco dopo un tempo di ricarica.
       abilitiesInfo: Le abilità sono azioni speciali che puoi usare per ottenere
         benefici immediati nel gioco. Le abilità hanno un tempo di ricarica che 
-        devi attendere prima di poterle usare nuovamente.
+        devi attendere prima di poterle usare nuovamente. Quando cambi animale 
+        domestico, le cariche il cui effetto non è ancora iniziato tornano 
+        all'abilità, mentre le altre restano in attesa dell'animale.
   wardrobe:
     phrases:
       noHeadwear: Non possiedi alcun copricapo.
@@ -1593,6 +1599,44 @@ singulars:
         purchases: "Il tuo stato di sostenitore. Eliminare l'account non annulla l'abbonamento
           di Google Play: annullalo prima su Google Play."
         name: Il nome del tuo account, che diventerà disponibile per altri
+      downloadSpeed: '{speed}/s'
+      downloadJoin: '{first} · {second}'
+      downloadEta:
+        fewSeconds: Ancora pochi secondi
+        seconds: Ancora circa {count} secondi
+        underMinute: Meno di un minuto
+        minutes: Ancora circa {count} min
+        hours: Ancora circa {count} h
+      downloadStatus:
+        waiting: In attesa della connessione…
+        retrying: Connessione persa, nuovo tentativo in corso
+        resuming: Ripresa da dove si era interrotto
+        finishing: Completamento in corso…
+      news:
+        name: Notizie
+        failed: Non è stato possibile caricare le notizie.
+        empty: Ancora nessuna notizia.
+        older: Notizie precedenti
+        important: Importante
+        read: Leggi
+        readMore: Continua a leggere
+        saved: Notizie salvate. Nessuna connessione.
+        linkTitle: Aprire questo link?
+        linkText: Si aprirà fuori dal gioco, nel tuo browser.
+        date: '{day} {month} {year}'
+        months:
+          "1": gen
+          "2": feb
+          "3": mar
+          "4": apr
+          "5": mag
+          "6": giu
+          "7": lug
+          "8": ago
+          "9": set
+          "10": ott
+          "11": nov
+          "12": dic
   settings:
     categories:
       dataSource:
@@ -2615,3 +2659,10 @@ singulars:
     neededTitle: Aggiornamento necessario
     neededText: Questo aggiornamento (<c>{size}</c>) è necessario per giocare. 
       Scaricalo per continuare.
+  markdown:
+    callouts:
+      note: Nota
+      tip: Suggerimento
+      important: Importante
+      warning: Avviso
+      caution: Attenzione
