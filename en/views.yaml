@@ -242,8 +242,6 @@ singulars:
       choosePet: Choose a pet
       depositUnlocked: Deposit unlocked items
       depositDesc: Puts the items you don't need here into the bank. Locked items stay with you.
-      optimizeTravel: Optimize travel
-      optimizeTravelDesc: Travel there in your fastest gear, then switch to your best gear for this when you arrive.
       xp: "{skill} XP"
       changes: Changes
       endDesc:
@@ -376,6 +374,7 @@ singulars:
       inNewGear: In your new gear
       travelGear: Worn while travelling
       swapHere: Travel gear changes here
+      wayGearOff: Gear for the way comes off here
       arrivalSwap: your best gear goes on
       routeStart: You start here
       routeBank: The bank
@@ -776,17 +775,9 @@ singulars:
       anyOneOf: Any one of these
       travelAndStart: Travel & start
       startAsIs: Start in current gear
-      stackLess: "-1 stack"
-      stackMore: "+1 stack"
-      all: "All {count}"
-      inventory: Inventory slots
       travelAndStartAsIs: Travel & start in current gear
       addToQueue: Add to queue
       useBank: Use the bank
-      useBankInfo: Materials from it, results into it where the station has one
-      makeMissing: Craft missing materials first
-      depositAfter: Put results in a bank afterwards
-      madeFirst: Materials made first
     menu:
       searchRecipes: Search recipes
       searchMaterials: Search materials
@@ -799,9 +790,12 @@ singulars:
       grid: Grid
       bank: Bank
       noMaterialsMatch: No materials match.
+      searchResults: Search results
+      usesMaterial: Uses
+      craftsCovered: Crafts your materials cover
     helpPage:
       title: How crafting works
-      intro: Pick a recipe, say how many, and the crafting sheet plans the rest. It takes materials from your bank, crafts the ones you lack first and travels to a station.
+      intro: Pick a recipe, say how many, and start from what you hold. Equip & start plans the rest. It takes materials from your bank, crafts the ones you lack first and travels to a station.
       stepsTitle: What it does
       step1: Pick a recipe and set how many to craft.
       step2: Materials come from your inventory, then the bank. Results go into the bank where the station has one.
@@ -810,31 +804,27 @@ singulars:
       coloursTitle: The colours
       coloursText: <c>Green</c> recipes you can craft where you are. <c>Beige</c> ones the queue can get you to, with travelling, a bank visit or materials crafted first. <c>Red</c> ones you can't yet.
       materialsTitle: Materials
-      materialsText: Each row shows how many the crafts use on the item, and what your inventory and bank hold, with what will be left after. Normal and Fine are tabs above the rows, each with how many crafts it covers. A swap button picks another material that does the same. A beige row with a hammer is crafted first.
+      materialsText: Each row shows how many the crafts use on the item, and what your inventory and bank hold, with what will be left after. Normal and Fine are tabs above the rows, each with how many crafts it covers. A swap button picks another material that does the same.
       numberTitle: How many
-      numberText: Set the number of crafts. The most is what your inventory, your bank and the materials you can craft first cover. The stack buttons fill or empty one stack of the result in your inventory, and the slots line shows your inventory before and after.
-      planTitle: The plan
-      planText: When a craft needs more than your inventory here, the plan lists each step in order, with the steps it takes. It also warns you when the results won't fit in your inventory.
+      numberText: Craft a selected quantity, until a consumable you have on runs out, or until a result of the quality you pick. The most is what your inventory and your bank hold.
       buttonsTitle: Start and the queue
-      buttonsText: Start in current gear begins now in the gear you wear and replaces your queue. It reads Travel & start when the plan travels. Equip & start does the same in your best gear. Add to queue puts the plan after what is queued.
+      buttonsText: Start in current gear begins now in the gear you wear and replaces your queue. It reads Travel & start when it travels. Equip & start puts on your best gear and plans the rest, with bank visits and materials crafted first. Add to queue puts the craft after what is queued.
       optionsTitle: Options
-      optionsText: Choose when crafting ends (the number, as many as possible, a quality, until food runs out or a level), food to eat while crafting, whether to use the bank, and whether to craft missing materials first. Fine asks for Fine materials only, and says so when there are not enough.
-      modesTitle: Simple and Advanced
-      modesText: Simple shows the materials, the number and the plan in one line. Advanced shows every card and option. It is the same switch as Equip & start's, and your choice is remembered.
-      bagShort: "The results won't all fit in your inventory: {slots} more slots needed. Put them in a bank, or craft fewer."
+      optionsText: Use the bank takes materials from it, and puts results into it where the station has one. Stop when overencumbered ends crafting when your inventory is full. Fine asks for Fine materials only, and says so when there are not enough.
     goals:
-      amount: Craft the number above
-      asMany: As many as possible
+      amount: Selected quantity
       quality: "Until {quality} or better"
-      consumable: Until the food runs out
-      level: "Until level {level}"
+      consumable: Until consumable runs out
+      qualityPick: Quality
+      untilQuality: Until quality
+      making: How many to make
     planProblems:
       gone: This recipe isn't in the game any more.
       hidden: You haven't unlocked this recipe.
       level: Your level is too low for this recipe.
       station: No station for this recipe is in reach.
       materials: You don't have the materials, even counting the bank and what you could craft first.
-      fine: Not enough Fine materials for one craft. Every material must be Fine, from your inventory, the bank or crafted first.
+      fine: Not enough Fine materials for one craft.
     info:
       viewDescription: Pick a recipe to craft. <c>Green</c> ones you can make right here, <c>beige</c> ones the queue can get you to (travelling, a bank visit or making the materials first), <c>red</c> ones you can't yet.
     errors:
@@ -2237,6 +2227,13 @@ plurals:
         few: "{} recipes"
         many: "{} recipes"
         other: "{} recipes"
+      recipesWord:
+        zero: recipes
+        one: recipe
+        two: recipes
+        few: recipes
+        many: recipes
+        other: recipes
   inventory:
     info:
       consumableDuration:

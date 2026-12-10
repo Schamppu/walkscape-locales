@@ -11,6 +11,7 @@ singulars:
     service: Services
     keyword: Keywords
     achievement: Achievements
+    title: Titles
     faction: Factions
     ability: Abilities
     board: Job boards
@@ -18,6 +19,16 @@ singulars:
     building: Buildings
     character: Characters
     guide: Guides
+  # What one entry is, for a kind the game has no word of its own for.
+  one:
+    recipe: Recipe
+    service: Service
+    ability: Ability
+    building: Building
+  # How many entries a kind has, in its own words, for a kind with nothing
+  # to find.
+  kindCounts:
+    skill: "{count} skills"
   blocks:
     collected: Collected
     whereToGet: Where to get it
@@ -30,7 +41,7 @@ singulars:
     experience: Experience per action
     activities: Activities
     services: Services
-    unlocks: What each level opens
+    unlocks: Unlocks
     recipes: Recipes
     contents: What it gave
     stats: Stats
@@ -51,7 +62,19 @@ singulars:
     guides: Related guides
     tierRewards: Tier rewards
     requirements: What it asks for
+    asWorn: As worn
     compare: Against what you wear
+  # The line under an entry's name in a list: the level its skill needs
+  # (after the skill's icon), how many of the item a recipe takes.
+  rows:
+    level: "Lv {level}"
+    takes: "Takes {count}"
+    # How many times the player did or made it, at a list row's end.
+    times: "{count}×"
+    here: You are here
+    # How many places in the game have a service.
+    places: "{count} places"
+    place: 1 place
   facts:
     value: Value
     stepsPerAction: Steps per action
@@ -66,6 +89,7 @@ singulars:
     here: Here
     type: Type
     slot: Slot
+    tier: Tier
     needs: Needs
     needsLevel: "{skill} level {level}"
     coins: "{count} coins"
@@ -80,8 +104,10 @@ singulars:
     "no": "No"
     id: Id
     experience: "{count} experience"
+    skillExperience: "Your {skill} XP"
     toNextLevel: Experience to the next level
     toMaxLevel: Experience to level 99
+    toLevel: Experience to level {level}
     eggsFound: Eggs found
     rareEggsFound: Rare eggs found
     hatched: Hatched
@@ -97,6 +123,12 @@ singulars:
     reputation: Reputation
     charges: Charges
     jobsDone: Jobs handed in
+    coinsSpent: Coins spent here
+    coinsEarned: Coins earned here
+  # The groups of the services list beside Basic and Advanced (the tiers'
+  # own words): stations with bonuses of their own.
+  serviceGroups:
+    special: Special
   factionTypes:
     realm: Realms
     guild: Guilds
@@ -106,18 +138,15 @@ singulars:
     items: Items and crafting
     world: The world
     wiki: WalkPedia
-  rates:
-    ofActions: "{percent}% of actions"
-    ofOpened: "{percent}% of chests opened"
   stats:
     whileSkill: While {skill}
-    qualityAdds: "{quality} quality adds"
   petStages:
     egg: Egg
     juvenile: Juvenile
     adult: Adult
     level: Level {level}
   itemType:
+    tool: Tool
     material: Material
     container: Container
     loot: Loot
@@ -146,6 +175,7 @@ singulars:
     quest: Quest items
     artifact: Artifacts
   counts:
+    notOwned: Not owned yet
     inInventory: In inventory
     inBank: In bank
     equipped: Equipped
@@ -168,6 +198,11 @@ singulars:
   unknown:
     achievement: Not earned yet
     achievementHint: Finish what it asks for and claim it to see what it is.
+    title: Secret title
+    titleHint: Earn it to see what it is.
+  # What a step of a track takes.
+  track:
+    reputation: "{count} reputation"
   tracks:
     heading: Point rewards
     points: "{count} achievement points"
@@ -191,6 +226,12 @@ singulars:
     everyLocation: Find another place that offers it
     tiers: Reach {step}
     jobsDone: Hand in {step} jobs here
+    bought: Buy any item from this shop
+    sold: Sell any item to this shop
+  # A shop's wares and what it buys.
+  trade:
+    stock: "{count} in stock"
+    anything: Buys anything you can sell
   # The wiki views' own words: one per field of WikiStrings, by its name.
   words:
     wiki: "WalkPedia"
@@ -201,7 +242,7 @@ singulars:
     noResults: "Nothing matches \"{query}\""
     completion: "Completion"
     overall: "Overall"
-    doneOf: "{done} of {total}"
+    doneOf: "{done}/{total}"
     percent: "{percent}%"
     complete: "Complete"
     nearlyDone: "Nearly done"
@@ -254,7 +295,6 @@ singulars:
     skills: "Skills"
     pets: "Pets"
     keywords: "Keywords"
-    separator: " · "
     thousands: ","
     foundOf: "{found} of {total} found"
     completeOf: "{complete} of {total} complete"
@@ -264,7 +304,6 @@ singulars:
     foundCount: "{count} found"
     goalsShort: "{done}/{total} goals"
     nextGoal: "Next: {goal}"
-    oneGoalLeft: "Left: {goal}"
     categories: "Categories"
     reference: "Reference"
     entriesCount: "{count} entries"
@@ -274,9 +313,12 @@ singulars:
     settings: "Settings"
     settingFresh: "Show what is new"
     settingFreshHint: "The front page lists what the game gained since you last looked."
-    settingUnread: "Mark guides not read"
-    settingUnreadHint: "A guide you have not opened carries a mark."
+    settingUnread: "Mark guides read"
+    settingUnreadHint: "A guide you have opened is checked off."
     unread: "Not read"
+    wear: "Wear"
+    worn: "Worn"
+    notDoneYet: "Not done yet"
     recentEmpty: "Pages you open show up here."
     logEmpty: "Your finds will be listed here."
     recentSearches: "Recent searches"
@@ -308,6 +350,10 @@ singulars:
     gained: "Had {count} from here"
     shops: "Shops"
     perAction: "Per action"
+    gameRate: "Game rate"
+    yourRate: "Your rate"
+    actionsDone: "Actions"
+    chestsOpened: "Opened"
     unlocks: "Unlocks"
     bestNow: "Best now"
     quickestToLevel: "Quickest way to level"
@@ -318,6 +364,10 @@ singulars:
     noSources: "No activity drops its egg."
     copySummary: "Copy a link to share"
     leftToFind: "{count} left to find"
+    moreNotDone: "{count} more you have not done"
+    moreRows: "{count} more"
+    moreNotFound: "{count} not found yet"
+    unlocksAt: "Unlocks at level {level}"
     allComplete: "Every entry complete"
     notCounted: "Not counted: no goal is turned on"
     rulesTitle: "What counts as done"
@@ -352,6 +402,10 @@ singulars:
     goalEarned: "Earned"
     goalTiers: "Reputation"
     goalJobsDone: "Jobs handed in"
+    goalBought: "Bought something here"
+    goalSold: "Sold something here"
     more: "More to find"
     guides: "Guides"
     guidesCount: "{count} guides"
+    didYouMean: "Did you mean {words}?"
+    hereIn: "Here in {place}"
