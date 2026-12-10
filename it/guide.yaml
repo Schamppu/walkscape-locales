@@ -76,6 +76,10 @@ maps:
       skill="smithing"/>,<skill skill="tailoring"/> e <skill 
       skill="trinketry"/>.
     "utility": Le abilità funzionali includono <skill skill="agility"/>.
+  tipsGooglePlay:
+    "23": Ti piace il gioco? È grazie a tutti i nostri sostenitori! Puoi 
+      diventarlo anche tu tramite Google Play, da <action id="support">Sostieni 
+      il gioco</action>.
 singulars:
   info:
     inventoryFull: Il tuo inventario è pieno! Per tutte le attività, eccetto il 
@@ -89,11 +93,12 @@ singulars:
       tua banca ha spazio illimitato!</c>\n\nPuoi anche utilizzare il pulsante <icon
       i=\"Favorited\"/> <c i=1>Preferiti</c> per visualizzare solo i tuoi oggetti
       preferiti."
-    lockFavoriteItem: "<icon i=\"Favorited\"/> <c i=0>Preferito</c>: Non puoi abbandonare
-      né vendere questo oggetto. Puoi comunque utilizzarlo per la creazione, gli incarichi
-      e altre azioni.\n\n<icon i=\"Locked\"/> <c i=1>Blocco</c>: non puoi vendere,
-      abbandonare o depositare questo oggetto finché è bloccato. Puoi comunque utilizzarlo
-      per la creazione di oggetti, gli incarichi e altre azioni.\n\nIl blocco o l'aggiunta
+    lockFavoriteItem: "<icon i=\"Favorited\"/> <c i=0>Preferito</c>: non puoi abbandonare
+      né vendere questo oggetto. Puoi comunque usarlo per la creazione e altre azioni;
+      prima di consegnarlo per un incarico ti viene chiesta conferma.\n\n<icon i=\"\
+      Locked\"/> <c i=1>Blocco</c>: non puoi vendere, abbandonare o depositare questo
+      oggetto finché è bloccato, e non viene mai consegnato per un incarico. Puoi
+      comunque usarlo per la creazione di oggetti e altre azioni.\n\nIl blocco o l'aggiunta
       ai preferiti di un oggetto si applica a tutti gli oggetti simili presenti nel
       tuo inventario e nella banca. Puoi sbloccare o rimuovere dagli oggetti preferiti
       anche quelli presenti nel tuo inventario o nella banca."
@@ -129,13 +134,12 @@ singulars:
       effetti attualmente attivi.\n"
     mailbox: Puoi ritirare dalla tua casella di posta gli oggetti che ricevi 
       dagli eventi, dagli scambi con altri giocatori e così via.
-    claimCosmeticDrop: Riscattare un cosmetico da bottino <c>lo consuma</c> e 
+    claimCosmeticDrop: Riscattare un cosmetico da bottino <c>lo usa</c> e 
       sblocca in modo permanente il cosmetico per il tuo personaggio, così 
       potrai indossarlo dal guardaroba. L'operazione non può essere annullata e 
       un cosmetico già sbloccato non verrà più trovato.
-    claimBlueprint: Riscattare un progetto <c>lo consuma</c> e sblocca in modo 
-      permanente le ricette che insegna. Puoi possedere una sola copia di 
-      ciascun progetto e il riscatto non può essere annullato.
+    claimBlueprint: Riscattare un progetto <c>lo usa</c> e sblocca in modo 
+      permanente le ricette che insegna. L'operazione non può essere annullata.
     swapXpFromEffort: 'Questo attributo converte gli oggetti in esperienza. Ecco cosa
       ottieni dai diversi oggetti:'
     swapToItemSources: 'Questo attributo converte questi oggetti quando li trovi:'
@@ -148,7 +152,7 @@ singulars:
       ma puoi solo depositare.\n\n<image id=\"store\"/> <hl>Negozio</hl>: compra e
       vendi oggetti!\n\n<image id=\"mysteriousMerchant\"/> <hl>Mercante Misterioso</hl>:
       un eccellente fornitore di merci esotiche.\n\n<image id=\"jobBoard\"/> <hl>Bacheca
-      degli incarichi</hl>: incarichi giornalieri per i camminatori in cerca di ricompense
+      degli incarichi</hl>: incarichi settimanali per i camminatori in cerca di ricompense
       e reputazione.\n\n<image id=\"barber\"/> <hl>Barbiere</hl> e <image id=\"wardrobe\"\
       /> <hl>Guardaroba</hl>: cambia il tuo look.\n\n<image id=\"forge\"/> <image
       id=\"kitchen\"/><image id=\"workshop\"/> <image id=\"sawmill\"/><image id=\"\

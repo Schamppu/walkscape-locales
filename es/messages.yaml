@@ -3,12 +3,12 @@ plurals:
     deleteClass:
       title: ¿Estás seguro de que quieres eliminar?
       text:
-        one: No se puede deshacer el eliminado de objetos. El objeto está referenciado
-          {} veces en otros objetos.
-        other: No se puede deshacer el eliminado de objetos. El objeto está referenciado
-          {} veces en otros objetos.
-        two: No se puede deshacer el eliminado de objetos. El objeto está referenciado
-          {} veces en otros objetos.
+        one: No se puede deshacer el eliminado de objetos. El objeto está 
+          referenciado {} veces en otros objetos.
+        other: No se puede deshacer el eliminado de objetos. El objeto está 
+          referenciado {} veces en otros objetos.
+        two: No se puede deshacer el eliminado de objetos. El objeto está 
+          referenciado {} veces en otros objetos.
         zero: '-'
         few: '-'
         many: '-'
@@ -18,54 +18,58 @@ singulars:
       text: Los cambios se han guardado correctamente.
       title: ¡Guardado con éxito!
     saveUnsuccesfullLootTables:
-      text: La tabla de botín contiene una(s) fila(s) que no tiene(n) ningún objeto
-        asociado.
+      text: La tabla de botín contiene una(s) fila(s) que no tiene(n) ningún 
+        objeto asociado.
       title: Fallo al guardar.
     comingSoon:
       title: Próximamente
-      text: Este contenido <hl>no está disponible</hl> en la versión actual de WalkScape.
+      text: Este contenido <hl>no está disponible</hl> en la versión actual de 
+        WalkScape.
     disabled:
       title: Deshabilitado
-      text: Esta funcionalidad ha sido <hl>deshabilitada temporalmente</hl>. Visita
-        el Portal, Reddit o Discord para más información.
+      text: Esta funcionalidad ha sido <hl>deshabilitada temporalmente</hl>. 
+        Visita el Portal, Reddit o Discord para más información.
     workInProgress:
       title: En desarrollo
-      text: Esta opción está aún en desarrollo y muchas de sus funcionalidades <hl>no
-        están aún disponibles</hl>. ¡Puedes comenzar a probarla y volver más adelante
-        cuando esté completamente implementada!
+      text: Esta opción está aún en desarrollo y muchas de sus funcionalidades 
+        <hl>no están aún disponibles</hl>. ¡Puedes comenzar a probarla y volver 
+        más adelante cuando esté completamente implementada!
     stepsNotCountedRealTime:
       title: Los pasos no se registran en tiempo real
-      textIOS: Mientras uses un origen de pasos distinto al <icon i="Phone small"
-        /> <c>Teléfono</c>, los pasos no se contarán en tiempo real. Dependiendo de
-        tu dispositivo, puede que necesites sincronizar los pasos manualmente desde
-        otra aplicación o abrir <c>Salud de Apple</c> para sincronizarlos con el juego.
-        Este mensaje desaparecerá una vez hayas sincronizado al menos <c>5000</c>
-        pasos desde tu dispositivo. Puedes cambiar el origen de pasos al <icon i="Phone
-        small" /> <c>Teléfono</c> desde la <c>Configuración</c>.
-      textAndroid: Mientras uses un origen de pasos distinto al <icon i="Phone small"
-        /> <c>Teléfono</c>, los pasos no se contarán en tiempo real. Dependiendo de
-        tu dispositivo, puede que necesites sincronizar los pasos manualmente desde
-        <c>otra aplicación</c> para sincronizarlos con el juego. Este mensaje desaparecerá
-        una vez hayas sincronizado al menos <c>5000</c> pasos desde tu dispositivo.
-        Puedes cambiar el origen de pasos al <icon i="Phone small" /> <c>Teléfono</c>
+      textIOS: Mientras uses un origen de pasos distinto al <icon i="Phone 
+        small" /> <c>Teléfono</c>, los pasos no se contarán en tiempo real. 
+        Dependiendo de tu dispositivo, puede que necesites sincronizar los pasos
+        manualmente desde otra aplicación o abrir <c>Salud de Apple</c> para 
+        sincronizarlos con el juego. Este mensaje desaparecerá una vez hayas 
+        sincronizado al menos <c>5000</c> pasos desde tu dispositivo. Puedes 
+        cambiar el origen de pasos al <icon i="Phone small" /> <c>Teléfono</c> 
         desde la <c>Configuración</c>.
-      textSamsungHealth: Mientras uses un origen de pasos distinto al <icon i="Phone
-        small" /> <c>Teléfono</c>, los pasos no se contarán en tiempo real. Puede
-        que necesites abrir <c>Samsung Health</c> para sincronizar los pasos con el
-        juego y puede que se haga con retraso. Este mensaje desaparecerá una vez hayas
-        sincronizado al menos <c>5000</c> pasos desde tu dispositivo. Puedes cambiar
-        el origen de pasos al <icon i="Phone small" /> <c>Teléfono</c> desde la <c>Configuración</c>.
+      textAndroid: Mientras uses un origen de pasos distinto al <icon i="Phone 
+        small" /> <c>Teléfono</c>, los pasos no se contarán en tiempo real. 
+        Dependiendo de tu dispositivo, puede que necesites sincronizar los pasos
+        manualmente desde <c>otra aplicación</c> para sincronizarlos con el 
+        juego. Este mensaje desaparecerá una vez hayas sincronizado al menos 
+        <c>5000</c> pasos desde tu dispositivo. Puedes cambiar el origen de 
+        pasos al <icon i="Phone small" /> <c>Teléfono</c> desde la 
+        <c>Configuración</c>.
+      textSamsungHealth: Mientras uses un origen de pasos distinto al <icon 
+        i="Phone small" /> <c>Teléfono</c>, los pasos no se contarán en tiempo 
+        real. Puede que necesites abrir <c>Samsung Health</c> para sincronizar 
+        los pasos con el juego y puede que se haga con retraso. Este mensaje 
+        desaparecerá una vez hayas sincronizado al menos <c>5000</c> pasos desde
+        tu dispositivo. Puedes cambiar el origen de pasos al <icon i="Phone 
+        small" /> <c>Teléfono</c> desde la <c>Configuración</c>.
   popups:
     skillLevel:
       skillLevelUp: '{skillName} sube de nivel'
-      newActivity: <chip><stext><c>Nueva actividad</c></stext></chip><c>{activityName}</c>
-        desbloqueada.
-      newItem: <chip><stext><c>Objeto desbloqueado </c></stext></chip> <item id="{item}"/>
-        puede equiparse.
-      newRecipe: <chip><stext><c i="0">Nueva receta</c></stext></chip> <c i="1">{recipeName}</c>
-        desbloqueada.
-      newDrop: <chip><stext><c i="0">Nuevo objeto </c></stext></chip><c i="1">{itemName}</c>
-        ahora puede obtenerse con <c>{activityName}</c>.
+      newActivity: <chip><stext><c>Nueva 
+        actividad</c></stext></chip><c>{activityName}</c> desbloqueada.
+      newItem: <chip><stext><c>Objeto desbloqueado </c></stext></chip> <item 
+        id="{item}"/> puede equiparse.
+      newRecipe: <chip><stext><c i="0">Nueva receta</c></stext></chip> <c 
+        i="1">{recipeName}</c> desbloqueada.
+      newDrop: <chip><stext><c i="0">Nuevo objeto </c></stext></chip><c 
+        i="1">{itemName}</c> ahora puede obtenerse con <c>{activityName}</c>.
       newRoute: '<chip><stext><c i="0">Nueva ruta de viaje</c></stext></chip> <c i="1"><location
         id="{fromID}" /><c>{from}</c>-<location id="{toID}" /><c>{to}</c> desbloqueada.'
       unlocks: Desbloqueos
@@ -84,94 +88,100 @@ singulars:
     idleSteps:
       stepsWhileAway: Pasos ganados mientras el juego estaba cerrado.
       whileYouWereAway: Mientras no estabas...
-      gainedExperience: <skill skill="{skill}" /> ha ganado <c>+{exp}</c> de experiencia.
+      gainedExperience: <skill skill="{skill}" /> ha ganado <c>+{exp}</c> de 
+        experiencia.
       gainedItem: Has obtenido <c>+{amount}</c> <item id="{item}" />.
       craftedItem: Has fabricado <c>+{amount}</c> <item id="{item}" />.
       gainedMoney: Has obtenido <c i="0">+{amount}</c> <c i="1">monedas</c>.
-      characterGained: El personaje ha obtenido <c>+{amount}</c> de experiencia />.
+      characterGained: El personaje ha obtenido <c>+{amount}</c> de experiencia 
+        />.
       arrivedAt: Has llegado a <location /> <c>{location}</c>.
       nothingHappened: No ha sucedido nada especial.
-      skillLeveledUp: <skill skill="{skill}" /> ha subido del nivel <c i="0">{from}</c>
-        al <c i="1">{to}</c>.
-      characterLeveledUpFrom: El personaje ha subido del nivel <c i="0">{from}</c>
-        al <c i="1">{to}</c>.
+      skillLeveledUp: <skill skill="{skill}" /> ha subido del nivel <c 
+        i="0">{from}</c> al <c i="1">{to}</c>.
+      characterLeveledUpFrom: El personaje ha subido del nivel <c 
+        i="0">{from}</c> al <c i="1">{to}</c>.
   errors:
     fatalError:
-      error: Sentimos el error. Recuerda que el juego está en beta cerrada y las copias
-        de seguridad de todos los jugadores se hacen en la nube diariamente.
+      error: Sentimos el error. Recuerda que el juego está en beta cerrada y las
+        copias de seguridad de todos los jugadores se hacen en la nube 
+        diariamente.
     serverError:
       noClosedBetaAccess:
         title: El acceso a la beta cerrada ha expirado
-        text: Tu acceso a la <c i=0>Beta Cerrada de WalkScape ha expirado</c>. Puedes
-          volver a conseguir acceso solicitando la Beta Cerrada y siendo aceptado,
-          o inmediátamente apoyando al juego en <c i=1>Patreon</c> o <c i=1>Buy Me
-          a Coffee</c>.\n\nSi decides apoyar el juego, por el enlace a tu Patreon
-          o Buy Me a Coffee en la <c i=1>página de la Cuenta de WalkScape Portal</c>
-          para volver a tener acceso al juego. También puedes <c i=1>solicitar acceso
-          a la beta</c> desde la Página de la Cuenta.
+        text: Tu acceso a la <c i=0>Beta Cerrada de WalkScape ha expirado</c>. 
+          Puedes volver a conseguir acceso solicitando la Beta Cerrada y siendo 
+          aceptado, o inmediátamente apoyando al juego en <c i=1>Patreon</c> o 
+          <c i=1>Buy Me a Coffee</c>.\n\nSi decides apoyar el juego, por el 
+          enlace a tu Patreon o Buy Me a Coffee en la <c i=1>página de la Cuenta
+          de WalkScape Portal</c> para volver a tener acceso al juego. También 
+          puedes <c i=1>solicitar acceso a la beta</c> desde la Página de la 
+          Cuenta.
       newClientUpdate:
         title: Nueva actualización del juego disponible
-        text: Tu juego no está actualizado y hay una nueva versión disponible. Por
-          favor, descarga la última versión para continuar jugando.
+        text: Tu juego no está actualizado y hay una nueva versión disponible. 
+          Por favor, descarga la última versión para continuar jugando.
       noInternetConnection:
         title: No se pudo conectar con el servidor de WalkScape
-        text: Ha fallado el intento de conexión con el servidor de WalkScape. Esto
-          puede significar que no tienes conexión a internet, que el servidor está
-          caído o que la conexión ha sido bloqueada por un firewall. Por favor, comprueba
-          tu conexión a internet e inténtalo de nuevo.
+        text: Ha fallado el intento de conexión con el servidor de WalkScape. 
+          Esto puede significar que no tienes conexión a internet, que el 
+          servidor está caído o que la conexión ha sido bloqueada por un 
+          firewall. Por favor, comprueba tu conexión a internet e inténtalo de 
+          nuevo.
       serverOffline:
         title: El servidor de WalkScape está desconectado
-        text: El servidor del juego está actualmente desconectado. Esto puede deberse
-          a mantenimiento o a un problema con el servidor. Por favor, inténtalo más
-          tarde.
+        text: El servidor del juego está actualmente desconectado. Esto puede 
+          deberse a mantenimiento o a un problema con el servidor. Por favor, 
+          inténtalo más tarde.
       serverMaintenance:
         title: El servidor de WalkScape está en mantenimiento
-        text: El servidor del juego está en mantenimiento. Por favor, inténtalo más
-          tarde.
+        text: El servidor del juego está en mantenimiento. Por favor, inténtalo 
+          más tarde.
       newUpdate:
         title: Nueva actualización
-        text: El juego ha sido actualizado. Por favor, reinicia el juego para descargar
-          la nueva actualización.
+        text: El juego ha sido actualizado. Por favor, reinicia el juego para 
+          descargar la nueva actualización.
       unknownError:
         title: Error desconocido.
         text: Error desconocido.
       invalidSession:
-        text: Tu sesión no es válida. Por favor, vuelve a abrir el juego e inicia
-          sesión de nuevo.
+        text: Tu sesión no es válida. Por favor, vuelve a abrir el juego e 
+          inicia sesión de nuevo.
         title: Sesión inválida
       bannedUser:
         title: Has sido baneado permanentemente de WalkScape
-        text: Has sido baneado permanentemente de WalkScape. Si crees que esto es
-          un error y quieres apelar la decisión, puedes contactarnos mandando un email
-          a <c i=1>contact@walkscape.app</c>.
+        text: Has sido baneado permanentemente de WalkScape. Si crees que esto 
+          es un error y quieres apelar la decisión, puedes contactarnos mandando
+          un email a <c i=1>contact@walkscape.app</c>.
       unauthorized:
         text: No estás autorizado. Por favor, inicia sesión nuevamente.
         title: No autorizado
       connectionError:
         title: Error de conexión
-        text: Ha habido un error al conectarse al servidor. Por favor, comprueba tu
-          conexión a internet e inténtalo más tarde.
+        text: Ha habido un error al conectarse al servidor. Por favor, comprueba
+          tu conexión a internet e inténtalo más tarde.
       failureToUpdateContent:
         title: Fallo al actualizar contenido
-        text: El juego ha fallado al actualizar el contenido. Por favor, informa a
-          los desarrolladores en Discord dando detalles de tu error y tu dispositivo.
-          También puedes volver a abrir el juego para ver si el contenido se descarga
-          correctamente.
+        text: El juego ha fallado al actualizar el contenido. Por favor, informa
+          a los desarrolladores en Discord dando detalles de tu error y tu 
+          dispositivo. También puedes volver a abrir el juego para ver si el 
+          contenido se descarga correctamente.
       userBannedTemporarily:
         title: Se te ha bloqueado temporalmente de WalkScape
-        text: Se te ha bloqueado temporalmente de WalkScape hasta <c i=0>{bannedUntil}</c>.
-          Si quieres apelar la decisión, nos puedes contactar mandando un email a
-          {email}.
-        noTimeFound: No se encontró tiempo final, por favor contáctanos mandando un
-          correo a {email}
+        text: Se te ha bloqueado temporalmente de WalkScape hasta <c 
+          i=0>{bannedUntil}</c>. Si quieres apelar la decisión, nos puedes 
+          contactar mandando un email a {email}.
+        noTimeFound: No se encontró tiempo final, por favor contáctanos mandando
+          un correo a {email}
       userBannedPermanently:
-        text: Has sido bloqueado permanentemente en WalkScape. Si crees que esto es
-          un error y quieres apelar la decisión, puedes contactar con nosotros enviando
-          un email a {email}.
+        text: Has sido bloqueado permanentemente en WalkScape. Si crees que esto
+          es un error y quieres apelar la decisión, puedes contactar con 
+          nosotros enviando un email a {email}.
         title: Has sido bloqueado permanentemente en WalkScape
       failureToValidateClient:
-        text: El cliente del juego no pudo validar el cliente. Esto se debe probablemente
-          a un error de red. Por favor, reinicia el juego e inténtalo de nuevo.
+        text: El cliente del juego no pudo validar el cliente. Esto se debe 
+          probablemente a un error de red. Por favor, reinicia el juego e 
+          inténtalo de nuevo.
         title: Fallo al validar el cliente
       saveDesync:
         title: Datos De Guardado No Sincronizados
@@ -186,192 +196,201 @@ singulars:
           Al hacerlo se descartará todo progreso no sincronizado (offline) de tu dispositivo
           anterior.\n"
     characterValidation:
-      nameTooShort: El nombre del personaje debe tener una longitud mayor de tres
-        letras.
-      nameContainsSpecialCharacters: El nombre del personaje contiene caracteres especiales.
-        Solo se permiten letras, números y espacios.
-      nameContainsleadingTrailingSpaces: No se permiten espacios por delante o por
-        detrás.
+      nameTooShort: El nombre del personaje debe tener una longitud mayor de 
+        tres letras.
+      nameContainsSpecialCharacters: El nombre del personaje contiene caracteres
+        especiales. Solo se permiten letras, números y espacios.
+      nameContainsleadingTrailingSpaces: No se permiten espacios por delante o 
+        por detrás.
       nameContaintsConsecutiveSpaces: No se permiten espacios consecutivos.
-      nameTooShortWithSpacesRemoved: Sin contar los espacios, el nombre del personaje
-        debe tener una longitud mayor de tres letras.
+      nameTooShortWithSpacesRemoved: Sin contar los espacios, el nombre del 
+        personaje debe tener una longitud mayor de tres letras.
     activityCancelled:
       title: Actividad cancelada
-      stepsAreInfinite: La actividad actual fue cancelada porque ya no cumples con
-        los requisitos para completarla.
+      stepsAreInfinite: La actividad actual fue cancelada porque ya no cumples 
+        con los requisitos para completarla.
     gameError:
       loadingPlayerFailed:
-        text: Datos del jugador inválidos. Fallo al cargar. Contacta con los desarrolladores
-          por Discord o email.
+        text: Datos del jugador inválidos. Fallo al cargar. Contacta con los 
+          desarrolladores por Discord o email.
         title: Error al cargar el jugador
       stepLoadingFailed:
         title: Fallo al cargar los pasos
-        text: El juego no pudo cargar los pasos. Por favor, repórtalo a los desarrolladores
-          en Discord incluyendo detalles de tu error y dispositivo. También puedes
-          intentar abrir el juego nuevamente para ver si los pasos se cargan correctamente.
+        text: El juego no pudo cargar los pasos. Por favor, repórtalo a los 
+          desarrolladores en Discord incluyendo detalles de tu error y 
+          dispositivo. También puedes intentar abrir el juego nuevamente para 
+          ver si los pasos se cargan correctamente.
       initializingGameFailed:
         title: Error al inicializar el juego
-        text: El juego no pudo inicializarse. Por favor, reporta este problema a los
-          desarrolladores en Discord incluyendo detalles de tu error y tu dispositivo.
-          También puedes intentar abrir el juego nuevamente para ver si se carga correctamente.
+        text: El juego no pudo inicializarse. Por favor, reporta este problema a
+          los desarrolladores en Discord incluyendo detalles de tu error y tu 
+          dispositivo. También puedes intentar abrir el juego nuevamente para 
+          ver si se carga correctamente.
       stepsNotLoadedDueToBan:
         title: Pasos no cargados debido a tu bloqueo
-        text: Tus pasos no se han cargado porque estabas bloqueado en WalkScape. De
-          ahora en adelante, tus pasos se contarán de manera normal.
+        text: Tus pasos no se han cargado porque estabas bloqueado en WalkScape.
+          De ahora en adelante, tus pasos se contarán de manera normal.
       stepLoadingInterruped:
         title: Carga de pasos interrumpida
-        text: El juego se puso en segundo plano o se interrumpió al cargar los pasos.
-          Por favor, intenta abrir el juego otra vez para cargar los pasos.
+        text: El juego se puso en segundo plano o se interrumpió al cargar los 
+          pasos. Por favor, intenta abrir el juego otra vez para cargar los 
+          pasos.
       couldNotGetServerTime:
         title: No se pudo obtener el tiempo del servidor
-        text: El cliente del juego no pudo obtener el tiempo del servidor. Por favor,
-          comprueba tu conexión e inténtalo otra vez.
+        text: El cliente del juego no pudo obtener el tiempo del servidor. Por 
+          favor, comprueba tu conexión e inténtalo otra vez.
       gameAssetUpdateFailed:
         title: Fallo en la actualización de los recursos del juego
-        text: El cliente del juego no pudo actualizar los recursos del juego. Por
-          favor, intenta reabrir el juego para ver si los recursos se han descargado
-          con éxito. Si no funciona, prueba a reinstalar el juego.
+        text: El cliente del juego no pudo actualizar los recursos del juego. 
+          Por favor, intenta reabrir el juego para ver si los recursos se han 
+          descargado con éxito. Si no funciona, prueba a reinstalar el juego.
       gameAssetsUpdated:
         title: Recursos del juego actualizados
-        text: Ha habido una actualización de los recursos del juego, los cuales ya
-          han sido descargados. Tendrás que reiniciar el juego para aplicar estos
-          cambios.
+        text: Ha habido una actualización de los recursos del juego, los cuales 
+          ya han sido descargados. Tendrás que reiniciar el juego para aplicar 
+          estos cambios.
   info:
     game:
       equipGearSetSomeFailed:
-        text: No se puedieron equipar algunos objetos en el kit de equipo. El kit
-          de equipo puede ser inválido o puede que no tengas los requerimientos para
-          equipar algunos objetos.
+        text: No se puedieron equipar algunos objetos en el kit de equipo. El 
+          kit de equipo puede ser inválido o puede que no tengas los 
+          requerimientos para equipar algunos objetos.
         title: Fallo al equipar objetos en kit de equipo
       equipGearFailed:
         text: No se pudo equipar el objeto. Por favor, inténtalo de nuevo.
         title: Fallo al equipar un objeto
       importGearSetFailed:
         title: Fallo al importar kit de equipo
-        text: Error al importar el kit de equipo. Los datos del kit podrían estar
-          dañados o ser inválidos.
+        text: Error al importar el kit de equipo. Los datos del kit podrían 
+          estar dañados o ser inválidos.
       importGearSetTooManyTools:
         title: El kit de equipo tiene demasiadas herramientas
         text: El kit de equipo tenía más herramientas de las permitidas.
       equipGearSetFailed:
         title: Fallo al equipar un kit de equipo
-        text: Fallo al equipar el kit de equipo. Es probable que el kit de equipo
-          que intentaste equipar sea inválido o esté dañado.
+        text: Fallo al equipar el kit de equipo. Es probable que el kit de 
+          equipo que intentaste equipar sea inválido o esté dañado.
       withdrawZero:
         text: No puedes retirar cero o menos objetos.
         title: Fallo al retirar
       changingActivityFailed:
         title: Fallo al cambiar la actividad
-        text: No se pudo cambiar la actividad. O bien ya la estás realizando o no
-          está disponible.
+        text: No se pudo cambiar la actividad. O bien ya la estás realizando o 
+          no está disponible.
       withdrawTooFew:
         text: No tienes suficientes objetos para retirar.
         title: Fallo al retirar
       withdrawDidNotExist:
         title: Fallo al retirar
-        text: El objeto que has intentado retirar no existe. Reabrir el banco debería
-          solucionar el problema.
+        text: El objeto que has intentado retirar no existe. Reabrir el banco 
+          debería solucionar el problema.
       withdrawFailed:
         text: Fallo al retirar. Por favor, inténtalo otra vez.
         title: Fallo al retirar
       noPathFound:
         title: No se encuentra camino para viajar
-        text: No se encuentra camino para viajar a la ubicación seleccionada. Comprueba
-          que es posible viajar a la ubicación seleccionada.
+        text: No se encuentra camino para viajar a la ubicación seleccionada. 
+          Comprueba que es posible viajar a la ubicación seleccionada.
       queueLimitReached:
         title: Límite de cola alcanzado
-        text: No puedes tener en cola más de 3 accionas a la vez. Por favor, completa
-          o cancela alguna acción antes de añadir más.
+        text: No puedes tener en cola más de 3 accionas a la vez. Por favor, 
+          completa o cancela alguna acción antes de añadir más.
       cannotQueueMoreThanOneActivity:
         title: No se puede poner en cola más actividades
-        text: Puedes poner en cola múltiples acciones de viaje, pero solo una actividad.
-          Por favor, completa o cancela la actividad actual antes de añadir otra.
+        text: Puedes poner en cola múltiples acciones de viaje, pero solo una 
+          actividad. Por favor, completa o cancela la actividad actual antes de 
+          añadir otra.
       buybackFailed:
-        text: Error al recomprar. No tienes los objetos requeridos en tu inventario
-          para completar la recompra.
+        text: Error al recomprar. No tienes los objetos requeridos en tu 
+          inventario para completar la recompra.
         title: Error al recomprar
       mmNotAtSameLocation:
         title: No has podido comerciar con el Mercader Misterioso
-        text: Ahora mismo no puedes comerciar con el Mercader Misterioso. Asegúrate
-          de que estás en el lugar correcto.
+        text: Ahora mismo no puedes comerciar con el Mercader Misterioso. 
+          Asegúrate de que estás en el lugar correcto.
       cannotTravelCurrentPath:
         title: No se puede viajar por el camino actual
-        text: No se puede seguir viajando por el camino actual. Puede que hayas cambiado
-          el equipamiento y ya no cumplas los requisitos.
+        text: No se puede seguir viajando por el camino actual. Puede que hayas 
+          cambiado el equipamiento y ya no cumplas los requisitos.
   confirmations:
     changingStepSource:
-      text: Cambiar tu origen de los pasos podría causar la pérdida de pasos no sincronizados.
-        Asegúrate de sincronizarlos antes de hacer el cambio.
+      text: Cambiar tu origen de los pasos podría causar la pérdida de pasos no 
+        sincronizados. Asegúrate de sincronizarlos antes de hacer el cambio.
       lastSyncText: Pasos sincronizados por última vez a las {time}.
       neverSyncedText: Tus pasos nunca han sido sincronizados.
       title: ¿Cambiar el origen de los pasos?
     changeRoute:
       title: ¿Cambiar de ruta?
-      text: Cambiar de ruta cancelará tu viaje actual y volverás a la ubicación anterior.
-        ¿Estás seguro?
+      text: Cambiar de ruta cancelará tu viaje actual y volverás a la ubicación 
+        anterior. ¿Estás seguro?
     travelAndStartActivity:
-      text: No estás en la ubicación adecuada para empezar está actividad. ¿Quieres
-        viajar a la ubicación correcta primero y después empezar la actividad?
+      text: No estás en la ubicación adecuada para empezar está actividad. 
+        ¿Quieres viajar a la ubicación correcta primero y después empezar la 
+        actividad?
       title: ¿Viajar primero y después empezar actividad?
     editCurrentRouteAndResetQueue:
-      text: ¿Quieres editar tu ruta de viaje actual a la ubicación seleccionada y
-        quitar todas las acciones posteriores que tienes en cola?
+      text: ¿Quieres editar tu ruta de viaje actual a la ubicación seleccionada 
+        y quitar todas las acciones posteriores que tienes en cola?
       title: ¿Editar ruta actual y resetear cola?
     doYouWantToClaimExperience:
       title: ¿Seguro que quieres reclamar la recompensa de experiencia?
-      text: Tienes activado el ajuste "mostrar aviso antes de reclamar experiencia".
-        ¿Seguro que quieres reclamar la recompensa de experiencia?
+      text: Tienes activado el ajuste "mostrar aviso antes de reclamar 
+        experiencia". ¿Seguro que quieres reclamar la recompensa de experiencia?
     downloadLanguage:
       title: ¿Seleccionar y descargar idioma?
-      text: Cambiar el idioma requiere descargar datos adicionales. ¿Quieres continuar?
+      text: Cambiar el idioma requiere descargar datos adicionales. ¿Quieres 
+        continuar?
     droppingHighValueItems:
       title: ¿Soltar objetos de alto valor?
-      text: ¡Estás a punto de <c>soltar objetos valiosos de los que podrías arrepentirte</c>!
-        ¿Seguro que quieres soltar estos objetos?
+      text: ¡Estás a punto de <c>soltar objetos valiosos de los que podrías 
+        arrepentirte</c>! ¿Seguro que quieres soltar estos objetos?
     sellHighValueItems:
       title: ¿Vender objetos de alto valor?
-      text: ¡Estás a punto de <c>vender objetos de gran valor de los que podrías arrepentirte</c>!
-        ¿Estás seguro de que quieres vender estos objetos?
+      text: ¡Estás a punto de <c>vender objetos de gran valor de los que podrías
+        arrepentirte</c>! ¿Estás seguro de que quieres vender estos objetos?
     toggleAgilityXp:
       title: ¿Desactivar la obtención de EXP de agilidad al Viajar?
-      text: ¿Seguro que quieres desactivar la obtención de experiencia de agilidad
-        al viajar? Puedes volver a activarla más tarde desde la configuración. Esta
-        configuración está pensada para quienes desean crear personajes especializados
-        que no obtengan experiencia de agilidad.
+      text: ¿Seguro que quieres desactivar la obtención de experiencia de 
+        agilidad al viajar? Puedes volver a activarla más tarde desde la 
+        configuración. Esta configuración está pensada para quienes desean crear
+        personajes especializados que no obtengan experiencia de agilidad.
     claimPet:
       title: ¿Reclamar mascota?
-      text: Estás a punto de reclamar una mascota. Si lo haces, quedará ligada a ti
-        y no podrás comerciar con ella. ¿Seguro que quieres reclamarla?
+      text: Estás a punto de reclamar una mascota. Si lo haces, quedará ligada a
+        ti y no podrás comerciar con ella. ¿Seguro que quieres reclamarla?
     retirePet:
       title: ¿Retirar mascota?
-      text: Estás a punto de retirar a tu mascota. Si lo haces, se eliminará permanentemente.
-        ¿Seguro que quieres retirarla?
+      text: Estás a punto de retirar a tu mascota. Si lo haces, se eliminará 
+        permanentemente. ¿Seguro que quieres retirarla?
     destroyEgg:
       title: ¿Romper huevo?
-      text: Estás a punto de romper un huevo. Si lo haces, se eliminará permanentemente.
-        ¿Seguro que quieres romperlo?
+      text: Estás a punto de romper un huevo. Si lo haces, se eliminará 
+        permanentemente. ¿Seguro que quieres romperlo?
     petEffectsWillBeRemoved:
       title: El efecto activo de la mascota será eliminado
       text: '¿Seguro que quieres cambiar de mascota? Tu mascota tiene el siguiente
         efecto activo que será eliminado si cambias de mascota:'
     claimCosmeticDrop:
       title: ¿Reclamar cosmético?
-      text: Estás a punto de reclamar este objeto cosmético. Se consumirá y el cosmético
-        que contiene se desbloqueará permanentemente para ti. ¿Estás seguro de que
-        quieres reclamarlo?
+      text: Estás a punto de reclamar este objeto cosmético. Se consumirá y el 
+        cosmético que contiene se desbloqueará permanentemente para ti. ¿Estás 
+        seguro de que quieres reclamarlo?
     claimBlueprint:
       title: ¿Reclamar plano?
-      text: Estás a punto de reclamar este plano. Se consumirá y las recetas que contiene
-        se desbloquearán permanentemente para ti. ¿Estás seguro de que quieres reclamarlo?
+      text: Estás a punto de reclamar este plano. Se consumirá y las recetas que
+        contiene se desbloquearán permanentemente para ti. ¿Estás seguro de que 
+        quieres reclamarlo?
   validators:
     textField:
       minTextLength: La longitud mínima es de {min} caracteres.
       noConsecutiveSpaces: No están permitidos dos espacios consecutivos.
-      noLeadingTrailingSpaces: Los espacios al principio o al final no están permitidos.
+      noLeadingTrailingSpaces: Los espacios al principio o al final no están 
+        permitidos.
       emojisNotAllowed: No se permite usar emojis.
       numbersNotAllowed: No se permite usar números.
       specialCharactersNotAllowed: No se permite usar caracteres especiales.
       spacesNotAllowed: No se permite usar espacios.
       swearWordsNotAllowed: No toleramos el lenguaje inapropiado.
       maxTextLength: La longitud máxima es de {max} caracteres.
-      containsSpecialCharacters: Contiene caracteres especiales que no están permitidos.
+      containsSpecialCharacters: Contiene caracteres especiales que no están 
+        permitidos.
