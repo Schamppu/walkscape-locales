@@ -112,10 +112,10 @@ singulars:
     nothingToCollect: 'Nothing to collect yet'
     itemsBought: 'Items bought'
     refund: 'Refund'
+    itemsReturned: 'Items returned'
     coinsEarned: 'Coins earned'
     fills: 'Fills'
     noFills: 'Nothing filled yet'
-    fillRow: '{quantity} at {price} each'
     cancelOrder: 'Cancel order'
     cancelHelp: 'Hold to cancel. What is left of the order returns by mailbox.'
     coins: '{coins} coins'
@@ -136,8 +136,19 @@ singulars:
     stateCancelled: 'Cancelled'
     stateExpired: 'Expired'
     stateVoided: 'Voided'
-    closedAt: 'Closed'
-    status: 'Status'
+    closedTitles:
+      buy:
+        filled: 'Buy order filled'
+        cancelled: 'Buy order cancelled'
+        expired: 'Buy order expired'
+        voided: 'Buy order voided'
+      sell:
+        filled: 'Sell order filled'
+        cancelled: 'Sell order cancelled'
+        expired: 'Sell order expired'
+        voided: 'Sell order voided'
+    partiallyFilled: '{title} - Partially filled'
+    placedClosed: 'Placed {placed} · Closed {closed}'
     loadingFills: 'Loading fills'
     moreFills: 'Older fills are not shown.'
     noPrice: 'No price yet'
@@ -176,6 +187,7 @@ singulars:
       outOfStep: 'Your game was out of step with the server, so the order was not placed. Check your orders before trying again.'
       failed: 'The order could not be placed. Try again.'
     justNow: 'Just now'
+    justNowInSentence: 'just now'
     ago: '{time} ago'
 plurals:
   phrases:
