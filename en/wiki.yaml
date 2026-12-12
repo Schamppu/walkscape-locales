@@ -29,34 +29,23 @@ singulars:
   # to find.
   kindCounts:
     skill: "{count} skills"
+  # A page's headings. A list of one kind takes the kind's name (kinds.*);
+  # the views' own words (Hints, Drops, Collected) are under words.
   blocks:
-    collected: Collected
-    whereToGet: Sources
+    sources: Sources
     usedIn: Used in
     counts: Your stats
     facts: Facts
-    rumours: Hints
-    drops: Drops
-    whereDone: Locations
-    activities: Activities
-    services: Services
     unlocks: Unlocks
-    recipes: Recipes
     contents: Contents
     growth: Levels
     egg: Egg
     makes: Makes
     materials: Materials
-    craftedAt: Services
-    locations: Locations
     rewards: Rewards
     earnedFrom: Unlocked by
-    comesFrom: Sources
     whereItIs: Location
     owner: Owner
-    buildings: Buildings
-    guides: Guides
-    tierRewards: Rewards
     requirements: Requirements
     asWorn: Preview
   # The line under an entry's name in a list: the level its skill needs
@@ -217,10 +206,12 @@ singulars:
     everyQuality: Craft it at {step} quality
     level99: Reach level {step}
     everyDrop: Find a drop you have not had from it
+    everyDropFine: Get another of its drops as Fine
     everyActivity: Do an activity here for the first time
+    everyService: Craft something at another service here
     maxLevel: Grow one to level {step}
     bothForms: See its rare form
-    timesCrafted: Craft it {step} times
+    timesCrafted: Craft it once
     everyLocation: Find another place that offers it
     tiers: Reach {step}
     jobsDone: Hand in {step} jobs here
@@ -374,15 +365,14 @@ singulars:
     goalEveryQuality: "Crafted at every quality"
     goalRareEgg: "Got the rare egg"
     goalEveryDrop: "Every drop found"
+    goalEveryDropFine: "Every drop as Fine"
     goalEveryActivity: "Every activity done"
+    goalEveryService: "Every service used"
     goalEveryLocation: "Found at every location"
     goalCrafted: "Crafted"
     goalBothForms: "Both forms seen"
-    goalEveryLook: "Every look owned"
     goalMaxLevel: "Max level"
     goalLevel99: "Level 99"
-    goalEveryObject: "Everything with it found"
-    goalTimesCrafted: "Times crafted"
     goalEarned: "Earned"
     goalTiers: "Max reputation"
     goalJobsDone: "Jobs handed in"
