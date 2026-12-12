@@ -31,44 +31,39 @@ singulars:
     skill: "{count} skills"
   blocks:
     collected: Collected
-    whereToGet: Where to get it
+    whereToGet: Sources
     usedIn: Used in
-    counts: Your numbers
+    counts: Your stats
     facts: Facts
-    rumours: Rumours
+    rumours: Hints
     drops: Drops
-    whereDone: Where it is done
-    experience: Experience per action
+    whereDone: Locations
     activities: Activities
     services: Services
     unlocks: Unlocks
     recipes: Recipes
-    contents: What it gave
-    stats: Stats
-    growth: Growth
-    egg: Hatches from
+    contents: Contents
+    growth: Levels
+    egg: Egg
     makes: Makes
     materials: Materials
-    craftedAt: Crafted at
-    locations: Where to find it
+    craftedAt: Services
+    locations: Locations
     rewards: Rewards
-    earnedFrom: Earned from
-    reputation: Reputation
-    comesFrom: Comes from
-    whereItIs: Where it is
-    sells: Sells
-    owner: Run by
+    earnedFrom: Unlocked by
+    comesFrom: Sources
+    whereItIs: Location
+    owner: Owner
     buildings: Buildings
-    guides: Related guides
-    tierRewards: Tier rewards
-    requirements: What it asks for
-    asWorn: As worn
-    compare: Against what you wear
+    guides: Guides
+    tierRewards: Rewards
+    requirements: Requirements
+    asWorn: Preview
   # The line under an entry's name in a list: the level its skill needs
   # (after the skill's icon), how many of the item a recipe takes.
   rows:
     level: "Lv {level}"
-    takes: "Takes {count}"
+    takes: "Needs {count}"
     # How many times the player did or made it, at a list row's end.
     times: "{count}×"
     here: You are here
@@ -191,9 +186,9 @@ singulars:
     consumed: Used
     opened: Opened
     dropped: Dropped
+    ofQuality: "{count} {quality}"
   sources:
-    gained: Got {count} here
-    notYet: None from here yet
+    notYet: None yet
     sold: Sold here
   unknown:
     achievement: Not earned yet
@@ -205,6 +200,9 @@ singulars:
     reputation: "{count} reputation"
   tracks:
     heading: Point rewards
+    # The two parts of the point rewards, each by value.
+    byShare: By share of all points
+    byPoints: By points
     points: "{count} achievement points"
     share: "{count}% of all achievement points"
     progress: "You have <numberProgress current=\"{current}\" max=\"{max}\" /> of the achievement points it asks for."
@@ -253,33 +251,25 @@ singulars:
     filterMissing: "Missing"
     filterComplete: "Complete"
     filterIncomplete: "Not complete"
+    filterEarned: "Earned"
+    filterNotEarned: "Not earned yet"
+    filter: "Filter"
     sortName: "Name"
     sortLevel: "Level"
     sortCompletion: "Completion"
     sortRecent: "Recent"
     unknown: "Not found yet"
     unknownHint: "Find it in the world to learn more."
-    facts: "Facts"
-    stats: "Stats"
-    sources: "Where to get it"
     quickest: "Quickest"
-    usedIn: "Used in"
     drops: "Drops"
     dropRate: "Rate"
     activities: "Activities"
     locations: "Locations"
     recipes: "Recipes"
     services: "Services"
-    materials: "Materials"
-    makes: "Makes"
-    forms: "Forms"
-    levels: "Levels"
-    requirements: "Requirements"
     experience: "Experience"
     level: "Level {level}"
     steps: "{steps} steps"
-    compare: "Compare"
-    compareWithEquipped: "Compare with what you wear"
     pin: "Pin"
     pinned: "Pinned"
     recent: "Recently viewed"
@@ -336,10 +326,7 @@ singulars:
     clearSearch: "Clear search"
     onlyFoundSearched: "Only what you have found is searched."
     collection: "Collected"
-    rumours: "Rumours"
-    compared: "Compared"
-    compareEmpty: "Nothing to compare yet"
-    compareEmptyHint: "Pick two to four items to see them side by side."
+    rumours: "Hints"
     nextDrop: "Next drop to find"
     nextDropChance: "About 1 in {actions} actions"
     nextDropSteps: "About 1 in {actions} actions, ~{steps} steps"
@@ -347,19 +334,16 @@ singulars:
     everyDropFoundText: "Nothing is left to find here."
     noDropFound: "No drop found yet"
     noDropFoundText: "Every drop here is still to find."
-    gained: "Had {count} from here"
-    shops: "Shops"
+    gained: "Got {count} here"
     perAction: "Per action"
     gameRate: "Game rate"
     yourRate: "Your rate"
     actionsDone: "Actions"
     chestsOpened: "Opened"
-    unlocks: "Unlocks"
     bestNow: "Best now"
     quickestToLevel: "Quickest way to level"
     nextLevelSteps: "About {steps} steps to level {level}"
     maxLevel: "Max level"
-    growth: "Growth"
     ownedOf: "{done} of {total} owned"
     noSources: "No activity drops its egg."
     copySummary: "Copy a link to share"
@@ -386,24 +370,24 @@ singulars:
     logEveryGoal: "Every goal done"
     logLevel: "Reached level {level}"
     goalFound: "Found"
-    goalFine: "Had as Fine"
+    goalFine: "Got as Fine"
     goalEveryQuality: "Crafted at every quality"
-    goalRareEgg: "Had the rare egg"
+    goalRareEgg: "Got the rare egg"
     goalEveryDrop: "Every drop found"
     goalEveryActivity: "Every activity done"
-    goalEveryLocation: "Found everywhere it is offered"
+    goalEveryLocation: "Found at every location"
     goalCrafted: "Crafted"
-    goalBothForms: "Seen in both forms"
+    goalBothForms: "Both forms seen"
     goalEveryLook: "Every look owned"
-    goalMaxLevel: "Grown to its last level"
-    goalLevel99: "Levels reached"
+    goalMaxLevel: "Max level"
+    goalLevel99: "Level 99"
     goalEveryObject: "Everything with it found"
     goalTimesCrafted: "Times crafted"
     goalEarned: "Earned"
-    goalTiers: "Reputation"
+    goalTiers: "Max reputation"
     goalJobsDone: "Jobs handed in"
-    goalBought: "Bought something here"
-    goalSold: "Sold something here"
+    goalBought: "Bought from"
+    goalSold: "Sold to"
     more: "More to find"
     guides: "Guides"
     guidesCount: "{count} guides"
