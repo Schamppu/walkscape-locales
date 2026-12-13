@@ -18,6 +18,8 @@ singulars:
     shop: Shops
     building: Buildings
     character: Characters
+    cosmetic: Cosmetics
+    rumour: Rumours
     guide: Guides
   # What one entry is, for a kind the game has no word of its own for.
   one:
@@ -25,6 +27,8 @@ singulars:
     service: Service
     ability: Ability
     building: Building
+    cosmetic: Cosmetic
+    rumour: Rumour
   # How many entries a kind has, in its own words, for a kind with nothing
   # to find.
   kindCounts:
@@ -48,6 +52,8 @@ singulars:
     owner: Owner
     requirements: Requirements
     asWorn: Preview
+    references: References
+    about: About
   # The line under an entry's name in a list: the level its skill needs
   # (after the skill's icon), how many of the item a recipe takes.
   rows:
@@ -181,9 +187,10 @@ singulars:
     sold: Sold here
   unknown:
     achievement: Not earned yet
-    achievementHint: Finish what it asks for and claim it to see what it is.
+    achievementHint: Meet its requirements and claim it to see what it is.
     title: Secret title
     titleHint: Earn it to see what it is.
+    rumourHint: Talk to people around the world to hear it.
   # What a step of a track takes.
   track:
     reputation: "{count} reputation"
@@ -194,7 +201,7 @@ singulars:
     byPoints: By points
     points: "{count} achievement points"
     share: "{count}% of all achievement points"
-    progress: "You have <numberProgress current=\"{current}\" max=\"{max}\" /> of the achievement points it asks for."
+    progress: "You have <numberProgress current=\"{current}\" max=\"{max}\" /> of the achievement points it needs."
   # What a goal's next step asks for, by the goal's id. {step} is the step
   # itself: a number, a quality, a tier.
   goalNext:
@@ -244,6 +251,12 @@ singulars:
     filterIncomplete: "Not complete"
     filterEarned: "Earned"
     filterNotEarned: "Not earned yet"
+    filterOwned: "Owned"
+    filterNotOwned: "Not owned yet"
+    filterHeard: "Heard"
+    filterNotHeard: "Not heard yet"
+    plusMore: "+{count}"
+    guide: "Guide"
     filter: "Filter"
     sortName: "Name"
     sortLevel: "Level"
