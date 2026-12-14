@@ -470,6 +470,9 @@ singulars:
       showMaterials: Pokaż materiały
       showGear: Pokaż wyposażenie
       showConsumables: Pokaż zużywalne
+    blueprintLearnedLines:
+      makers: Wytwórcy zewsząd zachwycaliby się {name}.
+      tryIt: Nie mogę się doczekać, by wypróbować {name}!
   location:
     phrases:
       activities: Aktywności
@@ -729,6 +732,10 @@ singulars:
       useAllInfo: Używa wszystkich <object id="{keyword}"/>, które masz przy 
         sobie na raz.
       useAllCompleted: Czujesz większe doświadczenie.
+      effectPaused: Wstrzymane do powrotu pupila.
+      effectPausedReturned: 'Wstrzymano do momentu powrotu pupila. Ładunki zwrócone:
+        {amount}'
+      chargesReturned: 'Ładunki zwrócone: {amount}'
   cooldowns:
     phrases:
       followingMustBeTrueToUse: 'Wymagania do użycia nie są spełnione:'
@@ -988,6 +995,18 @@ singulars:
         wyjmujesz do wykonania zleceń. Gra zapyta najpierw nim zejdziesz poniżej
         wartości; zawsze wstrzymuje wręczenie lub wyjęcie, które mogłoby wartość
         przekroczyć.
+      keepCountInfo: Ile zachować, wliczając łącznie te w plecaku i banku. Każda
+        jakość oraz Świetne Przedmioty liczą się osobno.
+      qualityChoiceInfo: Gdy więcej niż jedna jakość może opłacić zlecenie, z 
+        wręczenia lub wyjęcia z banku. Pojawiające się zawsze zapytanie pozwala 
+        ci wybrać - użycie najniższych zawsze wybiera najniższą jakość, która 
+        pasuje.
+      fixedRules: Zablokowane przedmioty nigdy nie są wręczone do zadań. 
+        Ulubione zawsze podlegają najpierw zapytaniu.
+      dismissedTitle: Odrzucone zlecenia
+      dismissedInfo: Odrzucone zlecenia są ukryte z tablic. Każdego tygodnia 
+        nowe zlecenia się pojawiają.
+      showDismissed: Pokaż ponownie {{count}} odrzuconych zleceń
     help:
       fineTitle: Świetne przedmioty
       buttonsTitle: Przyciski
@@ -1007,6 +1026,44 @@ singulars:
         zostają wysłane, dopóki nie naciśniesz przycisku „Potwierdź”. Jeśli 
         zamkniesz panel ogłoszeń, mając niezatwierdzone zmiany, pojawi się 
         pytanie, czy chcesz je potwierdzić, czy odrzucić.
+      title: Jak działają zlecenia
+      intro: Tablice zleceń umieszczają nowe zlecenia tygodniowo. Weź zlecenie, 
+        dostarcz żądane przedmioty do lokacji z tablicą i otrzymaj zapłatę.
+      stepsTitle: Podstawy
+      step1: Weź zlecenie z jakiejkolwiek tablicy, którą dane ci było odwiedzić.
+        Możesz mieć na raz <c>{count}</c> przyjętych zleceń.
+      step2: Zdobądź przedmioty. Przynieś je lub miej je w swoim banku, jeżeli 
+        lokacja z tablicą bank posiada.
+      step3: Udaj się do lokacji z tablicą, wręcz przedmioty i odbierz swoją 
+        nagrodę.
+      cardTitle: Czytanie zlecenia
+      cardAsk: Przedmiot, którego zlecenie oczekuje. Dotknij, by dowiedzieć się 
+        gdzie go znaleźć.
+      cardCount: To jak dużo posiadacz, w porównaniu do tego ile zlecenie 
+        wymaga.
+      cardLabel: Jakość przedmiotu, o który prosi zlecenie lub <itemTag 
+        tag="fine"/>, gdy mowa o Świetnym przedmiocie. Inne jakości się nie 
+        liczą, jedynie lepsze od tych, które zlecenie obejmuje jako zamienniki.
+      cardBank: To jak dużo twój bank posiada przedmiotów. Dotknij, by zobaczyć 
+        jakie jakości są wymagane i jakie są zamienniki.
+      cardRewards: Jak wygląda zapłata. Dotknij zlecenie, by zobaczyć nagrody i 
+        ich ilość w zamian.
+      cardStrip: Zielona otoczka oznacza, że zlecenie jest gotowe. Możesz je 
+        wręczyć na tablicy danego zlecenia. Brązowa otoczka oznacza, że zlecenie
+        wciąż potrzebuje przedmiotów.
+      qualitiesTitle: Lepsze jakości
+      qualitiesText: Zlecenie, które wymaga wytworzonych przedmiotów może 
+        również przyjąć lepsze jakości. Wręcz jedną jakość za całe zlecenie, nie
+        możesz ich mieszać. Jakości, których masz dostatecznie dużo są 
+        oznaczone.
+      fineText: |-
+        <itemTag tag="fine"/> wliczają się do zlecenia tylko, gdy zlecenie prosi o Świetne.
+        <bp/>Znajdź je w trakcie zbierania. Szansa podstawowa na nie to 1 na 100..
+        <bp/><stat s="fineMaterialFind"/> w twoim wyposażeniu zwiększa tę szansę.
+      accept: Akceptuj zlecenie. Nie musisz do przyjęcia zlecenia być w lokacji 
+        z tablicą, jeżeli już została odwiedzona.
+      handInTitle: Wręcz
+      handIn: Wręcz przedmioty na lokacji z tablicą, by odebrać swoje nagrody.
   settings:
     categories:
       notifications:
@@ -1030,6 +1087,7 @@ singulars:
       account:
         visibility: Widoczność Profilu
         title: Konto
+        supporterVisibility: Widoczność wspierającego
       character:
         title: Postać
         anonOnLeaderboard: Anonimizuj w Rankingu
@@ -1083,6 +1141,8 @@ singulars:
       comingSoonToAndroid: Obsługa smartwatchy z systemem Android będzie wkrótce
         dostępna. Obecnie tylko telefon obsługuje liczenie kroków.
       lastCloudSave: Ostatni zapis serwera {lastSave}
+      manageSupport: Zarządzaj swoim wsparciem
+      exported: Dane postaci skopiowane do schowka.
   characterCreation:
     phrases:
       race: Rasa
@@ -1091,6 +1151,8 @@ singulars:
       bodyTypeB: B
       characterName: Nazwa postaci
       bodyType: Typ ciała
+      startsOutIn: Twoja przygoda zaczyna się w <c>{location}</c>.
+      typeAName: Wpisz swoje imię
     info:
       rememberSwipe: Pamiętaj, że możesz w każdej chwili podczas tworzenia 
         postaci przesunąć ekran, aby zmienić wybrane opcje.
@@ -1288,6 +1350,166 @@ singulars:
     isolates:
       mainIsolate: Główny wątek
       workerIsolate: Wątek roboczy
+    newMenu:
+      loadingCharacter: Wczytywanie {name}...
+      loginFailed: Nie można zalogować. Sprawdź swój email i hasło.
+      charactersNotRefreshed: Nie można połączyć z serwerem, osiągnięcia twojej 
+        postaci mogą być nieaktualne.
+      tooManyRequests: Zbyt dużo połączeń na raz. Spróbuj ponownie za kilka 
+        minut.
+      play: Graj
+      steps: '{steps} kroków'
+      deleteCharacter: Usuń {name}
+      unsupported: Ta wersja gry nie może wyświetlić tego miejsca. Zaktualizuj 
+        grę, by kontynuować.
+      noAccount: Nie masz konta?
+      forgotPassword: Zapomniane hasło?
+      registerTitle: Utwórz swoje konto WalkScape
+      emailOnly: E-mail
+      username: Nazwa konta
+      passwordRule: Przynajmniej {count} znaków
+      acceptTerms: Akceptuję zasady użytkowania i politykę prywatności
+      readTerms: Przeczytaj je
+      createAccount: Utwórz konto
+      haveAccount: Masz już konto?
+      emailTaken: Ten adres e-mail jest przypisany do konta. Zaloguj się lub 
+        zresetuj swoje hasło.
+      usernameTaken: Ta nazwa użytkownika jest już zajęta. Spróbuj inną.
+      weakPassword: Te hasło łatwo odgadnąć. Spróbuj dłuższego.
+      emailInvalid: Sprawdź swój adres e-mail.
+      verifyTitle: Sprawdź swój e-mail
+      verifyBody: Wysłaliśmy link na adres <hl>{email}</hl>. Otwórz go, by 
+        zweryfikować swoje konto, następnie powróć w to miejsce.
+      verified: Link został otwarty
+      resend: Wyślij go ponownie
+      resent: Wysłano ponownie. Zajrzyj też do folderu ze spamem.
+      notVerified: Twój e-mail nie jest jeszcze zweryfikowany. Otwórz link, 
+        który ci wysłaliśmy lub spróbuj ponownie.
+      verifiedNoAccess: Twoje konto jest gotowe, ale nie ma dostępu do 
+        zamkniętej bety.
+      resendNeedsEmail: Zaloguj się swoim adresem e-mail, by otrzymać nowy link.
+      resetTitle: Zresetuj swoje hasło
+      resetBody: Wpisz adres e-mail swojego konta, wyślemy ci link do ustawienia
+        nowego hasła.
+      sendLink: Wyślij link
+      resetSent: Wysłaliśmy ci link na {email}. Działa przez godzinę.
+      backToLogIn: Wróć do logowania
+      resetFailed: Nie można wysłać linku. Możesz również zresetować hasło na 
+        portal.walkscape.app.
+      tryAgain: Spróbuj ponownie
+      accessNoneTitle: Nie masz jeszcze dostępu do zamkniętej bety
+      accessNoneBody: Dołącz do listy oczekujących lub wesprzyj WalkScape, by 
+        grać natychmiast.
+      accessWaitlistedTitle: Jesteś na liście oczekujących
+      accessInvitedTitle: Masz dostęp!
+      accessInvitedBody: Twój dostęp do zamkniętej bety jest gotowy.
+      accessExpiredTitle: Twój dostęp do bety zakończył się
+      accessExpiredBody: Wesprzyj WalkScape, by grać dalej lub dołącz do listy 
+        oczekujących.
+      applyForBeta: Dołącz do oczekujących
+      redeemCode: Wykorzystaj kod
+      purchasePending: Oczekiwanie na sklep...
+      purchaseCompleted: Dziękujemy! Twój dostęp jest gotowy.
+      purchaseCancelled: Zakup został anulowany. Nie pobrano żadnej kwoty.
+      purchaseFailed: Twoja płatność nie powiodła się.
+      alreadySupporter: Już wspierasz WalkScape. Przywróć swój zakup, by grać.
+      restorePurchases: Przywróć zakupy
+      managePurchases: Zarządzaj subskrypcjami
+      deleteAccount: Usuń konto
+      deleteAccountTitle: Usunąć konto?
+      deleteAccountBody: 'Ta opcja kasuje twoje konto i wszystko, co posiada, na każdym
+        z urządzeń:'
+      deleteAccountType: Wpisz {word}, by usunąć swoje konto.
+      accountDeleted: Twoje konto zostało skasowane. Dzięki za dreptanie z nami.
+      languageApplying: Przygotowywanie języka {language}...
+      languageFailed: Nie można pobrać języka. Sprawdź ponownie swoje 
+        połączenie.
+      loadFailed: Nie można wczytać postaci. Spróbuj ponownie.
+      languageDownloaded: Na tym urządzeniu
+      translatedPercent: '{percent}%'
+      downloadSize: '{done} / {total}'
+      downloadSpeed: '{speed}/s'
+      downloadJoin: '{first} · {second}'
+      downloadEta:
+        fewSeconds: Pozostało kilka sekund
+        seconds: Zostało około {count} sekund
+        underMinute: Pozostała mniej niż minuta
+        minutes: Pozostało około {count} minut
+        hours: Pozostało około {count} godzin
+      downloadStatus:
+        waiting: Oczekiwanie na połączenie…
+        retrying: Utracono połączenie, spróbuj ponownie
+        resuming: Kontynuowanie od momentu przerwania
+        finishing: Kończenie…
+      purchaseFailures:
+        unavailable: Zakupy Google Play nie są dostępne na tym urządzeniu lub 
+          koncie. Sprawdź zalogowanie do Google Play oraz instalację WalkScape z
+          Google Play.
+        notResponding: Google Play nie odpowiada w tym momencie. Spróbuj 
+          ponownie za chwilę.
+        network: Nie można połączyć z Google Play. Sprawdź swoje połączenie i 
+          spróbuj ponownie.
+        outdated: Ta wersja Google Play nie wspiera subskrypcji. Zaktualizuj 
+          Google Play i spróbuj ponownie.
+        tierUnavailable: Ten poziom na razie nie jest dostępny dla twojego konta
+          lub kraju w tym momencie.
+        generic: Coś poszło nie tak z tym zakupem. Nic nie zostało pobrane lub 
+          opłacone. Spróbuj ponownie lub skontaktuj się z nami, jeżeli problem 
+          wciąż występuje.
+      access:
+        perMonth: miesięcznie
+        perYear: rocznie
+        monthly: Miesięcznie
+        yearly: Rocznie
+        renews: Odnawiane do momentu anulowania w Google Play.
+        storeUnreachable: Nie można teraz połączyć z Google Play, dlatego 
+          poziomy wspierania nie są pokazywane. Spróbuj ponownie za chwilę.
+        storeEmpty: Te poziomy wspierania nie są jeszcze w sprzedaży na Google 
+          Play.
+        ownedByOtherAccount: Ta subskrypcja Google Play przypisana jest do 
+          innego konta WalkScape. Zaloguj się na to konto, by jej używać.
+        waitlist:
+          title: Dołącz do oczekujących
+          body: Wyślemy ci e-mail, gdy otrzymasz dostęp.
+          joined: Jesteś na liście oczekujących. Otrzymasz email, gdy otrzymasz 
+            dostęp do Zamkniętej Bety.
+          joinedTitle: Jesteś na liście oczekujących
+          joinedBody: Otrzymasz email w momencie akceptacji do Zamkniętej Bety.
+        supporterBenefits: Dodatki wspierających
+        benefits:
+          instantAccess: Rozgrywka od razu
+          title: Tytuł dla twojego poziomu, wraz wszystkimi tytułami poniżej
+          discord: Kanał Discord tylko dla wspierających
+          studio: Wsparcie dla niezależnego studia z Finlandii
+      support:
+        body: Wspieranie sprawia, że WalkScape wciąż może dreptać. Wybierz 
+          poziom, opłatę miesięczną lub roczną.
+        owned: Wspierasz WalkScape na poziomie {tier}. Dziękujemy!
+        current: Aktualny
+        changeNow: Aktualna zmiana
+        changeAtRenewal: Zmiana przy odnowieniu
+        completed: Dziękujemy za wspieranie WalkScape!
+        changesAtRenewal: Twój nowy poziom rozpocznie się, gdy aktualny zostanie
+          odnowiony.
+        booked: Przy odnowieniu
+        checking: Sprawdzanie płatności z serwerem…
+        through:
+          store: Wspierasz WalkScape poprzez Google Play. Dzięki ci! Możesz 
+            zmienić poziom poniżej.
+          patreon: Wspierasz WalkScape poprzez Patreon. Dzięki ci!
+          googlePlay: Wspierasz WalkScape poprzez Google Play. Dzięki ci!
+          buyMeACoffee: Wspierasz WalkScape poprzez Buy Me a Coffee. Dzięki ci!
+        otherAccountOwns: Twoje konto Google już opłaca poziom wspierającego na 
+          innym koncie WalkScape.
+        otherGoogleAccount: Twój poziom został zakupiony z innego konta Google. 
+          Zmień je lub anuluj na koncie Google Play.
+      stepSource:
+        connected: Połączono
+        phoneCounter: Licznik kroków telefonu
+        phoneCounterInfo: Kroki liczone przez twój telefon. Każde źródło wymaga 
+          tego.
+        appInfo: Odczytuje kroki z twojego zegarka, by je zsynchronizować.
+        devices: Urządzenia
   social:
     phrases:
       manageFriends: Zarządzaj Znajomymi
@@ -2198,3 +2420,97 @@ singulars:
       superSeriousWalker: Super Poważny Dreptacz
       cultFollower: Podążający za Kultem
       cultLeader: Lider Kultu
+  rules:
+    title: Zasady gry
+    intro: WalkScape jest dla dreptaczy. Przeczytaj zasady i zaakceptuj je, by 
+      grać.
+    changed: Zasady gry się zmieniły. Przeczytaj je i zaakceptuj ponownie.
+    accept: Akceptuję
+    scrollToAccept: Przeczytaj do końca
+    reportTitle: Zgłoś problemy
+    reportText: Jeżeli widzisz podejrzane lub łamiące zasady zachowania, możesz 
+      je do nas zgłosić.
+    joinDiscord: Dołącz do Discord
+    emailTeam: Email do autorów
+    items:
+      realSteps:
+        title: Tylko realne kroki
+        text: W WalkScape kroki są generowane przez chodzenie własnymi nogami. 
+          Mocno sprzeciwiamy się wszystkim nie-chodzącym metodom generowania 
+          kroków i odradzamy promowanie metod na naszej społeczności (Discord, 
+          Portal, Reddit). Jedynym wyjątkiem są sytuacje, w których nogi 
+          poruszają się naturalnie w formie liczonej jako kroki (na przykład 
+          jazda rowerem) i tylko wtedy, kiedy liczba kroków na okres jest 
+          uznawana za naturalną.
+      oneDevice:
+        title: 1 urządzenie = 1 konto = 1 osoba
+        text: Oczekujemy, że jeden gracz będzie grać na jednym koncie na jednym 
+          urządzeniu. Nie dziel się swoim urządzeniem lub kontem z innymi. 
+          Używanie emulatorów do grania na wielu urządzeniach w tym samym czasie
+          jest niedozwolone. Nie twórz wielu instancji tej samej gry na jednym 
+          urządzeniu.
+      reportExploits:
+        title: Zgłoś błędy i złe zachowanie
+        text: Nie dziel się oszustwami i nie zachęcaj do nich oraz nie dziel się
+          exploitami z innymi graczami. Jeżeli znajdziesz poważne błędy lub 
+          exploity w grze, zgłoś je autorom poprzez oficjalne kanały zgłoszeń 
+          albo pingując autorów bezpośrednio.
+      officialOnly:
+        title: Tylko oficjalna dystrybucja
+        text: Graj wyłącznie w wersje rozpowszechniane przez oficjalne kanały. 
+          Nie próbuj tworzyć swoich własnych paczek, buildów lub dystrybucji 
+          gry, nie pobieraj i nie udostępniaj nieoficjalnych buildów 
+          rozpowszechnianych przez inne osoby.
+      playNice:
+        title: Graj miło :)
+        text: WalkScape to gra społecznościowa, rozgrywana w wirtualnym świecie,
+          ale z realnymi ludźmi. Oczekujemy, że wszyscy Dreptacze będą 
+          traktowali się z szacunkiem, niezależnie czy w grze, na mediach 
+          społecznościowych, czy w realnym życiu. Wszystkie formy dokuczania lub
+          dyskryminacji są całkowicie niedozwolone.
+  downloadAsk:
+    title: Pobrać aktualizację?
+    languageTitle: Pobrać język?
+    content: Gra wymaga pobrania <c>{size}</c> nowej treści.
+    language: Język musi być pobrany zanim może być użyty.
+    dontAskAgain: Nie pytaj ponownie
+    changeInSettings: Możesz zmienić to w opcjach.
+    notNow: Nie teraz
+    download: Pobierz
+    neededTitle: Wymagana aktualizacja
+    neededText: Ta aktualizacja (<c>{size}</c>) jest wymagana do gry. Pobierz, 
+      by kontunuować.
+  pfpEditor:
+    buttons:
+      undo: Cofnij
+      reset: Resetuj
+      browseAll: Przejrzyj wszystko
+    help:
+      barber: Zmień swoją fryzurę, twarz, kolory oraz malunki twarzy. Każdy styl
+        możesz przetestować, a nowe wyglądy kosztują {price} monet, gdy je 
+        zakupisz.
+      wardrobe: Zakładaj dowolne elementy kosmetyczne, które posiadasz, za 
+        darmo. Zablokowane wskazują, gdzie możesz je znaleźć.
+      browse: Dotknij, by wypróbować. Zablokowane wskazują, gdzie można je 
+        znaleźć.
+    sources:
+      shop: Sklep
+      achievement: Osiągnięcie
+      rewardTrack: Postęp nagrody
+    phrases:
+      noneOwned: Nie posiadasz jeszcze żadnych z wymienionych.
+      browseToFind: Przeglądaj, by zobaczyć gdzie je znaleźć.
+      switchedOff: Przełącz opcję, by założyć lub zmienić.
+      newLook: Nowy wygląd
+      unsavedLook: Twój nowy wygląd nie jest jeszcze zapisany.
+    newLookLines:
+      fashion: '{name} to teraz szczyt mody!'
+      better: '{name} wygląda świetnie!'
+      heads: Głowy będą się obracać, gdy tylko {name} przechodzi.
+      sharp: Świetny wygląd, {name}!
+      runway: '{name} sprawdzi się na wybiegu.'
+      mirror: Nawet lustro jest pod wrażeniem, {name}.
+      trend: '{name} rozpoczyna nowy trend.'
+      realm: Cała kraina będzie o tobie mówić, {name}.
+      whoIsThat: Kto to? Oh, to {name}!
+      compliments: '{name} będzie słyszeć komplementy cały dzień.'
