@@ -13,6 +13,7 @@ singulars:
     achievement: Achievements
     title: Titles
     faction: Factions
+    allegiance: Allegiances
     ability: Abilities
     board: Job boards
     shop: Shops
@@ -29,6 +30,9 @@ singulars:
     building: Building
     cosmetic: Cosmetic
     rumour: Rumour
+    item: Item
+    keyword: Keyword
+    guide: Guide
   # How many entries a kind has, in its own words, for a kind with nothing
   # to find.
   kindCounts:
@@ -37,6 +41,12 @@ singulars:
   # the views' own words (Hints, Drops, Collected) are under words.
   blocks:
     sources: Sources
+    # A keyword's page: what asks for the keyword, and what gives a bonus
+    # with it (counts as having it, or holds while it is worn).
+    needsKeyword: Needs this keyword
+    keywordBonuses: Bonuses with it
+    # A pet's needs to hatch, beside the game's "XP requirements".
+    hatchNeeds: Hatching requirements
     usedIn: Used in
     counts: Your stats
     facts: Facts
@@ -52,8 +62,13 @@ singulars:
     owner: Owner
     requirements: Requirements
     asWorn: Preview
-    references: References
+    references: Related to
+    gainReputation: How to gain reputation
     about: About
+    stations: Crafting stations
+    map: Map
+    # A building's inside, its picture to pan round (round 22).
+    inside: Inside
   # The line under an entry's name in a list: the level its skill needs
   # (after the skill's icon), how many of the item a recipe takes.
   rows:
@@ -62,21 +77,14 @@ singulars:
     # How many times the player did or made it, at a list row's end.
     times: "{count}×"
     here: You are here
-    # How many places in the game have a service.
-    places: "{count} places"
-    place: 1 place
   facts:
     value: Value
     stepsPerAction: Steps per action
     actionsDone: Actions done
     stepsWalked: Steps walked
-    bank: Bank
-    bankBoth: Deposit and withdraw
     bankDeposit: Deposit only
     bankWithdraw: Withdraw only
-    wardrobe: Wardrobe
-    barber: Barber
-    here: Here
+    timesEntered: Times entered
     type: Type
     slot: Slot
     tier: Tier
@@ -95,8 +103,8 @@ singulars:
     id: Id
     experience: "{count} experience"
     skillExperience: "Your {skill} XP"
-    toNextLevel: Experience to the next level
-    toMaxLevel: Experience to level 99
+    toNextLevel: To next level
+    toMaxLevel: To level 99
     toLevel: Experience to level {level}
     eggsFound: Eggs found
     rareEggsFound: Rare eggs found
@@ -113,12 +121,18 @@ singulars:
     reputation: Reputation
     charges: Charges
     jobsDone: Jobs handed in
+    jobsPerWeek: Jobs a week
+    openJobs: Jobs open now
+    readyJobs: Ready to hand in
     coinsSpent: Coins spent here
     coinsEarned: Coins earned here
-  # The groups of the services list beside Basic and Advanced (the tiers'
-  # own words): stations with bonuses of their own.
-  serviceGroups:
-    special: Special
+    # A special currency's name (Adventurer's Guild Token).
+    currencySpent: "{currency} spent here"
+    currencyEarned: "{currency} earned here"
+  # The titles list's groups where the titles page's tab word means
+  # something else here: its Unlocked tab, beside "Unlocked" for one had.
+  titleGroups:
+    unlocked: General
   factionTypes:
     realm: Realms
     guild: Guilds
@@ -182,11 +196,14 @@ singulars:
     opened: Opened
     dropped: Dropped
     ofQuality: "{count} {quality}"
+    notYet: N/A
   sources:
     notYet: None yet
     sold: Sold here
   unknown:
-    achievement: Not earned yet
+    achievement: Not unlocked yet
+    # How many achievements or titles a list leaves out, not unlocked (plan D).
+    moreNotUnlocked: "{count} not unlocked yet"
     achievementHint: Meet its requirements and claim it to see what it is.
     title: Secret title
     titleHint: Earn it to see what it is.
@@ -202,6 +219,24 @@ singulars:
     points: "{count} achievement points"
     share: "{count}% of all achievement points"
     progress: "You have <numberProgress current=\"{current}\" max=\"{max}\" /> of the achievement points it needs."
+  # One reward of any kind (plan D): words for those with no page, and
+  # each kind's name.
+  rewards:
+    coins: "{count} coins"
+    # A reward's name after its quantity chip (D1-9).
+    named:
+      points: Achievement points
+      coins: Coins
+      xp: "{skill} XP"
+    types:
+      points: Points
+      item: Items
+      title: Titles
+      cosmetic: Cosmetics
+      coins: Coins
+      xp: XP
+      reputation: Reputation
+      unlock: Unlocks
   # What a goal's next step asks for, by the goal's id. {step} is the step
   # itself: a number, a quality, a tier.
   goalNext:
@@ -213,20 +248,30 @@ singulars:
     everyQuality: Craft it at {step} quality
     level99: Reach level {step}
     everyDrop: Find a drop you have not had from it
-    everyDropFine: Get another of its drops as Fine
     everyActivity: Do an activity here for the first time
-    everyService: Craft something at another service here
+    doneOnce: Do it once
+    usedOnce: Use it once
+    placesFound: Find another place in this realm
+    everyRumour: Hear another rumour from the people here
+    everyBuilding: Go inside another building here
+    visited: Go inside
     maxLevel: Grow one to level {step}
     bothForms: See its rare form
     timesCrafted: Craft it once
-    everyLocation: Find another place that offers it
     tiers: Reach {step}
-    jobsDone: Hand in {step} jobs here
-    bought: Buy any item from this shop
-    sold: Sell any item to this shop
+    jobsDone: Hand in {step} here
+    bought: Buy anything from this shop
+    # {step} is an item's name, or goalStep.sold.
+    sold: Sell {step} to this shop
+  # One step of a goal that counts, by the goal's id: {step} is its number.
+  goalStep:
+    jobsDone: "{step} jobs"
+    # A shop's one Sold step, put in goalNext.sold.
+    sold: any item
   # A shop's wares and what it buys.
   trade:
     stock: "{count} in stock"
+    sold: "Sold {count}"
     anything: Buys anything you can sell
   # The wiki views' own words: one per field of WikiStrings, by its name.
   words:
@@ -249,19 +294,27 @@ singulars:
     filterMissing: "Missing"
     filterComplete: "Complete"
     filterIncomplete: "Not complete"
-    filterEarned: "Earned"
-    filterNotEarned: "Not earned yet"
+    filterEarned: "Unlocked"
+    filterNotEarned: "Not unlocked yet"
     filterOwned: "Owned"
     filterNotOwned: "Not owned yet"
+    defaultUnlock: "Default"
     filterHeard: "Heard"
     filterNotHeard: "Not heard yet"
     plusMore: "+{count}"
+    quantity: "×{count}"
+    substitutes: "Substitutes"
     guide: "Guide"
     filter: "Filter"
     sortName: "Name"
     sortLevel: "Level"
     sortCompletion: "Completion"
     sortRecent: "Recent"
+    sortGame: "Default"
+    totalLevel: "Total level"
+    sortDistance: "Distance"
+    # Order a mixed list by type: items, activities, recipes together.
+    sortKind: "Type"
     unknown: "Not found yet"
     unknownHint: "Find it in the world to learn more."
     quickest: "Quickest"
@@ -280,10 +333,13 @@ singulars:
     copyLink: "Copy link"
     linkCopied: "Link copied"
     discoveryLog: "Discovery log"
-    foundOn: "Found on {date}"
+    discoveredOn: "Discovered on {date}"
     foundAtSteps: "at {steps} steps"
     lore: "Lore"
+    seeMore: "See more"
+    seeLess: "See less"
     seeAll: "See all"
+    openRealm: "Realm"
     back: "Back"
     items: "Items"
     skills: "Skills"
@@ -298,6 +354,7 @@ singulars:
     foundCount: "{count} found"
     goalsShort: "{done}/{total} goals"
     nextGoal: "Next: {goal}"
+    nextUnlock: "Next unlock"
     categories: "Categories"
     reference: "Reference"
     entriesCount: "{count} entries"
@@ -310,9 +367,9 @@ singulars:
     settingUnread: "Mark guides read"
     settingUnreadHint: "A guide you have opened is checked off."
     unread: "Not read"
-    wear: "Wear"
+    openMap: "Open map"
+    wear: "Apply"
     worn: "Worn"
-    notDoneYet: "Not done yet"
     recentEmpty: "Pages you open show up here."
     logEmpty: "Your finds will be listed here."
     recentSearches: "Recent searches"
@@ -329,13 +386,10 @@ singulars:
     showAll: "Show all"
     clearSearch: "Clear search"
     onlyFoundSearched: "Only what you have found is searched."
-    collection: "Collected"
     rumours: "Hints"
     nextDrop: "Next drop to find"
     nextDropChance: "About 1 in {actions} actions"
     nextDropSteps: "About 1 in {actions} actions, ~{steps} steps"
-    everyDropFound: "Every drop found"
-    everyDropFoundText: "Nothing is left to find here."
     noDropFound: "No drop found yet"
     noDropFoundText: "Every drop here is still to find."
     gained: "Got {count} here"
@@ -357,37 +411,45 @@ singulars:
     moreNotFound: "{count} not found yet"
     unlocksAt: "Unlocks at level {level}"
     allComplete: "Every entry complete"
-    notCounted: "Not counted: no goal is turned on"
-    rulesTitle: "What counts as done"
-    rulesText: "An entry is done when every goal turned on here is. Turn one off and every count, mark and page of WalkPedia follows."
     nearlyDoneEmpty: "Nothing is one goal away."
-    logFound: "Found"
+    logDiscovered: "Discovered"
     logCompleted: "Completed"
     logLevels: "Levels"
     logEmptyTitle: "Nothing found yet"
     logEmptyText: "Walk, gather and explore: every first find is written here."
     logKindEmpty: "Nothing of this kind yet"
-    logFoundAt: "Found at {place}"
+    logDiscoveredAt: "Discovered at {place}"
     logFirstTime: "Done for the first time"
     logVisited: "Visited for the first time"
     logMet: "Met for the first time"
-    logEveryGoal: "Every goal done"
+    logGoalDone: "Goal done"
     logLevel: "Reached level {level}"
+    logToday: "Today"
+    logYesterday: "Yesterday"
+    logStepsSince: "+{steps}"
+    logMilestoneFinds: "{count}th find"
+    logMilestoneFirst: "First completion"
+    logMilestoneEvery: "Whole category done"
+    logNew: "New"
+    logNewCount: "{count} new"
     goalFound: "Found"
     goalFine: "Got as Fine"
     goalEveryQuality: "Crafted at every quality"
     goalRareEgg: "Got the rare egg"
     goalEveryDrop: "Every drop found"
-    goalEveryDropFine: "Every drop as Fine"
     goalEveryActivity: "Every activity done"
-    goalEveryService: "Every service used"
-    goalEveryLocation: "Found at every location"
+    goalDoneOnce: "Done once"
+    goalUsedOnce: "Used once"
+    goalPlacesFound: "Places found"
+    goalEveryRumour: "Every rumour heard"
+    goalEveryBuilding: "Every building visited"
+    goalVisited: "Visited"
     goalCrafted: "Crafted"
     goalBothForms: "Both forms seen"
     goalMaxLevel: "Max level"
     goalLevel99: "Level 99"
-    goalEarned: "Earned"
-    goalTiers: "Max reputation"
+    goalEarned: "Unlocked"
+    goalTiers: "Tiers unlocked"
     goalJobsDone: "Jobs handed in"
     goalBought: "Bought from"
     goalSold: "Sold to"
