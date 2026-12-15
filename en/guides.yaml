@@ -1,117 +1,261 @@
 # The guides of WalkPedia: how the game works. One group per guide, by its id
-# in assets/wiki/guides.json. Every guide has a title and a summary; the rest
-# are its blocks' own texts.
+# in assets/wiki/guides.json. Every guide has a title and a summary (a short
+# question); the rest are its blocks' own texts, flat (a key with no dot).
 singulars:
   gettingStarted:
     title: Getting started
-    summary: Your first steps in the game
-    intro: "WalkScape is played by walking. You pick an activity for your character, and the steps you take in real life complete its actions."
+    summary: How do you start playing?
+    intro: "WalkScape is played by walking. You pick an <action id=\"activity\">activity</action> for your character, and the steps you take in real life complete its actions. These first steps get you going."
     stepsTitle: First steps
-    step1: "On the location page, visit <hl>Helpful Herbert's Hut</hl> and ask for help. He has a starter gift for you."
-    step2: "Pick a gathering activity under the location's picture, and start walking."
-    step3: "Craft a basic tool from what you gathered, and equip it. Basic tools need no service."
-    step4: "Tap the minimap to open the world map, and travel to the next place."
-    tip: "Steps you take with no activity chosen are kept as saved steps. They are never lost."
-    more: "Read on: <action id=\"guide/activities\">Activities and actions</action>, <action id=\"guide/steps\">How steps are counted</action> and <action id=\"guide/skills\">Skills and levels</action>."
+    step1: "On the location page, visit <action id=\"building/building-helpful_herbert's_hut-0ed43eaa-cf25-4452-b915-c07e4f4eac86\">Helpful Herbert's Hut</action> and press <hl>Guidance</hl> for help. He has a gift to get you started."
+    step2: "Pick an activity from the ones available at <location id=\"location-disenchanted_forest-bbaede29-74fb-4536-9c08-0693ffb0267d\"/> and start walking. For <skill skill=\"woodcutting\"/>, as an example, you need to equip a hatchet to be able to start it."
+    step3: "You can craft any basic tool from what you gather, or get free materials from Herbert's Hut. Crafting basic tools requires no <action id=\"guide/crafting\">services</action>."
+    step4: "Once you feel ready, tap the minimap to open the world map and <action id=\"guide/travelling\">travel</action> to the next place you'd like to explore!"
+    tip: "Steps you take with no activity chosen are kept as saved steps, up to your saved steps limit."
   steps:
     title: How steps are counted
-    summary: Where your steps come from, and saved steps
-    intro: "The game reads your steps from your phone or from a health app, and turns them into actions when you open it."
+    summary: Where do your steps come from?
+    intro: "The game reads your steps from your phone or from a supported smart watch, and turns them into <action id=\"guide/activities\">actions</action> when you open the game."
     sourcesTitle: Step sources
-    sources: "<li><hl>Phone</hl> The default. Steps update live, and you must carry the phone.</li><li><hl>Apple Watch</hl> Syncs to Apple Health every now and then, so steps may arrive late.</li><li><hl>Android watch</hl> Needs an app that syncs its steps to Health Connect.</li><li><hl>Samsung Health</hl> Reads the steps Samsung Health has.</li>"
-    change: "You can change the source at any time in the game's settings."
+    sourcesText: "You can pick where your steps come from, and change it at any time in the game's settings."
+    sourcePhoneText: "The default. Steps update live, and you must carry your phone."
+    sourceAppleText: "Your watch syncs to Apple Health every now and then, so steps may arrive late."
+    sourceWatchText: "Reads the steps your watch syncs to Apple Health. Some watches need another app to sync them."
+    sourceHealthConnectText: "Needs an app that syncs your watch's steps to Health Connect, such as Garmin Connect."
+    sourceSamsungText: "Reads the steps Samsung Health reports."
     savedTitle: Saved steps
-    saved: "<li>Steps taken with no activity go to your saved steps.</li><li>While you have some, they pay half of each action, so your steps count double until they run out.</li><li>Changing or stopping an activity gives the steps of its unfinished action back as saved steps.</li><li>You can keep 10,000 of them up to character level 10, then 1,000 for each level, and 100,000 at level 99.</li>"
-    away: "Steps you took while the game was closed load when you open it, and a summary shows what they did."
+    statesText: "Steps you take with no activity go to your saved steps, up to your saved steps limit. While you have saved steps, they get drained by doubling the steps you take when you have an activity active again."
+    stateIdle: "No activity: every step you take is saved."
+    stateActive: "With an activity: each action takes half its steps from your saved steps."
+    stateFull: "Full: steps past your limit are not kept."
+    limitsText: "Your saved steps limit grows with your <action id=\"guide/skills\">character level</action>. The table shows the limit at some levels."
+    limitsLevel: Character level
+    limitsSteps: Saved steps limit
+    saved3: "Changing or stopping an activity gives the steps of its unfinished action back as saved steps."
+    note1: "Steps you took while the game was closed load when you open it, and a summary shows what they did."
+    note2: "Every step you take counts once for your character level, saved or not."
   activities:
     title: Activities and actions
-    summary: What your character does while you walk
-    intro: "An activity is what your character does while you walk. Each action of it takes a number of steps, gives experience and rolls for its drops."
-    points: "<li>Gathering activities repeat until you stop them. Crafting and travelling end when their work is done.</li><li><stat s=\"workEfficiency\"/> makes an action take fewer steps, down to the activity's least.</li><li>Each skill level above what an activity asks for adds 1.25% work efficiency, for up to 20 levels.</li><li>A full inventory slows every activity except travelling.</li>"
-    queueTitle: What to do next
-    queue: "You can queue what your character does next. A queued action can switch your gear set, put your items in the bank or summon a pet as it starts."
-    needs: "An activity may ask for a skill level, a tool or an item of some kind. Its page lists what it needs and what it drops."
+    summary: What does your character do while you walk?
+    intro: "An <action id=\"activity\">activity</action> is what your character does while you walk. Each action of an activity takes a number of steps. Completed actions give <icon path=\"assets/icons/text/general_icons/experience.png\"/> <action id=\"guide/skills\">experience</action> and might drop <icon glyph=\"inventory\"/> items as a reward."
+    runs1: "Activities repeat until you stop them, or until your <action id=\"guide/bank\">inventory is full</action> (by default). <action id=\"guide/crafting\">Crafting</action> and <action id=\"guide/travelling\">travelling</action> end when their work is done, for example when materials run out or you arrive at the destination."
+    runs2: "<stat s=\"workEfficiency\"/> makes an action take fewer steps, until that activity's maximum efficiency is reached."
+    needs: "An activity may ask for a skill level, a tool or an item of some kind."
+    note1: "Skill levels above an activity's main skill requirement give <hl>+1.25%</hl> extra <stat s=\"workEfficiency\"/> for what you're doing, up to <hl>20 levels</hl>."
+    note2: "Going over your <action id=\"guide/bank\">inventory slots</action> makes you overencumbered, which slows every activity except travelling."
+    note3: "An action always takes at least <hl>10</hl> steps."
   skills:
     title: Skills and levels
-    summary: Levelling, and what levels open
-    intro: "You level a skill by doing its activities and recipes. Levels open new activities, recipes and gear. The highest level is 99."
-    character: "Your character level rises with all the experience you earn. It opens more tool slots, and lets you keep more saved steps."
-    allTitle: Every skill
+    summary: How do skills and levels work?
+    intro: "You level a skill by doing its activities and recipes. The highest level is <hl>99</hl>."
+    levelsTitle: What skill levels do
+    levelsText: "Skill levels open more of the game for you as they rise."
+    levels1: "Unlock new <action id=\"activity\">activities</action>."
+    levels2: "Unlock new <action id=\"recipe\">recipes</action>."
+    levels3: "Let you equip <action id=\"item\">gear and tools</action> that ask for them."
+    levels4: "Levels above an activity's requirement give <stat s=\"workEfficiency\"/>, and above a recipe's give <stat s=\"qualityOutcome\"/>."
+    levels5: "Some routes and titles ask for them too."
+    groupsText: "Every skill is a Gathering, Artisan or Utility skill. Open a skill to see what its levels unlock."
+    xpTitle: Experience to reach a level
+    xpText: "Each level takes more experience than the one before. The table shows the experience a skill needs for each level, and the steps your character needs for the same level."
+    xpLevel: Level
+    xpSkill: Skill experience
+    xpCharacter: Character steps
+    character: "Your character level rises with every step you take. It opens more tool slots, and lets you keep more saved steps."
+    note1: "Some gear and pets count as extra levels of a skill while you use them."
+    note2: "<skill skill=\"agility\"/> is the only Utility skill. It makes <action id=\"guide/travelling\">travelling</action> quicker."
   gear:
     title: Gear, tools and attributes
-    summary: What you wear, and what it does
+    summary: What do gear and tools do?
     intro: "Gear and tools give attributes, such as <stat s=\"workEfficiency\"/> or <stat s=\"chestFind\"/>. An item only works while it is equipped."
-    points: "<li>You start with three tool slots, and get one more at character levels 30, 50 and 70.</li><li>Many attributes work for one skill only, or only in some places. The item's page says when.</li><li>A percentage multiplies the base chance. 10% more <stat s=\"fineMaterialFind\"/> turns 1 in 100 into 1.1 in 100.</li><li>A gear set switches everything you wear at once. Equipping one at a bank takes its items out for you.</li>"
-    othersTitle: Where else attributes come from
-    others: "Collectibles, services, pets, consumables, skill levels and abilities give attributes too."
+    slotsTitle: Tool slots
+    slots: "You start with <hl>3</hl> tool slots, and get more as your character levels up. The table shows the character level that opens each slot, and the steps it takes."
+    slotsLevel: Character level
+    slotsCount: Tool slots
+    slotsSteps: Steps
+    when: "Many attributes have requirements for when they are active. For example, a hatchet may only give <stat s=\"workEfficiency\"/> while you are doing <skill skill=\"woodcutting\"/>."
+    others: "Some <action id=\"guide/achievements\">collectibles</action>, <action id=\"guide/crafting\">services</action>, <action id=\"guide/pets\">pets</action>, <action id=\"guide/consumables\">consumables</action>, <action id=\"guide/skills\">skill levels</action> and abilities give attributes as well."
+    attributesTitle: Every attribute
+    attributesText: "Every attribute and what it does, by what it helps with."
+    attrSteps: Steps and speed
+    attrRewards: Rewards
+    attrCrafting: Crafting
+    attrFinding: Finding
+    attrOther: Other
+    note1: "A percentage multiplies the base chance. <hl>10%</hl> more <stat s=\"fineMaterialFind\"/> turns <hl>1 in 100</hl> into <hl>1.1 in 100</hl>."
+    note2: "A better <action id=\"guide/qualities\">quality</action> of an item gives better attributes."
   qualities:
     title: Item qualities and Fine
-    summary: Better crafts, and Fine materials
-    intro: "Crafted items come in six qualities: Normal, Good, Great, Excellent, Perfect and Eternal. A better quality has better attributes."
-    points: "<li>Each skill level above what a recipe asks for raises your chances of a better quality.</li><li><stat s=\"qualityOutcome\"/> raises them further.</li><li>Fine materials raise them too.</li>"
+    summary: How do qualities and Fine work?
+    intro: "Crafted gear and tools come in six qualities: <itemQuality quality=\"common\" type=\"crafted\" onlyQuality=\"true\"/>, <itemQuality quality=\"uncommon\" type=\"crafted\" onlyQuality=\"true\"/>, <itemQuality quality=\"rare\" type=\"crafted\" onlyQuality=\"true\"/>, <itemQuality quality=\"epic\" type=\"crafted\" onlyQuality=\"true\"/>, <itemQuality quality=\"legendary\" type=\"crafted\" onlyQuality=\"true\"/> and <itemQuality quality=\"ethereal\" type=\"crafted\" onlyQuality=\"true\"/>. A better quality has better attributes. Other items always come out the same."
+    betterTitle: Getting a better quality
+    betterText: "An item gets its quality when you craft it. Three things raise your chances of a better one."
+    better1: "Each level beyond a crafting <action id=\"recipe\">recipe</action>'s level requirement gives you <stat s=\"qualityOutcome\"/>."
+    better2: "<stat s=\"qualityOutcome\"/> can increase your chances of higher qualities."
+    better3: "<itemTag tag=\"fine\"/> materials raise your chance of a higher quality outcome a lot."
     fineTitle: Fine
-    fine: "<itemTag tag=\"fine\"/> materials and consumables are a better kind of the same item. Gathering finds one in 100 by default, and <stat s=\"fineMaterialFind\"/> improves the odds."
-    finePoints: "<li>A recipe made from Fine materials only gives a Fine result.</li><li>Normal and Fine materials can't be mixed in one craft.</li><li><stat s=\"fineMaterialOutcome\"/> gives each one made from normal materials a chance to come out Fine.</li>"
-    eggs: "Pet eggs have a rare kind too: about one egg in ten."
+    fine: "<itemTag tag=\"fine\"/> materials and consumables are a better kind of the same item. Gathering finds one in <hl>100</hl> by default, and <stat s=\"fineMaterialFind\"/> improves the odds.<li>A processed material that is made from Fine materials will also be a Fine material.</li><li>Fine and normal materials can't be mixed in one craft.</li>"
   crafting:
     title: Crafting and services
-    summary: Recipes, and where they are made
-    intro: "A recipe turns materials into an item. Most recipes need a service, such as a forge or a kitchen, so you craft them where one stands."
-    points: "<li>A service is <serviceTier tier=\"basic\"/> or <serviceTier tier=\"advanced\"/>. The border of its icon on the world map shows which.</li><li>Basic tools need no service.</li><li>Crafting takes steps like any activity, and ends when the amount you chose is made.</li><li>Claiming a blueprint opens its recipes.</li>"
-    page: "A recipe's page lists its materials, what it makes and every place you have found that can craft it."
-  travelling:
-    title: Travelling
-    summary: Getting from place to place
-    intro: "You travel by walking. Pick a place on the world map, and your steps carry you along the route."
-    points: "<li>A longer route takes more steps.</li><li>Levels of <skill skill=\"agility\"/> make travelling quicker.</li><li>A full inventory does not slow travelling.</li><li>A place you have only heard of shows as rumoured on the map until you visit it.</li>"
-  locations:
-    title: Locations and buildings
-    summary: What a place can offer
-    intro: "Each location has its own activities, buildings and services. Swipe on the location page to see what it offers."
-    points: "<li><hl>Banks</hl> keep your items. A deposit box only takes them in.</li><li><hl>Shops</hl> buy and sell items.</li><li><hl>Job boards</hl> post weekly jobs for rewards and reputation.</li><li><hl>Services</hl>, such as forges, sawmills, kitchens and workshops, let you craft.</li><li><hl>Barbers and wardrobes</hl> change how your character looks.</li>"
+    summary: How do recipes and services work?
+    intro: "You can transform items by using crafting <action id=\"recipe\">recipes</action>. Most recipes need a <action id=\"service\">service</action>, such as a <action id=\"service/service-basic_forge-0eeda0aa-614d-4ce9-a5b4-0e5c4ea17d33\">forge</action> or a <action id=\"service/service-basic_kitchen-084de2eb-c5ce-4c05-8958-9817def4975c\">kitchen</action>, for you to be able to do them. You can find different services in different <action id=\"location\">locations</action>."
+    pointsTitle: How crafting works
+    pointsText: "A few things to know before you craft."
+    tiers: "Services come in different tiers, such as <serviceTier tier=\"basic\"/> or <serviceTier tier=\"advanced\"/>. The border of its icon on the world map shows which."
+    steps: "Crafting recipes take steps like any activity. It ends when the amount you chose is made or you run out of materials."
+    basic: "Crafting basic tools requires no service."
+    servicesText: "These are the basic services of each kind. Open one to see its recipes and where to find it."
+    servicesTitle: Services
+    page: "A recipe's page on WalkPedia lists the items it needs, what it makes and the locations that have the required services."
+    note1: "Turn on <hl>Use the bank</hl> on the crafting page to take materials from your bank where the station has one."
   bank:
     title: Bank and inventory
-    summary: Carrying and storing items
-    intro: "Your inventory has 28 slots and travels with you. Your bank has no limit, but you reach it only where a bank stands."
-    points: "<li><stat s=\"inventorySpace\"/> adds slots.</li><li>A full inventory slows your actions, except travelling.</li><li>Long press deposit or withdraw to move up to 1,000 items at once.</li><li>A favourite item is not dropped or sold by accident. A locked item can't be sold, dropped or deposited, and is never handed in for a job.</li><li>Every bank has a mailbox.</li>"
+    summary: How do your inventory and bank work?
+    intro: "Your inventory has <hl>28</hl> <icon path=\"assets/icons/text/general_icons/inventory_slot.png\"/> slots. Bank space is unlimited, but you can only access it from locations that have a bank."
+    pointsTitle: Carrying items
+    pointsText: "Some things change how much you can carry."
+    space: "<stat s=\"inventorySpace\"/> adds slots."
+    noSpace: "Chests and collectibles take no inventory space. You open chests from your Treasury, and you find collectibles under Special items on the Achievements page."
+    stacksTitle: How many fit in a slot
+    stacks: "Items of the same kind stack in one slot, up to a limit. How many fit depends on the item type."
+    stacksKind: Item type
+    stacksCount: In one slot
+    keywordsTitle: Weight keywords
+    keywordsText: "Some keywords change how many fit in one slot."
+    keywordsKind: Keyword
+    note1: "One stack over your slots makes you overencumbered: actions slow down, except travelling, and <action id=\"guide/activities\">activities</action> stop by default."
+    note2: "Different qualities and Fine items don't share a stack."
+    note3: "A deposit box only takes items in."
   pets:
     title: Pets and eggs
-    summary: Hatching and growing pets
-    intro: "Pets hatch from eggs found while walking. Walk with a pet to see it grow, and summon one to gain its attributes and abilities."
-    points: "<li>One egg can hatch at a time, and one pet can be summoned at a time.</li><li>The steps of every action you finish go to the egg and to the summoned pet.</li><li>Once one has walked enough, you hatch or grow it yourself.</li><li>A pet grows from juvenile to adult, and gains attributes and abilities on the way.</li><li>About one egg in ten is a rare egg.</li><li>A claimed pet is bound to your character and can't be traded.</li>"
+    summary: How do eggs hatch and pets grow?
+    intro: "Pets hatch from eggs you find while walking. Summon a <action id=\"pet\">pet</action> to gain its attributes and abilities. These steps take an egg from finding to summoning."
+    stepsTitle: From egg to pet
+    step1: "Find an egg while doing activities."
+    step2: "Open the egg and claim it. A claimed pet is bound to your character and can't be <action id=\"guide/trading\">traded</action>."
+    step3: "Choose the egg you want to hatch. Only one egg hatches at a time."
+    step4: "Press <hl>Hatch</hl> when it can hatch, and <hl>Grow</hl> when your <petStage id=\"juvenile\"/> can grow into an <petStage id=\"adult\"/>."
+    step5: "Summon a pet to gain its attributes and abilities. One pet can be summoned at a time."
+    xpTitle: Experience
+    eggXp: Egg experience
+    eggXpText: "The steps of every action you finish count towards hatching your claimed and chosen egg."
+    petXp: Pet experience
+    petXpText: "Your summoned pet also gains experience for the steps of every action you finish when you meet its experience requirements."
+    note1: "A pet gains attributes and abilities as it levels."
+    note2: "About one egg in ten is a <itemTag tag=\"rareEgg\"/> egg."
+    note3: "An egg that can hatch stops gaining steps until you hatch it."
+    note4: "Claiming an egg needs an online connection."
   consumables:
     title: Consumables and abilities
-    summary: Food, potions and special actions
-    intro: "Food and potions give attributes for a while. You can have one food and one potion in use while doing activities."
-    points: "<li>A consumable lasts for a number of steps or actions. Using more of them adds up.</li><li>It can pause when you change activity, and start again when you come back.</li>"
+    summary: How do food and abilities work?
+    intro: "Consumables give temporary attributes. You can have one <icon path=\"assets/icons/text/general_icons/food.png\"/> food in use while doing activities."
+    pointsTitle: How they last
+    pointsText: "A consumable works for a while, then runs out."
+    lasts: "A consumable lasts for a number of steps. A double action doesn't use up more of it."
+    pause: "You can pause a consumable when you change an activity and start it again when you come back."
     abilitiesTitle: Abilities
-    abilities: "Abilities are special actions with an instant benefit. After using one you wait for its cooldown."
-    abilityPoints: "<li>Gear, pets and some activities give abilities.</li><li>Abilities of the same kind share a cooldown and don't stack.</li>"
+    abilities: "Abilities are special actions with an instant effect. After using one you must wait for its cooldown or charge it."
+    note1: "Gear, pets, and some activities have abilities tied to them."
+    note2: "Abilities of the same kind share a cooldown and don't stack. For example, you can't charge abilities on copies of the same item and use them separately."
+    note3: "Food is used up as you finish actions, so walking with no activity doesn't use it."
   jobs:
     title: How jobs work
-    summary: Job boards, hand-ins and rewards
-    step1: "Take a job from any board you've visited. You can have five at once."
-    weeks: "New jobs are posted every week. A job you took can still be handed in for four weeks after its week ends."
+    summary: How do job boards work?
+    intro: "Job boards post new jobs every week. Take a job, bring what it asks for to the job board's location, and get paid. These steps take you through one job."
+    stepsTitle: The basics
+    step1: "Take a job from any <action id=\"board\">job board</action> you've visited. You can have <hl>5</hl> at once."
+    step2: "Gather the items. Carry them, or keep them in your <action id=\"guide/bank\">bank</action> if the job board's location has one."
+    step3: "Go to the job board's location and hand the items in to collect your rewards."
+    factsTitle: Good to know
+    factsText: "Every job follows the same few rules."
+    pays: "Jobs pay coins, items, reputation and experience."
+    once: "You can hand in each job once a week."
+    levels: "A higher level with the board's <action id=\"guide/factions\">faction</action> opens more jobs on its board."
+    weeks: "A job you took can still be handed in for 4 weeks after its week ends."
+    note1: "A job that asks for a crafted item also takes a better <action id=\"guide/qualities\">quality</action> of it. You hand in one quality for the whole job."
+    note2: "<itemTag tag=\"fine\"/> items only count for jobs that ask for Fine."
+    note3: "Dismiss a job to hide it. You can bring it back from job board settings."
   factions:
     title: Factions and reputation
-    summary: Reputation, tiers and their rewards
-    intro: "Reputation is how well a faction knows you. Jobs and some rewards raise it."
-    points: "<li>Each tier of reputation gives rewards, and a title to wear.</li><li>Harder jobs ask for a higher tier with the board's faction, and pay more.</li><li>Past the last tier, some factions keep giving a reward every few points.</li>"
+    summary: How does reputation work?
+    intro: "Reputation is how well a faction acknowledges you. <action id=\"guide/jobs\">Jobs</action> and some activities can increase your reputation."
+    pointsTitle: Rewards
+    pointsText: "Reputation with a faction gives rewards as it grows."
+    tiers: "Each tier of reputation gives rewards, and a <action id=\"title\">title</action> to apply to your character."
+    repeating: "Factions have repeating rewards every <hl>3</hl> reputation points that grant their faction's own chests."
+    listText: "These are the factions you can earn reputation with. Open one to see its tiers and rewards."
+    listTitle: Factions
+    note1: "Chests take no inventory space. Open them from your <action id=\"guide/bank\">Treasury</action>."
+    note2: "Activities give only a little reputation for each action. Jobs give the most."
   achievements:
     title: Achievements and titles
-    summary: Points, rewards and titles
-    intro: "Finish an achievement and claim it to earn achievement points. At certain amounts of points you unlock rewards."
-    points: "<li>Easy, normal, hard and extreme achievements give 1, 3, 5 and 10 points.</li><li>Each collectible you own gives one point.</li><li>Points count once the achievement is claimed.</li><li>Some rewards follow your share of all points, and are lost when the game gains more points than you have earned. Checkpoint rewards stay.</li>"
+    summary: How do achievements and titles work?
+    intro: "Finish an <action id=\"achievement\">achievement</action> by meeting its requirements. Achievements grant <achievementPoints/> that you claim with other potential rewards. At certain amounts of achievement points you unlock rewards."
+    pointsTitle: Achievement points
+    pointsText: "These are the achievement points each achievement grants, by its difficulty. They count once the achievement is claimed. Each collectible you own gives <achievementPoints points=\"1\"/> and can only be obtained once."
+    pointsDifficulty: Difficulty
+    pointsPoints: Points
+    titlesTitle: Titles
+    titles: "Your <action id=\"title\">title</action> is shown with your name, to you and to other players, and its colour tints your name. Titles come in three kinds."
+    titlesUnlocked: Unlocked
+    titlesUnlockedText: "Yours to keep once earned. Reach level 99 in a skill, take many steps, collect items or finish certain achievements."
+    titlesFactions: Factions
+    titlesFactionsText: "One for each reputation tier you reach with a <action id=\"guide/factions\">faction</action>."
+    titlesExclusive: Exclusive
+    titlesExclusiveText: "From supporting WalkScape or special events. You keep them while you qualify."
+    note1: "Rewards on the achievement points track are claimed by hand on the Achievement points page."
+    note2: "Collectibles' points need no claiming."
+    note3: "Some titles stay secret until you earn them."
   trading:
     title: Trading and mail
-    summary: Swapping items with other players
-    intro: "You trade with another player from your bank. Invite them from the Social page."
-    points: "<li>Both sides must accept. A change to the offer asks both to accept again.</li><li>You can have one trade open with each character.</li><li>What you get from a trade, and what comes back from one that was turned down, goes to your mailbox.</li><li>You claim mail where a mailbox stands. Every bank has one.</li>"
+    summary: How do you trade with other players?
+    intro: "You can trade items and coins with another player. Invite them from the <socialPage/> or <leaderboardsPage/>, and make your offer from your <action id=\"guide/bank\">bank</action>. A trade goes like this."
+    stepsTitle: A trade
+    step1: "Select a character on the Social or Leaderboards page and send a trade invite."
+    step2: "Add items and coins to your offer. An offer holds up to <hl>6</hl> item stacks."
+    step3: "Both players accept the offer. If either changes it, both accept again."
+    step4: "What you get goes to your mailbox."
+    mailTitle: Mail
+    mail: "Mail holds items, coins and cosmetics from trades, events and the WalkScape team. Claim it at any location with a mailbox. Every bank has one."
+    note1: "You can have one trade open with each character."
+    note2: "Items you offer leave your bank. If the trade is cancelled or turned down, they come back to your mailbox."
+    note3: "Claimed pets and some items can't be traded."
+    note4: "Trades and mail never count towards your wealth."
+    note5: "Trading needs an online connection."
+  travelling:
+    title: Travelling
+    summary: How do you get from place to place?
+    intro: "You travel by walking. Tap the minimap to open the world map, pick a place, and your steps carry you along the route."
+    points: "<li>A longer route takes more steps.</li><li>Levels of <skill skill=\"agility\"/> make travelling quicker.</li><li>Being overencumbered doesn't slow travelling.</li><li>You can change where you're going on the way.</li><li>A place you haven't visited shows as <icon path=\"assets/icons/location_badges/unexplored_badge.png\" size=\"16\"/> <hl>Unexplored</hl> on the map, and one you've only heard of as <icon path=\"assets/icons/location_badges/rumor_badge.png\" size=\"16\"/> <hl>Rumoured</hl>.</li><li>Some routes ask for something first, such as an item, a skill level or an activity done once. The route shows what it needs.</li>"
+  locations:
+    title: Locations and buildings
+    summary: What can a place offer?
+    intro: "Each location has its own <action id=\"activity\">activities</action>, <action id=\"building\">buildings</action> and <action id=\"service\">services</action>. The Location page shows what it offers."
+    offersTitle: What you find there
+    offersText: "Most locations have some of these."
+    banks: Banks
+    banksText: "Banks keep your items. A deposit box only takes them in."
+    shops: Shops
+    shopsText: "Shops buy and sell items."
+    boards: Job boards
+    boardsText: "Job boards post weekly jobs for rewards and reputation."
+    services: Services
+    servicesText: "Services, such as forges, kitchens and workshops, let you craft."
+    mailbox: Mailbox
+    mailboxText: "Every bank has a mailbox for your mail."
+    looks: Barbers and wardrobes
+    looksText: "Barbers and wardrobes change how your character looks."
+    people: Characters
+    peopleText: "Many characters tell you rumours that help you find things."
+    note1: "Some buildings only show once you meet their requirements."
   completion:
     title: Completion in WalkPedia
-    summary: Goals, steps and what counts
+    summary: What counts as done in WalkPedia?
     intro: "WalkPedia counts what you have found and done. Every entry has goals, and each goal is reached in small steps."
     stepsTitle: Steps of a goal
-    points: "<li>A skill has a step every ten levels up to 80, then closer and closer ones up to 99.</li><li>An activity has a step for each of its drops.</li><li>A crafted item has a step for each quality you make it at.</li><li>A faction has a step for each tier of reputation.</li>"
-    choiceTitle: Choosing what counts
-    choice: "<li>Open Completion on the front page to see every kind's share.</li><li>Turn a goal off there and it stops counting, on every page.</li><li>Pin an entry to keep it on the front page.</li>"
+    goalsText: "Each kind of entry has its own goals. A goal reached in steps lists them after its name."
+    goalsKind: Kind
+    goalsGoal: Goal
+    goalSteps: "{goal} ({steps})"
+    progress: "Open <action id=\"completion\">Completion</action> on the front page to see how much of each kind is done. The <action id=\"log\">Discovery log</action> lists what you found, day by day."
+    note1: "Pin an entry to keep it on the front page."

@@ -91,7 +91,6 @@ singulars:
     needs: Needs
     needsLevel: "{skill} level {level}"
     coins: "{count} coins"
-    keptIn: Kept in
     bankOrInventory: Bank or inventory
     inventoryOnly: Inventory only
     stacksTo: Stacks to
@@ -140,8 +139,11 @@ singulars:
   guideGroups:
     basics: The basics
     items: Items and crafting
-    world: The world
+    world: Game mechanics
     wiki: WalkPedia
+  # A guide's buttons that name a page the game has no word for.
+  guideActions:
+    worldMap: World map
   stats:
     whileSkill: While {skill}
   petStages:
@@ -411,7 +413,6 @@ singulars:
     moreNotFound: "{count} not found yet"
     unlocksAt: "Unlocks at level {level}"
     allComplete: "Every entry complete"
-    nearlyDoneEmpty: "Nothing is one goal away."
     logDiscovered: "Discovered"
     logCompleted: "Completed"
     logLevels: "Levels"
@@ -430,7 +431,6 @@ singulars:
     logMilestoneFinds: "{count}th find"
     logMilestoneFirst: "First completion"
     logMilestoneEvery: "Whole category done"
-    logNew: "New"
     logNewCount: "{count} new"
     goalFound: "Found"
     goalFine: "Got as Fine"
@@ -458,3 +458,5 @@ singulars:
     guidesCount: "{count} guides"
     didYouMean: "Did you mean {words}?"
     hereIn: "Here in {place}"
+    readOn: "Read on"
+    notes: "Notes"
