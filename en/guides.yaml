@@ -24,11 +24,11 @@ singulars:
     sourceHealthConnectText: "Needs an app that syncs your watch's steps to Health Connect, such as Garmin Connect."
     sourceSamsungText: "Reads the steps Samsung Health reports."
     savedTitle: Saved steps
-    statesText: "Steps you take with no activity go to your saved steps, up to your saved steps limit. While you have saved steps, they get drained by doubling the steps you take when you have an activity active again."
-    stateIdle: "No activity: every step you take is saved."
-    stateActive: "With an activity: each action takes half its steps from your saved steps."
-    stateFull: "Full: steps past your limit are not kept."
-    limitsText: "Your saved steps limit grows with your <action id=\"guide/skills\">character level</action>. The table shows the limit at some levels."
+    statesText: "Steps you take with no activity go to your saved steps, up to your saved steps limit. While you have saved steps, they get drained by doubling the steps you take when you have an activity selected again."
+    stateIdle: "<bold>No activity:</bold> every step you take is saved."
+    stateActive: "<bold>With an activity:</bold> each action takes half its steps from your saved steps."
+    stateFull: "<bold>Full:</bold> steps past your limit are not kept."
+    limitsText: "Your saved steps limit grows with your <action id=\"guide/skills\">character level</action> once you reach level 10. Each new level raises your saved steps limit by <hl>1,000</hl> steps."
     limitsLevel: Character level
     limitsSteps: Saved steps limit
     saved3: "Changing or stopping an activity gives the steps of its unfinished action back as saved steps."
@@ -37,7 +37,7 @@ singulars:
   activities:
     title: Activities and actions
     summary: What does your character do while you walk?
-    intro: "An <action id=\"activity\">activity</action> is what your character does while you walk. Each action of an activity takes a number of steps. Completed actions give <icon path=\"assets/icons/text/general_icons/experience.png\"/> <action id=\"guide/skills\">experience</action> and might drop <icon glyph=\"inventory\"/> items as a reward."
+    intro: "An <action id=\"activity\">activity</action> is what your character does while you walk. Each action of an activity takes a number of steps. Completed actions give <icon path=\"assets/icons/text/general_icons/experience.png\"/> <action id=\"guide/skills\">experience</action> and might drop <icon path=\"assets/icons/text/general_icons/materials.png\"/> items as a reward."
     runs1: "Activities repeat until you stop them, or until your <action id=\"guide/bank\">inventory is full</action> (by default). <action id=\"guide/crafting\">Crafting</action> and <action id=\"guide/travelling\">travelling</action> end when their work is done, for example when materials run out or you arrive at the destination."
     runs2: "<stat s=\"workEfficiency\"/> makes an action take fewer steps, until that activity's maximum efficiency is reached."
     needs: "An activity may ask for a skill level, a tool or an item of some kind."
@@ -111,7 +111,7 @@ singulars:
   bank:
     title: Bank and inventory
     summary: How do your inventory and bank work?
-    intro: "Your inventory has <hl>28</hl> <icon path=\"assets/icons/text/general_icons/inventory_slot.png\"/> slots. Bank space is unlimited, but you can only access it from locations that have a bank."
+    intro: "Your inventory has <bold>28 slots</bold>. Bank space is unlimited, but you can only access it from locations that have a bank."
     pointsTitle: Carrying items
     pointsText: "Some things change how much you can carry."
     space: "<stat s=\"inventorySpace\"/> adds slots."
@@ -133,9 +133,8 @@ singulars:
     stepsTitle: From egg to pet
     step1: "Find an egg while doing activities."
     step2: "Open the egg and claim it. A claimed pet is bound to your character and can't be <action id=\"guide/trading\">traded</action>."
-    step3: "Choose the egg you want to hatch. Only one egg hatches at a time."
-    step4: "Press <hl>Hatch</hl> when it can hatch, and <hl>Grow</hl> when your <petStage id=\"juvenile\"/> can grow into an <petStage id=\"adult\"/>."
-    step5: "Summon a pet to gain its attributes and abilities. One pet can be summoned at a time."
+    step3: "Choose the egg you want to hatch and walk to hatch it."
+    step4: "Once hatched, summon a pet to gain its attributes and abilities. One pet can be summoned at a time."
     xpTitle: Experience
     eggXp: Egg experience
     eggXpText: "The steps of every action you finish count towards hatching your claimed and chosen egg."
@@ -164,11 +163,11 @@ singulars:
     intro: "Job boards post new jobs every week. Take a job, bring what it asks for to the job board's location, and get paid. These steps take you through one job."
     stepsTitle: The basics
     step1: "Take a job from any <action id=\"board\">job board</action> you've visited. You can have <hl>5</hl> at once."
-    step2: "Gather the items. Carry them, or keep them in your <action id=\"guide/bank\">bank</action> if the job board's location has one."
+    step2: "Gather the items. Carry them, or keep them in your <action id=\"guide/bank\">bank</action> and withdraw them once you have enough."
     step3: "Go to the job board's location and hand the items in to collect your rewards."
     factsTitle: Good to know
     factsText: "Every job follows the same few rules."
-    pays: "Jobs pay coins, items, reputation and experience."
+    pays: "Completing jobs rewards you with chests and faction reputation."
     once: "You can hand in each job once a week."
     levels: "A higher level with the board's <action id=\"guide/factions\">faction</action> opens more jobs on its board."
     weeks: "A job you took can still be handed in for 4 weeks after its week ends."
@@ -226,7 +225,7 @@ singulars:
     title: Travelling
     summary: How do you get from place to place?
     intro: "You travel by walking. Tap the minimap to open the world map, pick a place, and your steps carry you along the route."
-    points: "<li>A longer route takes more steps.</li><li>Levels of <skill skill=\"agility\"/> make travelling quicker.</li><li>Being overencumbered doesn't slow travelling.</li><li>You can change where you're going on the way.</li><li>A place you haven't visited shows as <icon path=\"assets/icons/location_badges/unexplored_badge.png\" size=\"16\"/> <hl>Unexplored</hl> on the map, and one you've only heard of as <icon path=\"assets/icons/location_badges/rumor_badge.png\" size=\"16\"/> <hl>Rumoured</hl>.</li><li>Some routes ask for something first, such as an item, a skill level or an activity done once. The route shows what it needs.</li>"
+    points: "<li>A longer route takes more steps.</li><li>Levels of <skill skill=\"agility\"/> make travelling quicker.</li><li>Being overencumbered doesn't slow travelling.</li><li>You can change where you're going on the way.</li><li>A place you haven't visited shows as <icon path=\"assets/icons/location_badges/unexplored_badge.png\" size=\"16\"/> <hl>Unexplored</hl> on the map, and one you've only heard of as <icon path=\"assets/icons/location_badges/rumor_badge.png\" size=\"16\"/> <hl>Rumoured</hl>.</li><li>Some routes ask for something first, such as an item or a skill level. The route shows what it needs.</li>"
   locations:
     title: Locations and buildings
     summary: What can a place offer?
