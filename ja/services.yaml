@@ -3,6 +3,9 @@ singulars:
     wardrobe:
       name: クローゼット
       desc: 自分のクローゼットを使い、持っている着せかえで見た目を自由に変えられる。
+    barber:
+      desc: 髪を別のスタイルに整えてくれる理髪師。
+      name: 理髪店
   cooking:
     basicKitchen:
       name: 初級キッチン
@@ -19,6 +22,10 @@ singulars:
       desc: 水中での調理に合わせて調整された、さまざまな調理器具がそろったキッチン。
     cursedKitchen:
       name: 呪われたキッチン（上級）
+      desc: 呪われたキッチンには、料理に必要なものが何でもそろっている。コンロの温度が一定で、水が止まらずに出てくれさえすれば、だが。
+    advancedKitchen:
+      desc: 設備の整ったキッチン。グルメ料理や料理の実験にぴったりだ。
+      name: 上級キッチン
   carpentry:
     basicSawmill:
       name: 初級製材所
@@ -31,8 +38,14 @@ singulars:
       desc: 卓越した職人技で知られた伝説の大工、バルバントックの幽霊が出るとうわさされる製材所。
     sawInHalfMill:
       name: ハンパない製材所（上級）
+      desc: ハーフリングの製材所は工学の驚異だ。水中の水道橋を流れる水と、精巧な水車の力で動いている。
     cursedSawmill:
       name: 呪われた製材所（上級）
+      desc: 
+        呪われた製材所の刃はあまりに速く回転し、今にも外れて飛んでくるのではと恐ろしくなる。ときおり、切っている丸太ではなく自分のほうへ引き寄せられているように感じる。
+    advancedSawmill:
+      desc: 高品質な木材を正確かつ効率的に生産できる、高度な製材所。
+      name: 上級製材所
   smithing:
     basicForge:
       name: 初級鍛冶場
@@ -48,6 +61,10 @@ singulars:
       desc: 火力の強さで名高い、ミリアディアン・アークの鍛冶場。砂漠にいてもなお、その周りで熱を感じられるほどだ。
     cursedForge:
       name: 呪われた鍛冶場（上級）
+      desc: 呪われた鍛冶場は、周囲の霊から強力な炎を引き出している。だが残念なことに、それには代償が伴う。使いすぎないのが身のためだ。
+    advancedForge:
+      desc: より高度な鍛冶場。精巧で高品質な品を作るのにぴったりだ。
+      name: 上級鍛冶場
   crafting:
     basicWorkshop:
       name: 初級ワークショップ
@@ -57,6 +74,10 @@ singulars:
       desc: 常に潮流の影響を受けているワークショップ。ものづくりに必要な道具はすべてそろっている。
     cursedWorkshop:
       name: 呪われたワークショップ（上級）
+      desc: 呪われたワークショップは、一見ごく普通に見える。だが、硫黄と腐敗の臭い、そしてほのかなレモンの香りが漂う。間違いなく呪われている。
+    advancedWorkshop:
+      desc: 複雑で多用途な品を作るための設備がそろった、上級ワークショップ。
+      name: 上級ワークショップ
   tailoring:
     basicLoom:
       name: 初級織機
@@ -69,6 +90,11 @@ singulars:
       desc: このウレントマークの織物工場には最新鋭の織機と裁縫用具がそろい、砂漠の最新トレンドを生み出せるよう整えられている。
     cursedLoom:
       name: 呪われた織機（上級）
+      desc: 呪われた織機を使えば、高度な布や衣服を作れる。ただ残念なことに、どれも目飛びが起きてしまうようだ。
+    advancedLoom:
+      desc: 
+        最新鋭の織機と優雅な裁縫台を備えた、設備の整った工房。厳選された高級な布と専門の道具がそろい、極上の衣服を仕立てたい熟練の仕立て屋にぴったりだ。
+      name: 上級織機
   trinketry:
     basicTrinketryBench:
       name: 初級細工台
@@ -81,11 +107,20 @@ singulars:
       desc: 錬石術を極めた選りすぐりの職人たちが集う、傑出した細工施設。
     erdwissTrinketryFactory:
       name: エルドウィス細工工場（上級）
+      desc: エルドウィス細工工場には、宝石のカットに使うため風鋳城から輸入された最高級の機械がそろっている。
+    advancedTrinketryBench:
+      desc: レンズや紙やすりなど、一人前の小物職人の道具が詰まった質素な作業台。
+      name: 上級細工台
   misc:
     mysteriousMerchant:
       name: 謎の商人
       desc: 珍しいサービスを提供する謎めいた人物。
+    mailbox:
+      name: 郵便受け
+      desc: ほかの人やイベントなどから届いたアイテムを受け取れる郵便受け！
 maps:
   tiers:
     "basic": 初級
     "advanced": 上級
+    "legendary": 伝説級
+    "mythic": 神話級
