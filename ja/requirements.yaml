@@ -8,8 +8,11 @@ singulars:
   craftingType:
     textSkill: <skill skill="{skill}" />でクラフト中<numberProgress 
       current="{current}" max="{max}" />。
+    text: <object id="{obj}" />のクラフト中<numberProgress current="{current}" 
+      max="{max}" />。
   workEfficiencyAt:
     text: 作業効率が<numberProgress current="{current}" max="{max}" />%以上の間。
+    textMaximum: 最大作業効率が<numberProgress current="{current}" max="{max}" />の間。
   keywordEquipped:
     text: 装備中の<object id="{obj}" />が必要です。
   minimumSkillLevel:
@@ -17,6 +20,10 @@ singulars:
   itemQualityEquipped:
     text: 装備中の<itemQuality quality="{quality}" 
       type="{type}"/>アイテムが<numberProgress current="{current}" max="{max}" 
+      />個以上必要です。
+    withoutType: 装備中の<itemQuality quality="{quality}" 
+      type="crafted"/>または<itemQuality quality="{quality}" 
+      type="loot"/>アイテムが<numberProgress current="{current}" max="{max}" 
       />個以上必要です。
   distinctItemsEquippedKeyword:
     text: 装備中の<object id="{obj}" />が<numberProgress current="{current}" 
@@ -36,3 +43,201 @@ singulars:
     syrenthiaReputation: <realm 
       realm="faction-syrenthia-6e9359fa-597b-4448-9df5-cc3fff9a5108" 
       />の派閥評判<numberProgress current="{current}" max="{max}" />が必要です。
+    halflingRebelsReputation: <realm 
+      realm="faction-halfling_rebels-394eaff8-2749-4473-949c-80da531a415e" 
+      />の派閥評判<numberProgress current="{current}" max="{max}" />が必要です。
+    trellinReputation: <realm 
+      realm="faction-trellin-239a0ad8-3812-4f2a-9c11-1c312490249b" 
+      />の派閥評判<numberProgress current="{current}" max="{max}" />が必要です。
+  keywordWithLevelEquipped:
+    text: 装備中の<object id="{obj}" />（必要条件：<skill 
+      skill="{skill}"/>レベル<numberProgress current="{current}" max="{max}" 
+      />以上）が必要です。
+  uniques:
+    wraithwaterBankRebuild: <object id="2808f754-9d31-4243-a711-7214a2a1c7b7" 
+      alwaysShow="true" />。
+    intermediateCrossCountry: <object 
+      id="activity-cross-country_skiing_(intermediate)-42788047-6cc3-4711-88be-999e9504fc2a"
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    beginnerCrossCountry: <object 
+      id="activity-cross-country_skiing_(beginner)-fc421940-d63a-402f-aa50-26cc2efea4d3"
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    firewoodMaking: <object 
+      id="activity-firewood_making-407263a4-4ee1-4383-a624-2a7ed70c4b10" 
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    cookingRecipe: <object id="recipe_cooking" />の実行中。
+    notUnderwater: <object id="location_underwater" />の場所にいない間。
+    smeltRecipe: <object id="recipe_smelting" />レシピの実行中。
+    arrowsInInventory: 所持品に<object id="arrows" />が必要です。
+    intermediateShipRepair: <object 
+      id="activity-ship_repair_(intermediate)-44f2f2e7-bef1-437f-ac35-bf64b97cc249"
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    notAgility: <skill skill="agility"/>を実行していない間。
+    searchTeam: <object 
+      id="location-horn_of_respite-1661d247-11f1-49eb-b927-6e59c8fd7774" 
+      alwaysShow="true" />で黒眼峰の<object 
+      id="activity-black_eye_peak_search_team-d1ad835f-0898-4fc7-8f0a-4b0626d95306"
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    woodCarving: <object 
+      id="activity-wood_carving-af675674-c972-4e2e-80fe-1501b972e353" 
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    wreckDiving: <object 
+      id="activity-wreck_diving-12e980cd-058a-42c4-8358-ba7afe1c319c" 
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+  gear:
+    beginnerSkydisc: <object 
+      id="location-barbantok-018aaeeb-5b51-4043-94b7-28fa7dcb7b7a" 
+      alwaysShow="true" />で<object 
+      id="activity-frisbee_golfing_(beginner)-0fb41f4d-f46b-4a6d-acdf-f2525654c714"
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    intermediateSkydisc: <object 
+      id="location-bilgemont_port-3487fbca-62e3-4a6c-8f91-ceacdc6ea382" 
+      alwaysShow="true" />で<object 
+      id="activity-frisbee_golfing_(intermediate)-ecbf8887-6555-4d43-b044-e8e05eac556c"
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    kelpGear: <object 
+      id="activity-merfolk_dancing-7973376d-80f3-4680-aca6-14cc0d1873c3" 
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    swimmingExpert: <object 
+      id="activity-swimming_(expert)-95a78afb-79f0-431c-b7aa-062659d9ec87" 
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    twophointohHunt: <object id="7da101b7-a9f3-423c-82f9-e381f40ca9e8" 
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    iceSculpting: <object 
+      id="location-frusenholm-5ddb0735-4582-4858-80a0-7489f1b043a2" 
+      alwaysShow="true" />で<object 
+      id="activity-ice_sculpting-2b0be0f5-69d5-4205-922d-c5a02c056cab" 
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+    sledding: <object 
+      id="activity-sledding-290bfd6c-3bb1-47c6-bf60-880c1d4a5148" />アクティビティの実行中。
+    tinkering: <object 
+      id="location-barbantok-018aaeeb-5b51-4043-94b7-28fa7dcb7b7a" 
+      alwaysShow="true" />で<object 
+      id="activity-tinkering-cb2a8773-06d0-4661-9708-2bef5768119e" 
+      />アクティビティを<numberProgress current="{current}" max="{max}" />回完了する必要があります。
+    underwaterBasketweaving: <object 
+      id="location-fertile_shallows-6561e4b5-fce3-4307-a641-86ca5aee36d6" 
+      alwaysShow="true" />で<object 
+      id="activity-underwater_basket_weaving-7ba725a2-d147-437c-98bf-5a9f58d68b65"
+      alwaysShow="true" />アクティビティを<numberProgress current="{current}" 
+      max="{max}" />回完了する必要があります。
+  haveCoins:
+    text: <icon i="money small"/><numberProgress current="{current}" max="{max}"
+      />コインが必要です。
+  itemAnywhere:
+    text: <item id="{item}"/>が必要です。
+  itemAnywhereWithYou:
+    text: 手持ちの<item id="{item}"/>が必要です。
+  characterLevel:
+    text: キャラクターレベル<numberProgress current="{current}" max="{max}" />が必要です。
+  skillTypeLevel:
+    text: <skillType type="{type}"/>の合計レベル<numberProgress current="{current}" 
+      max="{max}" />が必要です。
+    textRelative: <skillType type="{type}"/>の最大レベルの{percent}%（レベル<numberProgress
+      current="{current}" max="{max}" />）が必要です。
+  totalSkillLevel:
+    text: 合計スキルレベル<numberProgress current="{current}" max="{max}" />が必要です。
+  activityType:
+    singleKeyword: <object id="{obj}" />アクティビティの実行中。
+  traveling:
+    text: 移動中。
+  abilityAvailable:
+    text: <object id="{obj}" />の能力が使用可能な間。
+  locationHasKeywords:
+    text: <object id="{obj}" />の場所にいる間。
+  achievementPoints:
+    text: 実績ポイント<icon i="achievement point"/><numberProgress current="{current}"
+      max="{max}" />が必要です。
+  collectiblesOwned:
+    text: <icon i="Collectible" />コレクションを<numberProgress current="{current}" 
+      max="{max}" />個入手する必要があります。
+  creditRating:
+    text: '{rating}以上の信用格付けが必要です。'
+  currentService:
+    text: <serviceTier tier="{tier}" />以上の<object id="{obj}" />施設が必要です。<object 
+      id="{currentObj}" icon="false" />は使用できません。
+  currentServiceKeywords:
+    text: <serviceTier tier="{tier}" />以上の{objects}施設が必要です。<object 
+      id="{currentObj}" icon="false" />は使用できません。
+  distinctKeywordItemInInventory:
+    text: 所持品に<object id="{obj}" />が<numberProgress current="{current}" 
+      max="{max}" />種類必要です。
+  earnedWealth:
+    text: 獲得した資産<icon i="money small"/><numberProgress current="{current}" 
+      max="{max}" />が必要です。
+  exploreRealm:
+    text: <object id="{obj}" alwaysShow="true" />をすべて探索する必要があります。<numberProgress
+      current="{current}" max="{max}" />。
+  hasPet:
+    text: <object id="{obj}" />のペットが必要です。
+  haveBankStacks:
+    text: 銀行にアイテムのスタックが<numberProgress current="{current}" max="{max}" />個必要です。
+  haveItemStack:
+    text: <numberProgress current="{current}" max="{max}" />個まとめた<object 
+      id="{obj}" alwaysShow="true" />のスタックが必要です。
+  itemInInventory:
+    text: 所持品に<item id="{item}"/>が必要です。
+  itemsGained:
+    text: <object id="{obj}" />を入手する必要があります。<numberProgress current="{current}" 
+      max="{max}" />。
+  itemsWithKeywordCrafted:
+    text: <object id="{obj}" />のアイテムを作る必要があります。<numberProgress 
+      current="{current}" max="{max}" />。
+  levelUpSkills:
+    text: スキルのレベルを<numberProgress current="{current}" max="{max}" />回上げる必要があります。
+  mainSkillType:
+    text: <skillType type="{type}"/>スキルの実行中。
+  maps:
+    erdwiseMap: <object id="fa277527-585b-4a1d-bc73-a25fe1195017" />の所持が必要です。
+    halflingMap: <object id="f1a9e370-fd69-4a49-92c0-c83475a896ab" />の所持が必要です。
+    jarvoniaMap: <object 
+      id="item-map_of_jarvonia-86ba96b3-a845-4f5c-a054-04ec5146fb25" />の所持が必要です。
+    syrenthiaMap: <object id="65979ee2-f98a-41c3-9f12-8858000017a3" />の所持が必要です。
+    trellinMap: <object 
+      id="item-map_of_gdte-b28951b2-2cac-4e53-b6f1-bc2030590433" />の所持が必要です。
+  never:
+    text: 利用不可（一時的に無効・今後改修予定）。
+  overencumbered:
+    text: 所持品の上限超過（重量過多）が必要です。
+  petAmount:
+    text: ペットが<numberProgress current="{current}" max="{max}" />匹必要です。
+  petHighestLevel:
+    text: レベル<numberProgress current="{current}" max="{max}" />以上のペットが必要です。
+  petTotalLevels:
+    text: 全ペットの合計レベル<numberProgress current="{current}" max="{max}" />が必要です。
+  petWithKeyword:
+    text: <object id="{obj}" />のペットが必要です。<numberProgress current="{current}" 
+      max="{max}" />。
+    textDistinct: 異なる種類の<object id="{obj}" />のペットが必要です。<numberProgress 
+      current="{current}" max="{max}" />。
+  petsHatched:
+    text: <object id="pet_egg" />を<numberProgress current="{current}" 
+      max="{max}" />個孵化させる必要があります。
+  realm:
+    text: <realm realm="{realm}" />エリアにいる間。
+  recipeType:
+    text: <object id="{obj}" />レシピの実行中。
+  serviceKeywords:
+    text: <serviceTier tier="{tier}" />以上の{objects}施設が必要です。
+  statValueAt:
+    text: '{stat}が<numberProgress current="{current}" max="{max}" />以上の間。'
+  totalSteps:
+    text: 累計歩数<numberProgress current="{current}" max="{max}" />が必要です。
+  totalWealth:
+    text: 総資産<icon i="money small"/><numberProgress current="{current}" 
+      max="{max}" />が必要です。
+  unlocked:
+    text: <object id="{obj}" alwaysShow="true" />の解放が必要です。
