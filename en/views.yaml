@@ -1857,18 +1857,67 @@ singulars:
       tradeRejected:
         subject: Trade with {characterName} Rejected
         text: Your trade negotiations with <c><bold>{characterName}</bold></c> have been rejected and your offer has been refunded.
+      # The server stores these four. The game shows them only for a message
+      # that does not say enough for the texts under "marketplace".
       marketplaceCollected:
         subject: Marketplace order collected
-        text: You collected what your marketplace order has earned so far.
+        text: You collected early from your partially filled marketplace order.
       marketplaceFilled:
         subject: Marketplace order filled
-        text: Your marketplace order was filled. This is what it earned.
+        text: Your marketplace order has been filled.
       marketplaceCancelled:
         subject: Marketplace order cancelled
-        text: Your marketplace order was cancelled. This is what it still held.
+        text: Your marketplace order has been cancelled.
       marketplaceExpired:
         subject: Marketplace order expired
-        text: Your marketplace order expired while you were away. This is what it still held.
+        text: Your marketplace order has expired because you were away for too long.
+      # A message is its event, then its contents as a paragraph of their own.
+      # {item} is the item's whole tag, its icon and name included.
+      marketplace:
+        viewOrder: <action id="order">View order</action>
+        subjects:
+          buy:
+            collected: 'Marketplace: Buy order collected'
+            filled: 'Marketplace: Buy order filled'
+            cancelled: 'Marketplace: Buy order cancelled'
+            expired: 'Marketplace: Buy order expired'
+          sell:
+            collected: 'Marketplace: Sell order collected'
+            filled: 'Marketplace: Sell order filled'
+            cancelled: 'Marketplace: Sell order cancelled'
+            expired: 'Marketplace: Sell order expired'
+        events:
+          buy:
+            collected: You collected early from your partially filled buy order.
+            filled: Your buy order has been filled.
+            cancelled: Your buy order for {item} has been cancelled.
+            cancelledByAdmin: Your buy order for {item} has been cancelled by an admin.
+            expired: Your buy order for {item} has expired because you were away for more than {days} days.
+          sell:
+            collected: You collected early from your partially filled sell order for {item}.
+            filled: Your sell order for {item} has been filled.
+            cancelled: Your sell order has been cancelled.
+            cancelledByAdmin: Your sell order has been cancelled by an admin.
+            expired: Your sell order has expired because you were away for more than {days} days.
+        contents:
+          buy:
+            soFar: Here are the items bought so far.
+            soFarRefund: Here are the items bought so far, along with a refund for buying below your price limit.
+            sinceLast: Here are the items bought since you last collected.
+            sinceLastRefund: Here are the items bought since you last collected, along with a refund for buying below your price limit.
+            all: Here are your items.
+            allRefund: Here are your items, along with a refund for buying below your price limit.
+            rest: Here are the rest of your items.
+            restRefund: Here are the rest of your items, along with a refund for buying below your price limit.
+            unspent: Here are your unspent coins.
+            unspentAndItems: Here are your unspent coins and the items you had bought but not collected.
+          sell:
+            soFar: Here are your earnings so far.
+            sinceLast: Here are your earnings since you last collected.
+            all: Here are your earnings.
+            rest: Here are the rest of your earnings.
+            unsold: Here are your unsold items.
+            unsoldAndEarnings: Here are your unsold items and the earnings you had not collected.
   ironfoot:
     phrases:
       relinquishWarning: 'Your character is currently an <c>Ironfoot</c>. To trade with other players, you need to relinquish your <c>Ironfoot</c> status. This process is irreversible.'
