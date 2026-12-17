@@ -1,45 +1,56 @@
 singulars:
   items:
     algaeRing:
-      text: 釣り中に使用すると、<location i="_location" />へ瞬間ワープする。
+      text: 釣り中に使用すると、<location i="_location" />へテレポートする。
       completed: <item id="_source" />をこすった次の瞬間、目の前に広がるのは<location i="_location"
         />だった。
     ringOfHomesickness:
-      text: <location i="_location" />にワープする
+      text: <location i="_location" />へテレポートする
       completed: <item id="_source" />をこすった次の瞬間、目の前に広がるのは<location i="_location"
         />だった。
     shoesOfEscape:
-      text: 即座に<hl>移動</hl>を _count 回行う。
-      completed: その場で跳ねると、<item id="_source" 
-        />の力で劇的にスピードが上がり、とこまででも走り続けられそうな気になる。
+      text: <hl>移動</hl>のアクションを _count 回、即座に完了する。
+      completed: その場で何度か跳ねてみると、<item id="_source" 
+        />の力で、突然自分でも抑えきれないほど速くなった。この猛烈な速さが切れるまで、どこまでも走っていけそうだ。
     axeOfDestruction:
-      text: 即座に<skill skill="woodcutting"/>を _count 回行う。
+      text: <skill skill="woodcutting"/>のアクションを _count 回、即座に完了する。
       completed: <item id="_source" 
         />を振り下ろすと、目の前の木々が一撃でなぎ倒された。この斧なら、森全体を更地にできそうだ。
     rockStarAmulet:
-      text: ５つの<hl>宝石</hl>がランダムで生成される。
-      completed: 星形のアミュレットに触れると、手のひらに<hl>いくつかの宝石が現れる</hl>。
+      text: ランダムな<hl>原石</hl>を5個作り出す。
+      completed: 星形のアミュレットに触れると、手のひらに<hl>いくつかの原石が現れる</hl>。
   memospheres:
     agility:
       text: <skill skill="agility"/>の経験値を与える。
+      completed: 光るオーブに触れると、前より体が鍛えられていることに気づいた。
     cooking:
       text: <skill skill="cooking"/>の経験値を与える。
+      completed: 中に鍋が入ったオーブに触れると、指をやけどしそうなほど熱かった。調理について何か新しいことを学んだ気がする。
     carpentry:
       text: <skill skill="carpentry"/>の経験値を与える。
+      completed: オーブをつついてみると、もっと良い家具を作る方法や、板材をもっと効率よく切る方法について思いを巡らせ始めた。
     crafting:
       text: <skill skill="crafting"/>の経験値を与える。
+      completed: 光るオーブに触れると、急にもっと上手に物を作れそうな気がしてきた。
     foraging:
-      text: <skill skill="foraging"/> の経験値を与える。
+      text: <skill skill="foraging"/>の経験値を与える。
+      completed: 光るオーブに触れると、ベリーとキノコでいっぱいの森の光景が一瞬浮かんだ。前より簡単に見つけられそうな気がする。
     fishing:
       text: <skill skill="fishing"/>の経験値を与える。
+      completed: オーブに手を置くと、自分の頭が金魚鉢になったような気がした。前より魚のことがわかるようになった。
     mining:
       text: <skill skill="mining"/>の経験値を与える。
+      completed: 光るオーブに触れると、ツルハシが岩を打つ音が聞こえ始めた。もっと効率よく採掘できそうな気がする。
     smithing:
       text: <skill skill="smithing"/>の経験値を与える。
+      completed: 
+        オーブをつついてみると、自分が鉄インゴットになって剣へと打ち鍛えられていくような感覚に襲われた。少し痛いが、前より上手に鍛冶ができそうな気がする。
     woodcutting:
       text: <skill skill="woodcutting"/>の経験値を与える。
+      completed: オーブに手を置くと、苗木から丸太になるまでの木の一生を体験した。目元の涙をぬぐうと、もっと効率よく木を切れそうな気がした。
     trinketry:
       text: <skill skill="trinketry"/>の経験値を与える。
+      completed: オーブに手を置くと、頭のすぐ上に宝石の万華鏡が浮かんで見え始めた。これまで考えたこともなかった模様や面が見える。
   sliderTexts:
     grantExperience:
       text: <skill skill="{skill}"/>の経験値を{experience}点与える。

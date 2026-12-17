@@ -33,22 +33,68 @@ singulars:
       text: コインを<hl>1</hl>〜<hl>10</hl>枚見つける確率
     rollGemPouchTable:
       text: <object id="rough_gem" />を<hl>1</hl>個見つける確率
+    bonusXPToForaging:
+      text: すべてのアクションで得られる<skill skill="foraging" />経験値
+    gainOneMoney:
+      text: コインを<hl>1</hl>枚見つける確率
   skilling:
     craftingOutcome:
       whileMainSkill:
         text: <supp k="skill"/>中の<stat s="craftingOutcome"/>
       global:
         text: 全般の<stat s="craftingOutcome"/>
+      whenKeywordSetBonus:
+        text: <supp k="keyword"/>のアイテムを<supp k="quantity"/>個以上装備時の全般の<stat 
+          s="craftingOutcome"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="craftingOutcome"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="craftingOutcome"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="craftingOutcome"/>
+      whileRealm:
+        text: <supp k="realm"/>での<stat s="craftingOutcome"/>
     doubleRewards:
       whileMainSkill:
         text: <supp k="skill"/>中の<stat s="doubleRewards"/>
       global:
         text: 全般の<stat s="doubleRewards"/>
+      whenAchievementPoints:
+        text: <supp k="achievementPoints"/>時の全般の<stat s="doubleRewards"/>
+      whenKeywordSetBonus:
+        text: <supp k="keyword"/>のアイテムを<supp k="quantity"/>個以上装備時の全般の<stat 
+          s="doubleRewards"/>
+      whileActivity:
+        text: <supp k="activityType"/>中の全般の<stat s="doubleRewards"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="doubleRewards"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="doubleRewards"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="doubleRewards"/>
+      whileRealm:
+        text: <supp k="realm"/>での全般の<stat s="doubleRewards"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="doubleRewards"/>
     noMaterialsConsumed:
       whileMainSkill:
         text: <supp k="skill"/>中の<stat s="noMaterialsConsumed"/>
       global:
         text: 全般の<stat s="noMaterialsConsumed"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="noMaterialsConsumed"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="noMaterialsConsumed"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat 
+          s="noMaterialsConsumed"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="noMaterialsConsumed"/>
+      whileTraveling:
+        text: 移動中の<stat s="noMaterialsConsumed"/>
     workEfficiency:
       whileMainSkill:
         text: <supp k="skill"/>中の<stat s="workEfficiency"/>
@@ -56,6 +102,26 @@ singulars:
         text: 全般の<stat s="workEfficiency"/>
       whileTraveling:
         text: 移動中の<stat s="workEfficiency"/>
+      whenKeywordSetBonus:
+        text: <supp k="keyword"/>のアイテムを<supp k="quantity"/>個以上装備時の全般の<stat 
+          s="workEfficiency"/>
+      whileHistoryData:
+        text: <supp k="historyData"/>時の全般の<stat s="workEfficiency"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="workEfficiency"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="workEfficiency"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="workEfficiency"/>
+      whileRealm:
+        text: <supp k="realm"/>での全般の<stat s="workEfficiency"/>
+      whileRealmAndMainSkill:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="workEfficiency"/>
+      whileRealmAndTraveling:
+        text: <supp k="realm"/>を移動中の<stat s="workEfficiency"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="workEfficiency"/>
     chestFind:
       global:
         text: 全般の<stat s="chestFind"/>
@@ -63,6 +129,21 @@ singulars:
         text: <supp k="skill"/>中の<stat s="chestFind"/>
       whileTraveling:
         text: 移動中の<stat s="chestFind"/>
+      whenAchievementPoints:
+        text: <supp k="achievementPoints"/>時の全般の<stat s="chestFind"/>
+      whenKeywordSetBonus:
+        text: <supp k="keyword"/>のアイテムを<supp k="quantity"/>個以上装備時の全般の<stat 
+          s="chestFind"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="chestFind"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat s="chestFind"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="chestFind"/>
+      whileRealm:
+        text: <supp k="realm"/>での<stat s="chestFind"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="chestFind"/>
     doubleAction:
       whileMainSkill:
         text: <supp k="skill"/>中の<stat s="doubleAction"/>
@@ -70,6 +151,21 @@ singulars:
         text: 全般の<stat s="doubleAction"/>
       whileTraveling:
         text: 移動中の<stat s="doubleAction"/>
+      whenKeywordSetBonus:
+        text: <supp k="keyword"/>のアイテムを<supp k="quantity"/>個以上装備時の全般の<stat 
+          s="doubleAction"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="doubleAction"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat s="doubleAction"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="doubleAction"/>
+      whileRealm:
+        text: <supp k="realm"/>での全般の<stat s="doubleAction"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="doubleAction"/>
+      whileTravelingAndRealm:
+        text: <supp k="realm"/>を移動中の<stat s="doubleAction"/>
     experience:
       global:
         text: 全般の<stat s="bonusExperience"/>
@@ -77,11 +173,40 @@ singulars:
         text: <supp k="skill"/>中の<stat s="bonusExperience"/>
       whileTraveling:
         text: 移動中の<stat s="bonusExperience"/>
+      globalSkillXp:
+        text: 全般の<stat s="bonusExperience"/>（<supp k="skill"/>）
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="bonusExperience"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="bonusExperience"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="bonusExperience"/>
+      whileRealm:
+        text: <supp k="realm"/>での全般の<stat s="bonusExperience"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="bonusExperience"/>
     fineMaterialFind:
       global:
         text: 全般の<stat s="fineMaterialFind"/>
       whileMainSkill:
         text: <supp k="skill"/>中の<stat s="fineMaterialFind"/>
+      whenAchievementPoints:
+        text: <supp k="achievementPoints"/>時の全般の<stat s="fineMaterialFind"/>
+      whenKeywordSetBonus:
+        text: <supp k="keyword"/>のアイテムを<supp k="quantity"/>個以上装備時の全般の<stat 
+          s="fineMaterialFind"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="fineMaterialFind"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="fineMaterialFind"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="fineMaterialFind"/>
+      whileRealm:
+        text: <supp k="realm"/>での<stat s="fineMaterialFind"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="fineMaterialFind"/>
     inventorySpace:
       global:
         text: <stat s="inventorySpace"/>
@@ -92,15 +217,109 @@ singulars:
         text: 移動中の<stat s="stepsRequired"/>
       global:
         text: 全般の<stat s="stepsRequired"/>
+      whenKeywordSetBonus:
+        text: <supp k="keyword"/>のアイテムを<supp k="quantity"/>個以上装備時の全般の<stat 
+          s="stepsRequired"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="stepsRequired"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="stepsRequired"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="stepsRequired"/>
+      whileRealm:
+        text: <supp k="realm"/>での全般の<stat s="stepsRequired"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="stepsRequired"/>
+    fineMaterialOutcome:
+      global:
+        text: 全般の<stat s="fineMaterialOutcome"/>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="fineMaterialOutcome"/>
+      whileMainSkill:
+        text: <supp k="skill"/>中の<stat s="fineMaterialOutcome"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="fineMaterialOutcome"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat 
+          s="fineMaterialOutcome"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="fineMaterialOutcome"/>
+      whileTraveling:
+        text: 移動中の<stat s="fineMaterialOutcome"/>
+    rollSpecialTable:
+      global:
+        text: <stat s="rollSpecialTable"/>
+      whileMainSkill:
+        text: <supp k="skill"/>中の<stat s="rollSpecialTable"/>
+    skillLevel:
+      global:
+        text: <stat s="skillLevel"/>レベル
+      whileMainSkill:
+        text: <supp k="skill"/>中の<stat s="skillLevel"/>レベル
+      whileTraveling:
+        text: 移動中の<stat s="skillLevel"/>レベル
+    travelingDistance:
+      whileTraveling:
+        text: <stat s="travelingDistance"/>
   special:
     findCollectibles:
       global:
         text: 全般の<stat s="findCollectibles">コレクションドロップ率</stat>
       whileMainSkill:
         text: <supp k="skill"/>中の<stat s="findCollectibles"/>
+      whenAchievementPoints:
+        text: <supp k="achievementPoints"/>時の全般の<stat 
+          s="findCollectibles">コレクションドロップ率</stat>
+      whenKeywordSetBonus:
+        text: <supp k="keyword"/>のアイテムを<supp k="quantity"/>個以上装備時の全般の<stat 
+          s="findCollectibles">コレクションドロップ率</stat>
+      whileLocationKeyword:
+        text: <supp k="keyword"/>の場所での全般の<stat s="findCollectibles"/>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="findCollectibles"/>
+      whileMainSkillAndRealm:
+        text: <supp k="realm"/>で<supp k="skill"/>中の<stat s="workEfficiency"/>
+      whileSkillGroup:
+        text: <supp k="skillGroup"/>スキル中の<stat s="findCollectibles"/>
     findBirdNests:
       whileWoodcutting:
         text: <supp k="skill"/>中の<stat s="findBirdNests">鳥の巣ドロップ率</stat>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="findBirdNests">鳥の巣ドロップ率</stat>
     findGems:
       whileMining:
         text: <supp k="skill"/>中の<stat s="findGems">宝石ドロップ率</stat>
+      whileMainSkillAndLocationKeyword:
+        text: <supp k="keyword"/>の場所で<supp k="skill"/>中の<stat 
+          s="findGems">宝石ドロップ率</stat>
+    countsAsService:
+      global:
+        text: どこでも{services}として扱われる
+    doubleItem:
+      global:
+        text: '{items}が2倍見つかる確率'
+      whileMainSkill:
+        text: <supp k="skill"/>中に{items}が2倍見つかる確率
+    dropAsFine:
+      global:
+        text: 見つけた{items}が上質になることがある
+      whileMainSkill:
+        text: <supp k="skill"/>中、見つけた{items}が上質になることがある
+    swapItem:
+      global:
+        text: 見つけた{from}が{to}に変わる
+      toExperience:
+        text: 見つけた{from}が{skill}の経験値{xp}に変わる
+      toExperienceFromEffort:
+        text: 見つけた{from}が{skill}の経験値に変わる
+      toTables:
+        text: 見つけた{from}が特別な発見物に変わる
+      whileMainSkill:
+        text: <supp k="skill"/>中、{from}が{to}に変わる
+    swapItemNotes:
+      nonFine:
+        text: <itemTag tag="fine"/>でない素材のみ変換されます。
