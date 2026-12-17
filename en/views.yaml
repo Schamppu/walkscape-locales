@@ -108,11 +108,12 @@ singulars:
       inputs: Inputs
       rewards: Rewards
       levelActivity: 'Level <c>{level}</c> <object id="{skill}"/> activity'
-      startActivity: "Start activity"
-      queueActivity: "Queue activity"
-      travelAndStartActivity: "Travel and start activity"
+      startActivity: "Start"
+      queueActivity: "Queue"
+      travelAndStartActivity: "Travel & start"
       cantTravelThere: "Can't travel there from here"
-      cantStartActivity: "Cannot start activity"
+      cantTravel: "Can't travel"
+      cantStartActivity: "Can't start"
       requirementsNotMet: "Requirements not met"
       requirementsNotMetTravel: "You'll travel there, but the activity won't start until you meet its requirements."
       requirementsNotMetQueue: "It goes into your queue, but won't start until you meet its requirements."
@@ -133,7 +134,7 @@ singulars:
       fromInputAttributes: "Input attributes"
       fromFineInputs: "Fine inputs"
       fromEffects: "Active effects"
-      changeActivity: "Change activity"
+      changeActivity: "Change"
       abilities: Abilities
       baseEfficiency: "Base efficiency"
       fromOverencumbered: "Overencumbered"
@@ -245,6 +246,7 @@ singulars:
       consumable: Consumable
       pet: Pet
       choosePet: Choose a pet
+      petOut: Already summoned
       depositUnlocked: Deposit unlocked items
       depositDesc: Puts the items you don't need here into the bank. Locked items stay with you.
       xp: "{skill} XP"
@@ -268,7 +270,8 @@ singulars:
       travelHeader: Travel there, in the gear for the way
       walk: Travelling
       wayNeedsGear: The way asks for gear you aren't wearing. It is put on for travelling.
-      travelBagShort: Your inventory has no room for the gear taken off for travelling. It stays behind, and your gear is picked again when you arrive.
+      travelBagShort: No inventory room for the gear you take off to travel, so it stays here.
+      fasterTravelNoRoom: No inventory room for faster travel gear
       headerAt: Equip & start at <object id="{location}"/>
       goal: Goal
       focus: Focus
@@ -412,6 +415,7 @@ singulars:
       level: "{skill} level"
     outcome:
       items: Items made
+      qualities: Quality chances
       steps: Steps
       xp: XP
       saved: Crafts that use no materials
@@ -780,12 +784,20 @@ singulars:
       or: or
       max: Max
       materialsNeeded: Materials needed
+      materialDetails: View details
+      swappableHeading: Swappable
+      heldCount: "×{count}"
+      gainedFromActivity: Gained from activity
+      gainedFromRecipe: Gained from recipe
+      perCraft: "{count} per craft"
+      foundAt: "Found at {place}"
       anyOneOf: Any one of these
       travelAndStart: Travel & start
-      startAsIs: Start in current gear
-      travelAndStartAsIs: Travel & start in current gear
-      addToQueue: Add to queue
+      addToQueue: Queue
       useBank: Use the bank
+      resultsToBank: Results go to your bank
+      useBankHint: Takes materials from the bank and puts what you craft in it, at stations with a bank.
+      useBankResultsHint: Puts what you craft in the bank, at stations with a bank.
     menu:
       searchRecipes: Search recipes
       searchMaterials: Search materials
@@ -800,25 +812,28 @@ singulars:
       noMaterialsMatch: No materials match.
       searchResults: Search results
       usesMaterial: Uses
-      craftsCovered: Crafts your materials cover
     helpPage:
       title: How crafting works
       intro: Pick a recipe, say how many, and start from what you hold. Equip & start plans the rest. It takes materials from your bank, crafts the ones you lack first and travels to a station.
       stepsTitle: What it does
       step1: Pick a recipe and set how many to craft.
-      step2: Materials come from your inventory, then the bank. Results go into the bank where the station has one.
+      step2: Materials come from your inventory, then the bank. With Use the bank on, results go into the bank where the station has one.
       step3: When the station is elsewhere, it travels there, past a bank first if it needs to take something out.
       step4: Equip & start also puts on your best gear for each craft, and the gear a way asks for when travelling.
       coloursTitle: The colours
       coloursText: <c>Green</c> recipes you can craft where you are. <c>Beige</c> ones the queue can get you to, with travelling, a bank visit or materials crafted first. <c>Red</c> ones you can't yet.
       materialsTitle: Materials
-      materialsText: Each row shows how many the crafts use on the item, and what your inventory and bank hold, with what will be left after. Normal and Fine are tabs above the rows, each with how many crafts it covers. A swap button picks another material that does the same.
+      materialsText: "Each row shows what the crafts use, what your inventory and bank hold, and what's left after. Normal and Fine are tabs above the rows; Fine uses Fine materials only. The swap button picks another material that does the same."
       numberTitle: How many
       numberText: Craft a selected quantity, until a consumable you have on runs out, or until a result of the quality you pick. The most is what your inventory and your bank hold.
       buttonsTitle: Start and the queue
-      buttonsText: Start in current gear begins now in the gear you wear and replaces your queue. It reads Travel & start when it travels. Equip & start puts on your best gear and plans the rest, with bank visits and materials crafted first. Add to queue puts the craft after what is queued.
+      buttonsText: "Start uses the gear you wear and replaces your queue; Travel & start travels there first. Equip & start puts on your best gear and plans the rest, with bank visits and materials crafted first. Queue adds the craft after your queue."
+      rewardsTitle: Rewards
+      rewardsText: What the crafts make on average, each quality's chance, and the XP. A bank icon means it goes to your bank.
+      bankTitle: Bank
+      bankText: Use the bank takes materials from it and puts what you craft into it, where the station has one. Locked items stay in your inventory. The card warns you when results would overfill your inventory.
       optionsTitle: Options
-      optionsText: Use the bank takes materials from it, and puts results into it where the station has one. Stop when overencumbered ends crafting when your inventory is full. Fine asks for Fine materials only, and says so when there are not enough.
+      optionsText: Stop when overencumbered ends crafting when your inventory is full.
     goals:
       amount: Selected quantity
       quality: "Until {quality} or better"
@@ -1972,9 +1987,32 @@ singulars:
           joined: You have joined the waitlist. You'll receive an email once you've been accepted to the Closed Beta.
           joinedTitle: You've joined the waitlist
           joinedBody: You'll receive an email once you've been accepted to the Closed Beta.
+          card: You've joined the waitlist. You'll gain free access to the game once spots open in the Closed Beta. Average wait time is <bold>between 1-4 weeks</bold>. We will send you an e-mail once you've been invited to the game.
+          cardSupport: If you want to <bold>start playing instantly</bold>, you can support the game from below.
+        none:
+          body: Join the waitlist by pressing the button below to get <bold>free access to WalkScape</bold> once spots open in the Closed Beta. Average wait time to be invited is between 1-4 weeks. You'll get an e-mail once you've been granted access.
+          support: For <bold>instant access</bold> you can support the game from below.
+        expired:
+          body: Join the waitlist again by pressing the button below to get <bold>free access to WalkScape</bold> once spots open in the Closed Beta. Average wait time to be invited is between 1-4 weeks. You'll get an e-mail once you've been granted access.
+          support: To <bold>keep playing right away</bold>, you can support the game from below.
+        funded: WalkScape is entirely community funded and depends on supporters to keep things running. You keep your access even if you discontinue your support.
+        short:
+          none: Join the waitlist to <bold>play for free</bold> once spots open in the Closed Beta, usually within 1-4 weeks. We'll e-mail you when you're in.
+          waitlisted: You'll <bold>play for free</bold> once spots open in the Closed Beta, usually within 1-4 weeks. We'll e-mail you when you're in.
+          expired: Join the waitlist again to <bold>play for free</bold> once spots open in the Closed Beta, usually within 1-4 weeks. We'll e-mail you when you're in.
+          support: To <bold>play right away</bold>, support the game. WalkScape is fully community funded, and you keep your access even if you stop supporting.
+        shortest:
+          none: Join the waitlist for <bold>free access</bold> when Closed Beta spots open, usually in 1-4 weeks.
+          waitlisted: You'll get <bold>free access</bold> when Closed Beta spots open, usually in 1-4 weeks. We'll e-mail you.
+          expired: Join again for <bold>free access</bold> when Closed Beta spots open, usually in 1-4 weeks.
+          support: Or <bold>play now</bold> by supporting the game. You keep your access even if you stop.
+        freeAccess: Free access
+        thanks: All money goes toward the continued development of WalkScape. WalkScape wouldn't be possible without the generosity of our supporters, and we're very grateful.
+        thanksShort: All support goes into developing WalkScape, which wouldn't exist without its supporters. Thank you!
         supporterBenefits: Supporter benefits
         benefits:
           instantAccess: Play right away
+          keepAccess: Keep your access even if you cancel
           title: Your tier's title, and every title below it
           discord: A supporters-only Discord channel
           studio: Back an independent studio from Finland
@@ -2147,6 +2185,7 @@ singulars:
       petDoesNotExist: The pet no longer exists, could not summon.
       inputsUsed: Inputs used
       chargeGained: 'Gained charge for <object id="{ability}"/>'
+      banked: Banked
   activityHistory:
     phrases:
       title: Activity history
@@ -2494,7 +2533,20 @@ maps:
     stepsTime:
       "hourly": Hourly steps
       "daily": Daily steps
+      "weekly": Weekly steps
       "monthly": Monthly steps
+      "calendar": Year calendar
+    stepGraph:
+      goalTitle: Daily goal
+      goalRow: Steps a day
+      total: Total {steps}
+      average: Average {steps}
+      best: Best {steps}
+      goal: Goal {steps}
+      streak: '{count} days in a row'
+      lastYear: Last year
+      onTrack: On track for {steps}
+      allTime: All time {steps}
   settings:
     categories:
       "accessibility": "Accessibility"
