@@ -4,340 +4,850 @@ singulars:
       regional:
         snowy:
           name: 雪原
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         desert:
           name: 砂漠
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         gdte:
           name: 大公国
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         jarvonia:
           name: ジャーボニア
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         wrentmark:
           name: ウレントマーク
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         erdwise:
           name: エルドワイズ
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         halfling:
           name: ハーフリング反乱軍
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         swamp:
           name: 沼地
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         syrenthia:
           name: スレンティア
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         trellin:
           name: トレリン
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
         wallisia:
           name: ワリシア
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
       consumables:
         potion:
           name: ポーション
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
+        beverage:
+          name: 飲み物
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
+        food:
+          name: 食べ物
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
+        memosphere:
+          name: 経験値オーブ
+          requirement: <PLACEHOLDER>
+          requirementLevel: <PLACEHOLDER>
     skills:
       foraging:
         name: 採集
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       global:
         name: 全般
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       hunting:
         name: 狩り
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       mining:
         name: 採掘
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       tailoring:
         name: 裁縫
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       woodcutting:
         name: 伐採
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       agility:
         name: 俊敏性
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       traveling:
         name: 移動
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       trinketry:
         name: 細工
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       carpentry:
         name: 木工
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       crafting:
         name: クラフト
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       artisan:
         name: 生産系
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       gathering:
         name: 採取系
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       smithing:
         name: 鍛冶
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
       utility:
         name: 補助系
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
+      cooking:
+        name: 調理
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
+      fishing:
+        name: 釣り
+        requirement: <PLACEHOLDER>
+        requirementLevel: <PLACEHOLDER>
   services:
     sawmill:
       name: 製材所
+      desc: <object id="logs" />を<object id="plank" />に加工するほか、<skill 
+        skill="carpentry"/>関連の制作ができる施設。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     bench:
       name: 細工台
+      desc: <object id="gem" />を加工し、<object id="item_ring" />や<object 
+        id="item_amulet" />などの装身具を作るほか、<skill skill="trinketry"/>関連の制作ができる施設。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     kitchen:
       name: キッチン
+      desc: <object id="ingredient" />から<object id="food" />や<object 
+        id="beverage" />を作るほか、<skill skill="cooking"/>関連の制作ができる施設。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     forge:
       name: 鍛冶場
+      desc: <object id="ore" />を<object id="bar" />に加工するほか、<skill 
+        skill="smithing"/>関連の制作ができる施設。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     loom:
       name: 織機
+      desc: <object id="fibrousPlant" />や<object id="hide" />を<object 
+        id="fabric" />や<object id="leather" />に加工するほか、<skill 
+        skill="tailoring"/>関連の制作ができる施設。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     workshop:
       name: ワークショップ
+      desc: 素材から<object id="tool" />や便利なアイテムを作るほか、<skill 
+        skill="crafting"/>関連の制作ができる施設。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
   tools:
     carpentryTool:
       name: 木工ツール
+      desc: 木工ツールには、のこぎりやノミがある。
+      requirement: 装備中の<object id="carpentryTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の木工ツールが必要です。
     pickaxe:
       name: ツルハシ
+      desc: 採掘にはツルハシが必要だ。鉱石や宝石を掘るには装備しておく必要がある。
+      requirement: 装備中の<object id="pickaxe" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のツルハシが必要です。
     sickle:
       name: 鎌
+      desc: <object id="foraging" />で使う採取用の道具。
+      requirement: 装備中の<object id="sickle" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の鎌が必要です。
     smithingHammer:
       name: 鍛冶ハンマー
+      desc: 金属を叩いて形を整えるための重いハンマー。<object id="smithing" />に役立つ。
+      requirement: 装備中の<object id="smithingHammer" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の鍛冶ハンマーが必要です。
     tool:
       name: ツール
+      requirement: 装備中の<object id="tool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のツールが必要です。
     huntingTrap:
       name: 罠
+      desc: 動物の<object id="hunting" />に使う罠。
+      requirement: 装備中の<object id="huntingTrap" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の罠が必要です。
     fishingNet:
       name: 漁網
+      desc: 網漁には漁網が必要だ。魚を獲るには装備しておく必要がある。
+      requirement: 装備中の<object id="fishingNet" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の漁網が必要です。
     woodcuttingHatchet:
       name: 手斧
+      desc: 手斧は木を切るのに必要だ。木を伐採するには装備しておく必要がある。
+      requirement: 装備中の<object id="woodcuttingHatchet" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の手斧が必要です。
     fishingRod:
       name: 釣り竿
+      desc: 竿釣りには釣り竿が必要だ。魚を釣るには装備しておく必要がある。
+      requirement: 装備中の<object id="fishingRod" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の釣り竿が必要です。
     magnetic:
       name: 磁石
+      desc: 引きつける力は抜群。磁石の性質を持つアイテムが必要なアクティビティもある。
+      requirement: 装備中の<object id="magnetic" />のアイテムが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の磁石のアイテムが必要です。
     needle:
       name: 針
+      desc: 縫い物に使う道具。<object id="tailoring" />に役立つ。
+      requirement: 装備中の<object id="needle" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の針が必要です。
     huntingBow:
       name: 狩猟弓
+      desc: 動物の<object id="hunting" />（と、イラッとさせられるその他もろもろ）に使う弓。
+      requirement: 装備中の<object id="huntingBow" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の狩猟弓が必要です。
     fishingTool:
       name: 釣りツール
+      desc: 釣りツールには、釣り竿、銛、漁網、漁かごがある。
+      requirement: 装備中の<object id="fishingTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の釣りツールが必要です。
     craftingTool:
       name: クラフトツール
+      desc: クラフトツールには、レンチやドライバーがある。
+      requirement: 装備中の<object id="craftingTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のクラフトツールが必要です。
     foragingTool:
       name: 採集ツール
+      desc: 採集アクティビティで使う道具。
+      requirement: 装備中の<object id="foragingTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の採集ツールが必要です。
     miningTool:
       name: 採掘ツール
+      desc: 採掘アクティビティで使う道具。
+      requirement: 装備中の<object id="miningTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の採掘ツールが必要です。
     woodcuttingTool:
       name: 伐採ツール
+      desc: 伐採アクティビティで使う道具。
+      requirement: 装備中の<object id="woodcuttingTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の伐採ツールが必要です。
     cuttingMat:
       name: カッティングマット
+      desc: カッティングマットは<object id="tailoring" />に役立つ。
+      requirement: 装備中の<object id="cuttingMat" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のカッティングマットが必要です。
     knife:
       name: ナイフ
+      desc: 鋭いので指に気をつけよう！物を切るのに便利で、使い道は多い。
+      requirement: 装備中の<object id="knife" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のナイフが必要です。
     pins:
       name: 待ち針
+      desc: 待ち針は<object id="tailoring" />に使う。
+      requirement: 装備中の<object id="pins" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の待ち針が必要です。
     sander:
       name: 研磨器
+      desc: 表面をなめらかにする道具。<object id="trinketry" />に役立つ。
+      requirement: 装備中の<object id="sander" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の研磨器が必要です。
     scissors:
       name: はさみ
+      desc: はさみは物を切るのに使う。<object id="tailoring" />に役立つ。
+      requirement: 装備中の<object id="scissors" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のはさみが必要です。
     skillBook:
       name: スキルの書
+      desc: 特定のスキルにボーナスとペナルティの両方を与える。
+      requirement: 装備中の<object id="skillBook" />が必要です。
+      requirementlevel: 必要条件が<keywordRequirements />以上のスキルの書が必要です。
     fishingCage:
       name: 漁かご
+      desc: かご漁には漁かごが必要だ。魚を獲るには装備しておく必要がある。
+      requirement: 装備中の<object id="fishingCage" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の漁かごが必要です。
     wrench:
       name: レンチ
+      desc: ボルトやナットを締めたり緩めたりする道具。<object id="crafting" />に役立つ。
+      requirement: 装備中の<object id="wrench" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のレンチが必要です。
     saw:
       name: のこぎり
+      desc: のこぎりは主に<object id="carpentry" />で使われ、そのスキルにボーナスを与える。
+      requirement: 装備中の<object id="saw" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上ののこぎりが必要です。
     smithingTool:
       name: 鍛冶ツール
+      desc: 鍛冶アクティビティで使う道具。
+      requirement: 装備中の<object id="smithingTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の鍛冶ツールが必要です。
     chisel:
       name: ノミ
+      desc: ノミは<object id="carpentry" />と<object id="trinketry" 
+        />で使われ、それらのスキルにボーナスを与える。
+      requirement: 装備中の<object id="chisel" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のノミが必要です。
     cookingPan:
       name: フライパン
+      desc: 料理をさっと炒めるのに大活躍！フライパンは<object id="cooking" />スキルにボーナスを与える。
+      requirement: 装備中の<object id="cookingPan" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のフライパンが必要です。
     cookingTool:
       name: 調理ツール
+      desc: 調理ツールには、フライパン、包丁、まな板がある。
+      requirement: 装備中の<object id="cookingTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の調理ツールが必要です。
     fishingSpear:
       name: 銛
+      desc: 銛突き漁には銛が必要だ。魚を獲るには装備しておく必要がある。
+      requirement: 装備中の<object id="fishingSpear" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の銛が必要です。
     huntingNet:
       name: 狩猟網
+      desc: 動物の<object id="hunting" />に使う網。
+      requirement: 装備中の<object id="huntingNet" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の狩猟網が必要です。
     goldPan:
       name: 砂金皿
+      desc: 水中の堆積物から貴金属をより分けるための頑丈なふるい。
+      requirement: 装備中の<object id="goldPan" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の砂金皿が必要です。
     ruler:
       name: 定規
+      desc: 正確に測るための計測道具。<object id="carpentry" />に役立つ。
+      requirement: 装備中の<object id="ruler" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の定規が必要です。
     cookingKnife:
       name: 包丁
+      desc: 包丁は調理のために食材を切るのに使う。
+      requirement: 装備中の<object id="cookingKnife" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の包丁が必要です。
     fishingLure:
       name: ルアー
+      desc: ルアーを道具として使えば、魚を引き寄せやすくなる。
+      requirement: 装備中の<object id="fishingLure" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のルアーが必要です。
     fishingRodRest:
       name: 竿掛け
+      desc: 竿掛けがあれば釣りがもっとのんびり楽しめる。<object id="fishing" />に役立つ。
+      requirementLevel: 必要条件が<keywordRequirements />以上の竿掛けが必要です。
+      requirment: 装備中の<object id="fishingRodRest" />が必要です。
     localMap:
       name: 周辺地図
+      desc: 世界の特定の地域の情報が載っていて、その地域でボーナスを得られる。
+      requirement: 装備中の<object id="localMap" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の周辺地図が必要です。
     logSplitter:
       name: 薪割り斧
+      desc: 手斧に加えて<object id="woodcutting" />に使える道具。
+      requirement: 装備中の<object id="item_log_splitter" />が必要です。
+      requirementlevel: 必要条件が<keywordRequirements />以上の薪割り斧が必要です。
     pliers:
       name: ペンチ
+      desc: ペンチは正確につかんだり曲げたりするのに使う。<object id="trinketry" />に役立つ。
+      requirement: 装備中の<object id="pliers" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のペンチが必要です。
     toolbox:
       name: 道具箱
+      desc: 道具箱はさまざまな道具を整理しておくのに使う。<skillType type="artisan" />スキルに役立つ。
+      requirement: 装備中の<object id="toolbox" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の道具箱が必要です。
     cookingPot:
       name: 鍋
+      desc: <object id="cooking" />に役立つ道具。やかんを黒いと笑うことでも知られる。
+      requirement: 装備中の<object id="cookingPot" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の鍋が必要です。
     cookingSpices:
       name: 香辛料
+      desc: 昔はとても高価だった。今では料理に役立つ。
+      requirement: 装備中の<object id="cookingSpices" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の香辛料が必要です。
     cuttingBoard:
       name: まな板
+      desc: 食材を刻むときの台として使う。
+      requirement: 装備中の<object id="cuttingBoard" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のまな板が必要です。
     magnifyingLense:
       name: 虫眼鏡
+      desc: 虫眼鏡は一部の<skillType type="artisan"/>スキルで役に立つ。
+      requirement: 装備中の<object id="magnifyingLense" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の虫眼鏡が必要です。
     screwdriver:
       name: ドライバー
+      desc: ドライバーは<object id="crafting" />で使われ、そのスキルにボーナスを与える。
+      requirement: 装備中の<object id="screwdriver" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のドライバーが必要です。
     agilityTool:
       name: 俊敏性ツール
+      desc: 俊敏性アクティビティで使う道具。
+      requirement: 装備中の<object id="agilityTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の俊敏性ツールが必要です。
     trinketryTool:
       name: 細工ツール
+      desc: 細工アクティビティで使う道具。
+      requirement: 装備中の<object id="trinketryTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の細工ツールが必要です。
+    birdhouse:
+      desc: 巣箱は、いずれゲームに登場するかもしれない。
+      name: 巣箱
+      requirement: <object id="birdhouse" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の巣箱が必要です。
   general:
     lightSource:
       name: 光源
+      desc: 薄暗い場所を照らす。特定のアクティビティや場所で必要になる。
+      requirement: 装備中の<object id="lightSource" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の光源が必要です。
+    heatResist:
+      desc: 暑い場所でも涼しく過ごせる。特定のアクティビティや場所で必要になる。
+      name: 耐熱
+      requirement: <object id="heat_resistant" />のアイテムが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の耐熱のアイテムが必要です。
   itemSets:
     divingGear:
       name: 潜水装備
+      desc: 潜水装備として数えられる。水中に潜るには潜水装備が必要だ。
+      requirement: <object id="itemset_diving_gear" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の潜水装備が必要です。
     adventuringTools:
       name: 冒険道具セット
+      desc: 冒険道具セットの一部として数えられる。
+      requirement: 装備中の<object id="itemset_adventuring_tools" />の装備品が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の冒険道具が必要です。
     advancedDivingGear:
       name: 上級潜水装備
+      desc: 上級潜水装備として数えられる。より危険な水域に潜るには上級潜水装備が必要だ。
+      requirement: <object id="itemset_diving_gear_advanced" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の上級潜水装備が必要です。
     expertDivingGear:
       name: 達人級潜水装備
+      desc: 達人級潜水装備として数えられる。最も危険な水域に潜るには達人級潜水装備が必要だ。
+      requirement: <object id="itemset_diving_gear_expert" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の達人級潜水装備が必要です。
     treasureHunter:
       name: 宝探しセット
+      desc: 宝探しセットの一部として数えられる。
+      requirement: 装備中の<object id="itemset_treasure_hunter" />の装備品が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の宝探しセットの装備品が必要です。
     properGear:
       name: 本格装備
+      desc: 本格装備セットの一部として数えられる。
+      requirement: 装備中の<object id="itemset_proper_gear" />の装備品が必要です。
+      requirementLevel: 装備中の本格装備（必要条件：<keywordRequirements />以上）が必要です。
   gear:
     ring:
       name: 指輪
+      desc: 指にはめるもの。
+      requirement: 装備中の<object id="item_ring" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の指輪が必要です。
     shield:
       name: 盾
+      desc: 大きな絵を描くのにも、パンチを受け止めるのにもうってつけだ。
+      requirement: 装備中の<object id="shield" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の盾が必要です。
     socks:
       name: 靴下
+      desc: 色も柄もさまざま。ランダムな靴下を見つけると、実績の解除につながることがある。
+      requirement: 装備中の<object id="item_socks" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の靴下が必要です。
     underwater:
       name: 水中用
+      desc: 水中用アイテムは、<object id="location_underwater" />にいる間に効果を発揮する。
+      requirement: <object id="item_underwater" />の装備品が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の水中用の装備品が必要です。
     skis:
       name: スキー板
+      desc: スキー板があれば雪原を移動でき、ジャーボニアの近道も開ける。冬の特定のアクティビティにも欠かせない。
+      requirement: 装備中の<object id="skis" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のスキー板が必要です。
     frisbee:
       name: スカイディスク
+      desc: スカイディスクは、スカイディスクゴルフなど、特定の運動系アクティビティで使う。
+      requirement: 装備中の<object id="frisbee" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のスカイディスクが必要です。
     arrows:
       name: 矢
+      desc: 狩りや戦闘で弓を使うには、矢が必要だ。
+      requirement: 装備中の<object id="arrows" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の矢が必要です。
     amulet:
       name: アミュレット
+      desc: アミュレットは首にかけて身につける。
+      requirement: 装備中の<object id="item_amulet" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のアミュレットが必要です。
     climbing:
       name: 登山用具
+      desc: 登山用具があれば山岳地帯の近道が開け、特定の登山アクティビティにも必要になる。
+      requirement: 装備中の<object id="climbingTool" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の登山用具が必要です。
     bugCatchingNet:
       name: 虫取り網
+      desc: 虫取り網で虫を捕まえられる！
+      requirement: 装備中の<object id="bugCatchingNet" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の虫取り網が必要です。
     weapon:
       name: 武器
+      desc: 攻撃に最適。攻撃は最大の防御というわけだ。
+      requirement: 装備中の<object id="weapon" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の武器が必要です。
     lifeVest:
       name: ライフジャケット
+      desc: 水に浮いていられる！船の上ではライフジャケットが必須だ（溺れないように）。
+      requirement: 装備中の<object id="lifevest" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のライフジャケットが必要です。
     basket:
       name: かご
+      desc: かごは、所持品にアイテムを多く持てるようにしてくれる道具だ。
+      requirement: 装備中の<object id="basket" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のかごが必要です。
     bellows:
       name: ふいご
+      desc: ふいごで火に空気を送り込めば、炎がぐんと大きくなる！
+      requirement: 装備中の<object id="bellows" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のふいごが必要です。
+    skillingGear:
+      name: スキル装備
+      requirement: 装備中の<object id="skillingGear" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のスキル装備が必要です。
   consumables:
     food:
       name: 食べ物
+      desc: 食べ物は食べると一時的なボーナスを得られる。
+      requirement: <object id="food" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の食べ物が必要です。
     alcohol:
       name: 酒
+      desc: 酒類は飲むと一時的なボーナスを得られるが、飲みすぎには要注意！
+      requirement: <object id="alcohol" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の酒が必要です。
     memosphere:
       name: 経験値オーブ
+      desc: 遠い昔に失われた技を思い出させてくれる。経験値オーブを使うと、すぐに経験値を得られる。
+      requirement: <object id="memosphere" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の経験値オーブが必要です。
     beverage:
       name: 飲み物
+      desc: 飲み物は飲むと一時的なボーナスを得られる。
+      requirement: <object id="beverage" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の飲み物が必要です。
     cookedFish:
       name: 調理済みの魚
+      desc: <object id="fish" />を調理したもの。食べると一時的なボーナスを得られる。
+      requirement: <object id="cookedFish" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の調理済みの魚が必要です。
     water:
       name: 水
+      desc: 生命の基本。
+      requirement: <object id="water" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の水が必要です。
     fishingBait:
       name: 釣り餌
+      desc: 釣りの際に魚をおびき寄せて釣り上げるための餌。
+      requirement: <object id="fishing_bait" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の釣り餌が必要です。
     fruit:
       name: 果物
+      desc: 果物は食べると一時的なボーナスを得られる。
+      requirement: <object id="fruit" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の果物が必要です。
+    sandwich:
+      desc: 2枚のパンに挟まれていれば、何だってサンドイッチだ！食べると一時的なボーナスを得られ、一部の実績にも必要になる。
+      name: サンドイッチ
+      requirement: <object id="sandwich" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のサンドイッチが必要です。
   materials:
     plant:
       name: 植物
+      desc: さまざまな<skillType type="artisan" />レシピに使える。<object id="foraging" 
+        />で得られる基本素材。
+      requirement: <object id="plant" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の植物が必要です。
     trinket:
       name: 小物
+      desc: 小物はさまざまな<object id="trinketry" />レシピに使われる。
+      requirement: <object id="trinket" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の小物が必要です。
     fish:
       name: 魚
+      desc: さまざまな<object id="cooking" />レシピに使える。<object id="fishing" 
+        />で得られる基本素材。
+      requirement: <object id="fish" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の魚が必要です。
     ore:
       name: 鉱石
+      desc: <object id="bar" />に加工できる。<object id="mining" />で得られる基本素材。
+      requirement: <object id="ore" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の鉱石が必要です。
     cutGem:
       name: カット宝石
+      desc: さまざまな<object id="trinketry" />レシピに使える。<object id="rough_gem" 
+        />から加工される。
+      requirement: <object id="cut_gem" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のカット宝石が必要です。
     plank:
       name: 板材
+      desc: さまざまな<object id="crafting" />レシピに使える。<object id="logs" />から加工される。
+      requirement: <object id="plank" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の板材が必要です。
     fabric:
       name: 布
+      desc: 主に<object id="tailoring" />レシピに使われる一枚の布。
+      requirement: <object id="fabric" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の布が必要です。
     fibrousPlant:
       name: 繊維植物
+      desc: <object id="tailoring" />レシピで<object id="fabric" 
+        />を作るのに使える。主に<object id="foraging" />で見つかる。
+      requirement: <object id="fibrousPlant" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の繊維植物が必要です。
     ingredient:
       name: 食材
+      desc: レシピの材料として使われる。
+      ingredient: <object id="ingredient" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の食材が必要です。
     misc:
       name: その他
+      desc: さまざまなレシピに使える雑多な素材。
+      requirement: <object id="misc" />のアイテムが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のその他のアイテムが必要です。
     processed:
       name: 加工品
+      desc: <object id="bar" />、<object id="plank" />、<object id="fabric" 
+        />、<object id="leather" />など、原材料から加工された素材。
+      requirement: <object id="processed" />の素材が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の加工品の素材が必要です。
     gem:
       name: 宝石
+      desc: さまざまな<object id="trinketry" />レシピに使える。
+      requirement: <object id="gem" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の宝石が必要です。
     bar:
       name: インゴット
+      desc: さまざまな<object id="smithing" />や<skillType type="artisan" 
+        />レシピに使える。<object id="ore" />から加工される。
+      requirement: <object id="bar" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のインゴットが必要です。
     crustacean:
       name: 甲殻類
+      desc: さまざまな<object id="cooking" />レシピに使える甲殻類。
+      requirement: <object id="crustacean" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の甲殻類が必要です。
     roughGem:
       name: 原石
+      desc: <object id="cut_gem" />に加工できる。<object id="mining" />で得られる基本素材。
+      requirement: <object id="rough_gem" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の原石が必要です。
     mushroom:
       name: キノコ
+      desc: まったく新しい世界へ連れていってくれるかも！キノコはさまざまな<object id="cooking" />レシピに使われる。
+      requirement: <object id="mushroom" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のキノコが必要です。
     hide:
       name: 皮
+      desc: 動物の皮。<object id="tailoring" />レシピで<object id="leather" 
+        />を作るのに使える。<object id="hunting" />で手に入る。
+      requirement: <object id="hide" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の皮が必要です。
     huntingProduct:
       name: 狩猟品
+      desc: 狩りの成果。さまざまな<skillType type="artisan" />レシピに使えるかもしれない。
+      requirement: <object id="huntingProduct" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の狩猟品が必要です。
     leather:
       name: 革
+      desc: 主に<object id="tailoring" />レシピに使われる革。
+      requirement: <object id="leather" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の革が必要です。
     logs:
       name: 丸太
+      desc: <object id="plank" />に加工できる。<object id="woodcutting" />で得られる基本素材。
+      requirement: <object id="logs" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の丸太が必要です。
     offcut:
       name: 端材
+      desc: 端材とは素材の切れ端のことで、新たな素材に加工できる。
+      requirement: <object id="offcut" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の端材が必要です。
     nugget:
       name: ナゲット
+      desc: <object id="bar" />に加工できる。<object id="mining" />で得られる基本素材。
+      requirement: <object id="nugget" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のナゲットが必要です。
   misc:
     spectral:
       name: 霊体
+      desc: 霊体のアイテムには、<object id="c7a75c46-f140-4116-b0b6-f74e5d763ef5" 
+        />の幽霊の性質が宿っている。
+      requirement: <object id="spectral" />のアイテムが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の霊体のアイテムが必要です。
     upgradeable:
       name: 強化可能
+      desc: 強化に使える装備品！あとで改良するために取っておくのもいいかも？
+      requirement: <object id="upgradeable" />のアイテムが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の強化可能アイテムが必要です。
     trash:
       name: ゴミ
+      desc: 誰かにとってはお宝かもしれない。
+      requirement: <object id="trash" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のゴミが必要です。
     curiosity:
       name: 珍品
+      desc: このような珍品は、地元の冒険者ギルドで価値あるものとされている。ギルドトークンと交換してもらえるかもしれない。
+      requirement: <object id="curiosity" />のアイテムが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の珍品が必要です。
     currency:
       name: 通貨
+      desc: ショップで買い物をするのに使える。
+      requirement: <object id="currency" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の通貨が必要です。
     cursed:
       name: 呪い
+      desc: 呪われた施設には、いくつかのマイナス効果がある。
+      requirement: <object id="cursed" />のアイテムが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の呪いのアイテムが必要です。
   containers:
     chest:
       name: 宝箱
+      desc: 宝箱にはお宝が入っている。開けて確かめよう！
+      requirement: <object id="chest" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の宝箱が必要です。
     regionalChest:
       name: 地域の宝箱
+      desc: 地域の宝箱には、特定の地域のお宝が入っている。
+      requirement: <object id="regionalChest" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の地域の宝箱が必要です。
     skillingChest:
       name: スキルの宝箱
+      desc: スキルの宝箱には、特定のスキルに関するお宝が入っている。
+      requirement: <object id="skillingChest" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のスキルの宝箱が必要です。
   eggs:
     petEgg:
       name: ペットの卵
+      desc: 受け取るとペットがもらえる！
+      requirement: <object id="pet_egg" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上のペットの卵が必要です。
     egg:
       name: 卵
+      desc: 所持品に長く入れっぱなしにしておくと、ひどい臭いがする。
+      requirement: <object id="egg" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の卵が必要です。
   recipes:
     products:
       sandwich:
         name: サンドイッチレシピ
+        requirement: <object id="recipe_cooking" />で作った<object id="sandwich" 
+          />が必要です。
     skills:
       cooking:
         name: 調理レシピ
+        requirement: <object id="recipe_cooking" />が必要です。
       smithing:
         smelting:
           name: 製錬
+          requirement: <object id="smithing" />の製錬に使える素材が必要です。
   activities:
     woodcuttingTrees:
       name: 樹木の伐採
+      requirement: <object id="woodcuttingTrees" />アクティビティが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の樹木の伐採アクティビティが必要です。
     fishing:
       name: 釣り
+      requirement: <object id="activity_fishing" />アクティビティが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の釣りアクティビティが必要です。
     foragingPlants:
       name: 植物の採集
+      requirement: <object id="activity_foraging" />アクティビティが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の植物の採集アクティビティが必要です。
     miningOres:
       name: 鉱石の採掘
+      requirement: <object id="activity_mining" />アクティビティが必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の鉱石の採掘アクティビティが必要です。
   locations:
     ghostly:
       name: 幽霊
+      desc: 霊とのつながりがある場所。一部の<object id="spectral" />アイテムが強化される。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     regional:
       name: 地域
+      desc: 特定の地域や派閥に直接関わるもの。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
+    snowy:
+      name: 雪原
+      desc: 雪の多い寒冷な環境にある場所。こうした地域では、たいてい<object id="skis" />が役に立つ！
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
+    desert:
+      desc: 乾ききった暑い砂地にある場所。<object id="navigateDesert" />の能力が必要になる！
+      name: 砂漠
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
+    underwater:
+      desc: 水の中にある場所。<object id="itemset_diving_gear" />が必要になる！
+      name: 水中
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
   weight:
     light:
       name: 軽量
+      desc: 軽量として扱われ、最大スタック数は1000。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     ultraLight:
       name: 超軽量
+      desc: 超軽量として扱われ、最大スタック数は10000。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     heavy:
       name: 重量
+      desc: 重量として扱われ、最大スタック数は1。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
     medium:
       name: 中量
+      desc: 中量として扱われ、最大スタック数は100。
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
   achievements:
     reward:
       name: 実績報酬
+      desc: 実績の報酬として得られる。
+      requirement: <object id="achievement_reward" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の実績報酬が必要です。
     percentage:
       name: 実績達成率
+      desc: 実績ポイントが最大値の一定割合に達すると、報酬として得られる。
+      requirement: なし
+      requirementLevel: なし
   faction:
     reward:
       name: 派閥報酬
+      desc: 派閥の報酬として得られる。
+      requirement: <object id="faction_reward" />が必要です。
+      requirementLevel: 必要条件が<keywordRequirements />以上の派閥報酬が必要です。

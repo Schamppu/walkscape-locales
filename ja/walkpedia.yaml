@@ -25,6 +25,21 @@ singulars:
         title: キーワード
         description: 
           キーワードは、多くのアイテム、場所、施設、アクティビティに使われています。たとえば、どのアイテムが光源として扱われるかを、ここで簡単に確認できます。
+      phrases:
+        relatedToConsumables: 消耗品キーワード
+        relatedToContainers: 容器キーワード
+        relatedToGear: 装備キーワード
+        relatedToLocations: 場所キーワード
+        relatedToMaterials: 素材キーワード
+        relatedToServices: 施設キーワード
+        relatedToTools: ツールキーワード
+        referencedByConsumables: このキーワードを持つ消耗品
+        referencedByContainers: このキーワードを持つ容器
+        referencedByGear: このキーワードを持つ装備
+        referencedByLocations: このキーワードを持つ場所
+        referencedByMaterials: このキーワードを持つ素材
+        referencedByServices: このキーワードを持つ施設
+        referencedByTools: このキーワードを持つツール
     locationList:
       info:
         title: 場所
@@ -70,6 +85,17 @@ singulars:
       leveling: 育成
       story: ストーリー
       combat: バトル
+    item:
+      requirements: 条件
+      attributes: 特性
+      abilities: 能力
+      chestSources: 入手できる宝箱
+      craftingSources: 入手できるレシピ
+      fromRewards: 報酬から
+    location:
+      realm: 領域
+    keyword:
+      requiresThisKeyword: このキーワードが必要なコンテンツ
 plurals:
   skillUnlocks:
     itemRequirementsMet:
@@ -78,3 +104,16 @@ plurals:
       other: レシピ条件<c>{}</c>件達成
     activityRequirementsMet:
       other: アクティビティ条件<c>{}</c>件達成
+maps:
+  phrases:
+    item:
+      itemType:
+        "collectible": コレクション
+        "consumable": 消耗品
+        "container": 容器
+        "crafted": 製作品
+        "currency": 通貨
+        "egg": ペットの卵
+        "loot": 戦利品
+        "lore": 伝承アイテム
+        "material": 素材

@@ -2,15 +2,15 @@ singulars:
   activity:
     phrases:
       requirements: 条件
-      cantStartActivity: アクティビティを始められない
+      cantStartActivity: アクティビティを開始できません
       guideTip: 今日のヒント
       options: オプション
       savedSteps: 蓄積歩数
       stopWhenOverEncumbered: 重量過多で停止
       savedStepsUsed: 使用された蓄積歩数
-      startActivity: アクティビティを始める
-      noActivitiesInLocation: <object id="{location}"/>にはアクティビティがない。
-      locationIsUnknown: 不明な場所だ。この場所を探ったらアクティビティが表示される。
+      startActivity: アクティビティを開始
+      noActivitiesInLocation: <object id="{location}"/>にはアクティビティがありません。
+      locationIsUnknown: 不明な場所です。この場所を探索すると、ここにアクティビティが表示されます。
       activitiesInLocation: <object id="{location}"/>でできるアクティビティ
       fromCollectibles: コレクション
       fromConsumables: 消耗品
@@ -27,24 +27,59 @@ singulars:
       fromOverLevels: レベル超過<numberProgress current="{current}" max="{max}" />
       maxWorkEfficiency: 最大作業効率
       requirementsNotMet: 条件を満たしていません
+      activeEffects: 発動中の効果
+      agilityBonus: 俊敏性レベル<c>{level}</c>
+      availableInput: （<c>{quantity}個</c>使用可能）
+      changeActivity: アクティビティを変更
+      consumables: 消耗品
+      fineInputBenefit: <c>上質な投入物</c>の使用でボーナス
+      fromEffects: 発動中の効果
+      fromFineInputs: 上質な投入物
+      fromInputAttributes: 投入物の特性
+      fromServices: 施設ボーナス
+      inputAttributes: <object id="{item}"/>の使用でボーナス
+      inputsNotMet: 投入物の条件を満たしていません
+      inventoryIsOverLimit: 所持品が上限を超えています！
+      noActivity: アクティビティなし
+      noInputOptions: 投入物として使える<object id="{keyword}"/>が所持品にありません
+      notAffectingTraveling: （移動効率には影響しません）
+      queueActivity: キューに追加
+      requirementsNotMetForInput: <object id="{item}"/>の条件を満たしていません
+      requiresInput: <object id="{keyword}"/>が<hl>{quantity}個</hl>必要
+      requiresInputOptional: （任意）<object id="{keyword}"/>を<hl>{quantity}個</hl>使用
+      requiresInputWithLevel: <object id="{skill}" />レベル<c>{level}</c>の<object 
+        id="{keyword}"/>が<hl>{quantity}個</hl>必要
+      requiresInputWithLevelOptional: （任意）<object id="{skill}" 
+        />レベル<c>{level}</c>の<object id="{keyword}"/>を<hl>{quantity}個</hl>使用
+      travelAndStartActivity: 移動してアクティビティ開始
+      workEfficiencyPenalty: 基本作業効率<c>-{penalty}%</c>
     info:
       savedSteps: 
         蓄積歩数は歩数の無駄を防ぎます。アクティビティを実行していないときに歩くと貯まり、再びアクティビティを始めると、歩いた歩数を2倍にする形で消費されます。
       noActivity: 
         アクティビティが選択されていません。<hl>下から選ぶ</hl>か、左にスワイプしてこの場所で利用できるものをすべて確認してください。
+      consumablesUsage: アクティビティ中に使う<c>食べ物</c>と<c>ポーション</c>を選べます。
     options:
       completeUntilActions: 指定回数だけ実行
       numberOfActions: 実行回数
     rewards:
       experience: <bp /><object id="{skill}"/>の経験値<c>{xp}</c>
+      collectibles: <bp /><icon i="Collectibles"/> 入手可能な<c>コレクション{count}個</c>
+      cosmetics: <bp /><icon i="Wardrobe action"/> 入手可能な<c>着せかえ{count}種</c>
+      lore: <bp /><icon i="Lore item"/> 入手可能な<c>伝承アイテム{count}個</c>
+      petEggs: <bp /><icon i="Pet egg"/> 新しいペット入りの<c>ペットの卵{count}個</c>
+      reputation: <bp /><object id="{faction}" />の評判<c>+{amount}</c>
   character:
     phrases:
-      stepsOfLastWeek: 過去７日の歩数
+      stepsOfLastWeek: 過去7日間の歩数
       stepsToNextLevel: 次のレベルまでの歩数<c>{steps}</c>
       skills: スキル
       totalLevel: 合計スキルレベル
       savePicture: 画像を保存
       level: キャラクターレベル：<c>{level}</c>
+      checkOut: WalkScapeのキャラクター{name}だよ。見てみて！\nhttps://walkscape.app
+      checkOutSubject: WalkScapeでの進み具合を見てみて！
+      savePictureDialogTitle: キャラクター画像を保存
     info:
       skillBreakdown: 
         キャラクターがこれまでの旅で上げてきた全スキルの内訳です。スキルをタップすると、詳しい情報と解放される内容を確認できます。
@@ -52,7 +87,7 @@ singulars:
         レベル<c>{level}</c>以降、キャラクターレベルが1上がるごとに蓄積歩数の上限が<c>{amount}</c>増えます。
   rewards:
     phrases:
-      alreadyClaimed: もう引き取った
+      alreadyClaimed: 受け取り済み
   wardrobe:
     phrases:
       noEyeAccessories: 目元アクセサリーを持っていません。
@@ -61,19 +96,45 @@ singulars:
       noHeadwear: 帽子を持っていません。
   popupBubbles:
     phrases:
-      arrivedToLocation: <object id={location} />に着いた
+      arrivedToLocation: <object id={location} />に到着
+      overEncumbered: 荷物がいっぱいで、重すぎて動きが鈍くなっています。
   settings:
     categories:
       character:
         hideSteps: 歩数を非表示
         exportData: キャラクターデータをクリップボードにエクスポート
         anonOnLeaderboard: リーダーボードで匿名にする
+        title: キャラクター
       locales:
         changeLanguage: 言語を変更
         chooseALanguageInfo: 上のボタンを押すと言語選択メニューが開きます。
         title: 言語
       account:
         visibility: プロフィールの公開設定
+        title: アカウント
+      gameplay:
+        title: ゲームプレイ
+        stopWhenOverEncumberedDefault: 重量過多時はデフォルトで停止
+      notifications:
+        notificationType: 通知の種類
+        stepCountInterval: 通知の間隔
+        stepCountNotifications: 歩数の通知
+        title: 通知
+      closedBeta:
+        clearStepsGraph: 歩数グラフをクリア
+        title: 限定ベータ版
+        useThisToClear: 歩数グラフをリセットしたい場合に使います。不具合で歩数が増えてしまい、グラフをリセットしたいときに便利です。
+      dataSource:
+        changeWarning:
+          description: 変更した前後の時間帯の歩数が失われる場合がありますのでご注意ください。
+          title: データソースを変更しますか？
+        lastSync: 最終同期：{timestamp}
+        otherSource: その他のソース
+        requiresPermissionIos: 下のドロップダウンに外部デバイスが表示されない場合は、設定 ➤ プライバシーとセキュリティ ➤ 
+          ヘルスケア ➤ 
+          （App）WalkScapeで、ヘルスケアの歩数データの使用をアプリに許可していること、また過去7日以内にヘルスケアがそのデバイスで歩数を記録していることを確認してください。
+        thisPhone: このスマートフォン
+        title: データソース
     phrases:
       exitToCharacterSelection: キャラクター選択に戻る
       settings: 設定
@@ -82,6 +143,14 @@ singulars:
         （App）WalkScape</c>で、ヘルスケアの歩数データの使用をWalkScapeに許可していること、また過去7日以内にヘルスケアがそのデバイスで歩数を記録していることを確認してください。
       gameVersion: ゲームバージョン{version}
       lastCloudSave: 最終サーバー保存：{lastSave}
+      comingSoonToAndroid: 
+        Android版のスマートウォッチ対応は近日予定です。現在、歩数の取得元として使えるのはスマートフォンのみです。
+      connectionInfoAndroid: 上のリストにウェアラブル端末が表示されない場合は、<c>設定 ➤ セキュリティとプライバシー ➤ 
+        プライバシー ➤ ヘルスコネクト ➤ 
+        アプリの権限</c>で、ヘルスコネクトの歩数データの使用をWalkScapeに許可していること、また過去7日以内にヘルスコネクトがそのデバイスの歩数を記録していることを確認してください。
+      stepSourceInfo: 歩数の取得元について
+      stepSourceInfoDesc: 下のボタンを押すと、歩数の取得元とその違いについて詳しく確認できます。
+      updateAvailableSources: 利用可能な取得元を更新
   stats:
     phrases:
       totalSteps: 合計歩数
@@ -91,33 +160,115 @@ singulars:
       statUpdatesWithDelay: この統計は最大<c>1時間</c>遅れて更新されます。
       totalSkillXp: 合計スキルXP
       recordedFrom: <c>{from}</c>から<c>{to}</c>までの記録です。
+      lastUpdated: 最終更新：<c>{updatedAt}</c>
     info:
       reputation: 評判は、WalkScapeの各派閥でどれだけ名が知られているかを示します。
       stats: アレヌムの世界で踏みしめてきた一歩一歩から集めた統計です。
+      chartWarning:
+        description: 
+          以前のアップデートで内部に大きな変更があったため、歩数グラフが不正確になる問題が複数のプレイヤーから報告されています。グラフが他のアプリと大きく異なる数値を示す場合、これが最も考えられる原因です。ゲームの処理自体はこれまでどおり動作しており、グラフの問題は今後のアップデートで対応する予定です。
+        title: グラフの不正確さについて
   permissions:
     deviceSource:
       watchAndroid: ヘルスコネクト
-      watch: 他のウェアラブルデバイス
+      watch: その他のウェアラブル端末
       phone: スマートフォン
-      samsungHealth: サムスン ヘルス
-      appleWatch: アップルウォッチ
+      samsungHealth: Samsung Health
+      appleWatch: Apple Watch
+      featureDisabled: 入力ソースの変更は現在リモートで無効になっています。スマートフォン標準の歩数計が使用されます。
     phrases:
       changeStepCountingSource: 歩数の取得元を変更
-      stepCountingSource: 歩を数えるソース
+      stepCountingSource: 歩数の取得元
       connectAppleHealth: ヘルスケアと連携
       connectAppleHealthExplanation: 
         スマートウォッチで同期された歩数を読み取り、接続しているデバイスを確認するために、ヘルスケアとの連携が必要です。WalkScapeを初めて使う場合は、ヘルスケアのデータを読み取る権限を求められます。
+      comingSoonToAndroid: Androidに近日対応
+      connect: 連携
+      connectHealthConnect: ヘルスコネクトと連携
+      connectHealthConnectExplanation: 
+        スマートウォッチで同期された歩数を読み取り、接続しているデバイスを確認するために、ヘルスコネクトとの連携が必要です。WalkScapeを初めて使う場合は、ヘルスコネクトのデータを読み取る権限を求められます。
+      connectSamsungHealth: Samsung Healthと連携
+      connectSamsungHealthExplanation: 
+        Samsungのウェアラブル端末を使っている場合、スマートウォッチで同期された歩数を読み取るにはSamsung 
+        Healthとの連携が必要です。WalkScapeを初めて使う場合は、Samsung Healthのデータを読み取る権限を求められます。
+      continueWillEnable: 上の必要な権限を許可すると、「次へ」ボタンが有効になります。
+      exactAlarmPermission: 「アラームとリマインダー」の権限
+      installHealthConnect: ヘルスコネクトをインストール
+      installHealthConnectExplanation: 
+        ウェアラブル端末から歩数を読み取るにはヘルスコネクトが必要です。まず上のボタンを押してインストールし、それから連携してください。
+      noDeviceFound: 
+        デバイスが見つかりません。上の<c>ヘルスケアと連携</c>ボタンを押し、ヘルスケアのデータの読み取りを許可したか確認してください。
+      noDeviceFoundAndroid: 
+        デバイスが見つかりません。上の<c>ヘルスコネクトと連携</c>ボタンを押し、ヘルスコネクトのデータの読み取りを許可したか確認してください。
+      pedometerPermission: 歩数データへのアクセス許可
+      pedometerPermissionExplanation: 端末の歩数計データを使用するために、この権限が必要です。
+      samsungHealthConnectedInfo: Samsung Healthと連携しました！Samsung 
+        Healthと連携したウェアラブル端末の歩数と、スマートフォンの歩数の両方がゲームに読み込まれます。
+      youCanChangeAnyTime: 歩数の取得元は<c>ゲーム設定</c>からいつでも変更できます。
+      youNeedToGivePermissions: ゲームを始めるには、以下の権限を許可する必要があります。権限をタップして許可してください。
+    deviceInfo:
+      appleWatch: |
+        <icon i="Apple watch small" /> <c>Apple Watch</c>は、歩数を定期的にヘルスケアへ同期する点で、一部の<icon i="Watch small" /><c>他のスマートウォッチ</c>とは異なります。WalkScapeは、<icon i="Apple watch small" /> <c>Apple Watch</c>やその他のスマートウォッチからヘルスケアに同期された歩数を読み取ります。
+
+        <bp /> <c i=2>Apple Watchは歩数を定期的にヘルスケアへ同期します。</c>ゲーム内で歩数がリアルタイムに更新されることはなく、歩数の反映が遅れる場合があります。
+
+        <bp /> スマートウォッチを接続するには、ヘルスケアのデータを読み取る追加の権限を許可する必要があります。
+
+        <bp /> ゲームに記録されるのは、スマートウォッチが報告した歩数のみです。
+      phone: |
+        <icon i="Phone small" /> <c>スマートフォン</c>は、WalkScapeの標準のおすすめ歩数取得元です。激しいスポーツをする場合は、<icon i="Watch small" /> <c>スマートウォッチ</c>を歩数の取得元にすることをおすすめします。ほとんどのプレイヤーには、<icon i="Phone small" /> <c>スマートフォン</c>が最適です。
+
+        <bp /> <c i=1>歩いている間、歩数はゲーム内でリアルタイムに更新されます。</c>
+
+        <bp /> 歩数をカウントするには、<c>スマートフォンを持ち歩く必要があります</c>。激しいスポーツ中は難しい場合があります。
+      samsungHealth: |-
+        WalkScapeは<c>Samsung Health</c>から歩数を読み取ります。Samsung Health対応のすべての<icon i="Watch small" /><c>ウェアラブル端末</c>の歩数と、<icon i="Phone small" /><c>スマートフォン</c>の歩数がゲームに同期されます。
+
+        <bp /> WalkScapeで歩数をカウントするには、<c i=2>ウェアラブル端末からSamsung Healthに歩数を同期する必要があります</c>。
+
+        <bp /> 歩数をゲームに同期するには、<c>Samsung Health</c>のデータを読み取るための追加の許可が必要です。
+
+        <bp /> ゲームに記録されるのは、Samsung Healthが報告した歩数のみです。
+      watch: |
+        WalkScapeは、<icon i="Watch small" /> <c>スマートウォッチ</c>から<c>ヘルスケア</c>に同期された歩数を読み取ります。メーカーによっては、別のアプリから<c>ヘルスケア</c>へ手動で歩数を同期する必要があります。
+
+        <bp /> WalkScapeで歩数をカウントするには、<c i=2>他のアプリを通じて歩数をヘルスケアへ手動で同期する必要がある場合があります</c>。
+
+        <bp /> <c>ヘルスケア</c>への歩数の同期方法はメーカーによって異なります。追加の設定や技術的な知識が必要になる場合があります。
+
+        <bp /> スマートウォッチを接続するには、ヘルスケアのデータを読み取る追加の権限を許可する必要があります。
+
+        <bp /> ゲームに記録されるのは、スマートウォッチが報告した歩数のみです。
+      watchAndroid: |-
+        WalkScapeは<c>ヘルスコネクト</c>から歩数を読み取ります。<icon i="Watch small" /> <c>スマートウォッチ</c>の歩数を同期するには、FitBit、Garmin Connect、Galaxy Healthなど、歩数を<c>ヘルスコネクト</c>に同期するサードパーティ製アプリをインストールする必要があります。
+
+        <bp /> WalkScapeで歩数をカウントするには、<c i=2>他のアプリを通じて歩数をヘルスコネクトへ同期する必要があります</c>。
+
+        <bp /> <c>ヘルスコネクト</c>への歩数の同期方法はメーカーによって異なります。追加の設定や技術的な知識が必要になる場合があります。
+
+        <bp /> スマートウォッチを接続するには、<c>ヘルスコネクト</c>のデータを読み取る追加の権限を許可する必要があります。
+
+        <bp /> ゲームに記録されるのは、スマートウォッチが報告した歩数のみです。
   leaderboards:
     phrases:
-      totalSteps: 歩数合計
+      totalSteps: 合計歩数
       first: 先頭
       last: 末尾
       me: 自分
       totalLevel: 合計スキルレベル
+      achievementPoints: 実績ポイント
+      everyone: 全員
+      friends: フレンド
+      totalExperience: 合計経験値
+      leaderboards: リーダーボード
+      loadingPage: ページを読み込み中…
+      show: 表示
   faction:
     phrases:
       openFaction: 派閥を開く
       repeatingReward: 繰り返し報酬
+      nextRewardUnlocked: 次の報酬を解放：
+      unclaimedRewards: 未受取の報酬{count}
   location:
     phrases:
       activities: アクティビティ
@@ -128,6 +279,11 @@ singulars:
       showingRoutesFrom: <object id="{from}"/>からの移動先
       routes: ルート
       tapToShowRoutes: タップでルートを表示
+      noActivites: この場所でできるアクティビティはありません。
+      escape: 脱出
+      jobBoard: 依頼掲示板
+      jobs: 依頼
+      noRoutesFromLocation: <object id="{from}"/>からの移動先はありません。
   crafting:
     phrases:
       recipes: レシピ
@@ -136,9 +292,20 @@ singulars:
       requiresMaterial: 素材が必要です。
       rewards: 報酬
       noServiceRequirements: 必要な施設はありません。
+      noMaterials: 現在、クラフトに使える素材がありません。
+      noMaterialsThatCouldBeUsed: 所持品にクラフトに使える素材がありません。
+      requirements: 条件
+      requirementsNotMet: 条件を満たしていません。
+      requiresOneOfTheFollowing: 以下のいずれかの素材が必要です。
+      requiresService: 施設が必要です。
+      showingRecipiesThatUses: このアイテムを使うレシピを表示中
+      specialRecipes: 特別なレシピ
     errors:
       noMaterials: クラフト素材が足りません
       noService: 必要な施設の条件を満たしていません
+      notSameQuality: 素材はすべて上質か、すべて普通にそろえる必要があります
+      recipeNotUnlocked: このレシピは解放されていません
+      skillRequirementsNotMet: スキルの条件を満たしていません
   jobs:
     phrases:
       filters: フィルター
@@ -153,10 +320,103 @@ singulars:
       availableJobs: 受注可能な依頼
       refreshIn: 依頼掲示板の更新まで：
       cannotWithdraw: 現在地<object id="{obj}"/>には銀行がありません。依頼のためにアイテムを引き出すことはできません。
+      abandonJob: 依頼を破棄
+      complete: 達成
+      youMustBeInLocationToCollect: 報酬を受け取るには、<object 
+        id="{obj}"/>と同じ場所にいる必要があります。
+      aJob: 依頼
+      accepted: 受注済み
+      acceptedJobsHere: ここで納品可能：<c>{count}</c>件
+      alternativeOption: '{quality}×{count}'
+      atLocation: <object id="{obj}"/>で受注可能
+      availableJobInfo: 依頼を受けたり達成したりするには、その場所にいる必要があります。
+      boardTitle: 依頼掲示板
+      cannotAcceptMore: これ以上依頼を受けられません。
+      chooseHandIn: 納品するアイテムを選んでください
+      clearFilters: フィルターをすべて解除
+      clearStaged: クリア
+      collectRewards: 報酬を受け取る
+      confirmAndClose: 確定して閉じる
+      confirmBatch: 確定
+      deliver: 納品
+      difficulty:
+        "easy": 簡単
+        "extreme": 至難
+        "hard": 難しい
+        "mediocre": 普通
+      difficultyTitle: 難易度
+      filterAccepted: 進行中
+      filterActionable: ここで可能
+      filterAll: すべての依頼
+      filterCanFulfil: アイテム所持
+      filterHere: ここ
+      filterInProgress: 進行中
+      fromBank: 銀行から
+      give: 渡す
+      handInAt: '{location}で納品'
+      hasNoBank: この場所には銀行がありません。
+      hasNoItemsInBank: 銀行に対象のアイテムがありません。
+      hasNoItemsInInventory: 所持品に対象のアイテムがありません。
+      itemsFromBank: 銀行のアイテム
+      itemsFromInventory: 所持品のアイテム
+      jobAlreadyAccepted: この依頼は受注済みです。
+      moreRewards: ほか<c>{count}</c>件
+      needMore: あと{count}必要
+      noAcceptedJobs: 進行中の依頼はありません。
+      noJobsAvailable: 現在、この場所で受けられる依頼はありません。新しい依頼が出るまで：
+      noJobsMatchFilters: 条件に合う依頼がありません。フィルターをいくつか解除してみてください。
+      notVisited: 未訪問
+      orInstead: または
+      readyFromBank: 納品可能・銀行から{count}
+      readyToGive: 納品可能
+      readyToHandIn: 納品可能
+      refreshesIn: 更新まで：
+      rewardLineCoins: '{amount}コイン'
+      rewardLineItem: '{name}×{count}'
+      rewardLineOther: '{name}'
+      rewardLineReputation: '{name}の評判{amount}'
+      rewardLineXp: '{name}の経験値{amount}'
+      rewardsLabel: 報酬
+      rewardsLabelCount: 報酬（{count}）
+      rewardsTitle: 報酬
+      sort: 並べ替え
+      sortByBoard: 依頼掲示板順
+      sortByProgress: 達成間近順
+      sortEasiest: 簡単な順
+      sortHardest: 難しい順
+      staged: 確定待ち
+      stateTravel: 移動
+      toAbandon: 破棄予定
+      toAccept: 受注予定
+      toHandIn: 納品予定
+      travelToHandIn: 現地で納品
+      travelToJobBoard: <object id="{obj}"/>へ移動
+      unstage: 元に戻す
+      youAreAtLocation: この依頼掲示板の場所にいます。
     dialogs:
       abandonJob:
         text: この依頼を破棄してもよろしいですか？この依頼の進捗と報酬はすべて失われます。
         title: 依頼を破棄
+      leaveUnconfirmed:
+        text: 依頼の変更がまだ確定されていません。閉じる前に確定しますか？それとも破棄しますか？
+        title: 未確定の変更
+    maps:
+      rewardKinds:
+        "factionReputation": 評判
+        "item": アイテム
+        "skillExperience": 経験値
+        "coins": コイン
+    rejections:
+      alreadyAccepted: '{job}はすでに受注済みです。'
+      alreadyTaken: '{job}は今週すでに達成済みです。'
+      counterNotMet: '{job}はまだ達成されていません。'
+      goalBroken: '{job}は、すでに存在しないアイテムを要求しています。'
+      locationNotVisited: '{job}を受けるには、先に依頼掲示板を訪れてください。'
+      noFreeSlots: '{job}を受ける空き枠がありません。先に依頼を納品するか破棄してください。'
+      notAccepted: '{job}は受注が解除されたため、取り消されました。'
+      notApplied: '{job}を変更できませんでした。もう一度お試しください。'
+      notEnoughItems: '{job}を納品するためのアイテムが足りません。'
+      unknownJob: '{job}は掲示板から取り下げられたため、受注が取り消されました。'
   inventory:
     phrases:
       checkBank: 銀行
@@ -166,9 +426,49 @@ singulars:
       longPressTip: <c>ヒント：</c>アイテムのスタックを長押しすると、同じ種類のスタックをすべて選択できます。
       slotsCount: 枠：
       cantBeDropped: このアイテムは捨てられません。
+      noItemEquipped: 装備なし
+      noItemSelected: 未選択
+      abilities: 能力
+      allItemsInUse: これらのアイテムはすべて使用中のため、捨てられません。
+      allSkills: 全スキル
+      areYouSureToDrop: アイテムを捨ててもよろしいですか？捨てたアイテムは二度と戻りません。
+      attributes: 特性
+      cantEquip: 装備できません。
+      claimBlueprint: 設計図を受け取る
+      claimCosmeticDrop: 着せかえを受け取る
+      consumables: 消耗品
+      disableWhenChanging: アクティビティ変更時に無効化
+      dropItems: アイテムを捨てますか？
+      duration: 持続時間
+      durationInSteps: <c>{steps}</c><icon i="Steps" />歩の間有効
+      emptySlot: 空き枠
+      enableWhenBack: 以前使っていたアクティビティの開始時に再び有効化
+      equipToRingOne: 指輪枠1に装備
+      equipToRingTwo: 指輪枠2に装備
+      equipToToolSlot: ツール枠{id}に装備
+      hatchesInto: 孵化すると
+      inUse: 使用中
+      inputAttributes: 投入物の特性
+      itemsInUse: 使用中のアイテムが選択されています。使用中のアイテムは捨てたり銀行に預けたりできません。
+      noConsumableSelected: 消耗品が選択されていません。下から選べます。
+      noConsumables: 所持品に消耗品がありません。
+      noFoodConsumables: 所持品に<hl>食べ物</hl>がありません。
+      noPotionConsumables: 所持品に<hl>ポーション</hl>がありません。
+      oneOrMoreCantBeDropped: 捨てられないアイテムが1つ以上あります。
+      requirementsNotMet: 条件を満たしていません。
+      requires: 必要
+      selectedConsumable: 選択中の消耗品
+      selectedStacks: <c>{stacks}</c>スタックを選択中
+      slots: 枠<c>{slots}</c>
     info:
       noItemsFound: 所持品にこの枠に合うアイテムがありません。
       noItemSelected: アイテムが選択されていません。\n\nリストからアイテムを選ぶと、現在のアイテムと比較して装備できます。
+      noItemEquipped: 装備中のアイテムはありません。\n\nリストからアイテムを選んで「装備」を押すと装備できます。
+    options:
+      expandInventory: 所持品を拡張
+      showConsumables: 消耗品を表示
+      showGear: 装備を表示
+      showMaterials: 素材を表示
   journal:
     phrases:
       jobs: 依頼
@@ -178,12 +478,20 @@ singulars:
   attributeListing:
     phrases:
       allAttributes: すべての特性
+      andMoreItems: <bp />ほか<c>{count}</c>件
+      noAttributes: 有効な特性はありません。
+      noAttributesTip: 装備、ツール、その他から得られる有効な特性がないか、フィルターに一致する特性がありません。
+      overlevelingFromAgility: <object id="agility" />レベル<c>{level}</c>による。
+      overlevelingWithNumber: スキルレベルが条件を<c>+{level}</c>上回っています。
     options:
       showInactiveAttributes: 無効な特性を表示
   bank:
     phrases:
       withdraw: 引き出す
       youAreNotAtABank: <c>今いる場所には銀行がありません</c>。銀行は、銀行のある場所へ移動すると使えます。
+      deposit: 預ける
+      noItemsBank: 銀行にアイテムがありません。
+      noItemsInventory: 所持品にアイテムがありません。
     defaultLayout:
       categories:
         gearPrimary: メイン
@@ -193,12 +501,306 @@ singulars:
         logs: 丸太
         plants: 植物
         processed: 加工品
+        gearCape: マント
+        toolsHunting: 狩り
+        toolsTailoring: 裁縫
+        toolsTrinketry: 細工
+        arrows: 矢
+        bars: インゴット
+        cookedFish: 調理済みの魚
+        curiosity: 珍品
+        drinks: 飲み物
+        fishingBaits: 釣り餌
+        foods: 食べ物
+        gearBack: 背中
+        gearChest: 胴体
+        gearFeet: 足
+        gearHands: 手
+        gearHead: 頭
+        gearLegs: 脚
+        gearNeck: 首
+        gearRings: 指輪
+        gems: 宝石
+        materialsMisc: その他
+        ores: 鉱石
+        petEggs: ペットの卵
+        planks: 板材
+        rawFish: 生魚
+        toolsAgility: 俊敏性
+        toolsCarpentry: 木工
+        toolsCooking: 調理
+        toolsCrafting: クラフト
+        toolsFishing: 釣り
+        toolsForaging: 採集
+        toolsGlobal: 全般
+        toolsMining: 採掘
+        toolsRegional: 地域
+        toolsSmithing: 鍛冶
+        toolsTraveling: 移動
+        toolsWoodcutting: 伐採
+        trinkets: 小物
+      tabs:
+        consumables: 消耗品
+        gear: 装備
+        materials: 素材
+        misc: その他
+        tools: ツール
     layout:
       reorder: 並べ替え
+      sortModes:
+        defaultOrder: デフォルト
+        alphabetical: 名前順
+        coinValue: コイン価値
+        levelRequirement: 必要レベル
+        mostRecent: 最近
+        quantity: 数量
+        rarity: レアリティ
+      actionDiscardChanges: 変更を破棄
+      actionKeepEditing: 編集を続ける
+      actionLeaveAndSave: 保存して閉じる
+      actionLeaveAndTransfer: 反映して閉じる
+      actionLeaveWithoutSaving: 保存せずに閉じる
+      actionLeaveWithoutTransferring: 取引せずに閉じる
+      actionSaveChanges: 変更を保存
+      activeLayout: 使用中
+      addCategory: カテゴリーを追加
+      addTab: タブを追加
+      applyComplete: 銀行取引の反映完了
+      applyNotAtBank: 引き出すには銀行にいる必要があります
+      applyNotAtBankDeposit: 預けるには銀行にいる必要があります
+      applyWithdrawals: 完了
+      blankTabName: アイテム
+      cannotDeleteLastTabBody: タブは少なくとも1つ必要です。
+      cannotDeletePrimaryTabBody: これは未整理のアイテムが入るデフォルトのタブです。削除できません。
+      cannotDeleteTabBody: 削除できるのは空のタブのみです。先にアイテムを移動するか取り除いてください。
+      cannotDeleteTabTitle: タブを削除できません
+      changesSaved: 変更の保存完了
+      chooseLayout: レイアウトを選択
+      clearAllFilters: フィルターをすべて解除
+      createFromBlank: 空のレイアウト
+      createFromBlankHint: 自分で整理するための空のタブ1つ
+      createFromDefault: デフォルトのレイアウト
+      createFromDefaultHint: デフォルト配置のコピー
+      createFromImport: クリップボードからインポート
+      createFromImportHint: エクスポートしたレイアウトや受け取ったレイアウトを貼り付け
+      createFromTitle: 新しいレイアウトの作成元
+      createLayoutTitle: 新しいレイアウト
+      decrease: '{count}減らす'
+      defaultHint: いつでも使えるデフォルトの銀行レイアウトです。
+      defaultName: デフォルト
+      deleteCategoryBody: このカテゴリーのアイテムは「未分類」に移動されます。
+      deleteCategoryTitle: カテゴリーを削除しますか？
+      deleteLayoutBody: '{name}は完全に削除されます。'
+      deleteLayoutTitle: レイアウトを削除しますか？
+      deleteTab: タブを削除
+      deleteTabBody: このタブは銀行から削除されます。
+      deleteTabTitle: タブを削除しますか？
+      depositAvailable: 所持品に{count}個
+      depositComplete: 銀行への預け入れ完了
+      depositNotAtBank: 銀行にいないときはアイテムを預けられません
+      depositStaged: '{count}個準備済み'
+      depositedAll: 全アイテムの預け入れ完了
+      discardChangesBody: 銀行のレイアウトに未保存の変更があります。今離れると変更は破棄されます。
+      discardChangesTitle: 変更を破棄しますか？
+      editBlockedPending: 編集する前に、準備済みのアイテムを引き出してください
+      editCategory: カテゴリーを編集
+      editTab: タブを編集
+      emptyBank: 銀行は空です
+      emptySlot: 空きレイアウト枠{index}/{total}
+      emptyTab: ここにはまだアイテムがありません。何かを預けると、ここにアイテムが表示されます。
+      exitEditBody: 銀行のレイアウトに未保存の変更があります。
+      exitEditTitle: 編集を完了しますか？
+      exitWithdrawBody: 引き出し準備済みで、まだ引き出していないアイテムがあります。今離れるとアイテムは銀行に戻ります。
+      exitWithdrawTitle: 引き出さずに終了しますか？
+      export: エクスポート
+      filterAttributeNames:
+        bonusExperience: ボーナス経験値
+        bonusMoney: ボーナスコイン
+        chestFind: 宝箱ドロップ率
+        doubleAction: アクション2倍
+        doubleItem: アイテム倍増
+        doubleRewards: 報酬2倍
+        dropAsFine: 上質発見
+        extraLootRolls: 戦利品の追加抽選
+        findBirdNests: 鳥の巣ドロップ率
+        findCollectibles: コレクションドロップ率
+        findGems: 宝石ドロップ率
+        fineMaterialFind: 上質素材出現
+        fineMaterialOutcome: 上質品となる確率
+        inventorySpace: 所持品容量
+        noMaterialsConsumed: 素材消費なし
+        qualityOutcome: クラフト品質
+        randomEncounters: ランダムエンカウント
+        rollSpecialTable: 特殊アイテム抽選
+        skillLevel: スキルレベル
+        stepsRequired: 所要歩数
+        swapItem: アイテム入れ替え
+        travelingDistance: 移動距離
+        workEfficiency: 作業効率
+      filterAttributesTitle: 特性
+      filterEnable: フィルターを有効化
+      filterGlobalTitle: 全般
+      filterHighestQuality: 最高品質のみ
+      filterMiscTitle: その他
+      filterNoResults: フィルターに合う結果がありません
+      filterQualityTitle: 品質
+      filterRareEgg: レア版の卵
+      filterSkillsTitle: スキル
+      filterTitle: アイテムの絞り込み
+      filterTraveling: 移動
+      filterTypesTitle: アイテム種別
+      filters:
+        add: フィルターを追加
+        cancel: キャンセル
+        empty: フィルターはまだありません
+        kindGearType: 装備種別
+        kindGlobal: 全般
+        kindItemType: アイテム種別
+        kindKeyword: キーワード
+        kindRegional: 地域
+        kindSkill: スキル
+        labelGearType: 装備種別：{value}
+        labelGlobal: 全般
+        labelItemType: アイテム種別：{value}
+        labelKeyword: キーワード：{value}
+        labelRegional: 地域
+        labelSkill: スキル：{value}
+        noMatches: 該当なし
+        search: '{kind}を検索'
+        title: フィルター
+      importFailed: クリップボードに有効なレイアウトが見つかりません。
+      increase: '{count}追加'
+      inspect: 準備済みの取引を確認
+      inspectDepositing: 預け入れ
+      inspectEmpty: 準備済みのアイテムはありません
+      inspectInventory: 所持品：{used}/{max}枠
+      inspectSummary: '{stacks}スタック・{items}個'
+      inspectTitle: 準備済みの取引
+      inspectWithdrawing: 引き出し
+      inventoryEmpty: 所持品は空です
+      inventoryFilterShowFavorited: お気に入りを表示
+      inventoryFilterShowLocked: ロック中を表示
+      inventoryFilterTitle: 所持品の絞り込み
+      inventoryFilterTypesTitle: アイテム種別
+      inventoryFilterVisibilityTitle: 表示
+      inventoryTitle: 所持品
+      itemsReassigned: フィルターに合わせて並べ替え完了
+      layoutCreated: レイアウトの作成完了
+      layoutDeleted: レイアウトの削除完了
+      layoutExported: レイアウトをクリップボードにコピー
+      layoutsTitle: レイアウト
+      leaveEditsBody: 銀行のレイアウトに未保存の変更があります。
+      leaveEditsTitle: 編集を終了しますか？
+      leaveTransactionsBody: 移動準備済みで、まだ完了していないアイテムがあります。
+      leaveTransactionsTitle: 銀行を離れますか？
+      narrowedDragHint: 
+        アイテムは他のカテゴリーやタブにドラッグできます。カテゴリー内で並べ替えるには、検索、フィルター、ソートをクリアしてください。
+      newCategory: 新しいカテゴリー
+      newTab: 新しいタブ
+      noItemsYet: アイテムはまだありません
+      options: オプション
+      picker:
+        confirm: 確定
+        lockItemsDesc: 自動整理のとき、このカテゴリーのアイテムを動かしません。
+        lockItemsLabel: アイテムを固定
+        nameLabel: 名前
+        preview: プレビュー
+        rowBackground: 背景
+        rowColour: 色
+        rowFilters: フィルター
+        rowIcon: アイコン
+        rowName: 名前
+        searchIcons: アイコンを検索
+        sectionBackgroundTitle: 背景を選択
+        sectionColourTitle: 色を選択
+        sectionFiltersTitle: フィルター
+        sectionIconTitle: アイコンを選択
+        sectionNameTitle: 名前を編集
+        shapeCircle: 円
+        shapeNone: なし
+        shapeRoundedRect: 角丸
+        shapeSquare: 四角
+        showIfEmptyDesc: アイテムがないときもこのカテゴリーを表示します。
+        showIfEmptyLabel: 空でも表示
+        valueNone: なし
+      processing: |-
+        処理してクラウドに保存しています
+
+        しばらくお待ちください…
+      rememberLeaveAndSave: 今後は確認せずに保存
+      rememberLeaveAndTransfer: 今後は確認せずに反映
+      rename: 名前を変更
+      renameLayout: レイアウト名を変更
+      renameLayoutTitle: レイアウト名を変更
+      reorderBlockedActive: アイテムを並べ替えるには検索、フィルター、ソートをクリアしてください
+      reorderBlockedBoth: アイテムを並べ替えるには検索とフィルターをクリアしてください
+      reorderBlockedFilter: アイテムを並べ替えるにはフィルターを解除してください
+      reorderBlockedSearch: アイテムを並べ替えるには検索をクリアしてください
+      reorderBlockedSort: アイテムを並べ替えるにはソートを解除してください
+      savingLayout: |-
+        銀行のレイアウトをクラウドに保存しています
+
+        しばらくお待ちください…
+      searchNoResults: 検索結果がありません
+      settingAlwaysSaveEdits: 離れるときにレイアウト変更を自動保存
+      settingAlwaysSaveTransactions: 離れるときに取引を自動確定
+      settingAlwaysStartCollapsed: 常に折りたたんで開始
+      settingAnimateCollapse: 折りたたみアニメーション
+      settingCondensedList: リストをコンパクト表示
+      settingConfirmBeforeApply: 完了前に確認
+      settingGridColumns: グリッドの列数
+      settingLockUnfilteredCategories: フィルターなしのカテゴリーでアイテムを固定
+      settingShowCategoryQuantity: カテゴリーのアイテム数を表示
+      settingShowFavorites: お気に入りマークを表示
+      settingShowFavoritesTab: 「お気に入り」タブを表示
+      settingShowGradients: アイテムのグラデーションを表示
+      settingShowMostRecentTab: 「最近」タブを表示
+      settingShowPlaceholders: 編集モードでプレースホルダーを表示
+      settingShowTabQuantity: タブのアイテム数を表示
+      settingShowTypeIcons: アイテム種別アイコンを表示
+      settingSwapTapActions: タップと長押しを入れ替え
+      settingsBehaviorTitle: 動作
+      settingsConfirmationsTitle: 確認
+      settingsDisplayTitle: 表示
+      settingsEmpty: その他の設定は近日追加予定です。
+      settingsResetView: 表示をリセット
+      settingsTitle: 銀行の設定
+      slotName: レイアウト{index}
+      slotsFull: レイアウト枠がすべて埋まっています。空けるには1つ削除してください。
+      sortAscending: 昇順
+      sortDescending: 降順
+      sortModesTitle: 並び順
+      sortTitle: アイテムの並べ替え
+      switchBlockedEditing: レイアウトを切り替える前に編集を終えてください
+      switchLayout: レイアウト切り替え
+      tabFavorites: お気に入り
+      tabMostRecent: 最近
+      uncategorized: 未分類
+      withdrawAvailable: 銀行に{count}個
+      withdrawComplete: 所持品への引き出し完了
+      withdrawLimit: 一度に引き出せるのは最大{count}個です
+      withdrawNotAtBank: 銀行にいないときはアイテムを引き出せません
+      withdrawStaged: '{count}個準備済み'
+    multiSelect:
+      depositSelected: 預ける
+      deselectAll: すべて選択解除
+      moveHint: 
+        複数選択モードでは、タップで複数のアイテムを一度に選択できます。編集モードではドラッグで整理でき、カテゴリー見出しのメニューから別のカテゴリーへ移動することもできます。
+      moveSelectedHere: '{count}個をここへ移動'
+      selectAll: すべて選択
+      selectedCount: '{count}個選択中'
+      withdrawSelected: 引き出す
   abilities:
     phrases:
       abilities: 能力
       holdToUse: 長押しで使用
+      alreadyHere: すでに<object id="{location}"/>にいます。この能力でここへ移動することはできません。
+      cannotUseMore: この能力は使用できません。すでにこの能力の効果を受けていて、最大持続時間を超えてしまう可能性があります。
+      holdToCast: 長押しで発動
+      lastsFor: 効果時間：
+      noAction: アクションなし
+      useAbility: 能力を使う
+      useConsumable: 消耗品を使う
     info:
       youHaveNoAbilities: 
         <hl>能力を持っていません</hl>。ゲーム内の一部の装備には能力が付いており、使うと即座に効果を得られます。使用後はクールダウンがあります。
@@ -210,6 +812,14 @@ singulars:
       toolSlots: ツール枠
       noItemSelected: 未選択
       noItemEquipped: 装備なし
+      combatModifiers: バトル補正
+      comparedItem: （比較中のアイテム）
+      noCombatModifiers: 装備中のアイテムによるバトル補正はありません。
+      noPermanentModifiers: 永続補正はありません。
+      noSkillModifiers: 装備中のアイテムによるスキル補正はありません。
+      permanentModifiers: 永続補正
+      selectedItem: （選択中のアイテム）
+      skillModifiers: スキル補正
     info:
       gearInfo: 
         装備を身につけると、キャラクターの特性が向上します。下の装備枠をタップすると、所持品からその枠に装備できるアイテムを確認できます。
@@ -225,6 +835,8 @@ singulars:
       totalProgressUnlocks: 総合進捗の解放
       notUnlocked: 未解除の実績
       unclaimedRewards: '未受取の報酬： '
+      collectiblesCount: コレクション<icon i="Achievement Point"/><c i=0>{count}</c><c
+        i=1>/{maxCount}</c>
     info:
       collectibleItems: コレクションアイテムは、主にアクティビティで手に入るレアドロップです。<c 
         i=0>コレクション1つにつき</c><icon i="Achievement Point"/><c i=1>実績ポイント</c>を<c 
@@ -254,10 +866,71 @@ singulars:
       restart: 再起動
       loadingGame: ゲームを読み込み中…しばらくお待ちください！
       pleaseWait: お待ちください…
+      accountPage: アカウントページ
+      areYouAbsolutelySure: 本当によろしいですか？この操作を行うと、キャラクターは完全に失われます。
+      areYouSureYouWantToDelete: <hl>{name}</hl>を削除してもよろしいですか？
+      authenticating: 認証中…
+      chooseCharacter: キャラクターを選ぶか、新しく作成してください。
+      createCharacter: 新しいキャラクターを作成
+      deleteWord: DELETE
+      deletingCharacter: キャラクターの削除は<hl>取り消せません</hl>。
+      dontDoIt: 迷っている場合は、やめておきましょう。
+      downloadingContent: 新しいゲームコンテンツをダウンロード中
+      downloadingLocalisations: 最新の翻訳データをダウンロード中
+      email: メールアドレス／ユーザー名
+      googlePlay: Google Playでアップデート
+      iAmSure: 削除する
+      ifYouAreSure: 本当によろしければ、欄に<c>DELETE</c>と入力して「次へ」を押してください。
+      logIn: ログイン
+      logOut: ログアウト
+      lostInternet: デバイスのインターネット接続が切れました。接続を待っています…
+      noBetaAccess: ベータ版へのアクセス権がありません。
+      noInternet: インターネットに接続されていません
+      password: パスワード
+      pleaseEnterCredentials: WalkScapeのアカウント情報を入力してください。
+      register: 新規登録
+      support: ゲームを支援
+      testFlight: 最新バージョンは<c>TestFlight</c>からダウンロードできます。
+      welcomeToWalkscape: WalkScapeへようこそ、<hl>見知らぬ人</hl>。ログインしてください。
     loadingStates:
       awaitingForRemoveConfig: リモート設定を待機中
       processingStepHistory: 歩数履歴を処理中
       startingToLoadGame: ゲームの読み込みを開始
+      authenticating: 認証中
+      changingMainCharacter: メインキャラクターを変更中
+      initializingGameData: ゲームデータを初期化中
+      loadingDevicePermissions: デバイスの権限を読み込み中
+      loadingGameData: ゲームデータを読み込み中
+      loadingGuideState: ガイドの状態を読み込み中
+      loadingLocalStorage: ローカルストレージを読み込み中…
+      loadingLocaleState: 言語設定を読み込み中
+      loadingPlayerData: プレイヤーデータを読み込み中
+      loadingStepHistoryData: 歩数履歴データを読み込み中
+      loadingSteps: 歩数を読み込み中
+      precomputing: ゲームデータを事前計算中
+      reportingErrorToSentry: Sentryにエラーを報告中
+      settingUpCensusManager: 統計マネージャーを準備中
+      settingUpOnlineSettingsManager: オンライン設定マネージャーを準備中
+      settingUpPlayerMetadata: プレイヤーのメタデータを準備中
+      settingUpStepManager: 歩数マネージャーを準備中
+      settingUpTutorialManager: チュートリアルマネージャーを準備中
+      spawningIsolate: アイソレートを生成中…
+      startingAuthProcess: 認証プロセスを開始
+      startingErrorManagerProcess: エラーマネージャーのプロセスを開始
+      startingEventManagerProcess: イベントマネージャーのプロセスを開始
+      startingGameManagerProcess: ゲームマネージャーのプロセスを開始
+      startingNetworkProcess: ネットワークプロセスを開始
+      startingNotificationManagerProcess: 通知マネージャーのプロセスを開始
+      startingOTAManagerProcess: アセットマネージャーのプロセスを開始
+      startingPlayerManagerProcess: プレイヤーマネージャーのプロセスを開始
+      startingProcesses: ゲームプロセスを開始
+      startingSentry: Sentryを起動中…
+      startingSettingsManagerProcess: 設定マネージャーのプロセスを開始
+      startingTimeManagerProcess: 時刻マネージャーのプロセスを開始
+      updatingStepReadTime: 歩数の読み取り時刻を更新中
+    isolates:
+      mainIsolate: メインアイソレート
+      workerIsolate: ワーカーアイソレート
   gearSets:
     phrases:
       gearSets: 装備セット
@@ -266,6 +939,26 @@ singulars:
       copyCurrentlyEquippedGear: 現在の装備をコピー
       tools: ツール
       reorderGearSets: 装備セットを並べ替え
+      level: 'Lv. '
+      default: デフォルト
+      forActivities: 'アクティビティ： '
+      forRecipes: 'レシピ： '
+      forSkill: 'スキル： '
+      gear: 装備
+      hideItems: アイテムを非表示
+      importedGearSetDefaultName: インポートした装備セット
+      name: 名前
+      noActivitiesSelected: アクティビティが選択されていません
+      noRecipesSelected: レシピが選択されていません
+      noSkillSelected: スキルが選択されていません
+      noStatSelected: 特性が選択されていません
+      optionsAndFilters: オプションとフィルター
+      showAttributes: 特性を表示
+      showItems: アイテムを表示
+      sortBy: '並び順： '
+      toolSlot: ツール枠
+      unequipGear: 装備を外す
+      unequipTools: ツールを外す
     info:
       gearSetsListDesc: ここで装備セットを管理できます。<c 
         i=0>新しく作成</c>する場合は、下のボタンを押してください。新しい装備セットを作成するときに、<c 
@@ -274,9 +967,20 @@ singulars:
         i=0>新規作成</c>ボタンを押して、最初の装備セットを作成しましょう。
       gearSetsDescription: 装備セットを使うと、さまざまな装備をすばやく切り替えられます。
       gearSetReorderDesc: 下のリストでドラッグ＆ドロップすると、装備セットを並べ替えられます。
+      gearSetManageDesc: 装備したい装備セットを下から選んでください。装備セットの作成、インポート、編集は<c 
+        i=0>管理</c>から行えます。
+      gearSetManageShortDesc: 装備セットの作成、インポート、編集は<c i=0>管理</c>から行えます。
+      noGearSets: 装備セットはまだ作成されていません。
+      noGearSetsList: 装備セットはまだありません。<c i=0>管理</c>を選ぶと、装備セットを作成またはインポートできます。
+      youDontHaveAnyItems: 
+        アイテムがありません。この種類のアイテムが未発見か未所持、またはフィルターや検索に一致するものがありません。
+    errors:
+      duplicateItem: このアイテムはすでに装備セットにあります
+      keywordError: 装備セットにすでにあります：<object id="{keyword}" />
   currencies:
     phrases:
       goldCoins: 金貨
+      currencies: 通貨
     info:
       noCurrencies: 
         現在、通貨を持っていません。通貨は<c>ギルド</c>、<c>謎の商人</c>、その他の<c>特別な入手元</c>から獲得できます。
@@ -292,10 +996,24 @@ singulars:
       playerCharacter: 自分のキャラクターを表示
       regions: 地域を表示
       serviceIcons: 施設アイコンを表示
+      routes: ルートを表示
     phrases:
       buildings: 建物
       noActivities: この場所でできるアクティビティはありません。
       services: 施設
+      youAreInspectingFromMap: 
+        <c>ワールドマップから閲覧中</c>です。操作するには、その場所に行き、場所のメイン画面から開く必要があります。
+      currentLocation: 現在地
+      activities: アクティビティ
+      afterExploring: この場所を探索すると、見どころが表示されるようになります。
+      changeRouteWarning: ルートを変更すると、現在の移動がキャンセルされ、前の場所に戻ります。よろしいですか？
+      information: 情報
+      pointsOfInterest: 見どころ
+      route: ルート
+      routeFromTo: <location i="{fromID}"/>から<location i="{toID}"/>へ
+      routeRequirementsNotMet: 選択した経路に、条件を満たしていないルートがあります：
+      youHaveNotExplored: この場所はまだ探索していません。一度訪れると、この場所の情報が表示されます。
+      youreHere: 現在この場所にいます。
   announcements:
     phrases:
       unread: 未読
@@ -311,12 +1029,38 @@ singulars:
         href="https://wiki.walkscape.app/wiki/Localization">翻訳ガイド</a>を見て、ゲームをさらに多くの言語に翻訳したり、今ある翻訳を広げたりするのを手伝ってください。ご協力をお待ちしています！❤️
       percentExplanation: '%は翻訳済みの割合を示します。'
       youCanChangeAnyTime: 言語は<c>ゲーム設定</c>からいつでも変更できます。
+      grammaticalGenderExplanation: 選んだ文法上の性によって、ゲームのUIテキストでの呼びかけ方が変わります。
+      selectGrammaticalGender: 文法上の性を選択
   mailbox:
     phrases:
       mailbox: 郵便受け
       noMessages: 郵便受けにメッセージはありません。
+      alreadyClaimed: 受け取り済み
+      noMessage: （本文なし）
+      noSubject: （件名なし）
+      notAtMailbox: 郵便受けがない場所
     info:
       notAtMailbox: 現在地に郵便受けがありません。郵便は郵便受けのある場所でのみ受け取れます。郵便受けはすべての銀行にあります。
+    messages:
+      birthday1:
+        subject: 1歳のお誕生日おめでとう！
+        text: お誕生日おめでとう！お祝いにささやかな贈り物を用意したよ！\n\n――ハーバート
+      birthday2:
+        subject: 2歳のお誕生日おめでとう！
+        text: また1年が過ぎたね！2歳のお誕生日を祝して、ささやかな贈り物だよ！\n\n――ハーバート
+      birthday3:
+        subject: 3歳のお誕生日おめでとう！
+        text: おやおや、もう3歳か！闇に屈しちゃいけないよ。お偉方に負けないように、これを贈ろう。\n\n――ハーバート
+      tradeCompleted:
+        subject: '{characterName}との取引が完了'
+        text: <c><bold>{characterName}</bold></c>との取引交渉が無事成立しました！<action 
+          id="receipt">明細を見る</action>\n\nオファーの見返りとして受け取ったもの：
+        textNothingReceived: 
+          <c><bold>{characterName}</bold></c>との取引交渉が無事成立しました！<action 
+          id="receipt">明細を見る</action>\n\n見返りとして受け取ったものはありません。
+      tradeRejected:
+        subject: '{characterName}との取引が不成立'
+        text: <c><bold>{characterName}</bold></c>との取引交渉は拒否され、オファーは返却されました。
   social:
     phrases:
       manageFriends: ソーシャル管理
@@ -337,11 +1081,106 @@ singulars:
       noEggIsHatching: 孵化中のペットの卵はありません。ペットの卵を選んで<c>孵化を始めましょう</c>！
       noPets: ペットがいません。ペットの卵を見つけて孵化させると、ペットを手に入れられます。
       noEggs: 受け取ったペットの卵がありません。
+      xpToNextLevel: 次のレベルまでのXP
+      abilities: 能力
+      actionsToHatch: 孵化までのアクション数
+      actionsToNextLevel: 次のレベルまでのアクション数
+      attributes: 特性
+      canEvolve: 成長可能
+      canHatch: 孵化可能
+      changePet: ペットを変更
+      claimPet: ペットを受け取る
+      claimedAt: 受け取り日
+      currentLevelProgress: 現在のレベルの進捗
+      currentXp: 現在のXP
+      currentlyHatching: 孵化中
+      destroy: 破壊
+      dismissPet: ペットを戻す
+      egg: 卵
+      evolve: 成長
+      hasEvolved: <c>{name}</c>が成長して<petStage id="{stage}"/>になりました！
+      hasHatched: <c>{name}</c>が孵化して<petStage id="{stage}"/>になりました！
+      hatchedAt: 孵化日
+      hatchingProgress: 孵化の進捗
+      isAdvancing: <c>{name}</c>が成長中！
+      isHatching: <c>{name}</c>が孵化中！
+      level: Lv.<c>{level}</c>
+      maxLevel: 最大レベル
+      maxLevelProgress: 最大レベルまでの進捗
+      nextLevel: 次のレベル
+      noEggSelected: 卵が選択されていません
+      noEggsFound: 検索に一致する卵が見つかりません。
+      noPetSelected: ペットが選択されていません
+      noPetsFound: 検索に一致するペットが見つかりません。
+      openHatching: 孵化を開く
+      openPets: ペットを開く
+      ownedFor: 所有期間
+      pet: ペット
+      requirementsToGainXPNeeded: <c>{name}</c>がXPを獲得するには、次の条件を満たす必要があります：
+      requirementsToGainXPNotMet: <c>{name}</c>はXPを獲得できません
+      requirementsToHatchNeeded: <c>{name}</c>が孵化するには、次の条件を満たす必要があります：
+      requirementsToHatchNotMet: <c>{name}</c>は孵化できません
+      retire: 引退
+      summonedPet: 召喚中のペット
+      totalXp: 合計XP
+      unlocked: 解放済み
+      unlockedAt: 解放条件
+      xpToHatch: 孵化までのXP
+      xpToMaxLevel: 最大レベルまでのXP
   queue:
     suggestedOptions:
       startActivity: アクティビティ
       startCrafting: クラフト
       startTraveling: 移動
+    types:
+      traveling: 移動
+      activity: アクティビティ
+      crafting: クラフト
+    options:
+      cancelGearSetSwitch:
+        desc: この行動で選択した装備セットの切り替えをキャンセルします。
+        text: 装備セット切り替えをキャンセル
+      cancelSummonPet:
+        desc: この行動のペット召喚をキャンセルします。
+        text: ペット召喚をキャンセル
+      depositUnlockedItems:
+        desc: 通過する場所のどこかに銀行があれば、所持品のロックしていないアイテムをすべて銀行に預けます。
+        text: ロックしていないアイテムを預ける
+      removeFromQueue:
+        desc: この行動と、それ以降のすべての行動をキューから削除します。
+        text: キューから削除
+      summonPet:
+        desc: この行動を始める前にペットを召喚します。
+        text: ペットを召喚
+      switchGearSet:
+        desc: この行動を始める前に、選択した装備セットに切り替えます。
+        text: 装備セットを切り替え
+      withdrawGearSet:
+        desc: 通過する場所のどこかに銀行があれば、銀行から装備セットを引き出します。
+        text: 装備セットを引き出す
+    phrases:
+      activityInLocation: <object id="{location}"/>で<object id="{activity}"/>
+      forXActions: <c>{count}</c>回実行
+      inputNotMet: 投入物の条件を満たしていません
+      noGearSetFound: 選択した装備セットが見つかりません。削除しましたか？
+      noPathFound: 目的地までの経路が見つかりません。
+      petNotFound: 選択したペットが見つかりません。引退させましたか？
+      queue: キュー
+      queuedActions: キュー中の行動
+      summoningPet: ペット<playerPet id="{pet}" />を召喚中
+      switchingToGearSet: 装備セット<c>{name}</c>に切り替え中
+      travelingTo: <object id="{from}"/>から<object id="{to}"/>へ
+      unknownError: 不明なエラーが発生しました。
+      untilInventoryFull: 所持品がいっぱいになるまで実行
+    suggestions:
+      activity:
+        onceAllActionsAreCompleted: すべてのアクションが完了したら、何か行いますか？
+        onceInventoryIsFull: 所持品がいっぱいになったら、何か行いますか？
+      crafting:
+        onceAllItemsAreCrafted: すべてのアイテムを作り終えたら、何か行いますか？
+        onceCertainRarityIsCrafted: 特定のレアリティのアイテムを作るか素材を使い切ったら、何か行いますか？
+      traveling:
+        onceYouArriveTo: <object id="{location}"/>での行動をキューに追加しますか？
   rumors:
     phrases:
       rumorsFromCharacter: <c>{characterName}</c>から聞いたうわさ
@@ -351,6 +1190,23 @@ singulars:
     phrases:
       actionsCompleted: 完了した回数
       whileYouWereAway: 不在中の成果
+      actionCancelled: アクション中止
+      consumablesUsed: 使用した消耗品
+      fromAttribute: 特性{attribute}から
+      fromProc: <c>{proc}</c>から
+      fromSource: <object id="{source}"/>から
+      gearSetDoesNotExist: その装備セットはもう存在しません
+      inputsUsed: 使用した投入物
+      none: なし
+      petDoesNotExist: ペットが存在しないため、召喚できませんでした。
+      startedActivityNoLocation: アクティビティ<object id="{activity}"/>を開始
+      startedNewActivity: <object id="{location}"/>でアクティビティ<object 
+        id="{activity}"/>を開始
+      stepsWhileYouWereAway: 不在の間の歩数
+      swapConverted: 変換済み
+      switchedToGearSet: 装備セット<c>{name}</c>に切り替え
+      switchedToImportedGearSet: インポートした装備セットに切り替え
+      switchedToPet: <playerPet id="{pet}"/>を召喚
   shop:
     phrases:
       buying: 購入
@@ -363,9 +1219,235 @@ singulars:
     phrases:
       trade: 取引
       restockIn: '入荷まで： '
+      total: 合計
+      buying: '{amount}購入'
+      selling: '{amount}売却'
   tools:
     phrases:
       lockedToolSlot: <c>キャラクターレベル{level}</c>で解放されるツール枠です。
+      emptyToolSlot: 空きツール枠
+      noToolEquipped: この枠にはツールが装備されていません。
+  bankStatistics:
+    phrases:
+      coins: コイン
+      statistics: 統計
+      trades: 取引
+      trading: 取引
+      bankWealth: 銀行の資産
+      coinsEarnedSelling: 売却で得たコイン
+      coinsSpentBuying: 購入に使ったコイン
+      coinsTraded: 取引したコイン（純額）
+      collection: コレクション
+      collectionProgress: '{total}個中{owned}個のアイテムを所有'
+      creditRating: 信用格付け
+      earnedWealth: 獲得した資産
+      earnings: 収益
+      fromTrades: 取引から
+      gearRarity: レアリティ別の装備とツール
+      given: 引き渡し
+      historyEmpty: 資産の推移はここから記録されます。
+      incomeFromSelling: 売却収入
+      inventoryWealth: 所持品と装備中
+      itemCount: '{count}個'
+      itemTypes: 所有アイテムの分類
+      itemsOwned: 所有アイテム総数
+      lifetimeGiven: 取引で渡した総額
+      lifetimeReceived: 取引で受け取った総額
+      maxTier: 最高ランクに到達しました！
+      mostValuable: 最も価値の高いアイテム
+      netEarnings: 純利益
+      netWorth: 純資産
+      nextTier: 次：{tier}
+      nextTierLabel: 次
+      noChange: 変化なし
+      periodDay: 日
+      periodMonth: 月
+      periodWeek: 週
+      received: 受け取り
+      sinceDay: 昨日から
+      sinceMonth: 先月から
+      sinceWeek: 先週から
+      thisDay: 今日
+      thisMonth: 今月
+      thisWeek: 今週
+      title: 銀行統計
+      topGiven: 渡した最も高価なもの
+      topReceived: 受け取った最も高価なもの
+      totalWealth: 総資産
+      tradeBalance: 取引収支
+      tradeBalanceNow: 現在の価格での取引収支
+      tradeBalancePlayers: プレイヤー間の取引
+      uniqueItems: 所有アイテムの種類数
+      usedUp: 消費した資産
+      wealthComposition: 資産の内訳
+      wealthHistory: 資産の推移
+  mysteriousMerchant:
+    phrases:
+      buyItems: アイテムを購入
+      sellItems: アイテムを売却
+      buy: 購入
+      buyWithChips: チップで購入
+      buyingPrice: '{rarity}の買値'
+      noChestSelected: 宝箱が選択されていません。
+      ownedCurrency: 所持通貨
+      purchaseForTokens: トークンで購入
+      sell: 売却
+      sellFromBank: 銀行から売却
+      sellFromInventory: 所持品から売却
+      sellingPrice: '{rarity}の売値'
+      totalBuyingPrice: <c>{amount}</c>個のアイテムの購入合計
+      totalSellingPrice: <c>{amount}</c>個のアイテムの売却合計
+      trade: 取引
+      tradeChestChosen: 宝箱アイテムを取引
+      tradeChestItems: 宝箱アイテムを取引
+      tradingChestItem: 宝箱アイテムを取引中
+    dialogue:
+      chestChosen: ほう、<object 
+        id="{chest}"/>のアイテムを取引したいと。さすがお目が高い！では、<c>銀行</c>や<c>所持品</c>から取引したいアイテムがあればお知らせください。<c>宝箱チップ</c>でのお買い物もどうぞ！
+      chooseChest: 賢明なご判断です！どの宝箱の<c>アイテムを取引</c>なさいますか？
+      greeting: <player 
+        />さん、お会いできてうれしいですよ！<c>珍しいアイテム</c>や<c>サービス</c>をいろいろご用意しております。アレヌム各地でのご活躍は拝見しておりました。探索の才能はなかなかのものですね。ここはひとつ、<c>ちょっとした取引</c>といきませんか？
+      tradeChestItems: 
+        <c>宝箱の戦利品</c>を<c>宝箱チップ</c>と交換いたしましょう。そしてチップがあれば、その宝箱から手に入れたかったアイテムとお取り替えできますよ。もちろん<c>お手頃なレート</c>でね！
+    info:
+      favoritedItem: このアイテムは<icon 
+        i="Favorited"/><c>お気に入り</c>に登録されています。\n本当に売却しますか？
+  treasury:
+    phrases:
+      openChest: 開ける
+      noItems: 開けられる宝物がありません。宝箱はさまざまなアクティビティで手に入ります。
+      openAll: すべて開く
+  activityHistory:
+    phrases:
+      currentActivity: アクティビティ結果
+      currentActivityInfo: 
+        <c>現在のアクティビティ</c>の結果を進行に合わせて表示します。これまでの歩数、獲得したXP、見つけたアイテムを確認できます。アクティビティが終わると完了し、過去の結果に移動します。
+      endedAt: '{time}に終了'
+      lasted: '{duration}継続'
+      markAsRead: 既読にする
+      new: 新着
+      noHistory: 過去のアクティビティ結果はまだありません。
+      previousResults: 過去のアクティビティ結果
+      previousResultsInfo: 
+        <c>最近終了したアクティビティ</c>の履歴です。結果をタップすると、獲得したものの詳しい内訳を確認できます。<c>新着</c>の記録はまだ開いていません。
+      runningFor: '{duration}実行中'
+      startedAt: '{time}に開始'
+      tapForDetails: タップして詳細を表示
+      title: アクティビティ履歴
+    types:
+      activity: アクティビティ
+      crafting: クラフト
+      idle: 待機
+      traveling: 移動
+  characterCreation:
+    info:
+      rememberSwipe: キャラクター作成中は、いつでもスワイプで戻って選んだ項目を変更できます。
+    phrases:
+      bodyType: 体型
+      bodyTypeA: A
+      bodyTypeB: B
+      characterName: キャラクター名
+      chooseABodyType: 体型を選択
+      race: 種族
+  connectionQuality:
+    phrases:
+      degraded: 接続速度の低下を検出しました。
+      good: 接続は良好です。
+      offline: サーバーに接続されていません。
+      poor: 接続速度の大幅な低下を検出しました。
+      reconnecting: サーバーに再接続しています…
+      turnOff: 接続品質インジケーターは設定でオフにできます。
+  cooldowns:
+    info:
+      inputCooldownInfo: この能力はアイテムを使ってチャージします。フルチャージには<icon i="input" size="16" 
+        vp="3.0" /><hl>{amount}</hl>が必要です。
+    inputs:
+      coins: <bp /><chip><icon i="input" size="16" vp="3.0" 
+        /><hl>{amount}</hl></chip><hl>{coins}</hl>コインから獲得
+      item: <bp /><chip><icon i="input" size="16" vp="3.0" 
+        /><hl>{amount}</hl></chip><object id="{item}" />から獲得
+    phrases:
+      charges: チャージ
+      coins: コイン
+      cooldown: クールダウン
+      cooldownCharged: <object id="{ability}"/>の能力を<c>{target}</c>チャージしました！
+      cooldownReady: クールダウン：準備完了
+      cooldownRemaining: クールダウン残り：
+      cooldownRequirements: クールダウンの条件
+      followingMustBeTrueToTick: クールダウンが進むには、次の条件を満たす必要があります：
+      followingMustBeTrueToUse: 使用条件を満たしていません：
+      inputAtMax: 最大
+      inputCharges: チャージ：
+      inputNextCharge: 次のチャージ：
+      noCooldown: クールダウンなし。
+      noInputsAvailable: このクールダウンに使える<object id="{item}"/>がありません。
+      notEnoughCoins: このクールダウンに使うコインが足りません。
+      requirements: 条件
+      source: 入手元
+  creditRating:
+    flavors:
+      a: 立派な財産。
+      aa: 正真正銘の富豪。
+      aaa: コインがあふれている。
+      b: なかなかの羽振りだ。
+      c: そこそこゆとりがある。
+      d: どうにかやりくりしている。
+      f: なんとか食いつないでいる。
+      nearlyBankrupt: 銀行が本気で心配している。
+      s: 商いの巨人。
+      ss: 桁外れの大金持ち。
+      sss: 計り知れない富。
+      sssPlus: もはや銀行のほうが頭を下げる。
+    tiers:
+      a: A
+      aa: AA
+      aaa: AAA
+      b: B
+      c: C
+      d: D
+      f: F
+      nearlyBankrupt: 破産寸前
+      s: S
+      ss: SS
+      sss: SSS
+      sssPlus: SSS+
+  party:
+    phrases:
+      askToJoin: 参加を申請
+      cancelJoinRequest: 参加申請を取り消す
+      members: パーティメンバー
+      playersWantToJoin: パーティへの参加を希望しているプレイヤーがいます
+      pullDownToRefresh: 下に引っ張って更新
+      timeRemaining: 残り時間：{time}
+  pfpCreation:
+    buttons:
+      choose: 選択
+      enableBackAccessory: 背中アクセサリーを表示
+      enableDynamicBackground: ダイナミック背景を有効化
+      enableEyeAccessory: 目元アクセサリーを表示
+      enableFaceAccessory: 顔アクセサリーを表示
+      enableFacepaint: フェイスペイントを表示
+      hideHat: 帽子を表示
+      randomize: ランダム
+      showHat: 帽子を表示
+    phrases:
+      colorOptions: カラー
+      currentSelection: 現在の選択
+      defaultExpression: 基本の表情
+      dynamicBackground: ダイナミック背景を有効にすると、キャラクターのいる場所に応じて背景画像が変わります。
+      extras: おまけ
+      homeRegion: 出身地域
+      mainOptions: メイン
+      noVariantSelected: バリエーション未選択
+      race: 種族
+      resetToDefault: デフォルトに戻す
+      selectedVariant: バリエーション{index}を選択中
+      variant: バリエーション{number}
+      variants: バリエーション
+  tutorial:
+    phrases:
+      noMoreMessages: チュートリアルメッセージはもうありません
+      youWillGain: この選択肢を選ぶと、次のアイテムを獲得します。
 plurals:
   activity:
     phrases:
@@ -385,6 +1467,7 @@ plurals:
         few: '-'
         zero: '-'
         many: '-'
+        other: 到着までの歩数
       stepsRequired:
         one: '-'
         many: '-'
@@ -409,6 +1492,12 @@ plurals:
         other: レベルアップまでの回数
       stepsRequiredPerAction:
         other: <icon i="Steps"/><c>1アクションあたり{}歩</c>必要
+      actions:
+        other: '{}回'
+      steps:
+        other: '{}歩'
+      workEfficiency:
+        other: 作業効率
   location:
     phrases:
       playersHere:
@@ -419,18 +1508,58 @@ plurals:
     phrases:
       achievementPoint:
         other: 実績ポイント{}
+  gearSets:
+    phrases:
+      selected:
+        other: <hl>{}</hl>件選択中
+  inventory:
+    info:
+      consumableDuration:
+        other: アクティビティ<object id="{activity}" 
+          alwaysShow="true"/>は1アクションあたり<c>{steps}</c>歩が必要です。選択した数の消耗品で<c>{actions}回</c>分のアクションにバフがかかります。
 maps:
   skillTypes:
     "artisan": 生産系
     "gathering": 採取系
     "utility": 補助系
+    "combat": バトル
   character:
     stepsTime:
       "daily": 日別の歩数
+      "hourly": 時間ごとの歩数
+      "monthly": 月ごとの歩数
   characterCreation:
     phrases:
       optionTypes:
         "outfit": 服装
+        "backAccessory": 背中アクセサリー
+        "eyeAccessory": 目元アクセサリー
+        "faceAccessory": 顔アクセサリー
+        "headwear": 帽子
+        "background": 背景
+        "body": 体
+        "eyes": 目
+        "face": 顔
+        "facepaint": フェイスペイント
+        "hair": 髪型
+        "none": なし
+        "nose": 鼻
+      bodyTypes:
+        "feminine": B（女性的）
+        "masculine": A（男性的）
+        "none": なし
+      expressions:
+        "angry": 怒り
+        "laughing": 笑い
+        "normal": 普通
+        "sad": 悲しみ
+        "smile": 笑顔
+        "smirk": にやり
+        "surprise": 驚き
+        "veryAngry": 激怒
+      raceTypes:
+        "human": 人間
+        "none": なし
   settings:
     boolSettings:
       "showRecipesMaterialsAreMet": 素材の条件を満たしている
@@ -446,6 +1575,9 @@ maps:
       "warningBeforeClaimingExperience": 経験値報酬の受け取り前に警告を表示
       "alwaysStopWhenInventoryFull": 重量過多時はデフォルトで停止
       "showStepSourceInActivityView": アクティビティ画面で歩数の取得元選択を表示
+      "activityInformationOpen": アクティビティ情報を詳しく表示
+      "inventoryCollapsed": 所持品をコンパクト表示
+      "showCompletedAchievements": 達成済みの実績を表示
     categories:
       "accessibility": アクセシビリティ
       "characterSpecific": キャラクター別
@@ -477,17 +1609,49 @@ maps:
     enumSettings:
       "leaderboardFilter": 表示
       "leaderboardType": リーダーボード
+      "language": 言語
+      "stepDataTime": 期間
     leaderboardFilter:
       "everyone": 全員
       "friends": フレンド
+    custom:
+      "dataSource": 歩数データの取得元
+    languages:
+      "de": ドイツ語
+      "en": 英語
+      "es": スペイン語
+      "fi": フィンランド語
+      "fr": フランス語
+      "it": イタリア語
+      "nl-NL": オランダ語
+      "pl": ポーランド語
+      "pt": ポルトガル語
+      "sv": スウェーデン語
+      "tr": トルコ語
+      "zh_Hans": 中国語（簡体字）
+    notificationImportance:
+      "high": 音またはバイブレーションで通知します
+      "low": 音もバイブレーションもなく、ステータスバーにも表示されません。
+      "urgent": 音またはバイブレーションで通知し、ヘッドアップ通知として表示します。
+    stepCountNotifications:
+      "always": 常に
+      "everyHundred": 100歩ごと
+      "everyTenThousand": 1万歩ごと
+      "everyThousand": 1,000歩ごと
+      "never": しない
   announcements:
     categories:
       "changelog": 更新履歴
       "devblog": 開発ブログ
       "update": アップデート
+      "system": システム
   abilities:
     types:
       "consumable": 消耗品
+      "active": アクティブ
+      "activity": アクティビティ
+      "emergency": 緊急
+      "passive": パッシブ
   achievements:
     phrases:
       difficulty:
@@ -495,11 +1659,50 @@ maps:
         "easy": 簡単
         "normal": 普通
         "extreme": 至難
+      difficultyTitle:
+        "easy": 簡単な実績
+        "extreme": 至難の実績
+        "hard": 難しい実績
+        "normal": 普通の実績
   shop:
     phrases:
       itemType:
         "material": 素材
         "tool": ツール
+        "collectible": コレクション
+        "consumable": 消耗品
+        "container": 容器
+        "egg": ペットの卵
+        "artifact": 遺物
+        "blueprint": 設計図
+        "cosmetic": 着せかえ
+        "cosmeticDrop": 着せかえドロップ
+        "crafted": 製作品
+        "currency": 通貨
+        "gear": 装備
+        "loot": 戦利品
+        "lore": 伝承アイテム
+        "quest": クエストアイテム
+        "special": 特別
   pets:
     stages:
       "adult": 成体
+      "egg": 卵
+      "juvenile": 幼体
+  cooldown:
+    time:
+      "days": '{days}<c>日</c>'
+      "hours": '{hours}<c>時間</c>'
+      "minutes": '{minutes}<c>分</c>'
+      "seconds": '{seconds}<c>秒</c>'
+      "weeks": '{weeks}<c>週間</c>'
+  locales:
+    grammaticalGender:
+      "feminine": 女性
+      "masculine": 男性
+      "neutral": 中性
+  mysteriousMerchant:
+    chestTypes:
+      "guild": ギルドの宝箱
+      "regional": 派閥の宝箱
+      "skilling": スキルの宝箱

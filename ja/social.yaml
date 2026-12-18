@@ -1,17 +1,69 @@
 singulars:
   relationship:
     inviteSent: 招待送信済み
-    inviteReceived: 招待を受けた
+    inviteReceived: 招待が届いています
     none: ソーシャル
     party:
       member: メンバー
       owner: オーナー
+      admin: 管理者
+    blocked: このユーザーをブロックしています
+    friends: フレンド同士です
   actions:
     buttonLabels:
-      cancelInvite: 招待のキャンセル
+      cancelInvite: 招待を取り消す
       createParty: パーティ作成
       leaveParty: パーティ退出
       inviteResponse:
         accept: 承諾
         block: ブロック
         reject: 拒否
+      leaveAndDestroyParty: 退出してパーティを解散
+      removeFriend: フレンド解除
+      sendInvite: フレンド申請を送信
+      unblock: ブロック解除
+    confirmDescription:
+      cancelInvite: このフレンド申請を取り消してもよろしいですか？
+      changeRole: <hl>{characterName}</hl>の役割を<hl>{partyRole}</hl>に変更してもよろしいですか？
+      inviteResponse:
+        block: このユーザーをブロックしてもよろしいですか？ブロックしたユーザーからはフレンド申請が届かなくなります。
+      leaveAndDestroyParty: パーティから退出して解散してもよろしいですか？この操作は元に戻せません。
+      leaveParty: パーティから退出してもよろしいですか？
+      removeFriend: フレンドを解除してもよろしいですか？
+      unblock: このユーザーのブロックを解除してもよろしいですか？
+    confirmTitle:
+      changeRole: 権限の変更
+      inviteResponse:
+        block: ユーザーをブロック
+      unblock: ユーザーのブロック解除
+  createParty:
+    input:
+      catchphrase: キャッチフレーズ
+      catchphraseHint: キャッチフレーズ（任意）
+      partyName: パーティ名
+    rules:
+      mayContain: <bp />使用可能な文字：{list}
+      noTrailingSpaces: <bp />先頭と末尾にスペースは使用できません
+  party:
+    manage: 管理
+    role: 役割
+  status:
+    loadingInvites: 招待を確認中…
+  trading:
+    actions:
+      buttonLabels:
+        goToTrades: 取引一覧へ
+        inviteToTrade: 取引に招待
+    phrases:
+      title: 取引
+    status:
+      currentlyTrading: このプレイヤーと取引中
+      invitePendingFrom: このキャラクターからの招待が保留中
+      invitePendingTo: このキャラクターへの招待が保留中
+plurals:
+  createParty:
+    rules:
+      maxChar:
+        other: <bp />{}文字以下
+      minChar:
+        other: <bp />{}文字以上

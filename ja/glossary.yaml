@@ -1,7 +1,7 @@
 singulars:
   actions:
     cancel: キャンセル
-    craft: クラフト
+    craft: 作る
     delete: 削除
     equip: 装備
     cont: 次へ
@@ -14,22 +14,22 @@ singulars:
     save: 保存
     unequip: 外す
     open: 開く
-    openAll: 全開く
-    openTreasure: 宝を開く
+    openAll: すべて開く
+    openTreasure: 宝箱を開ける
     travel: 移動
-    all: 全部
-    start: 開始する
+    all: すべて
+    start: 開始
     withdraw: 引き出す
-    purchase: 買う
-    buy: 買う
+    purchase: 購入
+    buy: 購入
     visit: 訪ねる
     export: エクスポート
     import: インポート
     edit: 編集
     remove: 外す
-    randomize: ランダム化する
-    hide: 表示しない
-    show: 表示する
+    randomize: ランダム
+    hide: 非表示
+    show: 表示
     stopActivity: アクティビティを中止
     showMore: もっと見る
     close: 閉じる
@@ -44,18 +44,38 @@ singulars:
     reorder: 並べ替え
     inspect: 調べる
     complete: 完了
+    accept: 承諾
+    browse: 閲覧
+    charge: チャージ
+    claimAll: すべて受け取る
+    clear: クリア
+    decline: 拒否
+    favorite: お気に入り登録
+    give: 渡す
+    lock: ロック
+    manage: 管理
+    refresh: 再読み込み
+    select: 選択
+    send: 送信
+    share: 共有
+    showLess: 折りたたむ
+    startUsing: 使用開始
+    swap: 入れ替え
+    unfavorite: お気に入り解除
+    unlock: 解放
+    update: 更新
   responses:
     ok: はい
     yes: はい
     no: いいえ
     stay: とどまる
-    leave: 退出
+    leave: 閉じる
   labels:
     leaderboards: リーダーボード
     devTools: 開発者ツール
     devLogger: 開発者ロガー
     settings: 設定
-    options: 設定
+    options: オプション
     pets: ペット
     currencies: 通貨
     location: 場所
@@ -76,20 +96,85 @@ singulars:
     announcements: お知らせ
     walkpedia: ウォークペディア
     trading: 取引
+    confirm: 確認
+    consumables: 消耗品
+    crafting: クラフト
+    createParty: パーティ作成
+    currentSprint: スプリント
+    feed: フィード
+    findParty: パーティを探す
+    information: 情報
+    loreItems: 伝承アイテム
+    market: マーケット
+    party: パーティ
+    selected: 選択中
+    tools: ツール
   prompts:
     areYouSure: 本当によろしいですか？
     doNotShowAgain: 次回から表示しない
     thisIsPermanent: この操作は取り消せません。
+    typeToConfirm: 続行する場合は、下の欄に<c><bold>{word}</bold></c>と入力してください。
   commonWords:
     lvl: レベル
     unkown: 不明
     lvlUp: レベルアップ！
+    filters: フィルター
+    globalAttribute: 全般
+    level: レベル
+    oppositeAttribute: （以外）
+    sorting: 並べ替え
+    unexplored: 未探索
+    unlock: 解放
+    xp: XP
   fields:
     searchDots: 検索…
     search: 検索
+    name: 名前
   phrases:
     progress: 進捗
     xpRemaining: 残りXP
     xpToLevelUp: レベルアップまでのXP
+    designedByCultFollower: デザイン：<c>カルト信者</c>
+    designedByCultLeader: デザイン：<c>カルトリーダー</c>
+    maxCapacity: 最大（{current}/{max}）
+    maxLevel: 最大レベル
+    notAvailable: 該当なし
+    requirementsNotMet: 条件を満たしていません
+    searchReturnedNoResults: 検索結果がありません。別のキーワードで試してみてください。
   timeAbbr:
     milliseconds: ms
+    days: 日
+    hours: 時間
+    microseconds: μs
+    minutes: 分
+    months: か月
+    seconds: 秒
+    weeks: 週間
+    years: 年
+  shortWeekdays:
+    friday: 金
+    monday: 月
+    saturday: 土
+    sunday: 日
+    thursday: 木
+    tuesday: 火
+    wednesday: 水
+  states:
+    accepted: 承諾済み
+    loading: 読み込み中
+    loadingDots: 読み込み中…
+  timeUnits:
+    days: 日
+    hours: 時間
+    microseconds: マイクロ秒
+    milliseconds: ミリ秒
+    minutes: 分
+    months: か月
+    seconds: 秒
+    weeks: 週間
+    years: 年
+  toggles:
+    hideCompletedAchievements: 達成済みの実績を非表示
+    states:
+      off: オフ
+      on: オン

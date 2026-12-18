@@ -14,10 +14,12 @@ singulars:
       ring: 指輪
       tools: ツール
       woodcutting: 伐採ツール
-      agility: 俊敏ツール
+      agility: 俊敏性ツール
       chest: 胴体
       toolNumber: ツール{number}
       cape: マント
+      primary: メイン
+      secondary: サブ
     itemTypes:
       material: 素材
       quest: クエスト
@@ -29,18 +31,123 @@ singulars:
       collectible: コレクション
       crafted: 製作品
       petEgg: ペットの卵
+      lore: 伝承アイテム
+      artifact: 遺物
+      blueprint: 設計図
+      cosmeticDrop: 着せかえドロップ
     itemTags:
       rareEgg: レア
       fine: 上質
       normal: 普通
   intro:
-    whereAreYouFrom: ちょっと聞いていい？あなたは誰？
+    whereAreYouFrom: ひとつ聞いてもいいかい……君は誰だい？
+    welcome: やあ、見知らぬ人。アレヌムへようこそ。どうやら北の大都市<hl>カラハイム</hl>のすぐ外に現れたようだね。
   commonPhrases:
     noActivity: アクティビティなし
     allSkills: 全スキル
+    claimingMail: 郵便を受け取っています。しばらくお待ちください…
+    connectingToServer: サーバーに接続中…
+    loadingSteps: 歩数を読み込み中…
+    lookingForInternet: WalkScapeサーバーに接続中…
+    openingChest: 宝箱を開けています。しばらくお待ちください…
   spriteKeywords:
     food: 食べ物
     level: レベル
+    spectral: 霊体
+    achievement: 実績
+    arrow: 矢
+    back: 背中
+    bar: インゴット
+    book: 本
+    cape: マント
+    chest: 胴体
+    chisel: ノミ
+    common: コモン
+    consumable: 消耗品
+    curiosity: 珍品
+    drink: 飲み物
+    egg: 卵
+    epic: エピック
+    equipment: 装備品
+    ethereal: 幻影
+    faction: 派閥
+    favorite: お気に入り
+    feet: 足
+    fish: 魚
+    gear: 装備
+    gem: 宝石
+    global: 全般
+    hands: 手
+    head: 頭
+    ingredient: 食材
+    knife: ナイフ
+    legendary: レジェンダリー
+    legs: 脚
+    light: 明かり
+    log: 丸太
+    lure: ルアー
+    magnet: 磁石
+    map: 地図
+    materials: 素材
+    meat: 肉
+    misc: その他
+    neck: 首
+    needle: 針
+    net: 網
+    ore: 鉱石
+    pan: フライパン
+    pet: ペット
+    pickaxe: ツルハシ
+    plank: 板材
+    plant: 植物
+    pliers: ペンチ
+    potion: ポーション
+    primary: メイン
+    processed: 加工品
+    rare: レア
+    rarity: レアリティ
+    recent: 最近
+    region: 地域
+    ring: 指輪
+    rod: 釣り竿
+    ruler: 定規
+    sander: 研磨器
+    saw: のこぎり
+    scissors: はさみ
+    secondary: サブ
+    sickle: 鎌
+    skill: スキル
+    skydisc: スカイディスク
+    tool: ツール
+    toolbox: 道具箱
+    trinket: 小物
+    weapon: 武器
+    wrench: レンチ
+  colors:
+    amber: 琥珀色
+    blue: 青
+    brown: 茶
+    charcoal: チャコール
+    cyan: シアン
+    green: 緑
+    grey: 灰色
+    indigo: 藍色
+    lime: 黄緑
+    orange: オレンジ
+    pink: ピンク
+    purple: 紫
+    red: 赤
+    sky: 空色
+    slate: 青灰色
+    teal: 青緑
+    violet: スミレ色
+    yellow: 黄
+  placeholder:
+    placeholder: プレースホルダー
+  requirements:
+    skills:
+      level: 必要レベル：<skill skill="{skill}" level="{level}"" 
+        isRequirement="true"/>
 maps:
   items:
     rarities:
@@ -49,9 +156,69 @@ maps:
       "0": コモン
       "2": レア
       "4": レジェンダリー
+      "5": 幻影
     qualities:
       "2": グレート
       "3": エクセレント
       "1": グッド
+      "0": ノーマル
+      "4": パーフェクト
+      "5": エターナル
+    consumableTypes:
+      "food": 食べ物
+      "potion": ポーション
+    currencyTypes:
+      'chestChip': 宝箱チップ
+      'guildToken': ギルドトークン
   realms:
     "jarvonia": ジャーボニア
+    "braemercia": ブレメルシア
+    "ethereal": 幻影界
+    "ewerethien": エウェレティエン
+    "galeforge": 風鋳城
+    "gdte": トレリン・エルドワイズ大公国
+    "painfulislands": 苦痛の島々
+    "ridraddak": リド・ラダック
+    "wallisia": ワリシア
+    "wrentmark": ウレントマーク
+  raceDescriptions:
+    "human": \t\t 
+      広大で魔法に満ちた<c>アレヌム</c>において、人間は<c>西大陸</c>に居を定めた。<c>手つかずの原野</c>と<c>雄大な景観</c>に覆われたこの手強い土地は、人間の文明の中心地となった。\n\n\t\t
+      だが、美しさと繁栄の裏には<c>荒れ狂う潮流</c>がある。西大陸は、人間が覇権と権力をめぐって終わりなき戦いを繰り広げてきた、<c>争い</c>と<c>衝突</c>の絶えない歴史を見届けてきた。\n\n\t\t
+      古くからの、そして新たな対立と確執が、<c>西大陸全土に影を落としている</c>。
+  realmDescriptions:
+    "braemercia": ブレメルシア
+    "ethereal": 幻影界
+    "ewerethien": エウェレティエン
+    "galeforge": \t\t 
+      風鋳城は<c>革新と進歩</c>の都市であり、強大なワリシア帝国に征服された。ワリシアと<c>群島</c>のあいだに位置し、技術と産業が栄える地だ。\n\n\t\t
+      風鋳城の人々は<c>野心的で意欲にあふれ</c>、常に限界に挑み続けている。街は活気に満ちた大都市で、<c>工場が忙しく唸りを上げ</c>、通りには最新の発明品を売る商人が立ち並ぶ。
+    "gdte": \t\t 
+      トレリン・エルドワイズ大公国は、<c>目下の危機を前に分裂している</c>。多様な自然の<c>美しさ</c>と<c>試練</c>に満ちた地だ。\n\n\t\t
+      トレリンの湿地帯とエルドワイズの港は、どちらも美と危険の源である。大公国の民を特徴づけるのは、<c>誇りと強欲</c>だ。
+    "jarvonia": \t\t 
+      ジャーボニアは<c>氷と闇の地</c>であり、強大な宗教団体に治められた独立国だ。屈強な民は揺るぎない<c>信仰</c>と、生き抜こうとする<c>固い決意</c>で結ばれている。\n\n\t\t
+      厳しい冬と孤立の中にあっても、人々は信仰に力と加護を見いだし、その<c>心は寒さに抗って明るく燃えている</c>。
+    "painfulislands": 苦痛の島々
+    "ridraddak": リド・ラダック
+    "wallisia": \t\t 
+      ワリシアは豊かさと力の地だ。偉大な戦士の末裔である<c>女帝</c>が率いる軍は<c>大陸を征服</c>し、手つかずなのはジャーボニアだけとなった。\n\n\t\t
+      緑の草原は<c>大陸全体の心臓部</c>であり、豊かな収穫と、<c>帝国</c>の工業力と軍事力を支える資源をもたらしている。帝国は大陸最大の人口を誇り、民は<c>自らの力強さを誇りにしている</c>。
+    "wrentmark": \t\t 
+      ウレントマークは<c>炎に鍛えられた国</c>であり、灼熱の太陽が<c>砂漠の砂</c>に照りつける。ウレントマークの民は<c>誇り高く屈強な人々</c>で、この過酷な環境で長きにわたり繁栄してきた。\n\n\t\t
+      ウレントマークは計り知れない富の地で、<c>貴重な宝石や鉱物</c>が大地から掘り出され、各地で取引されている。ウレントマークの民は<c>商いの達人</c>であり、その腕は何世紀にもわたる交易で磨かれてきた。
+  realmMottos:
+    "braemercia": ブレメルシア
+    "ethereal": 幻影界
+    "ewerethien": エウェレティエン
+    "galeforge": 未来を鍛え、何も恐れるな
+    "gdte": 潮と葦に結ばれし者
+    "jarvonia": 寒さの中でも、我らの心は明るく燃える
+    "painfulislands": 苦痛の島々
+    "ridraddak": リド・ラダック
+    "wallisia": 作物が高く育つ地で、我らも大きく育つ
+    "wrentmark": 我らの黄金は太陽よりも輝く
+plurals:
+  items:
+    money:
+      other: コイン
