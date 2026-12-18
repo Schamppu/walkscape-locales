@@ -193,3 +193,460 @@ singulars:
       <c>Bilancio degli scambi</c> è quanto gli scambi con altri giocatori hanno aggiunto al tuo patrimonio, ai prezzi di oggi: oggetti e monete ricevuti meno quelli dati. Gli oggetti tornati indietro si annullano, quindi un prestito restituito non conta.
 
       Fa parte del tuo patrimonio totale ma mai del patrimonio guadagnato, ed è negativo quando hai dato più di quanto hai ricevuto.
+  guides:
+    gettingStarted:
+      title: Come iniziare
+      summary: Come si inizia a giocare?
+      intro: A WalkScape si gioca camminando. Scegli un'<action 
+        id="activity">attività</action> per il tuo personaggio, e i passi che 
+        fai nella vita reale ne completano le azioni. Questi primi passi ti 
+        aiutano a partire.
+      stepsTitle: Primi passi
+      step1: Nella pagina del luogo, visita <action 
+        id="building/building-helpful_herbert's_hut-0ed43eaa-cf25-4452-b915-c07e4f4eac86">la
+        capanna di Herbert L'Utile</action> e premi <hl>Aiuto</hl> per farti 
+        consigliare. Ha un regalo per aiutarti a cominciare.
+      step2: Scegli un'attività tra quelle disponibili in <location 
+        id="location-disenchanted_forest-bbaede29-74fb-4536-9c08-0693ffb0267d"/>
+        e inizia a camminare. Per il <skill skill="woodcutting"/>, per esempio, 
+        devi equipaggiare un'accetta per poter iniziare.
+      step3: Puoi creare qualsiasi strumento di base con ciò che raccogli, 
+        oppure ottenere materiali gratuiti dalla capanna di Herbert. Per creare 
+        strumenti di base non servono <action 
+        id="guide/crafting">servizi</action>.
+      step4: Quando te la senti, tocca la minimappa per aprire la mappa del 
+        mondo e <action id="guide/travelling">viaggia</action> verso il prossimo
+        luogo che vuoi esplorare!
+      tip: I passi che fai senza aver scelto un'attività vengono conservati come
+        passi salvati, fino al limite dei passi salvati.
+    steps:
+      title: Come vengono contati i passi
+      summary: Da dove arrivano i tuoi passi?
+      intro: Il gioco legge i passi dal telefono o da uno smartwatch supportato 
+        e, quando apri il gioco, li trasforma in <action 
+        id="guide/activities">azioni</action>.
+      sourcesTitle: Fonti dei passi
+      sourcesText: Puoi scegliere da dove arrivano i tuoi passi e cambiarlo in 
+        qualsiasi momento nelle impostazioni del gioco.
+      sourcePhoneText: L'opzione predefinita. I passi si aggiornano in tempo 
+        reale, ma devi portare con te il telefono.
+      sourceAppleText: L'orologio si sincronizza con Apple Health solo di tanto 
+        in tanto, quindi i passi potrebbero arrivare in ritardo.
+      sourceWatchText: Legge i passi che l'orologio sincronizza con Apple 
+        Health. Alcuni orologi hanno bisogno di un'altra app per sincronizzarli.
+      sourceHealthConnectText: Serve un'app che sincronizzi i passi 
+        dell'orologio con Health Connect, come Garmin Connect.
+      sourceSamsungText: Legge i passi registrati da Samsung Health.
+      savedTitle: Passi salvati
+      statesText: I passi che fai senza un'attività finiscono nei passi salvati,
+        fino al limite dei passi salvati. Finché hai passi salvati, si consumano
+        raddoppiando i passi che fai quando selezioni di nuovo un'attività.
+      stateIdle: <bold>Nessuna attività:</bold> ogni passo che fai viene 
+        salvato.
+      stateActive: <bold>Con un'attività:</bold> ogni azione prende metà dei 
+        suoi passi dai passi salvati.
+      stateFull: <bold>Limite raggiunto:</bold> i passi oltre il limite non 
+        vengono conservati.
+      limitsText: Il limite dei passi salvati cresce con il <action 
+        id="guide/skills">livello del personaggio</action> a partire dal livello
+        10. Ogni nuovo livello aumenta il limite di <hl>1.000</hl> passi.
+      limitsLevel: Livello del personaggio
+      limitsSteps: Limite dei passi salvati
+      saved3: Se cambi o interrompi un'attività, i passi dell'azione non 
+        completata ti vengono restituiti come passi salvati.
+      note1: I passi fatti mentre il gioco era chiuso vengono caricati quando lo
+        apri, e un riepilogo mostra cosa hanno prodotto.
+      note2: Ogni passo che fai conta una volta per il livello del personaggio, 
+        che sia salvato o no.
+    activities:
+      title: Attività e azioni
+      summary: Cosa fa il tuo personaggio mentre cammini?
+      intro: Un'<action id="activity">attività</action> è ciò che il tuo 
+        personaggio fa mentre cammini. Ogni azione di un'attività richiede un 
+        certo numero di passi. Le azioni completate danno <icon 
+        path="assets/icons/text/general_icons/experience.png"/> <action 
+        id="guide/skills">esperienza</action> e possono farti ottenere <icon 
+        path="assets/icons/text/general_icons/materials.png"/> oggetti come 
+        ricompensa.
+      runs1: Le attività si ripetono finché non le interrompi o finché l'<action
+        id="guide/bank">inventario non è pieno</action> (impostazione 
+        predefinita). La <action id="guide/crafting">creazione</action> e il 
+        <action id="guide/travelling">viaggio</action> terminano quando il 
+        lavoro è finito, per esempio quando finiscono i materiali o quando 
+        arrivi a destinazione.
+      runs2: L'<stat s="workEfficiency"/> fa sì che un'azione richieda meno 
+        passi, fino all'efficienza massima di quell'attività.
+      needs: Un'attività può richiedere un livello di abilità, uno strumento o 
+        un oggetto di qualche tipo.
+      note1: I livelli di abilità oltre il requisito di abilità principale di 
+        un'attività danno <hl>+1,25%</hl> di <stat s="workEfficiency"/> extra 
+        per ciò che stai facendo, fino a <hl>20 livelli</hl>.
+      note2: Superare gli <action id="guide/bank">slot dell'inventario</action> 
+        ti rende sovraccarico, e questo rallenta tutte le attività tranne il 
+        viaggio.
+      note3: Un'azione richiede sempre almeno <hl>10</hl> passi.
+    skills:
+      title: Abilità e livelli
+      summary: Come funzionano abilità e livelli?
+      intro: Un'abilità sale di livello quando ne svolgi le attività e le 
+        ricette. Il livello massimo è <hl>99</hl>.
+      levelsTitle: A cosa servono i livelli di abilità
+      levelsText: Man mano che salgono, i livelli di abilità ti aprono nuove 
+        parti del gioco.
+      levels1: Sbloccano nuove <action id="activity">attività</action>.
+      levels2: Sbloccano nuove <action id="recipe">ricette</action>.
+      levels3: Ti permettono di equipaggiare <action id="item">equipaggiamento e
+        strumenti</action> che li richiedono.
+      levels4: I livelli oltre il requisito di un'attività danno <stat 
+        s="workEfficiency"/>, e quelli oltre il requisito di una ricetta danno 
+        <stat s="qualityOutcome"/>.
+      levels5: Li richiedono anche alcuni percorsi e titoli.
+      groupsText: Ogni abilità è di Raccolta risorse, di Manifattura o 
+        Funzionale. Apri un'abilità per vedere cosa sbloccano i suoi livelli.
+      xpTitle: Esperienza per raggiungere un livello
+      xpText: Ogni livello richiede più esperienza del precedente. La tabella 
+        mostra l'esperienza che serve a un'abilità per ogni livello, e i passi 
+        che servono al tuo personaggio per lo stesso livello.
+      xpLevel: Livello
+      xpSkill: Esperienza dell'abilità
+      xpCharacter: Passi del personaggio
+      character: Il livello del personaggio sale con ogni passo che fai. Sblocca
+        più slot per gli strumenti e ti permette di conservare più passi 
+        salvati.
+      note1: Alcuni equipaggiamenti e animali domestici contano come livelli 
+        extra di un'abilità mentre li usi.
+      note2: L'<skill skill="agility"/> è l'unica abilità Funzionale. Rende più 
+        rapidi i <action id="guide/travelling">viaggi</action>.
+    gear:
+      title: Equipaggiamento, strumenti e attributi
+      summary: A cosa servono equipaggiamento e strumenti?
+      intro: Equipaggiamento e strumenti conferiscono attributi, come <stat 
+        s="workEfficiency"/> o <stat s="chestFind"/>. Un oggetto funziona solo 
+        mentre è equipaggiato.
+      slotsTitle: Slot per gli strumenti
+      slots: Inizi con <hl>3</hl> slot per gli strumenti e ne ottieni altri man 
+        mano che il tuo personaggio sale di livello. La tabella mostra il 
+        livello del personaggio che sblocca ogni slot e i passi necessari.
+      slotsLevel: Livello del personaggio
+      slotsCount: Slot per gli strumenti
+      slotsSteps: Passi
+      when: Molti attributi hanno requisiti che stabiliscono quando sono attivi.
+        Per esempio, un'accetta potrebbe dare <stat s="workEfficiency"/> solo 
+        mentre pratichi il <skill skill="woodcutting"/>.
+      others: Anche alcuni <action 
+        id="guide/achievements">collezionabili</action>, <action 
+        id="guide/crafting">servizi</action>, <action id="guide/pets">animali 
+        domestici</action>, <action id="guide/consumables">consumabili</action>,
+        <action id="guide/skills">livelli di abilità</action> e abilità 
+        conferiscono attributi.
+      attributesTitle: Tutti gli attributi
+      attributesText: Tutti gli attributi e cosa fanno, raggruppati in base a 
+        ciò in cui aiutano.
+      attrSteps: Passi e velocità
+      attrRewards: Ricompense
+      attrCrafting: Creazione
+      attrFinding: Ritrovamento
+      attrOther: Altro
+      note1: Una percentuale moltiplica la chance di base. Un <hl>10%</hl> in 
+        più di <stat s="fineMaterialFind"/> trasforma <hl>1 su 100</hl> in 
+        <hl>1,1 su 100</hl>.
+      note2: Una <action id="guide/qualities">qualità</action> migliore di un 
+        oggetto dà attributi migliori.
+    qualities:
+      title: Qualità degli oggetti e Pregiato
+      summary: Come funzionano qualità e Pregiato?
+      intro: "L'equipaggiamento e gli strumenti creati hanno sei qualità: <itemQuality
+        quality=\"common\" type=\"crafted\" onlyQuality=\"true\"/>, <itemQuality quality=\"\
+        uncommon\" type=\"crafted\" onlyQuality=\"true\"/>, <itemQuality quality=\"\
+        rare\" type=\"crafted\" onlyQuality=\"true\"/>, <itemQuality quality=\"epic\"\
+        \ type=\"crafted\" onlyQuality=\"true\"/>, <itemQuality quality=\"legendary\"\
+        \ type=\"crafted\" onlyQuality=\"true\"/> ed <itemQuality quality=\"ethereal\"\
+        \ type=\"crafted\" onlyQuality=\"true\"/>. Una qualità migliore ha attributi
+        migliori. Gli altri oggetti escono sempre uguali."
+      betterTitle: Ottenere una qualità migliore
+      betterText: Un oggetto riceve la sua qualità quando lo crei. Tre cose 
+        aumentano la chance di ottenerne una migliore.
+      better1: Ogni livello oltre il requisito di livello di una <action 
+        id="recipe">ricetta</action> di creazione ti dà <stat 
+        s="qualityOutcome"/>.
+      better2: Il <stat s="qualityOutcome"/> può aumentare la chance di ottenere
+        qualità più alte.
+      better3: I materiali <itemTag tag="fine"/> aumentano di molto la chance di
+        ottenere una qualità più alta.
+      fineTitle: Pregiato
+      fine: I materiali e i consumabili <itemTag tag="fine"/> sono una versione 
+        migliore dello stesso oggetto. Raccogliendo se ne trova uno su 
+        <hl>100</hl> per impostazione predefinita, e il <stat 
+        s="fineMaterialFind"/> migliora le probabilità.<li>Un materiale lavorato
+        creato con materiali pregiati sarà anch'esso un materiale 
+        pregiato.</li><li>Materiali pregiati e normali non si possono mescolare 
+        nella stessa creazione.</li>
+    crafting:
+      title: Creazione e servizi
+      summary: Come funzionano ricette e servizi?
+      intro: Puoi trasformare gli oggetti usando le <action 
+        id="recipe">ricette</action> di creazione. Per la maggior parte delle 
+        ricette serve un <action id="service">servizio</action>, come una 
+        <action 
+        id="service/service-basic_forge-0eeda0aa-614d-4ce9-a5b4-0e5c4ea17d33">forgia</action>
+        o una <action 
+        id="service/service-basic_kitchen-084de2eb-c5ce-4c05-8958-9817def4975c">cucina</action>.
+        Trovi servizi diversi in <action id="location">luoghi</action> diversi.
+      pointsTitle: Come funziona la creazione
+      pointsText: Alcune cose da sapere prima di creare.
+      tiers: I servizi hanno livelli diversi, come <serviceTier tier="basic"/> o
+        <serviceTier tier="advanced"/>. Il bordo della loro icona sulla mappa 
+        del mondo indica quale.
+      steps: Le ricette di creazione richiedono passi come qualsiasi attività. 
+        La creazione termina quando hai prodotto la quantità scelta o quando 
+        finisci i materiali.
+      basic: Per creare strumenti di base non serve alcun servizio.
+      servicesText: Questi sono i servizi di base di ogni tipo. Aprine uno per 
+        vederne le ricette e dove trovarlo.
+      servicesTitle: Servizi
+      page: La pagina di una ricetta nella WalkPedia elenca gli oggetti 
+        necessari, cosa produce e i luoghi che hanno i servizi richiesti.
+      note1: Attiva <hl>Usa la banca</hl> nella pagina di creazione per prendere
+        i materiali dalla banca, se la postazione ne ha una.
+    bank:
+      title: Banca e inventario
+      summary: Come funzionano inventario e banca?
+      intro: L'inventario ha <bold>28 slot</bold>. Lo spazio in banca è 
+        illimitato, ma puoi accedervi solo dai luoghi che hanno una banca.
+      pointsTitle: Trasportare gli oggetti
+      pointsText: Alcune cose cambiano quanto puoi trasportare.
+      space: Lo <stat s="inventorySpace"/> aggiunge slot.
+      noSpace: Forzieri e collezionabili non occupano spazio nell'inventario. I 
+        forzieri si aprono dalla Tesoreria, e i collezionabili si trovano tra 
+        gli Oggetti speciali nella pagina degli Obiettivi.
+      stacksTitle: Quanti oggetti entrano in uno slot
+      stacks: Gli oggetti dello stesso tipo si impilano in un solo slot, fino a 
+        un limite. Quanti ne entrano dipende dal tipo di oggetto.
+      stacksKind: Tipo di oggetto
+      stacksCount: In uno slot
+      keywordsTitle: Parole chiave del peso
+      keywordsText: Alcune parole chiave cambiano quanti oggetti entrano in uno 
+        slot.
+      keywordsKind: Parola chiave
+      note1: 'Basta una pila oltre i tuoi slot per renderti sovraccarico: le azioni
+        rallentano, tranne il viaggio, e le <action id="guide/activities">attività</action>
+        si fermano per impostazione predefinita.'
+      note2: Qualità diverse e oggetti pregiati non si impilano insieme.
+      note3: In una cassetta di deposito puoi solo depositare oggetti.
+    pets:
+      title: Animali domestici e uova
+      summary: Come si schiudono le uova e crescono gli animali domestici?
+      intro: Gli animali domestici si schiudono dalle uova che trovi camminando.
+        Evoca un <action id="pet">animale domestico</action> per ottenerne 
+        attributi e abilità. Questi passaggi portano un uovo dal ritrovamento 
+        all'evocazione.
+      stepsTitle: Dall'uovo all'animale domestico
+      step1: Trova un uovo mentre svolgi le attività.
+      step2: Apri l'uovo e riscattalo. Un animale domestico riscattato è legato 
+        al tuo personaggio e non può essere <action 
+        id="guide/trading">scambiato</action>.
+      step3: Scegli l'uovo che vuoi far schiudere e cammina per farlo schiudere.
+      step4: Una volta schiuso, evoca un animale domestico per ottenerne 
+        attributi e abilità. Puoi evocare un solo animale domestico alla volta.
+      xpTitle: Esperienza
+      eggXp: Esperienza dell'uovo
+      eggXpText: I passi di ogni azione che completi contano per far schiudere 
+        l'uovo riscattato e scelto.
+      petXp: Esperienza dell'animale domestico
+      petXpText: Anche l'animale domestico evocato guadagna esperienza per i 
+        passi di ogni azione che completi, quando soddisfi i suoi requisiti di 
+        esperienza.
+      note1: Un animale domestico ottiene attributi e abilità man mano che sale 
+        di livello.
+      note2: Circa un uovo su dieci è un uovo <itemTag tag="rareEgg"/>.
+      note3: Un uovo pronto a schiudersi smette di accumulare passi finché non 
+        lo fai schiudere.
+      note4: Per riscattare un uovo serve una connessione a Internet.
+    consumables:
+      title: Consumabili e abilità
+      summary: Come funzionano cibo e abilità?
+      intro: I consumabili conferiscono attributi temporanei. Mentre svolgi le 
+        attività puoi usare un <icon 
+        path="assets/icons/text/general_icons/food.png"/> cibo alla volta.
+      pointsTitle: Quanto durano
+      pointsText: Un consumabile funziona per un po', poi si esaurisce.
+      lasts: Un consumabile dura un certo numero di passi. Una doppia azione non
+        ne consuma di più.
+      pause: Puoi mettere in pausa un consumabile quando cambi attività e 
+        riattivarlo quando torni.
+      abilitiesTitle: Abilità
+      abilities: Le abilità sono azioni speciali con effetto immediato. Dopo 
+        averne usata una devi aspettare il tempo di recupero o ricaricarla.
+      note1: Equipaggiamento, animali domestici e alcune attività hanno abilità 
+        collegate.
+      note2: Le abilità dello stesso tipo condividono il tempo di recupero e non
+        si sommano. Per esempio, non puoi caricare le abilità di più copie dello
+        stesso oggetto e usarle separatamente.
+      note3: Il cibo si consuma man mano che completi le azioni, quindi 
+        camminare senza un'attività non lo consuma.
+    jobs:
+      title: Come funzionano gli incarichi
+      summary: Come funzionano le bacheche degli incarichi?
+      intro: Le bacheche degli incarichi pubblicano nuovi incarichi ogni 
+        settimana. Accetta un incarico, porta ciò che richiede nel luogo della 
+        bacheca e ricevi la ricompensa. Questi passaggi ti guidano attraverso un
+        incarico.
+      stepsTitle: Le basi
+      step1: Accetta un incarico da qualsiasi <action id="board">bacheca degli 
+        incarichi</action> che hai visitato. Puoi averne <hl>5</hl> alla volta.
+      step2: Raccogli gli oggetti. Portali con te, oppure tienili in <action 
+        id="guide/bank">banca</action> e prelevali quando ne hai abbastanza.
+      step3: Vai nel luogo della bacheca e consegna gli oggetti per riscattare 
+        le ricompense.
+      factsTitle: Buono a sapersi
+      factsText: Ogni incarico segue le stesse poche regole.
+      pays: Completare gli incarichi ti ricompensa con forzieri e reputazione 
+        con la fazione.
+      once: Puoi consegnare ogni incarico una volta a settimana.
+      levels: Un livello più alto con la <action 
+        id="guide/factions">fazione</action> della bacheca sblocca più incarichi
+        su quella bacheca.
+      weeks: Un incarico accettato si può ancora consegnare per 4 settimane dopo
+        la fine della sua settimana.
+      note1: Un incarico che richiede un oggetto creato accetta anche una 
+        <action id="guide/qualities">qualità</action> migliore. Consegni una 
+        sola qualità per l'intero incarico.
+      note2: Gli oggetti <itemTag tag="fine"/> contano solo per gli incarichi 
+        che richiedono oggetti pregiati.
+      note3: Ignora un incarico per nasconderlo. Puoi ripristinarlo dalle 
+        impostazioni della bacheca.
+    factions:
+      title: Fazioni e reputazione
+      summary: Come funziona la reputazione?
+      intro: La reputazione indica quanto una fazione ti riconosce. Gli <action 
+        id="guide/jobs">incarichi</action> e alcune attività possono aumentare 
+        la tua reputazione.
+      pointsTitle: Ricompense
+      pointsText: La reputazione con una fazione dà ricompense man mano che 
+        cresce.
+      tiers: Ogni livello di reputazione dà ricompense e un <action 
+        id="title">titolo</action> da assegnare al tuo personaggio.
+      repeating: Le fazioni hanno ricompense ricorrenti ogni <hl>3</hl> punti 
+        reputazione, che danno i forzieri della fazione.
+      listText: Queste sono le fazioni con cui puoi guadagnare reputazione. 
+        Aprine una per vederne livelli e ricompense.
+      listTitle: Fazioni
+      note1: I forzieri non occupano spazio nell'inventario. Aprili dalla 
+        <action id="guide/bank">Tesoreria</action>.
+      note2: Le attività danno solo un po' di reputazione per ogni azione. Gli 
+        incarichi ne danno di più.
+    achievements:
+      title: Obiettivi e titoli
+      summary: Come funzionano obiettivi e titoli?
+      intro: Completa un <action id="achievement">obiettivo</action> 
+        soddisfacendone i requisiti. Gli obiettivi danno <achievementPoints/> 
+        che riscatti insieme ad altre eventuali ricompense. Raggiungendo 
+        determinate quantità di punti obiettivo sblocchi delle ricompense.
+      pointsTitle: Punti obiettivo
+      pointsText: Questi sono i punti obiettivo che dà ogni obiettivo, in base 
+        alla difficoltà. Contano dopo che hai riscattato l'obiettivo. Ogni 
+        collezionabile che possiedi dà <achievementPoints points="1"/> e si può 
+        ottenere una sola volta.
+      pointsDifficulty: Difficoltà
+      pointsPoints: Punti
+      titlesTitle: Titoli
+      titles: Il tuo <action id="title">titolo</action> viene mostrato insieme 
+        al tuo nome, a te e agli altri giocatori, e il suo colore tinge il tuo 
+        nome. Esistono tre tipi di titoli.
+      titlesUnlocked: Sbloccati
+      titlesUnlockedText: Restano tuoi una volta ottenuti. Raggiungi il livello 
+        99 in un'abilità, fai molti passi, colleziona oggetti o completa 
+        determinati obiettivi.
+      titlesFactions: Fazioni
+      titlesFactionsText: Uno per ogni livello di reputazione che raggiungi con 
+        una <action id="guide/factions">fazione</action>.
+      titlesExclusive: Esclusivi
+      titlesExclusiveText: Si ottengono sostenendo WalkScape o durante eventi 
+        speciali. Li mantieni finché ne hai diritto.
+      note1: Le ricompense del percorso dei punti obiettivo si riscattano a mano
+        nella pagina dei Punti obiettivo.
+      note2: I punti dei collezionabili non vanno riscattati.
+      note3: Alcuni titoli restano segreti finché non li ottieni.
+    trading:
+      title: Scambi e posta
+      summary: Come si fanno scambi con altri giocatori?
+      intro: Puoi scambiare oggetti e monete con un altro giocatore. Invitalo 
+        dalle pagine <socialPage/> o <leaderboardsPage/>, e fai la tua offerta 
+        dalla <action id="guide/bank">banca</action>. Uno scambio funziona così.
+      stepsTitle: Uno scambio
+      step1: Seleziona un personaggio nella pagina Comunità o Classifiche e 
+        invia un invito allo scambio.
+      step2: Aggiungi oggetti e monete alla tua offerta. Un'offerta può 
+        contenere fino a <hl>6</hl> pile di oggetti.
+      step3: Entrambi i giocatori accettano l'offerta. Se uno dei due la 
+        modifica, entrambi devono accettare di nuovo.
+      step4: Ciò che ricevi va nella tua casella di posta.
+      mailTitle: Posta
+      mail: La posta contiene oggetti, monete e cosmetici provenienti da scambi,
+        eventi e dal team di WalkScape. Riscattala in qualsiasi luogo con una 
+        casella di posta. Ogni banca ne ha una.
+      note1: Puoi avere uno scambio aperto con ogni personaggio.
+      note2: Gli oggetti che offri escono dalla tua banca. Se lo scambio viene 
+        annullato o rifiutato, tornano nella tua casella di posta.
+      note3: Gli animali domestici riscattati e alcuni oggetti non possono 
+        essere scambiati.
+      note4: Scambi e posta non contano mai per il tuo patrimonio.
+      note5: Per gli scambi serve una connessione a Internet.
+    travelling:
+      title: Viaggio
+      summary: Come ci si sposta da un luogo all'altro?
+      intro: Si viaggia camminando. Tocca la minimappa per aprire la mappa del 
+        mondo, scegli un luogo e i tuoi passi ti porteranno lungo il percorso.
+      points: <li>Un percorso più lungo richiede più passi.</li><li>I livelli di
+        <skill skill="agility"/> rendono più rapido il viaggio.</li><li>Il 
+        sovraccarico non rallenta il viaggio.</li><li>Puoi cambiare destinazione
+        durante il tragitto.</li><li>Sulla mappa, un luogo che non hai visitato 
+        è segnato come <icon 
+        path="assets/icons/location_badges/unexplored_badge.png" size="16"/> 
+        <hl>Inesplorato</hl>, e uno di cui hai solo sentito parlare con <icon 
+        path="assets/icons/location_badges/rumor_badge.png" size="16"/> 
+        <hl>Voci</hl>.</li><li>Alcuni percorsi richiedono prima qualcosa, come 
+        un oggetto o un livello di abilità. Il percorso mostra cosa serve.</li>
+    locations:
+      title: Luoghi ed edifici
+      summary: Cosa può offrire un luogo?
+      intro: Ogni luogo ha le sue <action id="activity">attività</action>, i 
+        suoi <action id="building">edifici</action> e i suoi <action 
+        id="service">servizi</action>. La pagina del luogo mostra cosa offre.
+      offersTitle: Cosa ci trovi
+      offersText: La maggior parte dei luoghi ha alcuni di questi.
+      banks: Banche
+      banksText: Le banche custodiscono i tuoi oggetti. In una cassetta di 
+        deposito puoi solo depositarli.
+      shops: Negozi
+      shopsText: I negozi comprano e vendono oggetti.
+      boards: Bacheche degli incarichi
+      boardsText: Le bacheche degli incarichi pubblicano incarichi settimanali 
+        in cambio di ricompense e reputazione.
+      services: Servizi
+      servicesText: I servizi, come forge, cucine e laboratori, ti permettono di
+        creare oggetti.
+      mailbox: Casella di posta
+      mailboxText: Ogni banca ha una casella di posta per la tua posta.
+      looks: Barbieri e guardaroba
+      looksText: Barbieri e guardaroba cambiano l'aspetto del tuo personaggio.
+      people: Personaggi
+      peopleText: Molti personaggi ti raccontano voci che ti aiutano a trovare 
+        cose.
+      note1: Alcuni edifici compaiono solo quando ne soddisfi i requisiti.
+    completion:
+      title: Completamento nella WalkPedia
+      summary: Cosa conta come completato nella WalkPedia?
+      intro: La WalkPedia tiene conto di ciò che hai trovato e fatto. Ogni voce 
+        ha dei traguardi, e ogni traguardo si raggiunge per tappe.
+      stepsTitle: Tappe di un traguardo
+      goalsText: Ogni tipo di voce ha i suoi traguardi. Un traguardo che si 
+        raggiunge per tappe le elenca dopo il nome.
+      goalsKind: Tipo
+      goalsGoal: Traguardo
+      goalSteps: '{goal} ({steps})'
+      progress: Apri <action id="completion">Completamento</action> nella pagina
+        principale per vedere quanto hai completato di ogni tipo. Il <action 
+        id="log">Registro delle scoperte</action> elenca ciò che hai trovato, 
+        giorno per giorno.
+      note1: Fissa una voce per tenerla nella pagina principale.
