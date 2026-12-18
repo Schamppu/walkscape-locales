@@ -118,6 +118,12 @@ singulars:
       requirementsNotMetTravel: "You'll travel there, but the activity won't start until you meet its requirements."
       requirementsNotMetQueue: "It goes into your queue, but won't start until you meet its requirements."
       inputsNotMet: "Input requirements not met"
+      # {input}: a bare keyword or item id.
+      inputNoneOwned: 'You have no <object id="{input}"/> in your bag or bank'
+      inputInBank: 'Your <object id="{input}"/> is in the bank. Equip & Start takes it.'
+      # {name}: the input's name as plain words (WalkPedia's chip, its art beside it).
+      inputNoneOwnedNamed: "You have no {name} in your bag or bank"
+      inputInBankNamed: "Your {name} is in the bank. Equip & Start takes it."
       noActivitiesInLocation: 'There are no activities in <object id="{location}"/>.'
       locationIsUnknown: "Location is unknown. Once you have explored this location, you will be able to see activities here."
       activitiesInLocation: 'Available activities in <object id="{location}"/>'
@@ -249,6 +255,9 @@ singulars:
       petOut: Already summoned
       petNeededTravel: Needed to travel there
       petNeededActivity: Needed for this activity
+      # {ability}, {pet}: plain names.
+      petEffectPauses: "{ability} pauses until {pet} is back."
+      petChargesBack: "{amount} charges go back."
       travelConsumable: Travel consumable
       travelConsumableTaken: Your consumable uses this slot
       alsoWhileTravelling: Also used while travelling
@@ -262,10 +271,13 @@ singulars:
         steps: Stops once you've taken the steps you set.
         consumables: Keeps going until the consumable you chose runs out.
         quantity: Stops once you've crafted the quantity you set.
-        quality: Keeps crafting until you make the quality you pick or better, or your materials run out.
+        quality: Keeps crafting until you make the quantity you set of the quality you pick, or your materials run out.
     phrases:
       equipAndStart: Equip & start
       equipAndTravel: Equip & travel
+      equipAndQueue: Equip & queue
+      travelQueuedAsk: Queue adds this trip after your queue. Start replaces your queue.
+      afterQueue: After your queue
       advanced: Advanced
       optionsOn: "{count} more options on"
       itemsChange: "{count} items change"
@@ -504,6 +516,7 @@ singulars:
       savePictureDialogTitle: Save Character Picture
       level: "Character level: <c>{level}</c>"
       stepsToNextLevel: "Steps to next level <c>{steps}</c>"
+      levelUpChip: Character {level}
 
   characterCard:
     phrases:
@@ -799,8 +812,9 @@ singulars:
       addToQueue: Queue
       useBank: Use the bank
       resultsToBank: Results go to your bank
-      useBankHint: Takes materials from the bank and puts what you craft in it, at stations with a bank.
-      useBankResultsHint: Puts what you craft in the bank, at stations with a bank.
+      useBankHint: Takes materials from the bank and puts what you craft and find in it, at stations with a bank.
+      useBankResultsHint: Puts what you craft and find in the bank, at stations with a bank.
+      queueStartsAt: "After your queue, at {place}"
     menu:
       searchRecipes: Search recipes
       searchMaterials: Search materials
@@ -844,14 +858,29 @@ singulars:
       qualityPick: Quality
       untilQuality: Until quality
       making: Quantity
+      # {quality} is a quality's name: "Perfect+" reads "Perfect or better".
+      qualityOrBetter: "{quality}+"
+      qualityExact: "Until {quality}"
+      orBetter: Or better
+      exactly: Exactly this quality
+      exactlyOff: Better qualities count too
+      exactlyOn: Only this quality counts
+      asMany: As many as possible
+      untilLevel: "Until level {level}"
     planProblems:
       gone: This recipe isn't in the game any more.
-      hidden: You haven't unlocked this recipe.
+      hidden: You don't meet this recipe's requirements yet.
+      # {blueprint} is the blueprint's name: "Learn the Bubble berries blueprint first."
+      hiddenBlueprint: "Learn the {blueprint} first."
+      hiddenRequirements: You don't meet this recipe's requirements yet.
       level: Your level is too low for this recipe.
       station: No station for this recipe is in reach.
       materials: Not enough materials, even with the bank and crafting.
       materialsHeld: Not enough materials.
       fine: Not enough Fine materials for one craft.
+    queueProblems:
+      materialsHeld: A queued craft uses these materials.
+      full: Your queue is full.
     info:
       viewDescription: Pick a recipe to craft. <c>Green</c> ones you can make right here, <c>beige</c> ones the queue can get you to (travelling, a bank visit or making the materials first), <c>red</c> ones you can't yet.
     errors:
@@ -884,6 +913,10 @@ singulars:
       effectPaused: Paused until this pet is back.
       effectPausedReturned: "Paused until this pet is back. Charges returned: {amount}"
       chargesReturned: "Charges returned: {amount}"
+      # {pet}: a plain name.
+      pausedUntilPet: "Paused until {pet} is back"
+      pausedEffects: Paused effects
+      pausedMore: "+{count} paused"
   cooldowns:
     info:
       inputCooldownInfo: 'This ability is charged by using items. One full charge requires <icon i="input" size="16" vp="3.0" />  <hl>{amount}</hl>.'
@@ -1782,6 +1815,7 @@ singulars:
   wrapped:
     bubble: Wrapped {year}
     savedToDownloads: Saved to Downloads
+    pictureFailed: The picture could not be made. Try again.
     introLead: 'Your {year} in WalkScape, one step at a time'
     introTitle: Let's look back, {name}.
     introHint: Tap to begin
@@ -2368,6 +2402,23 @@ plurals:
         few: recipes
         many: recipes
         other: recipes
+    goals:
+      # {} is how many, {quality} a quality's name: "Until 2 Perfect or better".
+      quality:
+        zero: "Until {} {quality} or better"
+        one: "Until {} {quality} or better"
+        two: "Until {} {quality} or better"
+        few: "Until {} {quality} or better"
+        many: "Until {} {quality} or better"
+        other: "Until {} {quality} or better"
+      # {} is how many, {quality} a quality's name: "Until 2 Perfect".
+      qualityExact:
+        zero: "Until {} {quality}"
+        one: "Until {} {quality}"
+        two: "Until {} {quality}"
+        few: "Until {} {quality}"
+        many: "Until {} {quality}"
+        other: "Until {} {quality}"
   inventory:
     info:
       consumableDuration:
