@@ -362,6 +362,22 @@ plurals:
         few: '-'
         many: '-'
         other: <hl>{}</hl> selezionato
+  crafting:
+    menu:
+      recipes:
+        zero: '{} ricette'
+        one: '{} ricetta'
+        two: '{} ricette'
+        few: '{} ricette'
+        many: '{} ricette'
+        other: '{} ricette'
+      recipesWord:
+        zero: ricette
+        one: ricetta
+        two: ricette
+        few: ricette
+        many: ricette
+        other: ricette
 singulars:
   achievements:
     info:
@@ -437,12 +453,126 @@ singulars:
       showingRecipiesThatUses: Mostra ricette che utilizzano
       noServiceRequirements: Nessun requisito di servizio.
       specialRecipes: Ricette speciali
+      pageTitle: Creazione
+      otherFolder: Altro
+      noRecipesMatch: Nessuna ricetta corrisponde.
+      openInCrafting: Apri nella creazione
+      filters: Filtri
+      resetFilters: Ripristina
+      showCraftable: Creabili
+      showReadyHere: Pronte qui
+      sortLabel: Ordina per
+      sortName: Nome
+      sortHeld: Più possedute
+      readyCount: '{count} pronte'
+      or: o
+      max: Max
+      materialsNeeded: Materiali necessari
+      materialDetails: Vedi dettagli
+      swappableHeading: Sostituibili
+      craftedFirstHeading: Da creare prima
+      heldCount: ×{count}
+      gainedFromActivity: Ottenuto da un'attività
+      gainedFromRecipe: Ottenuto da una ricetta
+      perCraft: '{count} per creazione'
+      foundAt: Si trova in {place}
+      anyOneOf: Uno qualsiasi di questi
+      travelAndStart: Viaggia e inizia
+      addToQueue: Metti in coda
+      useBank: Usa la banca
+      resultsToBank: I risultati vanno in banca
+      useBankHint: Prende i materiali dalla banca e ci mette ciò che crei, nelle
+        postazioni con una banca.
+      useBankResultsHint: Mette in banca ciò che crei, nelle postazioni con una 
+        banca.
     errors:
       notSameQuality: I materiali devono essere tutti pregiati o tutti normali
       noService: Requisiti di servizio non soddisfatti
       noMaterials: Mancano i materiali per la creazione
       skillRequirementsNotMet: I requisiti di abilità non sono soddisfatti
       recipeNotUnlocked: Questa ricetta non è sbloccata
+    menu:
+      searchRecipes: Cerca ricette
+      searchMaterials: Cerca materiali
+      results: Risultati
+      level: Liv. {level}
+      sortCrafts: Più create
+      recent: Recenti
+      view: Vista
+      list: Elenco
+      grid: Griglia
+      bank: Banca
+      noMaterialsMatch: Nessun materiale corrisponde.
+      searchResults: Risultati della ricerca
+      usesMaterial: Usi
+    helpPage:
+      title: Come funziona la creazione
+      intro: 'Scegli una ricetta, indica quante volte crearla e parti da ciò che hai.
+        Al resto pensa Equipaggia e inizia: preleva i materiali dalla banca, crea
+        prima quelli che ti mancano e viaggia fino a una postazione.'
+      stepsTitle: Cosa fa
+      step1: Scegli una ricetta e imposta quante volte crearla.
+      step2: I materiali vengono presi dall'inventario e poi dalla banca. Con 
+        Usa la banca attivo, i risultati vanno in banca se la postazione ne ha 
+        una.
+      step3: Se la postazione è altrove, viaggia fin lì, passando prima da una 
+        banca se deve prelevare qualcosa.
+      step4: Equipaggia e inizia indossa anche il tuo equipaggiamento migliore 
+        per ogni creazione e, durante il viaggio, l'equipaggiamento richiesto 
+        dal tragitto.
+      coloursTitle: I colori
+      coloursText: Le ricette <c>verdi</c> puoi crearle dove ti trovi. Quelle 
+        <c>beige</c> sono raggiungibili con la coda, viaggiando, passando in 
+        banca o creando prima i materiali. Quelle <c>rosse</c> non puoi ancora 
+        crearle.
+      materialsTitle: Materiali
+      materialsText: Ogni riga mostra cosa usano le creazioni, quanto hai 
+        nell'inventario e in banca, e quanto ne resta dopo. Normale e Pregiato 
+        sono schede sopra le righe; Pregiato usa solo materiali pregiati. Il 
+        pulsante di sostituzione sceglie un altro materiale che fa la stessa 
+        cosa.
+      numberTitle: Quante volte
+      numberText: Crea una quantità scelta, finché non finisce un consumabile 
+        attivo o finché non ottieni un risultato della qualità scelta. Il 
+        massimo è quello che hai nell'inventario e in banca.
+      buttonsTitle: Inizia e la coda
+      buttonsText: Inizia usa l'equipaggiamento che indossi e sostituisce la tua
+        coda; Viaggia e inizia prima viaggia fin lì. Equipaggia e inizia indossa
+        il tuo equipaggiamento migliore e pianifica il resto, con passaggi in 
+        banca e materiali creati prima. Metti in coda aggiunge la creazione dopo
+        la tua coda.
+      rewardsTitle: Ricompense
+      rewardsText: Cosa producono in media le creazioni, la chance di ogni 
+        qualità e l'ESP. L'icona della banca indica che va in banca.
+      bankTitle: Banca
+      bankText: Usa la banca prende i materiali dalla banca e ci mette ciò che 
+        crei, se la postazione ne ha una. Gli oggetti bloccati restano 
+        nell'inventario. La scheda ti avvisa quando i risultati riempirebbero 
+        troppo l'inventario.
+      optionsTitle: Opzioni
+      optionsText: Fermati quando sei sovraccarico termina la creazione quando 
+        l'inventario è pieno.
+    goals:
+      amount: Quantità scelta
+      quality: Fino a {quality} o superiore
+      consumable: Finché non finisce il consumabile
+      qualityPick: Qualità
+      untilQuality: Fino alla qualità
+      making: Quantità
+    planProblems:
+      gone: Questa ricetta non è più nel gioco.
+      hidden: Non hai sbloccato questa ricetta.
+      level: Il tuo livello è troppo basso per questa ricetta.
+      station: Nessuna postazione per questa ricetta è raggiungibile.
+      materials: Materiali insufficienti, anche contando la banca e la 
+        creazione.
+      materialsHeld: Materiali insufficienti.
+      fine: Materiali pregiati insufficienti per una creazione.
+    info:
+      viewDescription: Scegli una ricetta da creare. Quelle <c>verdi</c> puoi 
+        crearle proprio qui, quelle <c>beige</c> sono raggiungibili con la coda 
+        (viaggiando, passando in banca o creando prima i materiali), quelle 
+        <c>rosse</c> non puoi ancora crearle.
   inventory:
     info:
       noItemEquipped: Nessun oggetto equipaggiato.\n\nÈ possibile equipaggiare 
