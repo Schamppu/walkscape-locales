@@ -63,6 +63,9 @@ maps:
       "daily": Passi giornalieri
       "hourly": Passi orari
       "monthly": Passi mensili
+    stepGraph:
+      average: Media {steps}
+      best: Massimo {steps}
   shop:
     phrases:
       itemType:
@@ -115,6 +118,10 @@ maps:
       "jobProtectKeepLevel": Tieni una riserva
       "jobProtectKeepCount": Quantità di riserva
       "jobQualityChoice": Quando più qualità sono adatte
+      "autoGearActivityGoal": Traguardo di Equipaggia e inizia per le attività
+      "autoGearRecipeGoal": Traguardo di Equipaggia e inizia per le ricette
+      "autoGearFindFocus": Ritrovamenti da cercare per primi con Equipaggia e 
+        inizia
     notificationImportance:
       "high": Emette un suono o vibra
       "low": Nessun suono, nessuna vibrazione e non compare nella barra di 
@@ -127,17 +134,16 @@ maps:
       "activityInformationOpen": Mostra ulteriori informazioni sull'attività
       "leftHandedMode": Modalità per mancini
       "shaderOutlineRendering": Renderizza i contorni con gli shader
-      "showStepSourceInActivityView": Mostra la selezione dell'origine del 
-        passaggio nella vista Attività
+      "showStepSourceInActivityView": Mostra la scelta della fonte dei passi 
+        nella schermata dell'attività
       "showRecipesServicesAreMet": I requisiti di servizio sono soddisfatti
-      "showCompletedAchievements": Mostra risultati completati
+      "showCompletedAchievements": Mostra gli obiettivi completati
       "inventoryCollapsed": Comprimi l'inventario
-      "alwaysStopWhenInventoryFull": Interrompere quando sovraccarico per 
-        impostazione predefinita
+      "alwaysStopWhenInventoryFull": Fermati sempre quando sei sovraccarico
       "showRecipesRequirementsAreMet": I requisiti di livello sono soddisfatti
       "spriteOutlines": Renderizza contorni
-      "warningBeforeClaimingExperience": Mostra avviso prima di richiedere i 
-        premi esperienza
+      "warningBeforeClaimingExperience": Mostra un avviso prima di riscattare le
+        ricompense di esperienza
       "showDailyTips": Mostra consigli quotidiani
       "toggleAgilityXp": Disabilita il guadagno di XP Agilità derivante dal 
         viaggio
@@ -145,6 +151,18 @@ maps:
         connessione
       "haptics": Feedback aptico
       "askBeforeDownloads": Chiedi prima di scaricare gli aggiornamenti
+      "autoGearVisitBank": Equipaggia e inizia passa prima in banca
+      "autoGearDepositInventory": Equipaggia e inizia deposita l'inventario
+      "autoGearDepositGear": Equipaggia e inizia deposita anche equipaggiamento 
+        e strumenti
+      "autoGearKeepBagSpace": Equipaggia e inizia mantiene lo spazio 
+        dell'inventario
+      "autoGearFewerSwaps": Equipaggia e inizia fa meno cambi
+      "autoGearFasterWalk": Equipaggia e inizia indossa l'equipaggiamento per 
+        viaggiare più veloce
+      "autoGearAdvanced": Equipaggia e inizia mostra tutte le opzioni
+      "autoGearPickConsumable": Equipaggia e inizia sceglie un consumabile
+      "guidesAllRead": Tutte le guide lette
     leaderboardFilter:
       "everyone": Tutti
       "friends": Amici
@@ -362,6 +380,22 @@ plurals:
         few: '-'
         many: '-'
         other: <hl>{}</hl> selezionato
+  crafting:
+    menu:
+      recipes:
+        zero: '{} ricette'
+        one: '{} ricetta'
+        two: '{} ricette'
+        few: '{} ricette'
+        many: '{} ricette'
+        other: '{} ricette'
+      recipesWord:
+        zero: ricette
+        one: ricetta
+        two: ricette
+        few: ricette
+        many: ricette
+        other: ricette
 singulars:
   achievements:
     info:
@@ -437,12 +471,126 @@ singulars:
       showingRecipiesThatUses: Mostra ricette che utilizzano
       noServiceRequirements: Nessun requisito di servizio.
       specialRecipes: Ricette speciali
+      pageTitle: Creazione
+      otherFolder: Altro
+      noRecipesMatch: Nessuna ricetta corrisponde.
+      openInCrafting: Apri nella creazione
+      filters: Filtri
+      resetFilters: Ripristina
+      showCraftable: Creabili
+      showReadyHere: Pronte qui
+      sortLabel: Ordina per
+      sortName: Nome
+      sortHeld: Più possedute
+      readyCount: '{count} pronte'
+      or: o
+      max: Max
+      materialsNeeded: Materiali necessari
+      materialDetails: Vedi dettagli
+      swappableHeading: Sostituibili
+      craftedFirstHeading: Da creare prima
+      heldCount: ×{count}
+      gainedFromActivity: Ottenuto da un'attività
+      gainedFromRecipe: Ottenuto da una ricetta
+      perCraft: '{count} per creazione'
+      foundAt: Si trova in {place}
+      anyOneOf: Uno qualsiasi di questi
+      travelAndStart: Viaggia e inizia
+      addToQueue: Metti in coda
+      useBank: Usa la banca
+      resultsToBank: I risultati vanno in banca
+      useBankHint: Prende i materiali dalla banca e ci mette ciò che crei, nelle
+        postazioni con una banca.
+      useBankResultsHint: Mette in banca ciò che crei, nelle postazioni con una 
+        banca.
     errors:
       notSameQuality: I materiali devono essere tutti pregiati o tutti normali
       noService: Requisiti di servizio non soddisfatti
       noMaterials: Mancano i materiali per la creazione
       skillRequirementsNotMet: I requisiti di abilità non sono soddisfatti
       recipeNotUnlocked: Questa ricetta non è sbloccata
+    menu:
+      searchRecipes: Cerca ricette
+      searchMaterials: Cerca materiali
+      results: Risultati
+      level: Liv. {level}
+      sortCrafts: Più create
+      recent: Recenti
+      view: Vista
+      list: Elenco
+      grid: Griglia
+      bank: Banca
+      noMaterialsMatch: Nessun materiale corrisponde.
+      searchResults: Risultati della ricerca
+      usesMaterial: Usi
+    helpPage:
+      title: Come funziona la creazione
+      intro: 'Scegli una ricetta, indica quante volte crearla e parti da ciò che hai.
+        Al resto pensa Equipaggia e inizia: preleva i materiali dalla banca, crea
+        prima quelli che ti mancano e viaggia fino a una postazione.'
+      stepsTitle: Cosa fa
+      step1: Scegli una ricetta e imposta quante volte crearla.
+      step2: I materiali vengono presi dall'inventario e poi dalla banca. Con 
+        Usa la banca attivo, i risultati vanno in banca se la postazione ne ha 
+        una.
+      step3: Se la postazione è altrove, viaggia fin lì, passando prima da una 
+        banca se deve prelevare qualcosa.
+      step4: Equipaggia e inizia indossa anche il tuo equipaggiamento migliore 
+        per ogni creazione e, durante il viaggio, l'equipaggiamento richiesto 
+        dal tragitto.
+      coloursTitle: I colori
+      coloursText: Le ricette <c>verdi</c> puoi crearle dove ti trovi. Quelle 
+        <c>beige</c> sono raggiungibili con la coda, viaggiando, passando in 
+        banca o creando prima i materiali. Quelle <c>rosse</c> non puoi ancora 
+        crearle.
+      materialsTitle: Materiali
+      materialsText: Ogni riga mostra cosa usano le creazioni, quanto hai 
+        nell'inventario e in banca, e quanto ne resta dopo. Normale e Pregiato 
+        sono schede sopra le righe; Pregiato usa solo materiali pregiati. Il 
+        pulsante di sostituzione sceglie un altro materiale che fa la stessa 
+        cosa.
+      numberTitle: Quante volte
+      numberText: Crea una quantità scelta, finché non finisce un consumabile 
+        attivo o finché non ottieni un risultato della qualità scelta. Il 
+        massimo è quello che hai nell'inventario e in banca.
+      buttonsTitle: Inizia e la coda
+      buttonsText: Inizia usa l'equipaggiamento che indossi e sostituisce la tua
+        coda; Viaggia e inizia prima viaggia fin lì. Equipaggia e inizia indossa
+        il tuo equipaggiamento migliore e pianifica il resto, con passaggi in 
+        banca e materiali creati prima. Metti in coda aggiunge la creazione dopo
+        la tua coda.
+      rewardsTitle: Ricompense
+      rewardsText: Cosa producono in media le creazioni, la chance di ogni 
+        qualità e l'ESP. L'icona della banca indica che va in banca.
+      bankTitle: Banca
+      bankText: Usa la banca prende i materiali dalla banca e ci mette ciò che 
+        crei, se la postazione ne ha una. Gli oggetti bloccati restano 
+        nell'inventario. La scheda ti avvisa quando i risultati riempirebbero 
+        troppo l'inventario.
+      optionsTitle: Opzioni
+      optionsText: Fermati quando sei sovraccarico termina la creazione quando 
+        l'inventario è pieno.
+    goals:
+      amount: Quantità scelta
+      quality: Fino a {quality} o superiore
+      consumable: Finché non finisce il consumabile
+      qualityPick: Qualità
+      untilQuality: Fino alla qualità
+      making: Quantità
+    planProblems:
+      gone: Questa ricetta non è più nel gioco.
+      hidden: Non hai sbloccato questa ricetta.
+      level: Il tuo livello è troppo basso per questa ricetta.
+      station: Nessuna postazione per questa ricetta è raggiungibile.
+      materials: Materiali insufficienti, anche contando la banca e la 
+        creazione.
+      materialsHeld: Materiali insufficienti.
+      fine: Materiali pregiati insufficienti per una creazione.
+    info:
+      viewDescription: Scegli una ricetta da creare. Quelle <c>verdi</c> puoi 
+        crearle proprio qui, quelle <c>beige</c> sono raggiungibili con la coda 
+        (viaggiando, passando in banca o creando prima i materiali), quelle 
+        <c>rosse</c> non puoi ancora crearle.
   inventory:
     info:
       noItemEquipped: Nessun oggetto equipaggiato.\n\nÈ possibile equipaggiare 
@@ -562,15 +710,14 @@ singulars:
       selectedVariant: Variante {index} selezionata
   activity:
     info:
-      consumablesUsage: Puoi scegliere un <c>cibo</c> e una <c>pozione</c> da 
-        usare mentre completi attività.
+      consumablesUsage: Puoi scegliere un <c>cibo</c> da usare mentre svolgi le 
+        attività.
       noActivity: Nessuna attività attualmente selezionata. <hl>Scegline una 
         sotto</hl>, oppure scorri a sinistra per vedere tutto ciò che è 
         disponibile in questa località.
-      savedSteps: I passi salvati impediscono che i passi vengano sprecati e 
-        vengono accumulati camminando quando non è attiva alcuna attività. 
-        Vengono esauriti raddoppiando i passi effettuati quando si riprende 
-        un'attività.
+      savedSteps: I passi salvati impediscono che i passi vengano sprecati e si 
+        accumulano camminando quando non è attiva alcuna attività. Si consumano 
+        raddoppiando i passi che fai quando selezioni di nuovo un'attività.
     phrases:
       consumables: Consumabili
       noActivity: Nessuna attività
@@ -582,16 +729,16 @@ singulars:
         posizione, potrai vedere le attività che si svolgono qui.
       requirements: Requisiti
       rewards: Premi
-      startActivity: Inizia attività
-      queueActivity: Attività in coda
-      travelAndStartActivity: Viaggia e inizia attività
-      cantStartActivity: Impossibile avviare l'attività
+      startActivity: Inizia
+      queueActivity: Metti in coda
+      travelAndStartActivity: Viaggia e inizia
+      cantStartActivity: Impossibile iniziare
       requirementsNotMet: Requisiti non soddisfatti
       noActivitiesInLocation: Non ci sono attività in <object id="{location}"/>.
       activitiesInLocation: Attività disponibili in <object id="{location}"/>
       guideTip: Consiglio del giorno
       workEfficiencyPenalty: Efficienza lavorativa di base <c>-{penalty}%</c>
-      stopWhenOverEncumbered: Fermo quando si è sovraccarichi
+      stopWhenOverEncumbered: Fermati quando sei sovraccarico
       levelActivity: Livello <c>{level}</c> <object id="{skill}"/> di attività
       savedStepsUsed: Passi salvati utilizzati
       inputs: Ingressi
@@ -603,7 +750,7 @@ singulars:
       fromGear: Attrezzatura equipaggiata
       fromCollectibles: Collezionabili
       fromConsumables: Consumabili
-      changeActivity: Cambia attività
+      changeActivity: Cambia
       abilities: Abilità
       fromServices: Bonus servizio
       baseEfficiency: Efficienza base
@@ -630,6 +777,12 @@ singulars:
       fromInputAttributes: Attributi di ingresso
       requiresInputOptional: (Facoltativo) Utilizza <hl>{quantity}x</hl> <object
         id="{keyword}"/>
+      cantTravelThere: Da qui non puoi viaggiare fin lì
+      cantTravel: Impossibile viaggiare
+      requirementsNotMetTravel: Viaggerai fin lì, ma l'attività non inizierà 
+        finché non ne soddisfi i requisiti.
+      requirementsNotMetQueue: Viene messa in coda, ma non inizierà finché non 
+        ne soddisfi i requisiti.
     rewards:
       collectibles: <bp /><icon i="Collectibles"/> <c>{count} Collezionabili</c>
         che possono essere trovati
@@ -646,58 +799,86 @@ singulars:
     options:
       completeUntilActions: Completa per una serie di azioni
       numberOfActions: Numero di azioni
+      depositFirst: Deposita prima gli oggetti sbloccati
+      depositFirstDesc: Mette in coda un viaggio fino alla banca più vicina, ci 
+        deposita gli oggetti sbloccati, poi prosegue e inizia questa attività.
+    guidesPrompt:
+      title: Prima volta qui?
+      text: Dai un'occhiata alle guide se non sai bene come si gioca.
+      open: Apri le guide
+      dismiss: Nascondi per oggi
   popupBubbles:
     phrases:
       arrivedToLocation: Arrivato a <object id={location} />
       overEncumbered: Il tuo inventario è pieno e sei sovraccarico.
   queue:
     types:
-      crafting: Costruendo
-      traveling: Viaggiando
+      crafting: Creazione
+      traveling: Viaggio
       activity: Attività
     phrases:
       queuedActions: Azioni in coda
-      untilInventoryFull: Continuare fino a quando l'inventario è pieno
-      switchingToGearSet: Passare all'equipaggiamento <c>{name}</c>
+      untilInventoryFull: Finché l'inventario non è pieno
+      switchingToGearSet: Cambio al set di equipaggiamento <c>{name}</c>
       noPathFound: Nessun percorso trovato per la destinazione.
       queue: Coda
-      noGearSetFound: L'equipaggiamento selezionato non è stato trovato, lo hai 
-        eliminato?
+      noGearSetFound: Il set di equipaggiamento scelto non è stato trovato. 
+        L'hai eliminato?
       activityInLocation: <object id="{activity}"/> in <object id="{location}"/>
       travelingTo: Da <object id="{from}"/> a <object id="{to}"/>
-      inputNotMet: Requisiti di input non soddisfatti
-      forXActions: Eseguire <c>{count}</c> azioni
+      inputNotMet: Requisiti degli ingressi non soddisfatti
+      forXActions: Per <c>{count}</c> azioni
       petNotFound: Animale domestico selezionato non trovato, l'hai ritirato?
-      summoningPet: Evoca animale domestico <playerPet id="{pet}" />
+      summoningPet: Evocazione di <playerPet id="{pet}" />
       unknownError: Errore sconosciuto.
+      bankVisit: Banca in <object id="{location}"/>, poi indossa 
+        l'equipaggiamento ottimizzato
+      bankVisitDeposit: Banca in <object id="{location}"/>, deposita 
+        l'inventario, poi indossa l'equipaggiamento ottimizzato
+      gearOnArrival: Passa dall'equipaggiamento da viaggio a quello ottimizzato
+      gearOnTheWay: Passa all'equipaggiamento da viaggio
+      depositOnTheWay: Deposita gli oggetti sbloccati
+      depositOnTheWayGear: Deposita gli oggetti sbloccati, compresi 
+        equipaggiamento e strumenti di riserva
+      depositAt: Deposita gli oggetti sbloccati in <object id="{location}"/>
+      depositAtGear: Deposita gli oggetti sbloccati, compresi equipaggiamento e 
+        strumenti di riserva, in <object id="{location}"/>
     options:
       switchGearSet:
-        text: Passare al set di equipaggiamenti
-        desc: Prima di iniziare questa azione, selezionare il set di 
-          attrezzatura desiderato.
+        text: Passa a un set di equipaggiamento
+        desc: Passa al set di equipaggiamento scelto prima di iniziare questa 
+          azione.
       depositUnlockedItems:
         desc: Deposita tutti gli oggetti sbloccati dal tuo inventario nella 
           banca, se disponibile, in uno dei luoghi che attraversi.
         text: Deposita gli oggetti sbloccati
       withdrawGearSet:
-        text: Ritirare il set di equipaggiamento
-        desc: Preleva un set di equipaggiamento dalla banca se ne è disponibile 
-          uno in una delle località che attraversi.
+        text: Preleva un set di equipaggiamento
+        desc: Preleva un set di equipaggiamento dalla banca, se ce n'è una in 
+          uno dei luoghi che attraversi.
       removeFromQueue:
         text: Rimuovi dalla coda
         desc: Rimuove questa azione e tutte le azioni successive dalla coda.
       cancelGearSetSwitch:
-        text: Cancella il cambio di set di equipaggiamento
-        desc: Annulla il set di equipaggiamento selezionato per questa azione.
+        text: Annulla il cambio di set di equipaggiamento
+        desc: Annulla il cambio di set di equipaggiamento scelto per questa 
+          azione.
       summonPet:
-        text: Evoca animale domestico
+        text: Evoca l'animale domestico
         desc: Evoca il tuo animale domestico prima di iniziare questa azione.
       cancelSummonPet:
-        text: Annulla evocazione animale domestico
-        desc: Annulla l'evocazione del famiglio per questa azione.
+        text: Annulla l'evocazione dell'animale domestico
+        desc: Annulla l'evocazione dell'animale domestico per questa azione.
+      cancelDeposit:
+        text: Annulla il deposito
+        desc: Lungo il percorso non viene depositato niente in banca.
+      cancelBankVisit:
+        text: Annulla il passaggio in banca
+        desc: Prosegue senza depositare, cambiare equipaggiamento o prelevare 
+          nulla.
     suggestedOptions:
       startActivity: Attività
-      startCrafting: Artigianato
+      startCrafting: Creazione
       startTraveling: Viaggio
     suggestions:
       traveling:
@@ -901,10 +1082,14 @@ singulars:
       actionCancelled: Azione annullata
       petDoesNotExist: L'animale domestico non esiste più, non è possibile 
         evocarlo.
-      inputsUsed: Dati utilizzati
+      inputsUsed: Ingressi utilizzati
       switchedToImportedGearSet: Passato ad un set di equipaggiamento importato
       stepsWhileYouWereAway: Cosa è successo mentre eri via
       swapConverted: Convertito
+      autoGearSwitched: Equipaggia e inizia ha cambiato <c>{count}</c> oggetti 
+        per <object id="{target}"/>
+      chargeGained: Carica ottenuta per <object id="{ability}"/>
+      banked: Depositato in banca
   faction:
     phrases:
       openFaction: Apri fazione
@@ -1236,6 +1421,7 @@ singulars:
       levelTooLow: Raggiungi un livello più alto con la fazione della bacheca 
         per accettare {job}.
       expired: '{job} ha superato il tempo di consegna, quindi è stato ritirato.'
+      noBank: Qui non c'è una banca da cui prelevare gli oggetti per {job}.
     protection:
       warnTitle: Consegnare oggetti protetti?
       warnWithdrawTitle: Prelevare oggetti protetti?
@@ -1290,8 +1476,8 @@ singulars:
       stepsTitle: Le basi
       step1: Accetta un incarico da qualsiasi bacheca che hai visitato. Puoi 
         averne <c>{count}</c> alla volta.
-      step2: Raccogli gli oggetti. Portali con te, oppure tienili in banca se 
-        nel luogo della bacheca ce n'è una.
+      step2: Raccogli gli oggetti. Portali con te, oppure tienili in banca e 
+        prelevali quando ne hai abbastanza.
       step3: Vai nel luogo della bacheca e consegna gli oggetti per ricevere le 
         ricompense.
       cardTitle: Come leggere un incarico
@@ -1557,12 +1743,30 @@ singulars:
             accesso alla Closed Beta.
           joinedTitle: Sei in lista d'attesa
           joinedBody: Riceverai un'e-mail quando avrai accesso alla Closed Beta.
+          card: <bold>Giocherai gratis</bold> quando si libereranno posti nella 
+            Closed Beta, di solito entro 1-4 settimane. Ti scriveremo un'e-mail 
+            quando avrai accesso.
         supporterBenefits: Vantaggi per i sostenitori
         benefits:
           instantAccess: Gioca subito
           title: Il titolo del tuo livello e tutti quelli inferiori
           discord: Un canale Discord riservato ai sostenitori
           studio: Sostieni uno studio indipendente finlandese
+          keepAccess: Mantieni l'accesso anche se annulli
+        none:
+          body: Entra in lista d'attesa per <bold>giocare gratis</bold> quando 
+            si libereranno posti nella Closed Beta, di solito entro 1-4 
+            settimane. Ti scriveremo un'e-mail quando avrai accesso.
+        expired:
+          body: Entra di nuovo in lista d'attesa per <bold>giocare gratis</bold>
+            quando si libereranno posti nella Closed Beta, di solito entro 1-4 
+            settimane. Ti scriveremo un'e-mail quando avrai accesso.
+        supportBody: Per <bold>giocare subito</bold>, sostieni il gioco. 
+          WalkScape è finanziato interamente dalla comunità, e mantieni 
+          l'accesso anche se smetti di sostenerlo.
+        thanks: Tutto il denaro va nello sviluppo di WalkScape, che non 
+          esisterebbe senza i suoi sostenitori. Grazie, te ne siamo davvero 
+          grati!
       support:
         body: Il tuo sostegno fa camminare WalkScape. Scegli un livello, con 
           pagamento mensile o annuale.
@@ -2350,10 +2554,10 @@ singulars:
     phrases:
       mailbox: Casella di posta
       noMessages: Nessun messaggio nella tua casella di posta.
-      alreadyClaimed: Già richiesto
+      alreadyClaimed: Già riscattato
       noSubject: (Senza oggetto)
       noMessage: (Nessun messaggio)
-      notAtMailbox: Non presso una cassetta postale
+      notAtMailbox: Non sei presso una casella di posta
     messages:
       birthday1:
         subject: Buon primo compleanno!
@@ -2382,10 +2586,9 @@ singulars:
           <action id="receipt">Visualizza ricevuta</action>\n\nNon hai ricevuto 
           nulla in cambio.
     info:
-      notAtMailbox: Al momento non ti trovi in un luogo dotato di cassetta 
-        postale. Puoi ritirare la tua posta solo quando ti trovi in un luogo 
-        dotato di cassetta postale. Tutte le banche dispongono di una cassetta 
-        postale.
+      notAtMailbox: Al momento non ti trovi in un luogo con una casella di 
+        posta. Puoi riscattare la tua posta solo quando ti trovi in un luogo che
+        ne ha una. Tutte le banche hanno una casella di posta.
   creditRating:
     tiers:
       b: B
@@ -2670,3 +2873,428 @@ singulars:
       important: Importante
       warning: Avviso
       caution: Attenzione
+  autoGear:
+    steps:
+      focus: Priorità
+      traveling: Traguardo
+      extras: Preparazione
+      summary: Riepilogo
+      next: Avanti
+      summaryButton: Riepilogo
+      focusInfo: Ciò per cui viene scelto il tuo equipaggiamento. Bilanciato va 
+        bene per la maggior parte delle attività.
+      useGearSet: Usa un set di equipaggiamento
+      useGearSetDesc: Indossa uno dei tuoi set di equipaggiamento esattamente 
+        come l'hai salvato
+      gearSetMissing: 'Non posseduti, quindi non indossati: {items}'
+      input: Ingresso
+      consumable: Consumabile
+      pet: Animale domestico
+      choosePet: Scegli un animale domestico
+      petOut: Già evocato
+      petNeededTravel: Necessario per viaggiare fin lì
+      petNeededActivity: Necessario per questa attività
+      travelConsumable: Consumabile per il viaggio
+      travelConsumableTaken: Questo slot è già usato dal tuo consumabile
+      alsoWhileTravelling: Usato anche durante il viaggio
+      depositUnlocked: Deposita gli oggetti sbloccati
+      depositDesc: Mette in banca gli oggetti che qui non ti servono. Gli 
+        oggetti bloccati restano con te.
+      xp: ESP di {skill}
+      changes: Modifiche
+      endDesc:
+        bagFull: Continua finché nell'inventario non c'è più spazio per ciò che 
+          trovi.
+        actions: Si ferma dopo il numero di azioni che hai impostato.
+        steps: Si ferma quando hai fatto i passi che hai impostato.
+        consumables: Continua finché non finisce il consumabile che hai scelto.
+        quantity: Si ferma quando hai creato la quantità che hai impostato.
+        quality: Continua a creare finché non ottieni la qualità scelta o una 
+          migliore, o finché non finiscono i materiali.
+    phrases:
+      equipAndStart: Equipaggia e inizia
+      equipAndTravel: Equipaggia e viaggia
+      advanced: Avanzata
+      optionsOn: Altre {count} opzioni attive
+      itemsChange: Cambiano {count} oggetti
+      bankNeeded: Ciò che serve è in banca, quindi prima si passa in banca.
+      gearForTheWay: Il tragitto richiede un altro equipaggiamento. Viene 
+        indossato per il viaggio e all'arrivo si torna a quello di prima.
+      noChangesWalk: Il tuo equipaggiamento è già il migliore per questo 
+        viaggio. Non cambia nulla.
+      travelHeader: Viaggia fin lì con l'equipaggiamento per il tragitto
+      walk: Viaggio
+      wayNeedsGear: Il tragitto richiede un equipaggiamento che non indossi. 
+        Viene indossato per il viaggio.
+      travelBagShort: Nell'inventario non c'è spazio per l'equipaggiamento che 
+        togli per viaggiare, quindi resta qui.
+      fasterTravelNoRoom: Nell'inventario non c'è spazio per l'equipaggiamento 
+        da viaggio più veloce
+      headerAt: Equipaggia e inizia in <object id="{location}"/>
+      goal: Traguardo
+      focus: Priorità
+      additionalOptions: Opzioni aggiuntive
+      bank: Banca
+      changes: Cosa cambia
+      summary: Riepilogo
+      attributeChanges: Modifiche agli attributi
+      itemChanges: Modifiche agli oggetti
+      attributes: Attributi
+      items: Oggetti
+      depositGear: Equipaggiamento e strumenti
+      noChanges: Indossi già il tuo equipaggiamento migliore per questo.
+      working: Ricerca dell'equipaggiamento migliore...
+      retry: Riprova
+      visitBank: Passa prima in banca
+      bankRequired: Alcuni degli oggetti che ti servono sono in banca.
+      bankRoute: 'Banca più vicina: <object id="{location}"/> <steps n="{steps}" sign="+"/>'
+      bankOnTheWay: 'Banca più vicina: <object id="{location}"/>, lungo il percorso'
+      atBank: Sei in una banca, quindi gli oggetti vengono presi direttamente da
+        lì.
+      noBank: Da qui non puoi raggiungere nessuna banca.
+      nothingFromBank: Non c'è niente da prelevare dalla banca, quindi andrai 
+        direttamente lì.
+      depositInventory: Deposita l'inventario
+      replacesQueue: Questo sostituisce la tua coda.
+      fromBank: Dalla banca
+      craftAmount: Creazioni
+      craftsLimitedByBag: Nell'inventario ne entrano solo <c>{count}</c>.
+      craftsLimitedByMaterials: Hai materiali per <c>{count}</c>.
+      bagOverflow: Crearne così tanti potrebbe riempire l'inventario oltre il 
+        suo spazio. Saresti sovraccarico e più lento finché non fai spazio.
+      inventorySize: Dimensione dell'inventario
+      otherSources: Altre fonti
+      noStatsHere: Qui non dà niente.
+      craftStack: +1 pila
+      emptySlot: Vuoto
+    helpPage:
+      title: Come funziona Equipaggia e inizia
+      intro: Equipaggia e inizia sceglie il miglior equipaggiamento che possiedi
+        per un'attività o una creazione, lo indossa e inizia. Preleva da una 
+        banca lungo il percorso ciò che serve, e viaggia fin lì con 
+        l'equipaggiamento che apre la strada.
+      stepsTitle: Cosa fa
+      step1: Scegli un'attività o una ricetta e premi Equipaggia e inizia sotto 
+        il suo pulsante Inizia.
+      step2: Sceglie l'equipaggiamento tra ciò che indossi, porti con te e tieni
+        in banca, in base alla priorità che hai scelto.
+      step3: Se qualcosa si trova solo in banca, prima viaggia fino alla banca 
+        più vicina e lo preleva.
+      step4: Viaggia fin lì, indossa l'equipaggiamento e inizia. Vedi ogni 
+        passaggio nella coda.
+      focusTitle: La priorità
+      focusText: Bilanciato va bene per la maggior parte delle attività. Le 
+        altre priorità spingono una sola cosa al massimo consentito dal tuo 
+        equipaggiamento, come azioni più rapide, più bottino o più ESP. Il 
+        riepilogo mostra cosa cambia con il nuovo equipaggiamento.
+      bankTitle: La banca
+      bankText: Passa prima in banca preleva l'equipaggiamento e gli oggetti 
+        necessari al piano. Puoi anche lasciarci il tuo inventario per fare 
+        spazio. Se sei in una banca, gli oggetti vengono presi direttamente da 
+        lì.
+      wayTitle: Equipaggiamento per il tragitto
+      wayText: Alcuni tragitti richiedono un equipaggiamento, come fonti 
+        luminose al buio o equipaggiamento da immersione sott'acqua. Equipaggia 
+        e inizia lo indossa per il viaggio, prendendolo dall'inventario o da una
+        banca, e all'arrivo torna al miglior equipaggiamento. Attiva 
+        Equipaggiamento per viaggiare più veloce per indossare anche ciò che 
+        riduce i passi del viaggio.
+      travelTitle: Viaggio
+      travelText: Viaggia, sulla mappa del mondo, apre la stessa schermata per 
+        il solo viaggio. Premi Viaggia per partire così come sei, oppure lascia 
+        che venga indossato l'equipaggiamento richiesto dal tragitto.
+      modesTitle: Semplice e Avanzata
+      modesText: Semplice mostra la priorità, una riga di riepilogo e il 
+        pulsante. Avanzata mostra tutte le opzioni, come quando termina 
+        l'attività, la banca e regole extra per scegliere l'equipaggiamento. La 
+        tua scelta viene ricordata.
+    help:
+      focus: Ciò per cui viene scelto il tuo equipaggiamento. Bilanciato va bene
+        per la maggior parte delle attività, mentre le altre priorità spingono 
+        una sola cosa al massimo consentito dal tuo equipaggiamento.
+      additionalOptions: Regole extra per scegliere l'equipaggiamento. La 
+        maggior parte dei giocatori non ne ha mai bisogno.
+      visitBank: Si ferma in una banca lungo il percorso per prelevare 
+        l'equipaggiamento e gli oggetti necessari al piano.
+      depositInventory: Lascia in banca gli oggetti dell'inventario per fare 
+        spazio. Ciò che usa l'attività, gli oggetti bloccati, l'equipaggiamento 
+        e gli strumenti restano con te.
+      depositGear: Anche equipaggiamento e strumenti vanno in banca, compreso 
+        ciò che togli. Restano con te quelli che potrebbero servire per i 
+        requisiti dell'attività.
+      summary: "Come il nuovo equipaggiamento cambia l'attività: statistiche, passi
+        per azione, ESP per passo e oggetti che cambiano."
+      goal: Quando termina l'attività, e un consumabile da usare.
+      plan: Ogni passaggio che Equipaggia e inizia mette in coda, in ordine, con
+        i passi che richiede. Toccane uno per i dettagli.
+      craftAmount: Quanti oggetti creare. I materiali che mancano 
+        nell'inventario vengono prelevati dalla banca.
+    goal:
+      ends:
+        bagFull: Finché l'inventario non è pieno
+        actions: Completa un numero di azioni
+        steps: Fermati dopo un numero di passi
+        consumables: Finché non finiscono i consumabili
+      short:
+        bagFull: Fino al pieno
+        actions: Azioni
+        steps: Passi
+        consumables: Fino all'esaurimento
+      consumable:
+        none: Nessun consumabile
+        title: Consumabile
+        auto: Il migliore per la tua priorità
+        autoDesc: Sceglie quello più adatto alla tua priorità
+        autoNone: Nessuno dei tuoi aiuta qui
+        amount: Quanti
+      endsCount:
+        actions: Completa {count} azioni
+        steps: Fermati dopo {count} passi
+      actionsAbout: ~{actions} azioni
+      fillsFirst: L'inventario si riempie dopo circa {actions} azioni. 
+        L'attività continua, perché Fermati sempre quando l'inventario è pieno è
+        disattivato.
+      fullFirst: L'inventario si riempie dopo circa {actions} azioni, e questo 
+        fa terminare prima l'attività.
+      inputsFirst: Gli ingressi finiscono dopo ~{actions} azioni.
+    niches:
+      keepBagSpace:
+        name: Mantieni lo spazio nell'inventario
+        desc: Mai un inventario più piccolo di adesso, e uno più grande quando 
+          nient'altro distingue l'equipaggiamento.
+      fewerSwaps:
+        name: Meno cambi
+        desc: Mantiene ciò che indossi, a meno che un cambio non migliori le 
+          cose di più del 5%.
+      pickConsumable:
+        name: Scegli un consumabile
+        desc: Usa il consumabile che aiuta di più la tua priorità, in quantità 
+          sufficiente per tutta l'attività. Tocca la riga sotto per sceglierne 
+          uno tu.
+      fasterWalk:
+        name: Equipaggiamento per viaggiare più veloce
+        desc: Indossa anche l'equipaggiamento che riduce i passi del viaggio, 
+          non solo quello richiesto dal tragitto. Più cose da portare, rimesse 
+          via all'arrivo. Se ne hai in abbondanza, porta con sé anche il cibo 
+          che conta come equipaggiamento da immersione.
+      unmet:
+        keepBagSpace: Qui nessun tuo equipaggiamento mantiene l'inventario così 
+          grande, quindi questo piano non lo fa.
+    plan:
+      title: Piano
+      route: Percorso
+      steps: '{steps} passi'
+      savedSteps: -{steps} passi
+      legSteps: +{steps} passi
+      through: Attraverso {count} tappe
+      inGearNow: Con l'equipaggiamento che indossi ora
+      inNewGear: Con il nuovo equipaggiamento
+      travelGear: Indossato durante il viaggio
+      swapHere: Qui cambia l'equipaggiamento da viaggio
+      wayGearOff: Indossa l'equipaggiamento per l'attività
+      arrivalSwap: viene indossato il tuo equipaggiamento migliore
+      routeStart: Parti da qui
+      routeBank: La banca
+      routeEnd: Dove si svolge
+      routeEndWalk: Dove stai andando
+      visit: Visita in banca
+      visitRow: Passa in banca
+      bankAt: Banca in <object id="{location}"/>
+      intoBank: Depositati in banca
+      outOfBank: Prelevati dalla banca
+      nothing: Niente
+      bagAfter: Inventario dopo
+      estimate: Stima
+      stepsRange: da {low} a {high}, a seconda delle doppie azioni
+      stepsAverage: passi in media
+      luck: Da una serie fortunata a una sfortunata, a seconda delle doppie 
+        azioni
+      stops: Tappe lungo il percorso
+      endless: Niente di ciò che ottieni riempie l'inventario, quindi continua 
+        finché non lo interrompi.
+      ends:
+        crafts: Creazioni
+        actions: Azioni
+        steps: Azioni in quei passi
+        consumables: Azioni finché non finisce
+        bagFull: Azioni finché l'inventario non è pieno
+        inputs: Azioni finché non finiscono gli ingressi
+      xpAtLeast: ESP di {skill}, almeno
+      level: Livello di {skill}
+    outcome:
+      items: Oggetti creati
+      qualities: Probabilità delle qualità
+      steps: Passi
+      xp: ESP
+      saved: Creazioni che non usano materiali
+    problems:
+      unknown: Impossibile determinare il tuo equipaggiamento.
+      targetGone: Non è più possibile farlo.
+      requirementsNotMet: Non soddisfi i requisiti per questo.
+      targetUnreachable: Da dove ti trovi non puoi viaggiare fin lì.
+      missingGear: Non hai l'equipaggiamento necessario.
+      missingInputs: Non hai ciò che serve per questo.
+      missingMaterials: Non hai i materiali.
+      noBankReachable: Ciò che ti serve è in banca, e da qui non si può 
+        raggiungere nessuna banca.
+      bagFull: Nell'inventario non c'è spazio per i materiali.
+      gearSetCantDo: Questo set di equipaggiamento non può farlo.
+    findGoals:
+      chests:
+        name: Trova forzieri
+        desc: Trova più forzieri, e poi gli altri ritrovamenti.
+      gems:
+        name: Trova gemme
+        desc: Trova più gemme, e poi gli altri ritrovamenti.
+      birdNests:
+        name: Trova nidi d'uccello
+        desc: Trova più nidi d'uccello, e poi gli altri ritrovamenti.
+      collectibles:
+        name: Trova collezionabili
+        desc: Trova prima i collezionabili che ti mancano.
+    goals:
+      balanced:
+        name: Bilanciato
+        desc: Raggiunge prima la piena efficienza lavorativa, poi un po' di 
+          tutto. Sceglilo se hai dubbi.
+      fasterActions:
+        name: Azioni più rapide
+        desc: Completa le azioni in meno passi.
+      moreLoot:
+        name: Più bottino
+        desc: Ottieni il massimo bottino per i tuoi passi.
+        craftName: Più oggetti
+        craftDesc: Crea più oggetti possibile con i tuoi passi.
+      moreXp:
+        name: Più ESP
+        desc: Sali di livello più in fretta.
+      fineMaterials:
+        name: Materiali pregiati
+        desc: Trova più materiali pregiati.
+      finds:
+        name: Ritrovamenti
+        desc: Trova più forzieri, gemme, nidi d'uccello e collezionabili.
+      betterQuality:
+        name: Qualità migliore
+        desc: Crea oggetti di qualità più alta.
+      saveMaterials:
+        name: Risparmia materiali
+        desc: Consuma meno materiali.
+    metrics:
+      stepsPerAction: Passi per azione
+      workEfficiency: Efficienza lavorativa
+      doubleAction: Doppia azione
+      doubleRewards: Ricompense doppie
+      xpPerStep: ESP per passo
+      fineChance: Chance di pregiato
+      findsPerThousandSteps: Ritrovamenti ogni 1.000 passi
+      short:
+        stepsPerAction: per azione
+        xpPerStep: per passo
+      findsPer:
+        chests: Forzieri ogni 1.000 passi
+        gems: Gemme ogni 1.000 passi
+        birdNests: Nidi d'uccello ogni 1.000 passi
+        collectibles: Ritrovamento di collezionabili
+      expectedQuality: Qualità media
+      noMaterialsConsumed: Nessun materiale usato
+  wrapped:
+    bubble: Riepilogo {year}
+    savedToDownloads: Salvato in Download
+    introLead: Il tuo {year} in WalkScape, un passo alla volta
+    introTitle: Guardiamo indietro, {name}.
+    introHint: Tocca per iniziare
+    stepsLead: Quest'anno hai fatto
+    stepsCaption: passi
+    km: ≈ {km} km
+    mi: ≈ {mi} mi
+    busiestLine: Il mese più attivo è stato {month}.
+    bestDayLead: Il tuo giorno migliore dell'anno
+    bestDayCaption: passi in un giorno
+    bestDayLine: '{day}. I tuoi stivali ne parlano ancora.'
+    skillLead: L'abilità che hai scelto più spesso è stata
+    xp: +{xp} ESP
+    skillXp: '{skill} {xp}'
+    mostDoneLead: E c'è un'attività che hai svolto più di tutte le altre
+    timesCaption: azioni completate
+    recipeLead: E la tua ricetta preferita è stata
+    crafted: Creata {count} volte
+    placesLead: Quest'anno la tua mappa si è allargata
+    placesCaption: nuovi luoghi scoperti
+    routeLead: Il percorso che hai fatto più spesso
+    routeSteps: '{steps} passi lungo questo percorso'
+    findsLead: Ovunque andassi, saltava fuori un tesoro
+    chestsCaption: forzieri aperti
+    rarestFind: Il tuo ritrovamento più raro
+    milestonesLead: Qualche momento d'orgoglio del tuo anno
+    walkerLead: Tutto considerato, il tuo tipo di camminatore è…
+    landmarksLead: Tutti quei passi fanno davvero strada
+    landmarksCaption: È più o meno come
+    marathonTimes: '{times}× una maratona'
+    marathonPart: Il {percent}% di una maratona
+    finlandTimes: '{times}× la lunghezza della Finlandia'
+    finlandPart: Il {percent}% della lunghezza della Finlandia
+    usaTimes: '{times}× la traversata degli Stati Uniti'
+    usaPart: Il {percent}% della traversata degli Stati Uniti
+    greatWallTimes: '{times}× la Grande Muraglia cinese'
+    greatWallPart: Il {percent}% della Grande Muraglia cinese
+    earthTimes: '{times}× il giro della Terra'
+    earthPart: Il {percent}% del giro della Terra
+    moonTimes: '{times}× la distanza dalla Luna'
+    moonPart: Il {percent}% della strada per la Luna
+    marathonOnce: Un'intera maratona
+    finlandOnce: Tutta la lunghezza della Finlandia
+    usaOnce: Tutta la traversata degli Stati Uniti
+    greatWallOnce: L'intera Grande Muraglia cinese
+    earthOnce: Tutto il giro della Terra
+    moonOnce: Fino alla Luna
+    quizLead: È l'ora di un quiz a sorpresa
+    quizQuestion: Quale abilità hai allenato di più?
+    quizRight: Esatto. {skill} ha sempre avuto il tuo cuore.
+    quizWrong: Non proprio. {skill} si è presa il primo posto in silenzio.
+    trailLead: Il tuo anno sulla mappa
+    trailCaption: Nuovi luoghi, nell'ordine in cui li hai scoperti
+    trailMore: +{count} altri
+    wanderer: Il Viandante
+    wandererLine: Mai a lungo nello stesso posto. Casa tua è tutta la mappa.
+    gatherer: Il Raccoglitore
+    gathererLine: Se cresce, l'hai raccolto. Probabilmente due volte.
+    artisan: L'Artigiano
+    artisanLine: Felice solo davanti a un banco da lavoro con una bella pila di 
+      materiali.
+    adventurer: L'Avventuriero
+    adventurerLine: Là fuori c'è sempre un altro forziere, e tu lo troverai.
+    collector: Il Collezionista
+    collectorLine: Uno di tutto, grazie. Due se luccicano.
+    marathoner: Il Maratoneta
+    marathonerLine: I tuoi stivali hanno percorso più strada della maggior parte
+      dei carri.
+    merchant: Il Mercante
+    merchantLine: Conosci il prezzo di tutto, e i negozianti conoscono il tuo 
+      nome.
+    beastTamer: Il Domatore
+    beastTamerLine: Mai da solo. C'è sempre un animale domestico che trotterella
+      dietro.
+    hardWorker: Lo Stacanovista
+    hardWorkerLine: Un altro incarico in bacheca? Consideralo fatto.
+    summaryLead: Questo è stato il tuo {year}
+    summaryOutro: Continua a camminare e ricordati di bere nel {next}.
+    steps: Passi
+    bestDay: Giorno migliore
+    newPlaces: Nuovi luoghi
+    chests: Forzieri
+    bestDayOn: 'Giorno migliore: {day}'
+    dailyAverage: Media giornaliera
+    explored: Esplorato
+    percent: '{n}%'
+    titles: Titoli
+    collectibles: Collezionabili
+    pickAchievement: Obiettivo
+    pickTitle: Titolo
+    pickCollectible: Collezionabile
+    next: Avanti
+    progress: Il tuo anno
+    thousands: .
+    decimal: ','
+    thousandShort: '{n}K'
+    millionShort: '{n} Mln'

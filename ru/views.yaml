@@ -116,15 +116,15 @@ singulars:
       notAffectingTraveling: (не влияет на эффективность перемещения)
       stopWhenOverEncumbered: Остановиться, когда перегружены
       workEfficiencyPenalty: Базовая эффективность работы <c>-{penalty}%</c>
-      startActivity: Начать активность
-      cantStartActivity: Не могу начать активность
+      startActivity: Начать
+      cantStartActivity: Не могу начать
       noActivitiesInLocation: Нет активностей в <object id="{location}"/>.
       activitiesInLocation: Доступные активности в <object id="{location}"/>
       requirements: Требования
       rewards: Награды
       levelActivity: Активность <c>{level}</c> уровня <object id="{skill}"/>
-      queueActivity: Поставить активность в очередь
-      travelAndStartActivity: Перейти и начать активность
+      queueActivity: Поставить в очередь
+      travelAndStartActivity: Перейти и начать
       requirementsNotMet: Требования не выполнены
       locationIsUnknown: Локация неизвестна. Когда вы исследуете это место, 
         здесь появятся активности.
@@ -139,7 +139,7 @@ singulars:
       fromServices: Бонус оборудования
       fromCollectibles: Коллекционные предметы
       fromConsumables: Расходники
-      changeActivity: Сменить активность
+      changeActivity: Сменить
       abilities: Способности
       baseEfficiency: Базовая эффективность
       fromOverencumbered: Перегруз
@@ -169,8 +169,8 @@ singulars:
     info:
       noActivity: Активность не выбрана. <hl>Выберите одну ниже</hl>, или 
         свайпните влево, чтобы увидеть всё, доступное в данной локации.
-      consumablesUsage: Вы можете выбрать <c>еду</c> и <c>зелье</c>, 
-        используемые во время активности.
+      consumablesUsage: Вы можете выбрать <c>еду</c>, чтобы использовать во 
+        время активности.
       savedSteps: Когда активность не запущена, шаги не пропадают — они 
         сохраняются в запасе. Во время ходьбы без задачи этот запас пополняется.
         Но если вы снова запустите активность, каждый пройденный вами шаг будет 
@@ -217,7 +217,7 @@ singulars:
       useAllInfo: Использует сразу все <object id="{keyword}"/>, которые у вас 
         есть.
       noCharges: Заряды закончились. Зарядите способность для использования.
-      chargesReturned: ''
+      chargesReturned: 'Возвращено зарядов: {amount}'
   jobs:
     phrases:
       acceptedJobs: Задания, принятые в данный момент <chip><c 
@@ -386,7 +386,7 @@ singulars:
       confirmTitle: Подтвердить
       example: Пример
       qualitiesTitle: Лучшее качество
-      title: Как задания работают
+      title: Как работают задания
       intro: Доски заданий публикуют новые задания каждую неделю. Примите 
         задание, принесите требуемое на место доски и получите оплату.
       stepsTitle: Основы
@@ -420,12 +420,22 @@ singulars:
       accept: Принимает задание. Не нужно быть на месте доски, если вы её уже 
         когда-то посещали.
       handInTitle: Сдать
+      confirmText: 'Изменения видны сразу, но отправляются только после нажатия «Подтвердить».
+        Если закрыть доски заданий с неподтверждёнными изменениями, вас спросят: подтвердить
+        их или отменить.'
+      dismissButtonTitle: Скрыть
+      dismissButton: Скрывает задание, которое вы не хотите брать и видеть на 
+        доске заданий.
+      dismissedTitle: Скрытые задания
+      dismissedText: Скрывает нежелательное задание, и убирает его с досок. 
+        Вернуть его можно в настройках.
+      abandon: Отменяет задание, освобождая слот для следующего.
     settings:
       title: Настройки для досок заданий
-      dismissedTitle: Отклоненные задания
-      dismissedInfo: Отклоненные задания скрыты с досок. С началом новой недели 
-        эти задания снова видимы.
-      showDismissed: Показать отклоненные задания ({count})
+      dismissedTitle: Скрытые задания
+      dismissedInfo: Скрытые задания не показываются на досках. С началом новой 
+        недели эти задания снова видимы.
+      showDismissed: Показать скрытые задания ({count})
     protection:
       reasonQuality: '{quality} или лучше'
       handInAnyway: Сдать все равно
@@ -550,6 +560,13 @@ singulars:
       noService: Требование оборудования не выполнено
       noMaterials: Материалы для изготовления отсутствуют
       skillRequirementsNotMet: Недостаточный уровень навыков
+    helpPage:
+      bankTitle: Банк
+      materialsTitle: Материалы
+      numberTitle: Как много
+      rewardsTitle: Награды
+    menu:
+      bank: Банк
   cooldowns:
     phrases:
       followingMustBeTrueToTick: 'Чтобы время перезарядки уменьшилось, необходимы
@@ -661,6 +678,8 @@ singulars:
       hatchesInto: Вылупляется в
       inputAttributes: Характеристики
       mail: Почта
+      claimBlueprint: Забрать чертёж
+      recipeLearned: Изучен новый рецепт
     options:
       expandInventory: Расширить инвентарь
       showMaterials: Показать материалы
@@ -1335,6 +1354,67 @@ singulars:
       deleteAccountTitle: Удалить ваш аккаунт?
       deleteAccountType: Напечатайте {word}, чтобы удалить аккаунт.
       accountDeleted: Ваш аккаунт удалён. Спасибо, что были с нами.
+      verifiedNoAccess: Ваш аккаунт готов, но у него пока нет доступа к закрытой
+        бете.
+      accessNoneTitle: Вы пока не в закрытой бете
+      accessInvitedBody: Ваш доступ к закрытой бете готов.
+      accessExpiredTitle: Ваш доступ к закрытой бете завершён
+      access:
+        waitlist:
+          joined: Вы присоединились к списку ожидания. Вы получите письмо, как 
+            только вас примут в закрытую бету.
+          joinedBody: Вы получите письмо, как только вас примут в закрытую бету.
+          card: Вы будете <bold>играть бесплатно</bold>, как только откроются 
+            места в закрытой бете — обычно в течение 1–4 недель. Мы напишем вам,
+            когда вы попадёте в неё.
+          joinedTitle: Вы присоединились к списку ожидания
+        none:
+          body: Присоединяйтесь к списку ожидания, чтобы <bold>играть 
+            бесплатно</bold>, как только откроются места в закрытой бете — 
+            обычно в течение 1–4 недель. Мы напишем вам, когда это случится.
+        expired:
+          body: Присоединитесь к списку ожидания снова, чтобы <bold>играть 
+            бесплатно</bold>, как только откроются места в закрытой бете — 
+            обычно в течение 1–4 недель. Мы напишем вам, когда это случится.
+        perMonth: месяц
+        perYear: год
+      verifyBody: Мы отправили ссылку на <hl>{email}</hl>. Откройте её, чтобы 
+        подтвердить аккаунт, а затем вернитесь сюда.
+      notVerified: Ваша электронная почта ещё не подтверждена. Откройте 
+        отправленную нами ссылку и попробуйте снова.
+      createAccount: Создать аккаунт
+      haveAccount: Уже есть аккаунт?
+      emailTaken: Эта электронная почта уже привязана к аккаунту. Войдите или 
+        сбросьте пароль если вы его забыли.
+      usernameTaken: Такое имя пользователя уже занято. Выберите другое.
+      weakPassword: Пароль слишком простой. Придумайте другой.
+      emailInvalid: Проверьте e-mail адрес.
+      verifyTitle: Проверьте e-mail
+      emailOnly: E-mail
+      deleteCharacter: Удалить {name}
+      loadingCharacter: Загрузка {name}...
+      forgotPassword: Забыли пароль?
+      resend: Прислать снова
+      resent: Отправлено снова. Проверьте также папку «Спам».
+      accessWaitlistedTitle: Вы в листе ожидания
+      redeemCode: Активировать код
+      languageFailed: Не удалось скачать файлы локализации. Проверьте 
+        подключение и попробуйте снова.
+      translatedPercent: '{percent}%'
+      downloadSize: '{done} / {total}'
+      downloadSpeed: '{speed}/с'
+      downloadJoin: '{first} · {second}'
+      downloadEta:
+        fewSeconds: Осталось пару секунд
+        seconds: Осталось ≈ {count} секунд(ы)
+        underMinute: Осталось меньше минуты
+        minutes: Осталось ≈ {count} минут(ы)
+        hours: Осталось ≈ {count} ч
+      downloadStatus:
+        waiting: Ожидание подключения…
+        retrying: Соединение потеряно, попробуйте снова
+        resuming: Возобновление загрузки
+        finishing: Почти готово…
   social:
     phrases:
       manageFriends: Социальные настройки
@@ -1703,6 +1783,7 @@ singulars:
       thisWeek: Эта неделя
       thisDay: Сегодня
       thisMonth: Этот месяц
+      tradeBalance: Торг. баланс
   ironfoot:
     phrases:
       relinquishWarning: Ваш персонаж в настоящее время является 
@@ -1783,6 +1864,8 @@ singulars:
       requirements: Требования
     tiers:
       none: Нет
+      cultLeader: Лидер культа
+      cultFollower: Последователь культа
   help:
     relatedTitle: См. также
   rules:
@@ -1831,6 +1914,7 @@ singulars:
           людьми. Мы ожидаем, что все игроки будут уважительно относиться друг к
           другу, будь то в игре, в наших социальных сетях или в реальной жизни. 
           Любые формы домогательств и дискриминации абсолютно запрещены.
+    joinDiscord: Наш Discord
   downloadAsk:
     title: Загрузить обновление?
     languageTitle: Загрузить язык?
@@ -1843,6 +1927,19 @@ singulars:
     neededTitle: Требуется обновление
     neededText: Нужно обновить игру (<c>{size}</c>). Обновитесь, чтобы 
       продолжить.
+  wrapped:
+    titles: Титулы
+  autoGear:
+    phrases:
+      bank: Банк
+      inventorySize: Размер инвентаря
+    steps:
+      pet: Питомец
+      choosePet: Выбрать питомца
+      consumable: Расходник
+      input: Ресурс
+    problems:
+      requirementsNotMet: Не выполнены требования.
 plurals:
   inventory:
     info:

@@ -8,7 +8,8 @@ singulars:
       switchingToGearSet: Vaheta varustuskomplektile <c>{name}</c>
       noGearSetFound: Valitud varustuskomplekti ei leitud, kas kustutasid selle?
       untilInventoryFull: Tee kuni seljakott täis
-      activityInLocation: <object id="{activity}"/> asukohas <object id="{location}"/>
+      activityInLocation: <object id="{activity}"/> asukohas <object 
+        id="{location}"/>
       queue: Järjekord
       queuedActions: Järjestatud tegevused
       travelingTo: <object id="{from}"/> -> <object id="{to}"/>
@@ -19,12 +20,12 @@ singulars:
         desc: Vahetu valitud varustuskomplektile enne selle tegevuse alustamist.
       depositUnlockedItems:
         text: Hoiusta lukustamata esemed
-        desc: Hoiustab panka kõik lukustamata seljakotis lukustamata eseme juhul kui
-          mõnes külastatavas asukohas leidub pank.
+        desc: Hoiustab panka kõik lukustamata seljakotis lukustamata eseme juhul
+          kui mõnes külastatavas asukohas leidub pank.
       withdrawGearSet:
         text: Võta pangast varustuskomplekt
-        desc: Võtab pangast välja varustuskomplekti juhul kui mõnes külastatavas asukohas
-          leidub pank.
+        desc: Võtab pangast välja varustuskomplekti juhul kui mõnes külastatavas
+          asukohas leidub pank.
       removeFromQueue:
         text: Eemalda järjekorrast
       cancelGearSetSwitch:
@@ -43,8 +44,8 @@ singulars:
       inventoryIsOverLimit: Seljakott üle limiidi!
       notAffectingTraveling: (ei mõjuta rändetõhusust)
       workEfficiencyPenalty: Algne töötõhusus <c>-{penalty}%</c>
-      locationIsUnknown: Asukoht on tundmatu. Kui oled avastanud selle asukoha, siis
-        saad vaadata siin olevaid tegevusi.
+      locationIsUnknown: Asukoht on tundmatu. Kui oled avastanud selle asukoha, 
+        siis saad vaadata siin olevaid tegevusi.
       requirements: Tingimused
       rewards: Tasud
       levelActivity: Tase <c>{level}</c> <object id="{skill}"/> tegevus
@@ -53,20 +54,22 @@ singulars:
       travelAndStartActivity: Rända ja alusta tegevust
       cantStartActivity: Ei saa alustada tegevust
       requirementsNotMet: Tingimused pole täidetud
-      noActivitiesInLocation: Asukohas <object id="{location}"/> puuduvad tegevused.
-      activitiesInLocation: Saadaolevad tegevused asukohas <object id="{location}"/>
+      noActivitiesInLocation: Asukohas <object id="{location}"/> puuduvad 
+        tegevused.
+      activitiesInLocation: Saadaolevad tegevused asukohas <object 
+        id="{location}"/>
       guideTip: Päeva nõuanne
     info:
-      noActivity: Tegevust pole hetkel valitud. <hl>Võid valida all</hl> või libistada
-        vasakule, et näha kõike siin asukohas saada olevat.
-      savedSteps: Sul on salvestatud sammud, mida hetkel kulutad. Iga samm loeb kahena
-        kuni kõik salvestatud sammud on ära kasutatud.
-      consumablesUsage: Saad valida <c>toidu</c> ja <c>võlujoogi</c>, mida tegevuse
-        ajal kasutada.
+      noActivity: Tegevust pole hetkel valitud. <hl>Võid valida all</hl> või 
+        libistada vasakule, et näha kõike siin asukohas saada olevat.
+      savedSteps: Sul on salvestatud sammud, mida hetkel kulutad. Iga samm loeb 
+        kahena kuni kõik salvestatud sammud on ära kasutatud.
+      consumablesUsage: Saad valida <c>toidu</c> ja <c>võlujoogi</c>, mida 
+        tegevuse ajal kasutada.
     rewards:
       experience: <bp /><c>{xp} </c><object id="{skill}"/> kogemust
-      collectibles: <bp /><icon i="Collectibles"/> <c>{count} kogutavat eset</c> mida
-        võid leida
+      collectibles: <bp /><icon i="Collectibles"/> <c>{count} kogutavat eset</c>
+        mida võid leida
   character:
     phrases:
       skills: Oskused
@@ -196,8 +199,8 @@ singulars:
       cannotAcceptMore: Sa ei saa võtta rohkem töid.
       youAreAtLocation: Oled selle kuulutustetulba asukohas.
       availableJobInfo: Et võtta või lõpetada töid, pead olema nende asukohas.
-      cannotWithdraw: Sinu asukohas <object id="{obj}"/> puudub pank. Tööde jaoks
-        esemete välja võtmine pole saadaval.
+      cannotWithdraw: Sinu asukohas <object id="{obj}"/> puudub pank. Tööde 
+        jaoks esemete välja võtmine pole saadaval.
       abandonJob: Loobu tööst
       giveItems: Anna esemeid
       acceptJob: Võta töö
@@ -211,7 +214,8 @@ singulars:
       give: Anna
       noJobsAvailable: 'Siin asukohas pole hetkel saadaolevaid töid. Aega uute töödeni:'
       refreshIn: 'Kuulutustetulba täitmiseni:'
-      acceptedJobs: Käsilolevad tööd <chip><c i=0>{count}</c>/<c i=1>{maxCount}</c></chip>
+      acceptedJobs: Käsilolevad tööd <chip><c i=0>{count}</c>/<c 
+        i=1>{maxCount}</c></chip>
       rewards: Vaevatasud
       complete: Lõpeta
     dialogs:
@@ -388,7 +392,8 @@ maps:
         'collectible': Kogutavad Esemed
   settings:
     boolSettings:
-      'warningBeforeClaimingExperience': Näita hoiatust enne kogemustasude omandamist
+      'warningBeforeClaimingExperience': Näita hoiatust enne kogemustasude 
+        omandamist
   announcements:
     categories:
       'system': Süsteem

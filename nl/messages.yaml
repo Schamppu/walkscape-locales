@@ -1,203 +1,256 @@
 {"plurals": {"dialogs": {"deleteClass": {"text": {"few": "-", "many": "-", "two": "Het
-verwijderen van objecten kan niet teruggedraaid worden. Er wordt {} keer naar dit
-object verwezen in andere objecten.", "zero": "-", other: 'Het verwijderen van objecten
-kan niet teruggedraaid worden. Er wordt {} keer naar dit object verwezen in andere
-objecten.', one: 'Het verwijderen van objecten kan niet teruggedraaid worden. Er wordt
-{} keer naar dit object verwezen in andere objecten.'}, "title": "Weet je zeker dat
-je door wilt gaan met het verwijderen?"}}}, singulars: {popups: {inactiveSteps: {
-stepsWhileInactive: Stappen gezet terwijl het spel inactief was}, achievementUnlocked: {
-achievementUnlocked: '{achievement} prestatie ontgrendeld', requirements: Vereisten,
-rewards: Beloningen, achievementPoints: '{points} prestatiepunten'}, characterLevelUp: {
-unlocks: Vrijgespeeld, noNewUnlocks: Geen nieuwe dingen vrijgespeeld bij dit niveau.,
-characterLevelUp: Pesonage-niveau omhoog}, skillLevel: {skillLevelUp: 'Niveau {skillName}
-omhoog', unlocks: Vrijgespeeld, newRoute: '<chip><stext><c i="0">Nieuwe reisroute</c></stext></chip>
-<c i="1"><location id="{fromID}" /><c>{from}</c>-<location id="{toID}" /><c>{to}</c>
-vrijgespeeld.', newActivity: '<chip><stext><c>Nieuwe activiteit</c></stext></chip>
-<c>{activityName}</c> vrijgespeeld.', noNewUnlocks: Niks vrijgespeeld op dit niveau.,
-newRecipe: '<chip><stext><c i="0">Nieuw recept</c></stext></chip> <c i="1">{recipeName}</c>
-vrijgespeeld.', newItem: '<chip><stext><c>Voorwerp vrijgespeeld</c></stext></chip>
-<item id="{item}"/> kan gedragen worden.', newDrop: '<chip><stext><c i="0">Nieuwe
-beloning</c></stext></chip> <c i="1">{itemName}</c> kan nu gevonden worden met <c>{activityName}</c>.'},
-idleSteps: {whileYouWereAway: Terwijl je weg was..., nothingHappened: Er is niks interessants
-gebeurd., stepsWhileAway: Stappen gezet terwijl het spel gesloten was., gainedExperience: '<skill
-skill="{skill}" /> heeft <c>+{exp}</c> XP gekregen.', skillLeveledUp: 'Niveau <skill
-skill="{skill}" /> omhoog gegaan van <c i="0">{from}</c> naar <c i="1">{to}</c>.',
-gainedItem: '<c>+{amount}</c> <item id="{item}" /> gekregen.', gainedMoney: '<c i="0">+{amount}</c>
-<c i="1">munten</c> gekregen.', characterGained: 'Personage heeft <c>+{amount}</c>
-XP gekregen.', characterLeveledUpFrom: 'Personage is van niveau <c i="0">{from}</c>
-naar <c i="1">{to}</c> gegaan.', craftedItem: '<c>+{amount}</c> <item id="{item}"
-/> gemaakt.', arrivedAt: 'Gearriveerd in <location /> <c>{location}</c>.'}}, messages: {
-workInProgress: {title: Nog niet af, text: Deze functie is nog in ontwikkeling en
-veel van zijn functionaliteiten <hl>zijn nog niet beschikbaar</hl>. Je kunt het al
-uitproberen en later terugkomen wanneer het volledig geïmplementeerd is!}, comingSoon: {
-title: Komt binnenkort, text: Dit spelonderdeel <hl>is niet beschikbaar</hl> in de
-huidige versie van WalkScape.}, disabled: {title: Uitgeschakeld, text: 'Deze functie
-is <hl>tijdelijk uitgeschakeld</hl>. Check de Portal, Reddit, of Discord voor meer
-informatie.'}, saveSuccesful: {title: Succesvol opgeslagen!, text: Je wijzigingen
-zijn succesvol opgeslagen.}, saveUnsuccesfullLootTables: {title: Opslaan mislukt.,
-text: Buittabel bevat rij(en) waar geen voorwerp mee geassocieerd is.}, stepsNotCountedRealTime: {
-textIOS: 'Bij het gebruik van alles wat niet <icon i="Phone small" /> <c>Telefoon</c>
-is als stappenbron, worden stappen niet in realtime geteld. Afhankelijk van je wearable
-is het mogelijk nodig om je stappen handmatig te synchroniseren vanuit een andere
-applicatie of moet je <c>Apple Health</c> openen om je stappen naar het spel te synchroniseren.
-Dit bericht zal verdwijnen na het synchroniseren van minstens <c>5000</c> stappen
-met je wearable. Je kunt vanuit de <c>Instellingen</c> de stappenbron wijzigen naar
-<icon i="Phone small" /> <c>Telefoon</c>.', title: Stappen worden niet in realtime
-geteld, textAndroid: 'Als je iets anders gebruikt dan <icon i="Phone small" /> <c>Telefoon</c>
-als je stappenbron, worden stappen niet in realtime geteld. Afhankelijk van je wearable
-moet je mogelijk je stappen handmatig synchroniseren vanuit <c>een andere applicatie</c>
-om je stappen in het spel te laden. Dit bericht verdwijnt nadat je ten minste <c>5000</c>
-stappen vanuit je wearable gesynchroniseerd hebt. Je kunt de stappenbron wijzigen
-naar <icon i="Phone small" /> <c>Telefoon</c> in de <c>Instellingen</c>.', textSamsungHealth: 'Als
-je iets anders gebruikt dan <icon i="Phone small" /> <c>Telefoon</c> als je stappenbron,
-worden stappen niet in realtime geteld. Mogelijk moet je <c>Samsung Health</c> openen
-om je stappen in het spel te laden, en je stappen worden misschien vertraagd verwerkt.
-Dit bericht verdwijnt nadat je ten minste <c>5000</c> stappen vanuit je wearable gesynchroniseerd
-hebt. Je kunt de stappenbron wijzigen naar <icon i="Phone small" /> <c>Telefoon</c>
-in de <c>Instellingen</c>.'}}, errors: {characterValidation: {nameContaintsConsecutiveSpaces: Meerdere
-opeenvolgende spaties is niet toegestaan., nameContainsleadingTrailingSpaces: Spaties
-aan het begin of eind zijn niet toegestaan., nameTooShort: De personagenaam moet minstens
-3 tekens lang zijn., nameTooShortWithSpacesRemoved: 'De personagenaam moet meer dan
-drie letters lang zijn, zonder spaties meegerekend.', nameContainsSpecialCharacters: 'De
-personagenaam bevat special tekens. Alleen letters, cijfers, en spaties zijn toegestaan.'},
-fatalError: {error: 'Sorry voor de foutmelding. Vergeet niet dat het spel in een gesloten
-beta is, en er wordt dagelijks een back-up gemaakt van alle spelergegevens.'}, activityCancelled: {
-title: Activiteit geannuleerd, stepsAreInfinite: De huidige activiteit is geannulleerd
-omdat je niet meer voldoet aan de eisen om het te voltooien.}, serverError: {noClosedBetaAccess: {
-title: Toegang tot gesloten beta verlopen, text: 'Je toegang tot de <c i=0>WalkScape
-Gesloten Betea is verlopen </c>. Je kunt opnieuw toegang krijgen door een aanvraag
-in te dienen en toegelaten te worden wanneer een nieuwe groep testers toegelaten wordt,
-of onmiddelijk door het spel te steunen op <c i=1>Patreon</c> of <c i=1>Buy Me a Coffee</c>.
-\n\nAls je ervoor kiest om het spel te steunen, koppel dan je Patreon of Buy Me a
-Coffee op je <c i=1>WalkScape Portal Account-pagina</c> om weer toegang te krijgen
-tot het spel. Je kunt ook <c i=1>toegang tot de beta aanvragen </c> vanaf de Account-pagina.'},
-newClientUpdate: {title: Nieuwe app update beschikbaar, text: 'Je spel is verouderd,
-er is een nieuwe versie van het spel beschikbaar. Download de laatste versie van het
-spel om verder te kunnen spelen.'}, bannedUser: {title: Je bent permanent verbannen
-van WalkScape, text: 'Je bent permanent verbannen van WalkScape. Als je denkt dat
-dit een fout is en je wilt bezwaar maken, kan je ons bereiken door een e-mail te sturen
-naar <c i=1>contact@walkscape.app</c>.'}, noInternetConnection: {title: Kan geen verbinding
-maken met WalkScape server, text: 'Verbinding maken met de WalkScape server is mislukt.
-Dit kan betekenen dat je geen internetverbinding hebt, dat de server niet beschikbaar
-is of dat de verbinding is geblokkeerd door een firewall. Controleer je internetverbinding
-en probeer het daarna nog eens.'}, serverOffline: {title: WalkScape-server is offline,
-text: 'De server van het spel is momenteel offline. Dit is mogelijk voor onderhoud,
-of er is een probleem met de server. Probeer het later nog een keer.'}, serverMaintenance: {
-title: WalkScape-server is in onderhoud, text: De spelserver ondergaat momenteel onderhoud.
-Probeer het later a.u.b. nogmaals.}, newUpdate: {title: Nieuwe update, text: Het spel
-is geüpdatet. Herstart het spel om de nieuwe update te downloaden.}, unknownError: {
-title: Onbekende fout., text: Onbekende fout.}, failureToUpdateContent: {title: De
-inhoud update is gefaald, text: Het bijwerken van de spelinhoud door de spelclient
-is mislukt. Meld dit a.u.b. bij de ontwikkelaars op Discord met details van de fout
-en het toestel. Je kunt ook proberen het spel nogmaals te openen om te zien of het
-bijwerken lukt.}, unauthorized: {title: Niet geauthoriseerd, text: Je bent niet geauthoriseerd.
-Log a.u.b. opnieuw in.}, invalidSession: {text: Je sessie is ongeldig. Open a.u.b.
-het spel opnieuw en log opnieuw in., title: Ongeldige sessie}, connectionError: {
-title: Verbindingsfout, text: Er is een fout opgetreden bij het verbinding maken met
-de server. Controleer a.u.b. je internetverbinding en probeer het nogmaals.}, userBannedTemporarily: {
-noTimeFound: 'Er is geen eindtijd gevonden. Neem contact met ons op door een e-mail
-te sturen naar {email}', text: 'Je bent tijdelijk verbannen van WalkScape tot <c i=0>{bannedUntil}</c>.
-Als je tegen de beslissing in beroep wilt gaan, neem dan contact met ons op door ons
-een e-mail te sturen naar {email}.', title: Je bent tijdelijk verbannen van WalkScape},
-userBannedPermanently: {text: 'Je bent permanent verbannen van WalkScape. Als je denkt
-dat dit een vergissing is en je wilt tegen deze beslissing in beroep gaan, kun je
-contact met ons opnemen door een e-mail te sturen naar {email}.', title: Je bent permanent
-verbannen van WalkScape}, failureToValidateClient: {title: Valideren van client mislukt,
-text: Het valideren van de client door de spelclient is mislukt. Dit komt waarschijnlijk
-door een netwerkfout. Herstart het spel en probeer opnieuw.}}, gameError: {initializingGameFailed: {
-text: De client heeft niet kunnen initialiseren. Meld dit a.u.b. aan de ontwikkelaars
-op Discord met details van je foutmelding en toestel. Je kunt ook proberen het spel
-opnieuw te openen om te zien of het spel succesvol laadt., title: Spel initialiseren
-mislukt}, loadingPlayerFailed: {title: Speler laden mislukt, text: Ongeldige spelersgegevens.
-Laden mislukt. Neem a.u.b. contact op met de ontwikkelaars via Discord of e-mail.},
-stepLoadingFailed: {title: Stappen laden mislukt, text: De client heeft de stappen
-niet kunnen laden. Meld dit au.b. bij de ontwikkelaars op Discord met de details van
-de error en het toestel. Je kunt ook proberen het spel opnieuw te openen om te zien
-of de stappen succesvol laden.}, stepLoadingInterruped: {title: Laden van stappen
-onderbroken, text: Het spel werd op de achtergrond gezet of onderbroken tijdens het
-laden van de stappen. Probeer het spel opnieuw te openen om de stappen te laden.},
-stepsNotLoadedDueToBan: {title: Stappen niet geladen vanwege je ban, text: Je stappen
-zijn niet geladen omdat je bent uitgesloten van WalkScape. Vanaf nu worden je stappen
-weer normaal geteld.}, couldNotGetServerTime: {title: Servertijd ophalen mislukt,
-text: De spelclient heeft de servertijd niet kunnen ophalen. Controleer je internetverbinding
-en probeer het nogmaals.}, gameAssetsUpdated: {text: De spelgegevens zijn bijgewerkt
-met nieuwe gedownloade gegevens. Je moet het spel opnieuw opstarten om deze wijzigingen
-toe te passen., title: Spelgegevens bijgewerkt}, gameAssetUpdateFailed: {title: Spelgegevens
-bijwerken mislukt, text: 'De gameclient kon de game-assets niet bijwerken. Probeer
-het spel opnieuw te starten om te zien of de bestanden nu wel worden gedownload. Kijk
-op Discord of er mededelingen over dit probleem zijn als het opnieuw starten van het
-spel niet helpt.'}}}, info: {game: {equipGearSetFailed: {text: Uitrustingsset dragen
-mislukt. De uitrustingsset die je probeerde te dragen is mogelijk ongeldig of corrupt.,
-title: Uitrustingsset dragen mislukt}, withdrawTooFew: {text: Je hebt niet genoeg
-voorwerpen om op te nemen., title: Opnemen mislukt}, importGearSetFailed: {title: Uitrustingsset
-importeren mislukt, text: Fout opgetreden bij het importeren van uitrustingsset. Uitrustingssetgegevens
-zijn mogelijk corrupt of ongeldig.}, importGearSetTooManyTools: {title: Uitrustingsset
-heeft te veel gereedschappen, text: De uitrustingsset had meer gereedschappen dan
-toegestaan.}, changingActivityFailed: {title: Activiteit veranderen mislukt, text: Activiteit
-veranderen mislukt. Je bent al bezig met deze activiteit of het is niet beschikbaar.},
-equipGearSetSomeFailed: {title: Dragen van voorwerpen in uitrustingsset mislukt, text: 'Sommige
-voorwerpen in de uitrustingsset kunnen niet worden gedragen. Mogelijk is de uitrustingsset
-ongeldig, of je voldoet niet aan de eisen om sommige voorwerpen te dragen.'}, equipGearFailed: {
-title: Voorwerp dragen mislukt, text: Voorwerp kan niet worden gedragen. Probeer het
-nogmaals.}, withdrawZero: {title: Opnemen mislukt, text: Je kunt niet nul of minder
-voorwerpen opnemen.}, withdrawDidNotExist: {title: Opnemen mislukt, text: Het voorwerp
-dat je probeerde op te nemen bestaat niet. Heropen de bank om dit op te lossen.},
-withdrawFailed: {title: Opnemen mislukt, text: Opnemen mislukt. Probeer het nogmaals.},
-buybackFailed: {title: Terugkopen mislukt, text: Terugkopen mislukt. Je hebt de benodigde
-voorwerpen voor het terugkopen niet in je inventaris.}, queueLimitReached: {text: Je
-kunt niet meer dan 3 acties tegelijk in de wachtrij plaatsen. Voltooi of annuleer
-eerst enkele acties voordat je meer acties in de wachtrij plaatst., title: Wachtrijlimiet
-bereikt}, cannotQueueMoreThanOneActivity: {text: 'U kunt meerdere reisacties in de
-wachtrij plaatsen, maar slechts één activiteit tegelijk. Voltooi of annuleer de huidige
-activiteit voordat u een andere in de wachtrij plaatst.', title: Er kunnen geen activiteiten
-meer in de wachtrij worden geplaatst}, noPathFound: {title: Geen route gevonden, text: Er
-is geen route gevonden naar de geselecteerde locatie. Controleer of het mogelijk is
-om naar de geselecteerde locatie te reizen.}, mmNotAtSameLocation: {title: Handelen
-met Heimelijke Handelaar niet mogelijk, text: Je kunt op dit moment niet handelen
-met de Heimelijke Handelaar. Zorg ervoor dat je op de juiste locatie bent.}, cannotTravelCurrentPath: {
-text: Je kunt niet langer via de huidige route reizen. Waarschijnlijk ben je van uitrusting
-veranderd en voldoe je niet meer aan de vereisten., title: Kan niet via het huidige
-pad reizen}}}, confirmations: {changingStepSource: {title: Stappenbron veranderen?,
-text: Het veranderen van de stappenbron kan leiden tot het verliezen van stappen die
-nog niet gesynchroniseerd zijn. Controleer of je stappen gesynchroniseerd zijn voordat
-je de bron verandert., lastSyncText: 'Stappen voor het laatst gesynchroniseerd om
-{time}.', neverSyncedText: Stappen zijn nog nooit gesynchroniseerd.}, travelAndStartActivity: {
-text: Je bent niet op de juiste locatie om deze activiteit te starten. Wil je eerst
-naar de juist locatie reizen en dan de activiteit starten?, title: Eerst reizen en
-dan activiteit starten?}, changeRoute: {title: Route wijzigen?, text: Het wijzigen
-van je route zal je huidige reis annuleren en je terugbrengen naar de vorige locatie.
-Weet je het zeker?}, editCurrentRouteAndResetQueue: {title: Huidige route wijzigen
-en wachtrij resetten?, text: Wil je de huidige route van je reis wijzigen naar de
-geselecteerde locatie en alle volgende acties in de wachtrij verwijderen?}, doYouWantToClaimExperience: {
-title: Weet je zeker dat je de ervaringsbeloning wilt claimen?, text: Je hebt de "waarschuwing
-tonen voor het claimen van ervaring"-instelling ingeschakeld. Weet je zeker dat je
-de ervaringsbeloning wilt claimen?}, downloadLanguage: {title: Taal selecteren en
-downloaden?, text: Voor het veranderen van de taal moeten extra gegevens gedownload
-worden. Wil je doorgaan?}, toggleAgilityXp: {text: Weet je zeker dat je het ontvangen
-van behendigheids-ervaring door reizen wilt uitschakelen? Je kunt het later opnieuw
-inschakelen in de instellingen. Deze instelling is bestemd voor spelers die gespecialiseerde
-personages willen maken die geen behendigheids-ervaring ontvangen., title: Behendigheids-XP
-ontvangen door Reizen uitschakelen?}, droppingHighValueItems: {title: Waardevolle
-voorwerpen weggooien?, text: Je staat op het punt om <c>voorwerpen met een hoge waarde
-weg te gooien waar je mogelijk spijt van krijgt</c>! Weet je zeker dat je deze voorwerpen
-weg wilt gooien?}, sellHighValueItems: {title: Waardevolle voorwerpen verkopen?, text: Je
-staat op het punt om <c>voorwerpen met hoge waarde te verkopen waar je mogelijk spijt
-van krijgt</c>! Weet je zeker dat je deze voorwerpen wilt verkopen?}, claimPet: {
-text: 'Je staat op het punt om een beestje te claimen. Zodra het beestje geclaimd
-is, wordt het permanent aan je verbonden en kan het niet meer geruild worden. Weet
-je zeker dat je dit beestje wilt claimen?', title: Beestje claimen?}, retirePet: {
-title: Beestje pensioneren?, text: Je staat op het punt om je beestje te pensioneren.
-Een beestje met pensioen laten gaan zal het permanent bij je weghalen. Weet je zeker
-dat je dit beestje wilt pensioneren?}, destroyEgg: {title: Ei vernietigen?, text: 'Je
-staat op het punt om een ei te vernietigen. Door een ei te vernietigen, raak je het
-permanent kwijt. Weet je zeker dat je dit ei wilt vernietigen?'}, petEffectsWillBeRemoved: {
-text: 'Weet je zeker dat je van beestje wilt wisselen? Je beestje heeft het volgende
-actieve effect, dat verdwijnt als je van beestje wisselt:', title: Het actieve effect
-van het beestje wordt verwijderd}}, validators: {textField: {maxTextLength: 'De maximale
-lengte is {max} tekens.', minTextLength: 'De minimale lengte is {min} tekens.', noConsecutiveSpaces: Opeenvolgende
-spaties zijn niet toegestaan., noLeadingTrailingSpaces: Spaties aan de voor- of achterkant
-zijn niet toegestaan., containsSpecialCharacters: Bevat speciale tekens die niet zijn
-toegestaan., emojisNotAllowed: Emoji's zijn niet toegestaan., numbersNotAllowed: Cijfers
-zijn niet toegestaan., spacesNotAllowed: Spaties zijn niet toegestaan., swearWordsNotAllowed: Ongepast
-taalgebruik is niet toegestaan., specialCharactersNotAllowed: Speciale tekens zijn
-niet toegestaan.}}}}
+            verwijderen van objecten kan niet teruggedraaid worden. Er wordt {} keer
+            naar dit object verwezen in andere objecten.", "zero": "-", other: 'Het
+            verwijderen van objecten kan niet teruggedraaid worden. Er wordt {} keer
+            naar dit object verwezen in andere objecten.', one: 'Het verwijderen van
+            objecten kan niet teruggedraaid worden. Er wordt {} keer naar dit object
+            verwezen in andere objecten.'}, "title": "Weet je zeker dat je door wilt
+          gaan met het verwijderen?"}}}, singulars: {popups: {inactiveSteps: {
+          stepsWhileInactive: Stappen gezet terwijl het spel inactief was}, 
+        achievementUnlocked: {achievementUnlocked: '{achievement} prestatie ontgrendeld',
+        requirements: Vereisten, rewards: Beloningen, achievementPoints: '{points}
+          prestatiepunten'}, characterLevelUp: {unlocks: Vrijgespeeld, 
+          noNewUnlocks: Geen nieuwe dingen vrijgespeeld bij dit niveau., 
+          characterLevelUp: Pesonage-niveau omhoog}, skillLevel: {skillLevelUp: 'Niveau
+          {skillName} omhoog', unlocks: Vrijgespeeld, newRoute: '<chip><stext><c i="0">Nieuwe
+          reisroute</c></stext></chip> <c i="1"><location id="{fromID}" /><c>{from}</c>-<location
+          id="{toID}" /><c>{to}</c> vrijgespeeld.', newActivity: '<chip><stext><c>Nieuwe
+          activiteit</c></stext></chip> <c>{activityName}</c> vrijgespeeld.', 
+          noNewUnlocks: Niks vrijgespeeld op dit niveau., newRecipe: '<chip><stext><c
+          i="0">Nieuw recept</c></stext></chip> <c i="1">{recipeName}</c> vrijgespeeld.',
+        newItem: '<chip><stext><c>Voorwerp vrijgespeeld</c></stext></chip> <item id="{item}"/>
+          kan gedragen worden.', newDrop: '<chip><stext><c i="0">Nieuwe beloning</c></stext></chip>
+          <c i="1">{itemName}</c> kan nu gevonden worden met <c>{activityName}</c>.'},
+      idleSteps: {whileYouWereAway: Terwijl je weg was..., nothingHappened: Er 
+          is niks interessants gebeurd., stepsWhileAway: Stappen gezet terwijl 
+          het spel gesloten was., gainedExperience: '<skill skill="{skill}" /> heeft
+          <c>+{exp}</c> XP gekregen.', skillLeveledUp: 'Niveau <skill skill="{skill}"
+          /> omhoog gegaan van <c i="0">{from}</c> naar <c i="1">{to}</c>.', 
+          gainedItem: '<c>+{amount}</c> <item id="{item}" /> gekregen.', 
+          gainedMoney: '<c i="0">+{amount}</c> <c i="1">munten</c> gekregen.', 
+          characterGained: 'Personage heeft <c>+{amount}</c> XP gekregen.', 
+          characterLeveledUpFrom: 'Personage is van niveau <c i="0">{from}</c> naar
+          <c i="1">{to}</c> gegaan.', craftedItem: '<c>+{amount}</c> <item id="{item}"
+          /> gemaakt.', arrivedAt: 'Gearriveerd in <location /> <c>{location}</c>.'}},
+    messages: {workInProgress: {title: Nog niet af, text: Deze functie is nog in
+          ontwikkeling en veel van zijn functionaliteiten <hl>zijn nog niet 
+          beschikbaar</hl>. Je kunt het al uitproberen en later terugkomen 
+          wanneer het volledig geïmplementeerd is!}, comingSoon: {title: Komt 
+          binnenkort, text: Dit spelonderdeel <hl>is niet beschikbaar</hl> in de
+          huidige versie van WalkScape.}, disabled: {title: Uitgeschakeld, text: 'Deze
+          functie is <hl>tijdelijk uitgeschakeld</hl>. Check de Portal, Reddit, of
+          Discord voor meer informatie.'}, saveSuccesful: {title: Succesvol 
+          opgeslagen!, text: Je wijzigingen zijn succesvol opgeslagen.}, 
+        saveUnsuccesfullLootTables: {title: Opslaan mislukt., text: Buittabel 
+          bevat rij(en) waar geen voorwerp mee geassocieerd is.}, 
+        stepsNotCountedRealTime: {textIOS: 'Bij het gebruik van alles wat niet <icon
+          i="Phone small" /> <c>Telefoon</c> is als stappenbron, worden stappen niet
+          in realtime geteld. Afhankelijk van je wearable is het mogelijk nodig om
+          je stappen handmatig te synchroniseren vanuit een andere applicatie of moet
+          je <c>Apple Health</c> openen om je stappen naar het spel te synchroniseren.
+          Dit bericht zal verdwijnen na het synchroniseren van minstens <c>5000</c>
+          stappen met je wearable. Je kunt vanuit de <c>Instellingen</c> de stappenbron
+          wijzigen naar <icon i="Phone small" /> <c>Telefoon</c>.', title: 
+          Stappen worden niet in realtime geteld, textAndroid: 'Als je iets anders
+          gebruikt dan <icon i="Phone small" /> <c>Telefoon</c> als je stappenbron,
+          worden stappen niet in realtime geteld. Afhankelijk van je wearable moet
+          je mogelijk je stappen handmatig synchroniseren vanuit <c>een andere applicatie</c>
+          om je stappen in het spel te laden. Dit bericht verdwijnt nadat je ten minste
+          <c>5000</c> stappen vanuit je wearable gesynchroniseerd hebt. Je kunt de
+          stappenbron wijzigen naar <icon i="Phone small" /> <c>Telefoon</c> in de
+          <c>Instellingen</c>.', textSamsungHealth: 'Als je iets anders gebruikt dan
+          <icon i="Phone small" /> <c>Telefoon</c> als je stappenbron, worden stappen
+          niet in realtime geteld. Mogelijk moet je <c>Samsung Health</c> openen om
+          je stappen in het spel te laden, en je stappen worden misschien vertraagd
+          verwerkt. Dit bericht verdwijnt nadat je ten minste <c>5000</c> stappen
+          vanuit je wearable gesynchroniseerd hebt. Je kunt de stappenbron wijzigen
+          naar <icon i="Phone small" /> <c>Telefoon</c> in de <c>Instellingen</c>.'}},
+    errors: {characterValidation: {nameContaintsConsecutiveSpaces: Meerdere 
+          opeenvolgende spaties is niet toegestaan., 
+          nameContainsleadingTrailingSpaces: Spaties aan het begin of eind zijn 
+          niet toegestaan., nameTooShort: De personagenaam moet minstens 3 
+          tekens lang zijn., nameTooShortWithSpacesRemoved: 'De personagenaam moet
+          meer dan drie letters lang zijn, zonder spaties meegerekend.', 
+          nameContainsSpecialCharacters: 'De personagenaam bevat special tekens. Alleen
+          letters, cijfers, en spaties zijn toegestaan.'}, fatalError: {error: 'Sorry
+          voor de foutmelding. Vergeet niet dat het spel in een gesloten beta is,
+          en er wordt dagelijks een back-up gemaakt van alle spelergegevens.'}, 
+        activityCancelled: {title: Activiteit geannuleerd, stepsAreInfinite: De 
+          huidige activiteit is geannulleerd omdat je niet meer voldoet aan de 
+          eisen om het te voltooien.}, serverError: {noClosedBetaAccess: {title: 
+            Toegang tot gesloten beta verlopen, text: 'Je toegang tot de <c i=0>WalkScape
+            Gesloten Betea is verlopen </c>. Je kunt opnieuw toegang krijgen door
+            een aanvraag in te dienen en toegelaten te worden wanneer een nieuwe groep
+            testers toegelaten wordt, of onmiddelijk door het spel te steunen op <c
+            i=1>Patreon</c> of <c i=1>Buy Me a Coffee</c>. \n\nAls je ervoor kiest
+            om het spel te steunen, koppel dan je Patreon of Buy Me a Coffee op je
+            <c i=1>WalkScape Portal Account-pagina</c> om weer toegang te krijgen
+            tot het spel. Je kunt ook <c i=1>toegang tot de beta aanvragen </c> vanaf
+            de Account-pagina.'}, newClientUpdate: {title: Nieuwe app update 
+            beschikbaar, text: 'Je spel is verouderd, er is een nieuwe versie van
+            het spel beschikbaar. Download de laatste versie van het spel om verder
+            te kunnen spelen.'}, bannedUser: {title: Je bent permanent verbannen
+            van WalkScape, text: 'Je bent permanent verbannen van WalkScape. Als je
+            denkt dat dit een fout is en je wilt bezwaar maken, kan je ons bereiken
+            door een e-mail te sturen naar <c i=1>contact@walkscape.app</c>.'}, 
+          noInternetConnection: {title: Kan geen verbinding maken met WalkScape 
+            server, text: 'Verbinding maken met de WalkScape server is mislukt. Dit
+            kan betekenen dat je geen internetverbinding hebt, dat de server niet
+            beschikbaar is of dat de verbinding is geblokkeerd door een firewall.
+            Controleer je internetverbinding en probeer het daarna nog eens.'}, 
+          serverOffline: {title: WalkScape-server is offline, text: 'De server van
+            het spel is momenteel offline. Dit is mogelijk voor onderhoud, of er is
+            een probleem met de server. Probeer het later nog een keer.'}, 
+          serverMaintenance: {title: WalkScape-server is in onderhoud, text: De 
+            spelserver ondergaat momenteel onderhoud. Probeer het later a.u.b. 
+            nogmaals.}, newUpdate: {title: Nieuwe update, text: Het spel is 
+            geüpdatet. Herstart het spel om de nieuwe update te downloaden.}, 
+          unknownError: {title: Onbekende fout., text: Onbekende fout.}, 
+          failureToUpdateContent: {title: De inhoud update is gefaald, text: Het
+            bijwerken van de spelinhoud door de spelclient is mislukt. Meld dit 
+            a.u.b. bij de ontwikkelaars op Discord met details van de fout en 
+            het toestel. Je kunt ook proberen het spel nogmaals te openen om te 
+            zien of het bijwerken lukt.}, unauthorized: {title: Niet 
+            geauthoriseerd, text: Je bent niet geauthoriseerd. Log a.u.b. 
+            opnieuw in.}, invalidSession: {text: Je sessie is ongeldig. Open 
+            a.u.b. het spel opnieuw en log opnieuw in., title: Ongeldige sessie},
+        connectionError: {title: Verbindingsfout, text: Er is een fout 
+            opgetreden bij het verbinding maken met de server. Controleer a.u.b.
+            je internetverbinding en probeer het nogmaals.}, 
+          userBannedTemporarily: {noTimeFound: 'Er is geen eindtijd gevonden. Neem
+            contact met ons op door een e-mail te sturen naar {email}', text: 'Je
+            bent tijdelijk verbannen van WalkScape tot <c i=0>{bannedUntil}</c>. Als
+            je tegen de beslissing in beroep wilt gaan, neem dan contact met ons op
+            door ons een e-mail te sturen naar {email}.', title: Je bent 
+            tijdelijk verbannen van WalkScape}, userBannedPermanently: {text: 'Je
+            bent permanent verbannen van WalkScape. Als je denkt dat dit een vergissing
+            is en je wilt tegen deze beslissing in beroep gaan, kun je contact met
+            ons opnemen door een e-mail te sturen naar {email}.', title: Je bent
+            permanent verbannen van WalkScape}, failureToValidateClient: {title: 
+            Valideren van client mislukt, text: Het valideren van de client door
+            de spelclient is mislukt. Dit komt waarschijnlijk door een 
+            netwerkfout. Herstart het spel en probeer opnieuw.}}, gameError: {
+          initializingGameFailed: {text: De client heeft niet kunnen 
+            initialiseren. Meld dit a.u.b. aan de ontwikkelaars op Discord met 
+            details van je foutmelding en toestel. Je kunt ook proberen het spel
+            opnieuw te openen om te zien of het spel succesvol laadt., title: 
+            Spel initialiseren mislukt}, loadingPlayerFailed: {title: Speler 
+            laden mislukt, text: Ongeldige spelersgegevens. Laden mislukt. Neem 
+            a.u.b. contact op met de ontwikkelaars via Discord of e-mail.}, 
+          stepLoadingFailed: {title: Stappen laden mislukt, text: De client 
+            heeft de stappen niet kunnen laden. Meld dit au.b. bij de 
+            ontwikkelaars op Discord met de details van de error en het toestel.
+            Je kunt ook proberen het spel opnieuw te openen om te zien of de 
+            stappen succesvol laden.}, stepLoadingInterruped: {title: Laden van 
+            stappen onderbroken, text: Het spel werd op de achtergrond gezet of 
+            onderbroken tijdens het laden van de stappen. Probeer het spel 
+            opnieuw te openen om de stappen te laden.}, stepsNotLoadedDueToBan: {
+          title: Stappen niet geladen vanwege je ban, text: Je stappen zijn niet
+            geladen omdat je bent uitgesloten van WalkScape. Vanaf nu worden je 
+            stappen weer normaal geteld.}, couldNotGetServerTime: {title: 
+            Servertijd ophalen mislukt, text: De spelclient heeft de servertijd 
+            niet kunnen ophalen. Controleer je internetverbinding en probeer het
+            nogmaals.}, gameAssetsUpdated: {text: De spelgegevens zijn 
+            bijgewerkt met nieuwe gedownloade gegevens. Je moet het spel opnieuw
+            opstarten om deze wijzigingen toe te passen., title: Spelgegevens 
+            bijgewerkt}, gameAssetUpdateFailed: {title: Spelgegevens bijwerken 
+            mislukt, text: 'De gameclient kon de game-assets niet bijwerken. Probeer
+            het spel opnieuw te starten om te zien of de bestanden nu wel worden gedownload.
+            Kijk op Discord of er mededelingen over dit probleem zijn als het opnieuw
+            starten van het spel niet helpt.'}}}, info: {game: {
+          equipGearSetFailed: {text: Uitrustingsset dragen mislukt. De 
+            uitrustingsset die je probeerde te dragen is mogelijk ongeldig of 
+            corrupt., title: Uitrustingsset dragen mislukt}, withdrawTooFew: {
+            text: Je hebt niet genoeg voorwerpen om op te nemen., title: Opnemen
+            mislukt}, importGearSetFailed: {title: Uitrustingsset importeren 
+            mislukt, text: Fout opgetreden bij het importeren van 
+            uitrustingsset. Uitrustingssetgegevens zijn mogelijk corrupt of 
+            ongeldig.}, importGearSetTooManyTools: {title: Uitrustingsset heeft 
+            te veel gereedschappen, text: De uitrustingsset had meer 
+            gereedschappen dan toegestaan.}, changingActivityFailed: {title: 
+            Activiteit veranderen mislukt, text: Activiteit veranderen mislukt. 
+            Je bent al bezig met deze activiteit of het is niet beschikbaar.}, 
+          equipGearSetSomeFailed: {title: Dragen van voorwerpen in 
+            uitrustingsset mislukt, text: 'Sommige voorwerpen in de uitrustingsset
+            kunnen niet worden gedragen. Mogelijk is de uitrustingsset ongeldig, of
+            je voldoet niet aan de eisen om sommige voorwerpen te dragen.'}, 
+          equipGearFailed: {title: Voorwerp dragen mislukt, text: Voorwerp kan 
+            niet worden gedragen. Probeer het nogmaals.}, withdrawZero: {title: 
+            Opnemen mislukt, text: Je kunt niet nul of minder voorwerpen 
+            opnemen.}, withdrawDidNotExist: {title: Opnemen mislukt, text: Het 
+            voorwerp dat je probeerde op te nemen bestaat niet. Heropen de bank 
+            om dit op te lossen.}, withdrawFailed: {title: Opnemen mislukt, text: 
+            Opnemen mislukt. Probeer het nogmaals.}, buybackFailed: {title: 
+            Terugkopen mislukt, text: Terugkopen mislukt. Je hebt de benodigde 
+            voorwerpen voor het terugkopen niet in je inventaris.}, 
+          queueLimitReached: {text: Je kunt niet meer dan 3 acties tegelijk in 
+            de wachtrij plaatsen. Voltooi of annuleer eerst enkele acties 
+            voordat je meer acties in de wachtrij plaatst., title: 
+            Wachtrijlimiet bereikt}, cannotQueueMoreThanOneActivity: {text: 'U kunt
+            meerdere reisacties in de wachtrij plaatsen, maar slechts één activiteit
+            tegelijk. Voltooi of annuleer de huidige activiteit voordat u een andere
+            in de wachtrij plaatst.', title: Er kunnen geen activiteiten meer in
+            de wachtrij worden geplaatst}, noPathFound: {title: Geen route 
+            gevonden, text: Er is geen route gevonden naar de geselecteerde 
+            locatie. Controleer of het mogelijk is om naar de geselecteerde 
+            locatie te reizen.}, mmNotAtSameLocation: {title: Handelen met 
+            Heimelijke Handelaar niet mogelijk, text: Je kunt op dit moment niet
+            handelen met de Heimelijke Handelaar. Zorg ervoor dat je op de 
+            juiste locatie bent.}, cannotTravelCurrentPath: {text: Je kunt niet 
+            langer via de huidige route reizen. Waarschijnlijk ben je van 
+            uitrusting veranderd en voldoe je niet meer aan de vereisten., title: 
+            Kan niet via het huidige pad reizen}}}, confirmations: {
+        changingStepSource: {title: Stappenbron veranderen?, text: Het 
+          veranderen van de stappenbron kan leiden tot het verliezen van stappen
+          die nog niet gesynchroniseerd zijn. Controleer of je stappen 
+          gesynchroniseerd zijn voordat je de bron verandert., lastSyncText: 'Stappen
+          voor het laatst gesynchroniseerd om {time}.', neverSyncedText: Stappen
+          zijn nog nooit gesynchroniseerd.}, travelAndStartActivity: {text: Je 
+          bent niet op de juiste locatie om deze activiteit te starten. Wil je 
+          eerst naar de juist locatie reizen en dan de activiteit starten?, 
+          title: Eerst reizen en dan activiteit starten?}, changeRoute: {title: 
+          Route wijzigen?, text: Het wijzigen van je route zal je huidige reis 
+          annuleren en je terugbrengen naar de vorige locatie. Weet je het 
+          zeker?}, editCurrentRouteAndResetQueue: {title: Huidige route wijzigen
+          en wachtrij resetten?, text: Wil je de huidige route van je reis 
+          wijzigen naar de geselecteerde locatie en alle volgende acties in de 
+          wachtrij verwijderen?}, doYouWantToClaimExperience: {title: Weet je 
+          zeker dat je de ervaringsbeloning wilt claimen?, text: Je hebt de 
+          "waarschuwing tonen voor het claimen van ervaring"-instelling 
+          ingeschakeld. Weet je zeker dat je de ervaringsbeloning wilt claimen?},
+      downloadLanguage: {title: Taal selecteren en downloaden?, text: Voor het 
+          veranderen van de taal moeten extra gegevens gedownload worden. Wil je
+          doorgaan?}, toggleAgilityXp: {text: Weet je zeker dat je het ontvangen
+          van behendigheids-ervaring door reizen wilt uitschakelen? Je kunt het 
+          later opnieuw inschakelen in de instellingen. Deze instelling is 
+          bestemd voor spelers die gespecialiseerde personages willen maken die 
+          geen behendigheids-ervaring ontvangen., title: Behendigheids-XP 
+          ontvangen door Reizen uitschakelen?}, droppingHighValueItems: {title: 
+          Waardevolle voorwerpen weggooien?, text: Je staat op het punt om 
+          <c>voorwerpen met een hoge waarde weg te gooien waar je mogelijk spijt
+          van krijgt</c>! Weet je zeker dat je deze voorwerpen weg wilt gooien?},
+      sellHighValueItems: {title: Waardevolle voorwerpen verkopen?, text: Je 
+          staat op het punt om <c>voorwerpen met hoge waarde te verkopen waar je
+          mogelijk spijt van krijgt</c>! Weet je zeker dat je deze voorwerpen 
+          wilt verkopen?}, claimPet: {text: 'Je staat op het punt om een beestje te
+          claimen. Zodra het beestje geclaimd is, wordt het permanent aan je verbonden
+          en kan het niet meer geruild worden. Weet je zeker dat je dit beestje wilt
+          claimen?', title: Beestje claimen?}, retirePet: {title: Beestje 
+          pensioneren?, text: Je staat op het punt om je beestje te pensioneren.
+          Een beestje met pensioen laten gaan zal het permanent bij je weghalen.
+          Weet je zeker dat je dit beestje wilt pensioneren?}, destroyEgg: {
+          title: Ei vernietigen?, text: 'Je staat op het punt om een ei te vernietigen.
+          Door een ei te vernietigen, raak je het permanent kwijt. Weet je zeker dat
+          je dit ei wilt vernietigen?'}, petEffectsWillBeRemoved: {text: 'Weet je
+          zeker dat je van beestje wilt wisselen? Je beestje heeft het volgende actieve
+          effect, dat verdwijnt als je van beestje wisselt:', title: Het actieve
+          effect van het beestje wordt verwijderd}}, validators: {textField: {
+          maxTextLength: 'De maximale lengte is {max} tekens.', minTextLength: 'De
+          minimale lengte is {min} tekens.', noConsecutiveSpaces: Opeenvolgende 
+          spaties zijn niet toegestaan., noLeadingTrailingSpaces: Spaties aan de
+          voor- of achterkant zijn niet toegestaan., containsSpecialCharacters: 
+          Bevat speciale tekens die niet zijn toegestaan., emojisNotAllowed: 
+          Emoji's zijn niet toegestaan., numbersNotAllowed: Cijfers zijn niet 
+          toegestaan., spacesNotAllowed: Spaties zijn niet toegestaan., 
+          swearWordsNotAllowed: Ongepast taalgebruik is niet toegestaan., 
+          specialCharactersNotAllowed: Speciale tekens zijn niet toegestaan.}}}}
