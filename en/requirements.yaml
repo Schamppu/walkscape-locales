@@ -1,4 +1,16 @@
 singulars:
+  # The line over a choice's alternatives, one of which is enough
+  anyOf:
+    text: 'One of these:'
+  # A requirement kept secret until the player meets it
+  hiddenUntilMet:
+    text: Hidden requirement
+  # Over NOT requirements: the player must meet none of them
+  noneOf:
+    text: 'None of these:'
+  # On a small chip before a lone NOT requirement: the player must not meet it
+  not:
+    text: Not
   mainSkill:
     text: While doing <skill skill="{skill}"/>.
   mainSkillType:

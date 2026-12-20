@@ -105,9 +105,11 @@ singulars:
     "no": "No"
     id: Id
     experience: "{count} experience"
-    skillExperience: "Your {skill} XP"
     toNextLevel: To next level
     toMaxLevel: To level 99
+    # A skill's XP from an action, under the skill's name.
+    xpPerAction: Per action
+    xpPerStep: Per step
     toLevel: Experience to level {level}
     eggsFound: Eggs found
     rareEggsFound: Rare eggs found
@@ -243,6 +245,13 @@ singulars:
       xp: XP
       reputation: Reputation
       unlock: Unlocks
+  # An activity's drops in two groups, each heading with a "?" saying what
+  # it is (DGR1 A). Never say a kind of drop has a bonus: some have none.
+  dropGroups:
+    main: Main drops
+    mainHelp: "Main drops come from the activity itself, rolled each time you finish an action."
+    secondary: Secondary drops
+    secondaryHelp: "Secondary drops are rolled separately from the main ones. Some attributes can make these easier to find."
   # What a goal's next step asks for, by the goal's id. {step} is the step
   # itself: a number, a quality, a tier.
   goalNext:
@@ -255,6 +264,8 @@ singulars:
     level99: Reach level {step}
     everyDrop: Find a drop you have not had from it
     everyActivity: Do an activity here for the first time
+    # A place's activities goal, {step} an activity's name.
+    everyActivityNamed: "Do {step} once"
     doneOnce: Do it once
     usedOnce: Use it once
     placesFound: Find another place in this realm
@@ -263,6 +274,7 @@ singulars:
     visited: Go inside
     maxLevel: Grow one to level {step}
     bothForms: See its rare form
+    bothFormsNormal: See its normal form
     timesCrafted: Craft it once
     tiers: Reach {step}
     jobsDone: Hand in {step} here
@@ -334,9 +346,11 @@ singulars:
     level: "Level {level}"
     steps: "{steps} steps"
     pin: "Pin"
+    unpin: "Unpin"
     pinned: "Pinned"
     recent: "Recently viewed"
     copyLink: "Copy link"
+    openAsPage: "Open as page"
     linkCopied: "Link copied"
     # A link from outside the game that names no page.
     linkFailed: "Couldn't open the link {link}"
@@ -407,7 +421,6 @@ singulars:
     ownedOf: "{done} of {total} owned"
     noSources: "No activity drops its egg."
     copySummary: "Copy a link to share"
-    leftToFind: "{count} left to find"
     moreNotDone: "{count} more you have not done"
     moreRows: "{count} more"
     moreNotFound: "{count} not found yet"
@@ -429,6 +442,7 @@ singulars:
     logLevelName: "{name} level {level}"
     logToday: "Today"
     logYesterday: "Yesterday"
+    logThisMonth: "This month"
     logMilestoneFinds: "{count}th find"
     logMilestoneFirst: "First completion"
     logMilestoneEvery: "Whole category done"
@@ -457,7 +471,6 @@ singulars:
     more: "More to find"
     guides: "Guides"
     guidesCount: "{count} guides"
-    didYouMean: "Did you mean {words}?"
     hereIn: "Here in {place}"
     readOn: "Read on"
     notes: "Notes"
