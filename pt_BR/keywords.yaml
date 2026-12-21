@@ -1,10 +1,652 @@
 {"singulars": {"materials": {"fish": {"requirement": "Necessita de um <object id=\"\
-fish\" />."}, "logs": {"requirement": "Necessita de uma <object id=\"logs\" /> de
-madeira."}, "plant": {"name": "Planta", "requirement": "Necessita de uma <object id=\"\
-plant\" />."}}, "tools": {"fishing": {"name": "Pesca", "requirement": "Necessita de
-uma ferramenta relacionada à pesca."}, "fishingCage": {"name": "Gaiola de pesca"},
-"fishingNet": {"name": "Rede de pesca", "requirement": "Necessita de uma <object id=\"\
-fishingNet\" /> equipada."}, "fishingRod": {"name": "Vara de pesca"}, "fishingSpear": {
-"name": "Lança de pesca"}, "tool": {"name": "Ferramenta", "requirement": "Necessita
-de uma <object id=\"tool\" /> equipada."}, "woodcuttingHatchet": {"name": "Machado",
-"requirement": "Necessita de um <object id=\"woodcuttingHatchet\" /> equipado."}}}}
+          fish\" />.", desc: Pode ser usado em várias receitas de <object 
+          id="cooking" />. Ingrediente básico obtido de <object id="fishing" />.,
+        name: Peixe, requirementLevel: Necessita de um peixe que tenha pelo 
+          menos <keywordRequirements /> em seus requisitos.}, "logs": {"requirement": "Necessita
+          de uma <object id=\"logs\" /> de madeira.", desc: Pode ser processada 
+          em uma <object id="plank" />. Ingrediente básico obtido de <object 
+          id="woodcutting" />., name: Tora, requirementLevel: Necessita de uma 
+          tora de madeira que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos.}, "plant": {"name": "Planta", "requirement": "Necessita de uma
+          <object id=\"plant\" />.", desc: Pode ser usada em várias receitas de 
+          <skillType type="artisan" />. Ingrediente básico obtido de <object 
+          id="foraging" />., requirementLevel: Necessita de uma planta que tenha
+          pelo menos <keywordRequirements /> em seus requisitos.}, ore: {
+          requirementLevel: Necessita de um minério que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., requirement: Necessita de
+          um <object id="ore" />., desc: Pode ser processado em uma <object 
+          id="bar" />. Ingrediente básico obtido de <object id="mining" />., 
+          name: Minério}, bar: {name: Barra, desc: Pode ser usada em várias 
+          receitas de <object id="smithing" /> e <skillType type="artisan" />. 
+          Processada a partir de <object id="ore" />., requirementLevel: 
+          Necessita de uma barra que tenha pelo menos <keywordRequirements /> em
+          seus requisitos., requirement: Necessita de uma <object id="bar" />.}, 
+        plank: {requirement: Necessita de uma <object id="plank" />., name: 
+          Tábua, desc: Pode ser usada em várias receitas de <object 
+          id="crafting" />. Processada a partir de <object id="logs" />., 
+          requirementLevel: Necessita de uma tábua que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, nugget: {desc: Pode ser 
+          processada em uma <object id="bar" />. Ingrediente básico obtido de 
+          <object id="mining" />., name: Pepita, requirement: Necessita de uma 
+          <object id="nugget" />., requirementLevel: Necessita de uma pepita que
+          tenha pelo menos <keywordRequirements /> em seus requisitos.}, cutGem: {
+        name: Gema lapidada, requirement: Necessita de uma <object id="cut_gem" 
+          />., desc: Pode ser usada em várias receitas de <object id="trinketry"
+          />. Processada a partir de uma <object id="rough_gem" />., 
+          requirementLevel: Necessita de uma gema lapidada que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, gem: {desc: Pode ser 
+          usada em várias receitas de <object id="trinketry" />., requirement: 
+          Necessita de uma <object id="gem" />., requirementLevel: Necessita de 
+          uma gema que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., name: Gema}, roughGem: {requirement: Necessita de uma 
+          <object id="rough_gem" />., requirementLevel: Necessita de uma gema 
+          bruta que tenha pelo menos <keywordRequirements /> em seus requisitos.,
+        desc: Pode ser processada em uma <object id="cut_gem" />. Ingrediente 
+          básico obtido de <object id="mining" />., name: Gema bruta}, mushroom: {
+        name: Cogumelo, desc: Pode te levar a um mundo totalmente novo! 
+          Cogumelos são usados em várias receitas de <object id="cooking" />., 
+          requirement: Necessita de um <object id="mushroom" />., 
+          requirementLevel: Necessita de um cogumelo que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, misc: {requirement: 
+          Necessita de um item <object id="misc" />., requirementLevel: 
+          Necessita de um item diverso que tenha pelo menos <keywordRequirements
+          /> em seus requisitos., name: Diversos, desc: Um material diverso que 
+          pode ser usado em várias receitas.}, trinket: {requirementLevel: 
+          Necessita de uma quinquilharia que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., name: Quinquilharia, desc: 
+          Quinquilharias são usadas em várias receitas de <object id="trinketry"
+          />., requirement: Necessita de uma <object id="trinket" />.}, 
+        processed: {desc: 'Um material que foi processado a partir de uma matéria-prima,
+          como uma <object id="bar" />, <object id="plank" />, <object id="fabric"
+          /> ou <object id="leather" />.', name: Processado, requirement: 
+          Necessita de um material <object id="processed" />., requirementLevel: 
+          Necessita de um material processado que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, ingredient: {ingredient: 
+          Necessita de um <object id="ingredient" />., name: Ingrediente, 
+          requirementLevel: Necessita de um ingrediente que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., desc: Usados como 
+          ingredientes em receitas.}, crustacean: {desc: Um marisco que pode ser
+          usado em várias receitas de <object id="cooking" />., requirementLevel: 
+          Necessita de um crustáceo que tenha pelo menos <keywordRequirements />
+          em seus requisitos., name: Crustáceo, requirement: Necessita de um 
+          <object id="crustacean" />.}, offcut: {desc: Um retalho é um pedaço de
+          material que sobra e pode ser processado em novos materiais., 
+          requirement: Necessita de um <object id="offcut" />., requirementLevel: 
+          Necessita de um retalho que tenha pelo menos <keywordRequirements /> 
+          em seus requisitos., name: Retalho}, hide: {desc: Um pedaço de pele 
+          animal que pode ser usado em receitas de <object id="tailoring" /> 
+          para fazer <object id="leather" />. Pode ser obtido em <object 
+          id="hunting" />., requirement: Necessita de <object id="hide" />., 
+          name: Pele, requirementLevel: Necessita de pele que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, fibrousPlant: {name: 
+          Planta fibrosa, desc: Pode ser usada em receitas de <object 
+          id="tailoring" /> para fazer <object id="fabric" />. Normalmente pode 
+          ser encontrada em <object id="foraging" />., requirementLevel: 
+          Necessita de uma planta fibrosa que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., requirement: Necessita de
+          uma <object id="fibrousPlant" />.}, fabric: {desc: Uma folha de tecido
+          que normalmente é usada em receitas de <object id="tailoring" />., 
+          requirement: Necessita de <object id="fabric" />., name: Tecido, 
+          requirementLevel: Necessita de tecido que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, leather: {name: Couro, 
+          desc: Um pedaço de couro que normalmente é usado em receitas de 
+          <object id="tailoring" />., requirement: Necessita de <object 
+          id="leather" />., requirementLevel: Necessita de couro que tenha pelo 
+          menos <keywordRequirements /> em seus requisitos.}, huntingProduct: {
+          name: Produto de caça, desc: O resultado de uma caçada bem-sucedida. 
+          Pode ser usado em uma infinidade de receitas de <skillType 
+          type="artisan" /> diferentes., requirementLevel: Necessita de um 
+          produto de caça que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., requirement: Necessita de <object id="huntingProduct" />.}},
+    "tools": {"fishing": {"name": "Pesca", "requirement": "Necessita de uma ferramenta
+          relacionada à pesca."}, "fishingCage": {"name": "Gaiola de pesca", 
+          desc: Gaiolas de pesca são necessárias para a pesca com gaiola. 
+          Precisa estar equipada para pescar., requirement: Necessita de uma 
+          <object id="fishingCage" /> equipada., requirementLevel: Necessita de 
+          uma gaiola de pesca que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos.}, "fishingNet": {"name": "Rede de pesca", "requirement": "Necessita
+          de uma <object id=\"fishingNet\" /> equipada.", desc: Redes de pesca 
+          são necessárias para a pesca com rede. Precisa estar equipada para 
+          pescar., requirementLevel: Necessita de uma rede de pesca que tenha 
+          pelo menos <keywordRequirements /> em seus requisitos.}, "fishingRod": {
+        "name": "Vara de pesca", desc: Varas de pesca são necessárias para a 
+          pesca com vara. Precisa estar equipada para pescar., requirement: 
+          Necessita de uma <object id="fishingRod" /> equipada., 
+          requirementLevel: Necessita de uma vara de pesca que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, "fishingSpear": {"name": "Lança
+          de pesca", desc: Lanças de pesca são necessárias para a pesca com 
+          lança. Precisa estar equipada para pescar., requirement: Necessita de 
+          uma <object id="fishingSpear" /> equipada., requirementLevel: 
+          Necessita de uma lança de pesca que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, "tool": {"name": "Ferramenta",
+        "requirement": "Necessita de uma <object id=\"tool\" /> equipada.", 
+          requirementLevel: Necessita de uma ferramenta que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, "woodcuttingHatchet": {"name": "Machado",
+        "requirement": "Necessita de um <object id=\"woodcuttingHatchet\" /> equipado.",
+        requirementLevel: Necessita de um machado que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., desc: Machados são 
+          necessários para cortar madeira. Precisa estar equipado para cortar 
+          árvores.}, sickle: {name: Foice, requirementLevel: Necessita de uma 
+          foice que tenha pelo menos <keywordRequirements /> em seus requisitos.,
+        desc: Uma ferramenta de coleta usada em <object id="foraging" />., 
+          requirement: Necessita de uma <object id="sickle" /> equipada.}, 
+        goldPan: {requirement: Necessita de uma <object id="goldPan" /> 
+          equipada., name: Bateia, desc: Peneiras robustas usadas para separar 
+          metais valiosos do sedimento na água., requirementLevel: Necessita de 
+          uma bateia que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos.}, cookingPan: {desc: Muito útil para preparar comida! 
+          Frigideiras concedem bônus para a habilidade <object id="cooking" />., 
+          name: Frigideira, requirementLevel: Necessita de uma frigideira que 
+          tenha pelo menos <keywordRequirements /> em seus requisitos., 
+          requirement: Necessita de uma <object id="cookingPan" /> equipada.}, 
+        magnetic: {name: Magnético, desc: Muito atraente. Algumas atividades 
+          exigem itens com propriedades magnéticas., requirement: Necessita de 
+          um item <object id="magnetic" /> equipado., requirementLevel: 
+          Necessita de um item magnético que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, pickaxe: {name: Picareta,
+        requirementLevel: Necessita de uma picareta que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., requirement: Necessita de
+          uma <object id="pickaxe" /> equipada., desc: Picaretas são necessárias
+          para a mineração. Precisa estar equipada para minerar minérios e 
+          gemas.}, cookingTool: {desc: 'Ferramentas de cozinha incluem frigideiras,
+          facas e tábuas de corte.', requirement: Necessita de uma <object 
+          id="cookingTool" /> equipada., name: Ferramenta de cozinha, 
+          requirementLevel: Necessita de uma ferramenta de cozinha que tenha 
+          pelo menos <keywordRequirements /> em seus requisitos.}, fishingTool: {
+        desc: 'Ferramentas de pesca incluem varas, lanças, redes e gaiolas.', 
+          requirementLevel: Necessita de uma ferramenta de pesca que tenha pelo 
+          menos <keywordRequirements /> em seus requisitos., name: Ferramenta de
+          pesca, requirement: Necessita de uma ferramenta relacionada a <object 
+          id="fishingTool" /> equipada.}, fishingLure: {desc: Você pode usar uma
+          isca artificial como ferramenta para atrair peixes mais facilmente., 
+          name: Isca artificial, requirementLevel: Necessita de uma isca 
+          artificial que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., requirement: Necessita de uma <object id="fishingLure" />
+          equipada.}, carpentryTool: {requirementLevel: Necessita de uma 
+          ferramenta de carpintaria que tenha pelo menos <keywordRequirements />
+          em seus requisitos., requirement: Necessita de uma <object 
+          id="carpentryTool" /> equipada., desc: Ferramentas de carpintaria 
+          incluem serras e formões., name: Ferramenta de carpintaria}, 
+        craftingTool: {requirement: Necessita de uma <object id="craftingTool" 
+          /> equipada., desc: Ferramentas de artesanato incluem chaves inglesas 
+          e chaves de fenda., name: Ferramenta de artesanato, requirementLevel: 
+          Necessita de uma ferramenta de artesanato que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, cookingKnife: {name: 
+          Faca de cozinha, requirement: Necessita de uma <object 
+          id="cookingKnife" /> equipada., desc: Facas de cozinha são usadas para
+          cortar ingredientes para cozinhar., requirementLevel: Necessita de uma
+          faca de cozinha que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos.}, magnifyingLense: {name: Lupa, requirementLevel: 
+          Necessita de uma lupa que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos., requirement: Necessita de uma <object 
+          id="magnifyingLense" /> equipada., desc: Lupas são úteis para algumas 
+          habilidades <skillType type="artisan"/>.}, cookingPot: {name: Panela, 
+          requirementLevel: Necessita de uma panela que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., requirement: Necessita de
+          uma <object id="cookingPot" /> equipada., desc: Ferramentas úteis para
+          <object id="cooking" />. Também famosas pelo sujo falando do mal 
+          lavado.}, cuttingBoard: {name: Tábua de corte, requirement: Necessita 
+          de uma <object id="cuttingBoard" /> equipada., desc: Usada como 
+          superfície para picar ingredientes., requirementLevel: Necessita de 
+          uma tábua de corte que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos.}, saw: {name: Serra, requirement: Necessita de uma 
+          <object id="saw" /> equipada., desc: Serras são usadas principalmente 
+          em <object id="carpentry" /> e concedem bônus para essa habilidade., 
+          requirementLevel: Necessita de uma serra que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, chisel: {
+          requirementLevel: Necessita de um formão que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., desc: Formões são usados 
+          em <object id="carpentry" /> e <object id="trinketry" /> e concedem 
+          bônus para essas habilidades., requirement: Necessita de um <object 
+          id="chisel" /> equipado., name: Formão}, cookingSpices: {desc: 'Antigamente
+          eram muito caros. Hoje em dia, úteis para cozinhar.', requirementLevel: 
+          Necessita de temperos que tenham pelo menos <keywordRequirements /> em
+          seus requisitos., name: Temperos, requirement: Necessita de uns 
+          <object id="cookingSpices" /> equipados.}, screwdriver: {requirement: 
+          Necessita de uma <object id="screwdriver" /> equipada., desc: Chaves 
+          de fenda são usadas em <object id="crafting" /> e concedem bônus para 
+          essa habilidade., name: Chave de fenda, requirementLevel: Necessita de
+          uma chave de fenda que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos.}, smithingHammer: {desc: Um martelo pesado usado para
+          moldar metal na marretada. Útil para <object id="smithing" />., name: 
+          Martelo de forja, requirement: Necessita de um <object 
+          id="smithingHammer" /> equipado., requirementLevel: Necessita de um 
+          martelo de forja que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos.}, miningTool: {desc: Uma ferramenta usada em atividades de
+          mineração., requirement: Necessita de uma <object id="miningTool" /> 
+          equipada., name: Ferramenta de mineração, requirementLevel: Necessita 
+          de uma ferramenta de mineração que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, foragingTool: {
+          requirementLevel: Necessita de uma ferramenta de forrageamento que 
+          tenha pelo menos <keywordRequirements /> em seus requisitos., desc: 
+          Uma ferramenta usada em atividades de forrageamento., requirement: 
+          Necessita de uma <object id="foragingTool" /> equipada., name: 
+          Ferramenta de forrageamento}, agilityTool: {name: Ferramenta de 
+          agilidade, desc: Uma ferramenta usada em atividades de agilidade., 
+          requirement: Necessita de uma <object id="agilityTool" /> equipada., 
+          requirementLevel: Necessita de uma ferramenta de agilidade que tenha 
+          pelo menos <keywordRequirements /> em seus requisitos.}, smithingTool: {
+        requirement: Necessita de uma <object id="smithingTool" /> equipada., 
+          requirementLevel: Necessita de uma ferramenta de metalurgia que tenha 
+          pelo menos <keywordRequirements /> em seus requisitos., name: 
+          Ferramenta de metalurgia, desc: Uma ferramenta usada em atividades de 
+          metalurgia.}, woodcuttingTool: {name: Ferramenta de corte de lenha, 
+          requirement: Necessita de uma <object id="woodcuttingTool" /> 
+          equipada., desc: Uma ferramenta usada em atividades de corte de lenha.,
+        requirementLevel: Necessita de uma ferramenta de corte de lenha que 
+          tenha pelo menos <keywordRequirements /> em seus requisitos.}, 
+        trinketryTool: {desc: Uma ferramenta usada em atividades de 
+          quinquilharias., name: Ferramenta de quinquilharias, requirementLevel: 
+          Necessita de uma ferramenta de quinquilharias que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., requirement: Necessita de
+          uma <object id="trinketryTool" /> equipada.}, knife: {requirement: 
+          Necessita de uma <object id="knife" /> equipada., desc: 'Afiada, então cuidado
+          com os dedos! Útil para cortar coisas e, por isso, tem muitas aplicações.',
+        name: Faca, requirementLevel: Necessita de uma faca que tenha pelo menos
+          <keywordRequirements /> em seus requisitos.}, localMap: {
+          requirementLevel: Necessita de um mapa local que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., name: Mapa local, desc: 'Fornece
+          informações sobre uma área específica do mundo, concedendo bônus naquela
+          área.', requirement: Necessita de um <object id="localMap" /> 
+          equipado.}, wrench: {requirementLevel: Necessita de uma chave inglesa 
+          que tenha pelo menos <keywordRequirements /> em seus requisitos., 
+          requirement: Necessita de uma <object id="wrench" /> equipada., name: 
+          Chave inglesa, desc: Uma ferramenta usada para apertar ou afrouxar 
+          parafusos e porcas. Útil para <object id="crafting" />.}, ruler: {desc: 
+          Uma ferramenta de medição usada para medidas precisas. Útil para 
+          <object id="carpentry" />., name: Régua, requirement: Necessita de uma
+          <object id="ruler" /> equipada., requirementLevel: Necessita de uma 
+          régua que tenha pelo menos <keywordRequirements /> em seus requisitos.},
+      skillBook: {name: Livro de habilidade, requirement: Necessita de um 
+          <object id="skillBook" /> equipado., desc: Fornece tanto um bônus 
+          quanto uma penalidade para uma habilidade específica., 
+          requirementlevel: Necessita de um livro de habilidade que tenha pelo 
+          menos <keywordRequirements /> em seus requisitos.}, huntingBow: {
+          requirement: Necessita de um <object id="huntingBow" /> equipado., 
+          name: Arco de caça, desc: Um arco usado para <object id="hunting" /> 
+          animais (e outras coisas que possam te incomodar)., requirementLevel: 
+          Necessita de um arco de caça que tenha pelo menos <keywordRequirements
+          /> em seus requisitos.}, logSplitter: {name: Rachador de toras, desc: 
+          Uma ferramenta que pode ser usada para <object id="woodcutting" /> 
+          além dos machados., requirement: Necessita de um <object 
+          id="item_log_splitter" /> equipado., requirementlevel: Necessita de um
+          rachador de toras que tenha pelo menos <keywordRequirements /> em seus
+          requisitos.}, huntingTrap: {requirement: Necessita de uma <object 
+          id="huntingTrap" /> equipada., name: Armadilha de caça, 
+          requirementLevel: Necessita de uma armadilha de caça que tenha pelo 
+          menos <keywordRequirements /> em seus requisitos., desc: Uma armadilha
+          usada para <object id="hunting" /> animais.}, birdhouse: {name: Casa 
+          de passarinho, requirement: Necessita de uma <object id="birdhouse" 
+          />., desc: Casas de passarinho talvez cheguem ao jogo mais tarde., 
+          requirementLevel: Necessita de uma casa de passarinho que tenha pelo 
+          menos <keywordRequirements /> em seus requisitos.}, sander: {
+          requirementLevel: Necessita de uma lixadeira que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., desc: Uma ferramenta 
+          usada para alisar superfícies. Útil para <object id="trinketry" />., 
+          name: Lixadeira, requirement: Necessita de uma <object id="sander" /> 
+          equipada.}, needle: {desc: Uma ferramenta usada para costurar. Útil 
+          para <object id="tailoring" />., requirement: Necessita de uma <object
+          id="needle" /> equipada., name: Agulha, requirementLevel: Necessita de
+          uma agulha que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos.}, pins: {name: Alfinetes, desc: Alfinetes são usados para 
+          <object id="tailoring" />., requirement: Necessita de <object 
+          id="pins" /> equipados., requirementLevel: Necessita de alfinetes que 
+          tenham pelo menos <keywordRequirements /> em seus requisitos.}, pliers: {
+        requirementLevel: Necessita de alicates que tenham pelo menos 
+          <keywordRequirements /> em seus requisitos., name: Alicate, 
+          requirement: Necessita de <object id="pliers" /> equipado., desc: 
+          Alicates são usados para segurar e dobrar com precisão. Útil para 
+          <object id="trinketry" />.}, scissors: {name: Tesoura, 
+          requirementLevel: Necessita de tesouras que tenham pelo menos 
+          <keywordRequirements /> em seus requisitos., desc: Tesouras são usadas
+          para cortar. Útil para <object id="tailoring" />., requirement: 
+          Necessita de <object id="scissors" /> equipada.}, toolbox: {
+          requirement: Necessita de <object id="toolbox" /> equipada, 
+          requirementLevel: Necessita de uma caixa de ferramentas que tenha pelo
+          menos <keywordRequirements /> em seus requisitos., name: Caixa de 
+          ferramentas, desc: Caixas de ferramentas são usadas para manter suas 
+          ferramentas em ordem. Úteis para habilidades <skillType type="artisan"
+          />.}, huntingNet: {desc: Uma rede usada para <object id="hunting" /> 
+          animais., requirement: Necessita de uma <object id="huntingNet" /> 
+          equipada., name: Rede de caça, requirementLevel: Necessita de uma rede
+          de caça que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos.}, cuttingMat: {desc: Bases de corte são úteis para <object
+          id="tailoring" />., name: Base de corte, requirementLevel: Necessita 
+          de uma base de corte que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos., requirement: Necessita de <object id="cuttingMat" />
+          equipada.}, fishingRodRest: {requirementLevel: Necessita de um suporte
+          de vara de pesca que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., desc: Um suporte de vara torna a pesca uma experiência 
+          mais relaxante. Útil para <object id="fishing" />., requirment: 
+          Necessita de <object id="fishingRodRest" /> equipado., name: Suporte 
+          de vara de pesca}}, recipes: {skills: {cooking: {name: Receita de 
+            culinária, requirement: Necessita de uma <object id="recipe_cooking"
+            />.}, smithing: {smelting: {requirement: Necessita de materiais que 
+              possam ser usados na fundição para <object id="smithing" />., name: 
+              Fundição}}}, products: {sandwich: {requirement: Necessita que um 
+            <object id="sandwich" /> seja feito por uma <object 
+            id="recipe_cooking" />., name: Receita de sanduíche}}}, activities: {
+      woodcuttingTrees: {name: Corte de árvores, desc: Atividades em que você 
+          derruba árvores., requirement: Necessita de uma atividade de <object 
+          id="woodcuttingTrees" />., requirementLevel: Necessita de uma 
+          atividade de corte de árvores que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, fishing: {name: Pesca, 
+          desc: Atividades em que você captura peixes., requirement: Necessita 
+          de uma atividade de <object id="activity_fishing" />., 
+          requirementLevel: Necessita de uma atividade de pesca que tenha pelo 
+          menos <keywordRequirements /> em seus requisitos.}, miningOres: {desc: 
+          Atividades em que você minera minérios., requirementLevel: Necessita 
+          de uma atividade de mineração de minério que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., requirement: Necessita de
+          uma atividade de <object id="activity_mining" />., name: Mineração de 
+          minério}, foragingPlants: {name: Forrageamento de plantas, 
+          requirementLevel: Necessita de uma atividade de forrageamento de 
+          plantas que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., desc: Atividades em que você forrageia plantas., 
+          requirement: Necessita de uma atividade de <object 
+          id="activity_foraging" />.}}, gear: {frisbee: {name: Skydisc, desc: 'Skydiscs
+          são usados para certas atividades atléticas, como golfe de skydisc.', 
+          requirement: Necessita de um <object id="frisbee" /> equipado., 
+          requirementLevel: Necessita de um skydisc que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, skillingGear: {name: 
+          Equipamento de habilidade, requirementLevel: Necessita de equipamento 
+          de habilidade que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., requirement: Necessita de <object id="skillingGear" /> 
+          equipado.}, skis: {requirement: Necessita de <object id="skis" /> 
+          equipados., name: Esquis, desc: Esquis permitem viajar por áreas 
+          nevadas e desbloqueiam atalhos em Jarvonia. Também são necessários 
+          para certas atividades de inverno., requirementLevel: Necessita de 
+          esquis que tenham pelo menos <keywordRequirements /> em seus 
+          requisitos.}, basket: {desc: Cestos são ferramentas que ajudam você a 
+          carregar mais itens no inventário., name: Cesto, requirement: 
+          Necessita de um <object id="basket" /> equipado., requirementLevel: 
+          Necessita de um cesto que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos.}, bellows: {requirementLevel: Necessita de foles que 
+          tenham pelo menos <keywordRequirements /> em seus requisitos., desc: 'Foles
+          permitem alimentar o fogo com oxigênio, fazendo as chamas crescerem!', 
+          name: Fole, requirement: Necessita de <object id="bellows" /> 
+          equipado.}, lifeVest: {name: Colete salva-vidas, desc: Mantém você 
+          flutuando na água! Coletes salva-vidas são obrigatórios em um barco 
+          (para você não se afogar)., requirementLevel: Necessita de um colete 
+          salva-vidas que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., requirement: Necessita de um <object id="lifevest" /> 
+          equipado.}, climbing: {name: Equipamento de escalada, desc: 
+          Equipamentos de escalada desbloqueiam atalhos em áreas montanhosas e 
+          são necessários para certas atividades de escalada., requirement: 
+          Necessita de <object id="climbingTool" /> equipado., requirementLevel: 
+          Necessita de equipamento de escalada que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, socks: {name: Meias, 
+          requirement: Necessita de umas <object id="item_socks" /> equipadas., 
+          desc: Vêm em muitas cores e padrões. Encontrar meias aleatórias pode 
+          ajudar a desbloquear uma conquista., requirementLevel: Necessita de 
+          meias que tenham pelo menos <keywordRequirements /> em seus 
+          requisitos.}, bugCatchingNet: {desc: Você pode capturar insetos com 
+          uma rede de captura de insetos!, requirementLevel: Necessita de uma 
+          rede de captura de insetos que tenha pelo menos <keywordRequirements 
+          /> em seus requisitos., requirement: Necessita de uma <object 
+          id="bugCatchingNet" /> equipada., name: Rede de captura de insetos}, 
+        amulet: {requirement: Necessita de um <object id="item_amulet" /> 
+          equipado., requirementLevel: Necessita de um amuleto que tenha pelo 
+          menos <keywordRequirements /> em seus requisitos., desc: Amuletos são 
+          usados no pescoço., name: Amuleto}, ring: {requirementLevel: Necessita
+          de um anel que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., name: Anel, desc: Vai em um dedo., requirement: Necessita
+          de um <object id="item_ring" /> equipado.}, underwater: {name: 
+          Aquático, desc: Itens aquáticos oferecem benefícios enquanto você está
+          <object id="location_underwater" />., requirementLevel: Necessita de 
+          equipamento aquático que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos., requirement: Necessita de equipamento <object 
+          id="item_underwater" />.}, weapon: {requirementLevel: Necessita de uma
+          arma que tenha pelo menos <keywordRequirements /> em seus requisitos., 
+          name: Arma, desc: 'Ótima para o ataque e, portanto, para a defesa.', 
+          requirement: Necessita de uma <object id="weapon" /> equipada.}, 
+        arrows: {requirementLevel: Necessita de flechas que tenham pelo menos 
+          <keywordRequirements /> em seus requisitos., name: Flechas, desc: Usar
+          arcos exige flechas como munição ao caçar ou lutar., requirement: 
+          Necessita de <object id="arrows" /> equipadas.}, shield: {desc: Ótimo 
+          como grande superfície de pintura e para aguentar um soco., 
+          requirementLevel: Necessita de um escudo que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., requirement: Necessita de
+          um <object id="shield" /> equipado., name: Escudo}}, consumables: {
+        cookedFish: {name: Peixe cozido, requirement: Necessita de um <object 
+          id="cookedFish" />., desc: Cozido a partir de <object id="fish" />. 
+          Pode ser consumido para bônus temporários., requirementLevel: 
+          Necessita de um peixe cozido que tenha pelo menos <keywordRequirements
+          /> em seus requisitos.}, fishingBait: {desc: Isca usada para atrair e 
+          capturar peixes durante a pesca., name: Isca de pesca, requirement: 
+          Necessita de uma <object id="fishing_bait" />., requirementLevel: 
+          Necessita de uma isca de pesca que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, food: {desc: Comida pode
+          ser consumida para bônus temporários., name: Comida, requirement: 
+          Necessita de uma <object id="food" />., requirementLevel: Necessita de
+          uma comida que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos.}, fruit: {name: Fruta, requirementLevel: Necessita de uma 
+          fruta que tenha pelo menos <keywordRequirements /> em seus requisitos.,
+        requirement: Necessita de uma <object id="fruit" />., desc: Frutas podem
+          ser consumidas para bônus temporários.}, beverage: {desc: Bebidas 
+          podem ser consumidas para bônus temporários., name: Bebida, 
+          requirement: Necessita de uma <object id="beverage" />., 
+          requirementLevel: Necessita de uma bebida que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, memosphere: {desc: 
+          Ajudam você a lembrar artes perdidas há muito tempo. Memosferas podem 
+          ser consumidas para experiência instantânea., name: Memosfera, 
+          requirement: Necessita de uma <object id="memosphere" />., 
+          requirementLevel: Necessita de uma memosfera que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, alcohol: {requirement: 
+          Necessita de <object id="alcohol" />., name: Álcool, requirementLevel: 
+          Necessita de álcool que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos., desc: 'Bebidas alcoólicas podem ser consumidas para bônus
+          temporários, mas cuidado para não exagerar!'}, water: {requirement: 
+          Necessita de <object id="water" />., desc: Necessidade básica da vida.,
+        requirementLevel: Necessita de água que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., name: Água}, sandwich: {
+          name: Sanduíche, requirementLevel: Necessita de um sanduíche que tenha
+          pelo menos <keywordRequirements /> em seus requisitos., requirement: 
+          Necessita de um <object id="sandwich" />., desc: Tudo que fica entre 
+          duas fatias de pão é um sanduíche! Pode ser consumido para bônus 
+          temporários e é necessário para certas conquistas.}}, containers: {
+        regionalChest: {name: Baú regional, requirement: Necessita de um <object
+          id="regionalChest" />., desc: Baús regionais contêm tesouros de uma 
+          certa região., requirementLevel: Necessita de um baú regional que 
+          tenha pelo menos <keywordRequirements /> em seus requisitos.}, 
+        skillingChest: {desc: Baús de habilidade contêm tesouros relacionados a 
+          uma habilidade específica., requirementLevel: Necessita de um baú de 
+          habilidade que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., requirement: Necessita de um <object id="skillingChest" 
+          />., name: Baú de habilidade}, chest: {requirementLevel: Necessita de 
+          um baú que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos., name: Baú, desc: Baús contêm tesouros. Abra e descubra!, 
+          requirement: Necessita de um <object id="chest" />.}}, eggs: {egg: {
+          name: Ovo, desc: Cheiram muito mal se ficarem tempo demais no seu 
+          inventário., requirement: Necessita de um <object id="egg" />., 
+          requirementLevel: Necessita de um ovo que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, petEgg: {name: Ovo de 
+          mascote, desc: Você pode reivindicá-lo para ganhar um mascote!, 
+          requirement: Necessita de um <object id="pet_egg" />., 
+          requirementLevel: Necessita de um ovo de mascote que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}}, misc: {trash: {
+          requirement: Necessita de <object id="trash" />., requirementLevel: 
+          Necessita de lixo que tenha pelo menos <keywordRequirements /> em seus
+          requisitos., name: Lixo, desc: Pode ser um tesouro para outra pessoa.},
+      currency: {desc: Pode ser usada para comprar coisas em lojas., name: Moeda,
+        requirement: Necessita de <object id="currency" />., requirementLevel: 
+          Necessita de moeda que tenha pelo menos <keywordRequirements /> em 
+          seus requisitos.}, curiosity: {name: Curiosidade, requirement: 
+          Necessita de algo <object id="curiosity" />., requirementLevel: 
+          Necessita de uma curiosidade que tenha pelo menos <keywordRequirements
+          /> em seus requisitos., desc: Curiosidades como esta são consideradas 
+          valiosas pela Guilda dos Aventureiros local. Eles podem te dar alguns 
+          tokens da Guilda dos Aventureiros por isso.}, upgradeable: {desc: Uma 
+          peça de equipamento que pode ser usada em um aprimoramento! Talvez 
+          você deva considerar guardá-la para fazer melhorias depois?, 
+          requirement: Necessita de algo <object id="upgradeable" />., name: 
+          Aprimorável, requirementLevel: Necessita de algo aprimorável que tenha
+          pelo menos <keywordRequirements /> em seus requisitos.}, spectral: {
+          desc: Itens espectrais são imbuídos com as propriedades 
+          fantasmagóricas de <object id="c7a75c46-f140-4116-b0b6-f74e5d763ef5" 
+          />., name: Espectral, requirement: Necessita de algo <object 
+          id="spectral" />., requirementLevel: Necessita de algo espectral que 
+          tenha pelo menos <keywordRequirements /> em seus requisitos.}, cursed: {
+        name: Amaldiçoado, desc: Um serviço amaldiçoado tem alguns efeitos 
+          negativos., requirement: Necessita de algo <object id="cursed" />., 
+          requirementLevel: Necessita de algo amaldiçoado que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, blueprint: {desc: 
+          Projetos ajudam a desbloquear novas receitas permanentemente para 
+          você., name: Projeto, requirement: Necessita de algo <object 
+          id="blueprint" />., requirementLevel: Necessita de um projeto que 
+          tenha pelo menos <keywordRequirements /> em seus requisitos.}}, 
+      general: {lightSource: {name: Fonte de luz, requirement: Necessita de uma 
+          <object id="lightSource" /> equipada., desc: Ilumina áreas mal 
+          iluminadas. Necessária para certas atividades e locais., 
+          requirementLevel: Necessita de uma fonte de luz que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}, heatResist: {name: 
+          Resistente ao calor, desc: Mantém você fresco em áreas quentes. 
+          Necessário para certas atividades e locais., requirement: Necessita de
+          algo <object id="heat_resistant" />., requirementLevel: Necessita de 
+          algo resistente ao calor com pelo menos <keywordRequirements /> em 
+          seus requisitos.}}, achievements: {percentage: {name: Porcentagem de 
+          conquista, requirementLevel: none, desc: Obtida como recompensa por 
+          alcançar uma certa porcentagem do máximo de pontos de conquista., 
+          requirement: none}, reward: {name: Recompensa de conquista, desc: 
+          Obtida como recompensa de uma conquista., requirementLevel: Necessita 
+          de uma recompensa de conquista que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos., requirement: Necessita de
+          uma <object id="achievement_reward" />.}}, faction: {reward: {name: 
+          Recompensa de facção, desc: Obtida como recompensa de uma facção., 
+          requirement: Necessita de uma <object id="faction_reward" />., 
+          requirementLevel: Necessita de uma recompensa de facção que tenha pelo
+          menos <keywordRequirements /> em seus requisitos.}}, search: {skills: {
+        carpentry: {name: Carpintaria, requirement: <ESPAÇO_RESERVADO>, 
+            requirementLevel: <ESPAÇO_RESERVADO>}, agility: {name: Agilidade, 
+            requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+            <ESPAÇO_RESERVADO>}, cooking: {name: Culinária, requirement: 
+            <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, crafting: {
+          name: Artesanato, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+            <ESPAÇO_RESERVADO>}, foraging: {name: Forrageamento, requirement: 
+            <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, fishing: {
+          name: Pesca, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+            <ESPAÇO_RESERVADO>}, hunting: {name: Caça, requirement: 
+            <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, mining: {
+            name: Mineração, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+            <ESPAÇO_RESERVADO>}, smithing: {name: Metalurgia, requirement: 
+            <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, gathering: {
+          name: Coleta, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+            <ESPAÇO_RESERVADO>}, woodcutting: {name: Corte de Lenha, requirement: 
+            <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, tailoring: {
+          name: Alfaiataria, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+            <ESPAÇO_RESERVADO>}, traveling: {name: Viagem, requirement: 
+            <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, global: {
+            name: Global, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+            <ESPAÇO_RESERVADO>}, artisan: {name: Artesão, requirement: 
+            <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, trinketry: {
+          name: Quinquilharias, requirement: <ESPAÇO_RESERVADO>, 
+            requirementLevel: <ESPAÇO_RESERVADO>}, utility: {name: Utilidade, 
+            requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+            <ESPAÇO_RESERVADO>}}, items: {consumables: {memosphere: {name: 
+              Memosfera, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+              <ESPAÇO_RESERVADO>}, beverage: {name: Bebida, requirement: 
+              <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, food: {
+              name: Comida, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+              <ESPAÇO_RESERVADO>}, potion: {name: Poção, requirement: 
+              <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}}, 
+          regional: {jarvonia: {name: Jarvonia, requirement: <ESPAÇO_RESERVADO>, 
+              requirementLevel: <ESPAÇO_RESERVADO>}, syrenthia: {name: Syrenthia,
+            requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+              <ESPAÇO_RESERVADO>}, gdte: {name: GDTE, requirement: 
+              <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, erdwise: {
+            name: Erdwise, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+              <ESPAÇO_RESERVADO>}, halfling: {name: Rebeldes Halfling, 
+              requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+              <ESPAÇO_RESERVADO>}, wallisia: {name: Wallisia, requirement: 
+              <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, trellin: {
+            name: Trellin, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+              <ESPAÇO_RESERVADO>}, swamp: {name: Pântano, requirement: 
+              <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, 
+            wrentmark: {name: Wrentmark, requirement: <ESPAÇO_RESERVADO>, 
+              requirementLevel: <ESPAÇO_RESERVADO>}, desert: {name: Deserto, 
+              requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+              <ESPAÇO_RESERVADO>}, snowy: {name: Nevado, requirement: 
+              <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}}}}, 
+      weight: {medium: {desc: 'Conta como peso médio, o que significa que seu empilhamento
+          máximo é 100.', name: Médio, requirement: <ESPAÇO_RESERVADO>, 
+          requirementLevel: <ESPAÇO_RESERVADO>}, light: {name: Leve, desc: 'Conta
+          como peso leve, o que significa que seu empilhamento máximo é 1000.', 
+          requirement: <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>},
+      ultraLight: {desc: 'Conta como peso ultraleve, o que significa que seu empilhamento
+          máximo é 10000.', name: Ultraleve, requirement: <ESPAÇO_RESERVADO>, 
+          requirementLevel: <ESPAÇO_RESERVADO>}, heavy: {desc: 'Conta como peso pesado,
+          o que significa que seu empilhamento máximo é 1.', name: Pesado, 
+          requirement: <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}},
+    services: {kitchen: {name: Cozinha, desc: 'Um serviço para transformar <object
+          id="ingredient" /> em <object id="food" /> ou <object id="beverage" />,
+          além de outras criações relacionadas a <skill skill="cooking"/>.', 
+          requirement: <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>},
+      workshop: {desc: 'Um serviço para transformar materiais em <object id="tool"
+          /> e itens úteis, além de outras criações relacionadas a <skill skill="crafting"/>.',
+        name: Oficina, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+          <ESPAÇO_RESERVADO>}, sawmill: {name: Serraria, desc: 'Um serviço para processar
+          <object id="logs" /> em <object id="plank" />, além de outras criações relacionadas
+          a <skill skill="carpentry"/>.', requirement: <ESPAÇO_RESERVADO>, 
+          requirementLevel: <ESPAÇO_RESERVADO>}, forge: {name: Forja, desc: 'Um serviço
+          para processar <object id="ore" /> em <object id="bar" />, além de outras
+          criações relacionadas a <skill skill="smithing"/>.', requirement: 
+          <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, bench: {
+          name: Bancada de quinquilharias, desc: 'Um serviço para moldar <object id="gem"
+          /> e criar joias como <object id="item_ring" /> ou <object id="item_amulet"
+          />, além de outras criações relacionadas a <skill skill="trinketry"/>.',
+        requirement: <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, 
+        loom: {name: Tear, desc: 'Um serviço para processar <object id="fibrousPlant"
+          /> e <object id="hide" /> em <object id="fabric" /> e <object id="leather"
+          />, além de outras criações relacionadas a <skill skill="tailoring"/>.',
+        requirement: <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}}, 
+      itemSets: {treasureHunter: {requirement: Necessita de peças equipadas do 
+          conjunto <object id="itemset_treasure_hunter" />., desc: Conta para o 
+          conjunto do caçador de tesouros., name: Conjunto do caçador de 
+          tesouros, requirementLevel: Necessita de equipamento de caçador de 
+          tesouros que tenha pelo menos <keywordRequirements /> em seus 
+          requisitos.}, divingGear: {name: Equipamento de mergulho, desc: Conta 
+          como equipamento de mergulho. Você precisa de equipamento de mergulho 
+          para ir para debaixo d'água., requirement: Necessita de <object 
+          id="itemset_diving_gear" />., requirementLevel: Necessita de 
+          equipamento de mergulho que tenha pelo menos <keywordRequirements /> 
+          em seus requisitos.}, adventuringTools: {name: Conjunto de ferramentas
+          de aventura, desc: Conta para o conjunto de ferramentas de aventura., 
+          requirement: Necessita de peças equipadas do conjunto <object 
+          id="itemset_adventuring_tools" />., requirementLevel: Necessita de uma
+          ferramenta de aventura que tenha pelo menos <keywordRequirements /> em
+          seus requisitos.}, expertDivingGear: {desc: Conta como equipamento de 
+          mergulho especialista. Você precisa de equipamento de mergulho 
+          especialista para ir para debaixo d'água nas áreas mais perigosas., 
+          requirement: Necessita de <object id="itemset_diving_gear_expert" />., 
+          name: Equipamento de mergulho especialista, requirementLevel: 
+          Necessita de equipamento de mergulho especialista que tenha pelo menos
+          <keywordRequirements /> em seus requisitos.}, advancedDivingGear: {
+          name: Equipamento de mergulho avançado, desc: Conta como equipamento 
+          de mergulho avançado. Você precisa de equipamento de mergulho avançado
+          para ir para debaixo d'água em áreas mais perigosas., requirement: 
+          Necessita de <object id="itemset_diving_gear_advanced" />., 
+          requirementLevel: Necessita de equipamento de mergulho avançado que 
+          tenha pelo menos <keywordRequirements /> em seus requisitos.}, 
+        properGear: {requirement: Necessita de peças usadas do conjunto <object 
+          id="itemset_proper_gear" />., desc: Conta para o conjunto de 
+          equipamento adequado., name: Equipamento adequado, requirementLevel: 
+          Necessita de equipamento adequado usado que tenha pelo menos 
+          <keywordRequirements /> em seus requisitos.}}, locations: {underwater: {
+        name: Subaquático, desc: Um lugar que fica debaixo d'água. Vai exigir 
+          algum <object id="itemset_diving_gear" />!, requirement: 
+          <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, desert: {
+          name: Deserto, desc: 'Um lugar situado em um ambiente árido, quente e arenoso.
+          Vai exigir a habilidade de <object id="navigateDesert" />!', 
+          requirement: <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>},
+      regional: {name: Regional, desc: Isto está diretamente relacionado a uma 
+          região ou facção específica., requirement: <ESPAÇO_RESERVADO>, 
+          requirementLevel: <ESPAÇO_RESERVADO>}, ghostly: {desc: Um lugar que 
+          tem conexão com espíritos. Vai tornar certos itens <object 
+          id="spectral" /> mais fortes., name: Fantasmagórico, requirement: 
+          <ESPAÇO_RESERVADO>, requirementLevel: <ESPAÇO_RESERVADO>}, snowy: {
+          desc: 'Um lugar situado em um ambiente mais frio, com muita neve. <object
+          id="skis" /> normalmente oferecem um benefício nessas áreas!', name: 
+          Nevado, requirement: <ESPAÇO_RESERVADO>, requirementLevel: 
+          <ESPAÇO_RESERVADO>}, swampy: {name: Pantanoso, desc: 'Um lugar úmido e turvo
+          onde a natureza costuma prosperar e, em alguns casos, até bloquear o sol.',
+        requirementLevel: <ESPAÇO_RESERVADO>, requirement: <ESPAÇO_RESERVADO>}}}}
