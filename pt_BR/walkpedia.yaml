@@ -1,1 +1,350 @@
-{}
+singulars:
+  pages:
+    home:
+      info:
+        title: WalkPedia
+        description: A WalkPedia é o diário pessoal do seu personagem. Aqui você
+          pode acompanhar o conhecimento adquirido e as estatísticas do seu 
+          personagem, além de navegar pelo conteúdo do jogo com facilidade.
+        tabText: Início
+    locationList:
+      info:
+        title: Locais
+        description: Locais são lugares do mundo que podem ser visitados. Eles 
+          oferecem serviços e atividades para o seu personagem.
+        tabText: Lista de locais
+    itemList:
+      info:
+        tabText: Lista de itens
+        description: Itens são objetos que podem ser coletados, usados ou 
+          vendidos. Podem ser encontrados pelo mundo, comprados de vendedores ou
+          fabricados pelos jogadores.
+        title: Itens
+    activityList:
+      info:
+        description: Atividades são tarefas repetitivas que podem ser feitas no 
+          mundo caminhando na vida real. Elas são a principal forma de obter 
+          itens e subir o nível das suas habilidades.
+        title: Atividades
+        tabText: Lista de atividades
+    skillList:
+      info:
+        tabText: Lista de habilidades
+        title: Habilidades
+        description: As habilidades sobem de nível enquanto você faz atividades 
+          relacionadas a elas. Elas desbloqueiam conteúdo novo e deixam você 
+          mais eficiente.
+    recipeList:
+      info:
+        tabText: Lista de receitas
+        title: Receitas
+        description: As receitas são a forma de fabricar itens você mesmo. 
+          Normalmente exigem materiais e um serviço.
+    serviceList:
+      info:
+        title: Serviços
+        description: Os serviços oferecem benefícios em um local. Na maioria das
+          vezes, eles permitem fabricar itens.
+        tabText: Lista de serviços
+    characterList:
+      info:
+        title: Personagens
+        tabText: Lista de personagens
+        description: Personagens são as pessoas que você pode conhecer pelo 
+          mundo. Elas podem dar missões, vender itens e muito mais.
+    buildingList:
+      info:
+        title: Construções
+        description: Construções são estruturas do mundo que costumam oferecer 
+          lojas e serviços, como o banco.
+        tabText: Lista de construções
+    shopList:
+      info:
+        description: Lojas são lugares onde você pode comprar e vender itens. 
+          Normalmente ficam dentro de construções.
+        title: Lojas
+        tabText: Lista de lojas
+    petList:
+      info:
+        tabText: Lista de mascotes
+        description: Os mascotes nascem de ovos encontrados enquanto você 
+          caminha. Caminhe com eles para vê-los crescer, e invoque um para 
+          ganhar os atributos e as habilidades dele.
+        title: Mascotes
+    keywordList:
+      info:
+        title: Palavras-chave
+        description: As palavras-chave são usadas em muitos itens, locais, 
+          serviços e atividades. Por exemplo, daqui você pode conferir 
+          facilmente quais itens contam como fontes de luz.
+        tabText: Lista de palavras-chave
+      phrases:
+        relatedToConsumables: Palavras-chave de consumíveis
+        relatedToGear: Palavras-chave de equipamento
+        relatedToTools: Palavras-chave de ferramentas
+        relatedToMaterials: Palavras-chave de materiais
+        relatedToLocations: Palavras-chave de locais
+        relatedToServices: Palavras-chave de serviços
+        relatedToContainers: Palavras-chave de recipientes
+        relatedToActivities: Palavras-chave de atividades
+        referencedByTools: Ferramentas com esta palavra-chave
+        referencedByContainers: Recipientes com esta palavra-chave
+        referencedByMaterials: Materiais com esta palavra-chave
+        relatedToBlueprints: Palavras-chave de projetos
+        referencedByConsumables: Consumíveis com esta palavra-chave
+        referencedByLocations: Locais com esta palavra-chave
+        referencedByBlueprints: Projetos com esta palavra-chave
+        referencedByServices: Serviços com esta palavra-chave
+        referencedByActivities: Atividades com esta palavra-chave
+        referencedByGear: Equipamentos com esta palavra-chave
+  contentPages:
+    skill:
+      info:
+        xpToNext: XP para o próximo nível
+        ofTotalSteps: '% do total de passos'
+        xp: XP
+        level: Nível
+        stepsWalked: Passos caminhados
+        xpTo99: XP para o nível 99
+        nextUnlock: Próximo desbloqueio
+        unlocksDesc: Veja que conteúdo é desbloqueado ao subir o nível desta 
+          habilidade.
+        unlocks: Todos os desbloqueios
+        lastUnlock: Último desbloqueio
+        guide: Guia
+        statistics: Estatísticas
+        fromLevelToLevel: Do nível <c>{from}</c> ao nível <c>{to}</c>
+      guides:
+        carpentry: |
+          <object id="carpentry" /> é uma habilidade artesanal para trabalhar com madeira e <object id="plank" />.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>carpintaria</c> em <object id="location-kallaheim-094c9ec8-fdd2-4471-bacc-fabb71e6d654" />, pelas opções de receitas <icon i="crafting" /> de carpintaria, ou ir até a <object id="location-beach_of_woes-f579ee16-e016-4c73-bf54-81947ff034ee" /> para fazer <object id="activity-sandcastle_building-3273bc4a-f394-423f-96f9-3fcc93d1f44d" />.</li>
+
+          <li><hl>Onde encontrar</hl>: A maioria dos locais urbanos tem chance de ter o serviço <object id="service_sawmill" />. Alguns podem até ter atividades de <c>carpintaria</c>.</li>
+
+          <li><hl>Usada para</hl>: Serrar <object id="logs" /> em <object id="plank" />, que são úteis para <object id="crafting" />.</li>
+        agility: |
+          <object id="agility" /> é uma habilidade utilitária essencial para viajar.
+
+          <li><hl>Local inicial</hl>: <c>Agilidade</c> costuma ser treinada junto com outras habilidades. Assim, você já pode treiná-la logo de início na <object id="location-disenchanted_forest-bbaede29-74fb-4536-9c08-0693ffb0267d" /> com <object id="activity-dobby_is..._free-7a57ddaf-4970-4f88-bcb2-09d4a7fca50f" />. Mais adiante, você vai vê-la sendo usada ao escolher um novo local para onde viajar, mas só vai encontrar uma atividade dedicada a ela depois de explorar mais e achar alguns equipamentos. Não faz mal arrumar <object id="skis" /> ou <object id="climbingTool" />.</li>
+
+          <li><hl>Onde encontrar</hl>: Alguns campos, montanhas e até cidades podem ter atividades de <c>agilidade</c> que talvez surpreendam você.</li>
+
+          <li><hl>Usada para</hl>: Viagens, atalhos e, de vez em quando, encontrar materiais aleatórios. É vital para circular por Arenum mais depressa, já que subir o nível dela permite viajar mais rápido.</li>
+        cooking: |
+          <object id="cooking" /> é uma habilidade artesanal para criar delícias culinárias de <object id="food" /> e consumíveis.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>culinária</c> em <object id="location-kallaheim-094c9ec8-fdd2-4471-bacc-fabb71e6d654" />, com <object id="a34e2643-5c41-4d15-94de-8df53d3d4c19" /> ou com as opções de <object id="recipe_cooking" />.</li>
+
+          <li><hl>Onde encontrar</hl>: A maioria dos locais urbanos tem chance de ter o serviço <object id="service_kitchen" />. Pode haver até mais algumas cozinhas por aí precisando de ajuda em atividades de <c>culinária</c>.</li>
+
+          <li><hl>Usada para</hl>: Cozinhar itens de <object id="fish" /> e <object id="ingredient" /> para transformá-los em consumíveis de <object id="food" /> e <object id="beverage" />, que podem dar todo tipo de bônus de atributo às suas habilidades.</li>
+        crafting: |
+          <object id="crafting" /> é uma habilidade artesanal para criar ferramentas úteis.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>artesanato</c> logo de início, com alguns materiais <object id="processed" /> grátis do "Herbert Prestativo" na <object id="location-disenchanted_forest-bbaede29-74fb-4536-9c08-0693ffb0267d" />, para usar em algumas opções básicas de receitas <icon i="crafting" /> de artesanato.</li>
+
+          <li><hl>Onde encontrar</hl>: A maioria dos locais urbanos tem chance de ter o serviço <object id="service_workshop" />, que você vai precisar sair para encontrar para ajudar nas receitas de artesanato de nível mais alto. Pode haver até alguns lugares por aí com atividades de <c>artesanato</c>.</li>
+
+          <li><hl>Usada para</hl>: Combinar itens de <object id="bar" />, <object id="plank" /> e <object id="processed" /> para criar opções de <object id="woodcuttingTool" />, <object id="miningTool" />, <object id="fishingTool" /> ou <object id="foragingTool" /> que beneficiam as habilidades correspondentes.</li>
+        fishing: |
+          <object id="fishing" /> é uma habilidade de coleta essencial para pegar <object id="fish" />.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>pesca</c> na <object id="location-beach_of_woes-f579ee16-e016-4c73-bf54-81947ff034ee" /> depois de usar <object id="crafting" /> para criar a sua primeira <object id="fishingNet" />.</li>
+
+          <li><hl>Onde encontrar</hl>: A maioria dos locais perto de corpos d'água pode ter atividades de <c>pesca</c>; só não esqueça de levar a <object id="fishingTool" /> adequada.</li>
+
+          <li><hl>Usada para</hl>: Pegar <object id="fish" />, que depois você pode transformar com a habilidade <object id="cooking" /> em <object id="cookedFish" /> para usar como consumíveis e ganhar bônus temporários de atributo nas suas habilidades.</li>
+        mining: |
+          <object id="mining" /> é uma habilidade de coleta essencial para obter <object id="ore" /> e minerais.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>mineração</c> no <object id="location-pit_of_pittance-49a851b8-0a55-4857-9492-907958733b09" /> depois de usar <object id="crafting" /> para criar a sua primeira <object id="pickaxe" />.</li>
+
+          <li><hl>Onde encontrar</hl>: Principalmente locais montanhosos podem ter atividades de <c>mineração</c>; só não esqueça de levar a <object id="miningTool" /> adequada.</li>
+
+          <li><hl>Usada para</hl>: Minerar <object id="ore" /> e <object id="nugget" />, que depois você pode fundir com a habilidade <object id="smithing" />. Raramente, você pode até encontrar algumas <object id="rough_gem" />, que pode lapidar com a habilidade <object id="trinketry" />.</li>
+        trinketry: |
+          <object id="trinketry" /> é uma habilidade artesanal para lapidar <object id="gem" /> e criar joias funcionais.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>quinquilharias</c> quando encontrar materiais de <object id="plant" /> adequados com <object id="foraging" />, para usar em algumas opções básicas de receitas <icon i="crafting" /> de quinquilharias.</li>
+
+          <li><hl>Onde encontrar</hl>: Locais mais ricos podem ter mais chance de ter o serviço <object id="service_trinketry_bench" />, que você vai precisar sair para encontrar para ajudar nas receitas de quinquilharias de nível mais alto. Pode haver até alguns lugares nessas áreas com atividades de <c>quinquilharias</c>.</li>
+
+          <li><hl>Usada para</hl>: Lapidar <object id="rough_gem" /> em <object id="cut_gem" />. Depois de tê-las, ou até uma rara <object id="item_trinket" />, elas podem ser combinadas com o material de <object id="bar" /> necessário para criar opções de <object id="item_ring" /> e <object id="item_amulet" /> que beneficiam as suas habilidades.</li>
+        woodcutting: |
+          <object id="woodcutting" /> é uma habilidade de coleta essencial para obter elementos de madeira e <object id="logs" />.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>corte de lenha</c> na <object id="location-disenchanted_forest-bbaede29-74fb-4536-9c08-0693ffb0267d" /> depois de usar <object id="crafting" /> para criar o seu primeiro <object id="woodcuttingHatchet" />.</li>
+
+          <li><hl>Onde encontrar</hl>: A maioria dos locais de floresta pode ter atividades de <c>corte de lenha</c>; só não esqueça de levar a <object id="woodcuttingTool" /> adequada.</li>
+
+          <li><hl>Usada para</hl>: Cortar materiais de <object id="logs" />, que depois você pode serrar com a habilidade <object id="carpentry" />. Raramente, enquanto faz <object id="woodcuttingTrees" />, você pode até encontrar um <object id="item-bird_nest-c459d244-4ef3-41c1-a911-01e18efaeec1" />, que pode conter alguns itens úteis a mais.</li>
+        foraging: |
+          <object id="foraging" /> é uma habilidade de coleta essencial para encontrar <object id="plant" />.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>forrageamento</c> logo de início na <object id="location-disenchanted_forest-bbaede29-74fb-4536-9c08-0693ffb0267d" /> com <object id="activity-dobby_is..._free-7a57ddaf-4970-4f88-bcb2-09d4a7fca50f" />.</li>
+
+          <li><hl>Onde encontrar</hl>: A maioria dos locais de natureza (planícies, florestas, colinas, montanhas, praias) pode ter atividades de <c>forrageamento</c>, assim como algumas áreas urbanas e cavernas.</li>
+
+          <li><hl>Usada para</hl>: Coletar materiais de <object id="plant" /> — alguns deles são até itens de <object id="ingredient" /> — que podem ser usados em outras habilidades, como <skill skill="crafting"/> e <skill skill="cooking"/>.</li>
+        hunting: |
+          <object id="hunting" /> é uma habilidade de coleta essencial para encontrar peles.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>caça</c> logo de início, nas planícies ou campos, com <object id="2250915a-2619-488a-94af-c4008054d7b2" />.</li>
+
+          <li><hl>Onde encontrar</hl>: A maioria dos locais de natureza (planícies, florestas, colinas, montanhas, praias) pode ter atividades de <c>caça</c>, assim como algumas áreas urbanas.</li>
+
+          <li><hl>Usada para</hl>: Coletar materiais que podem ser usados em outras habilidades, como <skill skill="tailoring"/>, <skill skill="crafting"/> e <skill skill="cooking"/>.</li>
+        smithing: |
+          <object id="smithing" /> é uma habilidade artesanal para fundir <object id="bar" /> e forjar metais.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>metalurgia</c> em <object id="location-kallaheim-094c9ec8-fdd2-4471-bacc-fabb71e6d654" />, com <object id="745d4e6f-5c6a-45a3-a98d-fc88f63bbb25" /> ou com as opções de receitas <icon i="crafting" /> de metalurgia.</li>
+
+          <li><hl>Onde encontrar</hl>: A maioria dos locais urbanos tem chance de ter o serviço <object id="service_forge" />. Alguns podem até ter atividades de <c>metalurgia</c>.</li>
+
+          <li><hl>Usada para</hl>: Fundir <object id="ore" /> e <object id="nugget" /> em <object id="bar" />, que são úteis para <object id="crafting" /> e <object id="trinketry" />.</li>
+        tailoring: |
+          <object id="tailoring" /> é uma habilidade artesanal para costurar itens <object id="processed" /> e criar vestimentas poderosas.
+
+          <li><hl>Local inicial</hl>: Você pode começar em <c>alfaiataria</c> quando encontrar materiais de <object id="plant" /> adequados com <object id="foraging" />, para usar em algumas opções básicas de receitas <icon i="crafting" /> de alfaiataria.</li>
+
+          <li><hl>Onde encontrar</hl>: Certos locais podem ter mais chance de ter o serviço <object id="service_loom" />, que você vai precisar sair para encontrar para ajudar nas receitas de alfaiataria de nível mais alto. Pode haver até alguns lugares nessas áreas com atividades de <c>alfaiataria</c>.</li>
+
+          <li><hl>Usada para</hl>: Costurar <object id="plant" /> em <object id="fabric" />. Depois de tê-los, eles podem ser combinados com o tecido necessário para criar opções de equipamento que beneficiam as suas habilidades.</li>
+    item:
+      info:
+        title: Item <object id="{obj}">
+  phrases:
+    home:
+      leveling: Progressão
+      story: História
+      combat: Combate
+      content: Conteúdo
+    activity:
+      cosmeticsAvailable: Cosméticos restantes
+      stepsRequired: Passos necessários
+      actionsCompleted: Ações concluídas
+      rewardRolls: Sorteios de recompensa
+      xpGained: XP ganha
+      stepsWalked: Passos caminhados
+      level: NV
+      maxWorkEfficiency: Eficiência de trabalho máx.
+      petEggsAvailable: Mascotes novos restantes
+      each: cada
+      itemsGained: Itens obtidos
+      stepsToLevelUp: 'Passos para subir de nível:'
+      stepsTo99: 'Passos até o nível 99:'
+      availableLocations: Locais disponíveis
+    item:
+      inBank: No banco
+      found: Encontrados
+      inInventory: No inventário
+      notCrafted: (Não fabricado)
+      purchased: Comprados
+      attributes: Atributos
+      opened: Abertos
+      fromRewards: De recompensas
+      dropped: Descartados
+      fromChests: De baús
+      fromActivites: De atividades
+      abilities: Habilidades
+      fromCrafting: De fabricação
+      sold: Vendidos
+      requirements: Requisitos
+      givenInTrades: Dados em trocas
+      itemsGained: Itens obtidos
+      receivedInTrades: Recebidos em trocas
+      fromSpecial: De achados especiais
+      activitySources: Fontes em atividades
+      chestSources: Fontes em baús
+      craftingSources: Fontes de fabricação
+    location:
+      realm: Reino
+      activities: Atividades
+    pet:
+      highestLevel: Nível mais alto
+      owned: Possuídos
+      eggsFound: Ovos encontrados
+      timesHatched: Vezes chocado
+      xpRequirements: XP necessária
+      yourPets: Seus mascotes
+      levels: Níveis
+      howToGet: Como obter
+      noSources: Nenhuma fonte conhecida
+      looks: Aparências
+      noRareOwned: Você não tem um mascote raro desta espécie.
+      noNormalOwned: Você não tem um mascote normal desta espécie.
+      hatchesInto: Choca e vira
+    loading:
+      loading: Carregando os dados da WalkPedia...
+    common:
+      unknown: Este conteúdo ainda é desconhecido para o seu personagem. 
+        Continue explorando para ver todos os detalhes!
+      rumors: Rumores conhecidos
+    keyword:
+      requiresThisKeyword: Conteúdo que exige esta palavra-chave
+    recipe:
+      timesCrafted: Vezes fabricada
+      itemsMade: Itens feitos
+      result: Resultado
+      usedIn: Usado em
+      or: ou
+      requirementsToCraft: 'Para fabricar <c>{name}</c>, é preciso cumprir o seguinte:'
+      qualitiesMade: Qualidades feitas
+      materials: Materiais
+      craftingRequirements: Requisitos de fabricação
+      craftAnywhere: Não precisa de serviço, então pode ser fabricada em 
+        qualquer lugar.
+      xpPerCraft: XP por fabricação
+      stepsPerCraft: Passos por fabricação
+      whereToCraft: Onde fabricar
+    service:
+      requirementsToUse: 'Para usar <c>{name}</c>, é preciso cumprir o seguinte:'
+maps:
+  phrases:
+    item:
+      itemType:
+        "loot": Saque
+        "crafted": Fabricados
+        "currency": Moedas
+        "material": Materiais
+        "container": Recipientes
+        "consumable": Consumíveis
+        "collectible": Colecionáveis
+        "egg": Ovos de mascote
+        "lore": Itens de história
+        "blueprint": Projetos
+        "cosmeticDrop": Itens cosméticos
+        "artifact": Artefatos
+        "quest": Itens de missão
+  dataTypes:
+    "item": Item
+    "service": Serviço
+    "achievement": Conquista
+    "activity": Atividade
+    "location": Local
+    "recipe": Receita
+    "route": Rota de viagem
+plurals:
+  skillUnlocks:
+    itemRequirementsMet:
+      two: <c>{}</c> requisitos de item cumpridos
+      few: '-'
+      one: <c>{}</c> requisito de item cumprido
+      zero: '-'
+      many: '-'
+      other: <c>{}</c> requisitos de item cumpridos
+    recipeRequirementsMet:
+      one: <c>{}</c> requisito de receita cumprido
+      zero: '-'
+      other: <c>{}</c> requisitos de receita cumpridos
+      two: <c>{}</c> requisitos de receita cumpridos
+      many: '-'
+      few: '-'
+    activityRequirementsMet:
+      zero: '-'
+      one: <c>{}</c> requisito de atividade cumprido
+      two: <c>{}</c> requisitos de atividade cumpridos
+      few: '-'
+      many: '-'
+      other: <c>{}</c> requisitos de atividade cumpridos
