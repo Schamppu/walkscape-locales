@@ -13,7 +13,7 @@ singulars:
       text: 'You are not in the right location to start this activity. Do you want to travel to the correct location first and then start the activity?'
     editCurrentRouteAndResetQueue:
       title: 'Edit current route and reset queue?'
-      text: 'Do you want to edit your current travelling route to the selected location and remove all following actions you have in the queue?'
+      text: 'Change your route to this location and clear the rest of your queue?'
     doYouWantToClaimExperience:
       title: 'Are you sure you want to claim experience reward?'
       text: 'You have the "show warning before claiming experience" setting enabled. Are you sure you want to claim the experience reward?'
@@ -22,7 +22,7 @@ singulars:
       text: 'Changing the game language requires downloading additional data. Do you want to proceed?'
     toggleAgilityXp:
       title: 'Disable agility XP gain from Travelling?'
-      text: 'Are you sure you want to disable gaining agility experience from travelling? You can re-enable it later from settings. This setting is aimed at people who want to create specialized characters that do not gain agility experience.'
+      text: "You won't gain agility XP from travelling. You can turn it back on in Settings."
     claimPet:
       title: Claim pet?
       text: 'You are about to claim a pet. Once the pet has been claimed, it will be bound to you and cannot be traded. Are you sure you want to claim this pet?'
@@ -40,78 +40,35 @@ singulars:
       text: 'You are about to destroy an egg. Destroying an egg will remove it from you permanently. Are you sure you want to destroy this egg?'
     droppingHighValueItems:
       title: 'Drop high value items?'
-      text: 'You are about to <c>drop high value items that you might regret</c>! Are you sure you want to drop these items?'
+      text: "You're about to <c>drop high value items you might regret losing</c>. Are you sure?"
     sellHighValueItems:
       title: 'Sell high value items?'
       text: 'You are about to <c>sell high value items that you might regret</c>! Are you sure you want to sell these items?'
   popups:
-    inactiveSteps:
-      stepsWhileInactive: Steps gained while the game was inactive
     achievementUnlocked:
       achievementUnlocked: '{achievement} achievement unlocked'
       requirements: Requirements
       rewards: Rewards
-      achievementPoints: '{points} achievement points'
-    characterLevelUp:
-      characterLevelUp: Character level up
-      unlocks: Unlocks
-      noNewUnlocks: No new unlocks for this level.
-    skillLevel:
-      skillLevelUp: '{skillName} level up'
-      unlocks: Unlocks
-      noNewUnlocks: No new unlocks for this level.
-      newActivity: <chip><stext><c>New activity</c></stext></chip> <c>{activityName}</c> unlocked.
-      newItem: <chip><stext><c>Item unlocked</c></stext></chip> <item id="{item}"/> can be equipped.
-      newRecipe: <chip><stext><c i="0">New recipe</c></stext></chip> <c i="1">{recipeName}</c> unlocked.
-      newDrop: <chip><stext><c i="0">New drop</c></stext></chip> <c i="1">{itemName}</c> can now be obtained from <c>{activityName}</c>.
-      newRoute: <chip><stext><c i="0">New travelling route</c></stext></chip> <c i="1"><location id="{fromID}" /><c>{from}</c>-<location id="{toID}" /><c>{to}</c> unlocked.
-    idleSteps:
-      stepsWhileAway: Steps gained while the game was closed.
-      whileYouWereAway: While you were away...
-      nothingHappened: Nothing remarkable happened.
-      gainedExperience: <skill skill="{skill}" /> gained <c>+{exp}</c> experience.
-      skillLeveledUp: <skill skill="{skill}" /> leveled up from <c i="0">{from}</c> to <c i="1">{to}</c>.
-      gainedItem: Gained <c>+{amount}</c> <item id="{item}" />.
-      craftedItem: Crafted <c>+{amount}</c> <item id="{item}" />.
-      gainedMoney: Gained <c i="0">+{amount}</c> <c i="1">coins</c>.
-      characterGained: Character gained <c>+{amount}</c> experience.
-      arrivedAt: Arrived at <location /> <c>{location}</c>.
-      characterLeveledUpFrom: Character leveled up from <c i="0">{from}</c> to <c i="1">{to}</c>.
   messages:
-    workInProgress:
-      title: Work in progress
-      text: This feature is still in development and many of its functionalities <hl>are not yet available</hl>. You can try it out already and come back later when it is fully implemented!
     comingSoon:
       title: Coming soon
       text: This content <hl>is not available</hl> in the current version of WalkScape.
     disabled:
       title: Disabled
       text: This feature has been <hl>temporarily disabled</hl>. Check Portal, Reddit or Discord for more information.
-    saveSuccesful:
-      title: Save successful!
-      text: Your changes have been saved successfully.
-    saveUnsuccesfullLootTables:
-      title: Save unsuccessful.
-      text: Loot table contains row(s) that don't have an item associated with it.
     stepsNotCountedRealTime:
       title: Steps are not counted in real time
-      textIOS: While using other than <icon i="Phone small" /> <c>Phone</c> as your step source, steps are not counted in real time. Depending on your wearable, you might need to sync your steps manually from another application or open <c>Apple Health</c> to sync your steps to the game. This message will disappear after you've synced at least <c>5000</c> steps from your wearable. You can change to <icon i="Phone small" /> <c>Phone</c> as your step source from <c>Settings</c>.
-      textAndroid: While using other than <icon i="Phone small" /> <c>Phone</c> as your step source, steps are not counted in real time. Depending on your wearable, you might need to sync your steps manually from <c>another application</c> to sync your steps to the game. This message will disappear after you've synced at least <c>5000</c> steps from your wearable. You can change to <icon i="Phone small" /> <c>Phone</c> as your step source from <c>Settings</c>.
-      textSamsungHealth: While using other than <icon i="Phone small" /> <c>Phone</c> as your step source, steps are not counted in real time. You might need to open <c>Samsung Health</c> to sync your steps to the game, and your steps might come with a delay. This message will disappear after you've synced at least <c>5000</c> steps from your wearable. You can change to <icon i="Phone small" /> <c>Phone</c> as your step source from <c>Settings</c>.
+      textIOS: With a step source other than <icon i="Phone small" /> <c>Phone</c>, steps arrive when they sync. Open <c>Apple Health</c> or your wearable's app to sync them. This message goes away after <c>5000</c> synced steps, or switch to <icon i="Phone small" /> <c>Phone</c> in <c>Settings</c>.
+      textAndroid: With a step source other than <icon i="Phone small" /> <c>Phone</c>, steps arrive when they sync. You may need to sync them from <c>another application</c>. This message goes away after <c>5000</c> synced steps, or switch to <icon i="Phone small" /> <c>Phone</c> in <c>Settings</c>.
+      textSamsungHealth: With a step source other than <icon i="Phone small" /> <c>Phone</c>, steps arrive when they sync, sometimes late. Open <c>Samsung Health</c> to sync them. This message goes away after <c>5000</c> synced steps, or switch to <icon i="Phone small" /> <c>Phone</c> in <c>Settings</c>.
   info:
     game:
       equipGearSetSomeFailed:
         title: Failed to equip items in gear set
-        text: Some items in the gear set could not be equipped. The gear set might be invalid, or you didn't meet the requirements to equip some items.
-      equipGearSetFailed:
-        title: Failed to equip a gear set
-        text: Failed to equip the gear set. The gear set you tried to equip is likely invalid or corrupted.
-      equipGearFailed:
-        title: Failed to equip item
-        text: Item could not be equipped. Please try again.
+        text: Some items in the gear set could not be equipped. The set may be invalid, or you don't meet some items' requirements.
       importGearSetFailed:
         title: Failed to import gear set
-        text: Error while importing gear set. Gear set data may be corrupted or invalid.
+        text: Something went wrong while importing. The gear set data may be broken.
       importGearSetTooManyTools:
         title: Gearset has too many tools
         text: The gear set had more tools than is allowed.
@@ -124,18 +81,6 @@ singulars:
       buybackFailed:
         title: Buyback failed
         text: Buyback failed. You don't have the required items in your inventory to complete the buyback.
-      withdrawZero:
-        title: Withdraw failed
-        text: You can't withdraw zero or less items.
-      withdrawTooFew:
-        title: Withdraw failed
-        text: You don't have enough items to withdraw.
-      withdrawDidNotExist:
-        title: Withdraw failed
-        text: The item you tried to withdraw does not exist. Reopening the bank should fix this issue.
-      withdrawFailed:
-        title: Withdraw failed
-        text: Withdraw failed. Please try again.
       noPathFound:
         title: No travelling path found
         text: No travelling path found to the selected location. Please make sure it is possible to travel to the selected location.
@@ -158,15 +103,10 @@ singulars:
       nameTooShort: The character name must be at least 3 letters long.
       nameTooShortWithSpacesRemoved: With spaces removed, the character name must be more than three letters long.
       nameContainsSpecialCharacters: The character name contains special characters. Only letters, numbers and spaces are allowed.
-    fatalError:
-      error: Sorry about the error. Remember that the game is a closed beta, and all player saves are backed up to the cloud daily.
-    activityCancelled:
-      title: Activity cancelled
-      stepsAreInfinite: The current activity was canceled because you no longer meet the requirements to complete it.
     gameError:
       initializingGameFailed:
         title: Failed to initialize the game
-        text: The game client failed to initialize. Please report this to the developers on Discord with details of your error and device. You can also try opening the game again to see if the game would load successfully.
+        text: Something went wrong starting the game. Reopen it, or tell us on Discord with your error and device.
       loadingPlayerFailed:
         title: Failed to load player
         text: Invalid player data. Loading failed. Please contact the developers through Discord or email.
@@ -175,7 +115,7 @@ singulars:
         text: The game client failed to load the steps. Please report this to the developers on Discord with details of your error and device. You can also try opening the game again to see if the steps would load successfully.
       stepsNotLoadedDueToBan:
         title: Steps not loaded due to your ban
-        text: Your steps were not loaded because you were banned from WalkScape. From this point onwards, your steps will be counted normally.
+        text: Steps from while you were banned weren't counted. New steps count as normal.
       stepLoadingInterruped:
         title: Step loading interrupted
         text: The game was backgrounded or interrupted while loading steps. Please try to open the game again to load the steps.
@@ -187,10 +127,7 @@ singulars:
         text: There's been an update to the game's assets, which have been downloaded. You'll need to restart the game to apply these changes.
       gameAssetUpdateFailed:
         title: Game asset update failed
-        text: The game client failed to update the game assets. Please try reopening the game to see if the assets downloaded successfully. Check the Discord for any announcements regarding this issue if reopening the game doesn't work.
-    requestFailed:
-      title: Something went wrong
-      text: Please try again, and if it keeps happening, tell us what happened on <a href="https://discord.gg/Kk6VecJFEk" c="lightPurple">Discord</a> or by <a href="mailto:support@walkscape.app" c="lightGreen">email</a>.
+        text: The game couldn't download its latest files. Try reopening the game. If that doesn't work, check Discord for news about it.
     serverError:
       unauthorized:
         title: Unauthorized
@@ -214,7 +151,7 @@ singulars:
         text: You've been permanently banned from WalkScape. If you believe this is a mistake and would like to appeal the decision, you can contact us by sending an email to {email}.
       noInternetConnection:
         title: Could not connect to WalkScape server
-        text: Establishing a connection to WalkScape server failed. This could mean that you don't have an internet connection, the server is down, or the connection was blocked by a firewall. Please check your internet connection and try again.
+        text: Connecting to the WalkScape server failed. You may be offline, the server may be down, or a firewall may block it. Check your internet and try again.
       serverOffline:
         title: WalkScape server is offline
         text: The game server is currently offline. This might be due to a maintenance, or a problem with the game server. Please try again later.
@@ -238,29 +175,15 @@ singulars:
         text: The game client failed to validate the client. This is likely due to network error. Please restart the game and try again.
       saveDesync:
         title: Save Data Out of Sync
-        text: |
-            The current character data (from <c i=0>{clientLastUpdate}</c>) is out of sync with the server (<c i=0>{serverLastUpdate}</c>). Restart the game to replace your local save with the latest server data.
-            Source: {reason}
+        text: "Your character on this device (from <c i=0>{clientLastUpdate}</c>) doesn't match the server (<c i=0>{serverLastUpdate}</c>). Restart the game to replace it with the server's save.\n({reason})"
   validators:
     textField:
       maxTextLength: Maximum length is {max} characters.
       minTextLength: Minimum length is {min} characters.
       noConsecutiveSpaces: Consecutive spaces are not allowed.
-      noLeadingTrailingSpaces: Leading or trailing spaces are not allowed.
       containsSpecialCharacters: Contains special characters that are not allowed.
       emojisNotAllowed: Emojis are not allowed.
       numbersNotAllowed: Numbers are not allowed.
       specialCharactersNotAllowed: Special characters are not allowed.
       spacesNotAllowed: Spaces are not allowed.
       swearWordsNotAllowed: Inappropriate language is not allowed.
-plurals:
-  dialogs:
-    deleteClass:
-      title: Are you sure you want to delete?
-      text:
-        zero: '-'
-        one: 'Deleting objects is not reversible. The object is referenced in other objects {} time.'
-        two: 'Deleting objects is not reversible. The object is referenced in other objects {} times.'
-        few: '-'
-        many: '-'
-        other: 'Deleting objects is not reversible. The object is referenced in other objects {} times.'

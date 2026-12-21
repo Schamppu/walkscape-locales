@@ -11,8 +11,6 @@ singulars:
         text: '<stat s="workEfficiency"/> while travelling'
       whileRealmAndTraveling:
         text: '<stat s="workEfficiency"/> while travelling in <supp k="realm"/>'
-      whileRealmAndMainSkill:
-        text: '<stat s="workEfficiency"/> while <supp k="skill"/> in <supp k="realm"/>'
       whenKeywordSetBonus:
         text: 'Global <stat s="workEfficiency"/> if wearing at least <supp k="quantity"/> <supp k="keyword"/> items.'
       whileMainSkillAndLocationKeyword:
@@ -21,10 +19,6 @@ singulars:
         text: '<stat s="workEfficiency"/> while <supp k="skill"/> in <supp k="realm"/>.'
       whileLocationKeyword:
         text: 'Global <stat s="workEfficiency"/> while in <supp k="keyword"/> location.'
-      whileHistoryData:
-        text: 'Global <stat s="workEfficiency"/> while <supp k="historyData"/>.'
-      whileSkillGroup:
-        text: '<stat s="workEfficiency"/> while any <supp k="skillGroup"/> skill.'
     fineMaterialFind:
       global:
         text: 'Global <stat s="fineMaterialFind"/>'
@@ -40,25 +34,11 @@ singulars:
         text: '<stat s="fineMaterialFind"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
       whileMainSkillAndRealm:
         text: '<stat s="fineMaterialFind"/> while <supp k="skill"/> in <supp k="realm"/>.'
-      whileLocationKeyword:
-        text: 'Global <stat s="fineMaterialFind"/> while in <supp k="keyword"/> location.'
-      whileSkillGroup:
-        text: '<stat s="fineMaterialFind"/> while any <supp k="skillGroup"/> skill.'
     craftingOutcome:
       global:
         text: 'Global <stat s="craftingOutcome"/>'
       whileMainSkill:
         text: '<stat s="craftingOutcome"/> while <supp k="skill"/>'
-      whenKeywordSetBonus:
-        text: 'Global <stat s="craftingOutcome"/> if wearing at least <supp k="quantity"/> <supp k="keyword"/> items.'
-      whileMainSkillAndLocationKeyword:
-        text: '<stat s="craftingOutcome"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
-      whileMainSkillAndRealm:
-        text: '<stat s="craftingOutcome"/> while <supp k="skill"/> in <supp k="realm"/>.'
-      whileRealm:
-        text: '<stat s="craftingOutcome"/> while in <supp k="realm"/>'
-      whileLocationKeyword:
-        text: 'Global <stat s="craftingOutcome"/> while in <supp k="keyword"/> location.'
     chestFind:
       global:
         text: 'Global <stat s="chestFind"/>'
@@ -72,14 +52,6 @@ singulars:
         text: 'Global <stat s="chestFind"/> if wearing at least <supp k="quantity"/> <supp k="keyword"/> items.'
       whileMainSkillAndLocationKeyword:
         text: '<stat s="chestFind"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
-      whileMainSkillAndRealm:
-        text: '<stat s="chestFind"/> while <supp k="skill"/> in <supp k="realm"/>.'
-      whileLocationKeyword:
-        text: 'Global <stat s="chestFind"/> while in <supp k="keyword"/> location.'
-      whileRealm:
-        text: '<stat s="chestFind"/> while in <supp k="realm"/>'
-      whileSkillGroup:
-        text: '<stat s="chestFind"/> while any <supp k="skillGroup"/> skill.'
     doubleAction:
       global:
         text: 'Global <stat s="doubleAction"/>'
@@ -89,18 +61,6 @@ singulars:
         text: '<stat s="doubleAction"/> while travelling'
       whileRealm:
         text: 'Global <stat s="doubleAction"/> while in <supp k="realm"/>'
-      whileTravelingAndRealm:
-        text: '<stat s="doubleAction"/> while travelling and in <supp k="realm"/>'
-      whenKeywordSetBonus:
-        text: 'Global <stat s="doubleAction"/> if wearing at least <supp k="quantity"/> <supp k="keyword"/> items.'
-      whileMainSkillAndLocationKeyword:
-        text: '<stat s="doubleAction"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
-      whileMainSkillAndRealm:
-        text: '<stat s="doubleAction"/> while <supp k="skill"/> in <supp k="realm"/>.'
-      whileLocationKeyword:
-        text: 'Global <stat s="doubleAction"/> while in <supp k="keyword"/> location.'
-      whileSkillGroup:
-        text: '<stat s="doubleAction"/> while any <supp k="skillGroup"/> skill.'
     doubleRewards:
       global:
         text: 'Global <stat s="doubleRewards"/>'
@@ -108,25 +68,10 @@ singulars:
         text: '<stat s="doubleRewards"/> while <supp k="skill"/>'
       whenAchievementPoints:
         text: 'Global <stat s="doubleRewards"/> when <supp k="achievementPoints"/>'
-      whileRealm:
-        text: 'Global <stat s="doubleRewards"/> while in <supp k="realm"/>'
       whenKeywordSetBonus:
         text: 'Global <stat s="doubleRewards"/> if wearing at least <supp k="quantity"/> <supp k="keyword"/> items.'
-      whileMainSkillAndLocationKeyword:
-        text: '<stat s="doubleRewards"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
-      whileMainSkillAndRealm:
-        text: '<stat s="doubleRewards"/> while <supp k="skill"/> in <supp k="realm"/>.'
       whileLocationKeyword:
         text: 'Global <stat s="doubleRewards"/> while in <supp k="keyword"/> location.'
-      whileActivity:
-        text: 'Global <stat s="doubleRewards"/> while doing <supp k="activityType"/>.'
-      whileSkillGroup:
-        text: '<stat s="doubleRewards"/> while any <supp k="skillGroup"/> skill.'
-    rollSpecialTable:
-      whileMainSkill:
-        text: '<stat s="rollSpecialTable"/> while <supp k="skill"/>'
-      global:
-        text: '<stat s="rollSpecialTable"/>'
     experience:
       global:
         text: 'Global <stat s="bonusExperience"/>'
@@ -136,19 +81,6 @@ singulars:
         text: '<stat s="bonusExperience"/> while <supp k="skill"/>'
       whileTraveling:
         text: '<stat s="bonusExperience"/> while travelling'
-      whileRealm:
-        text: 'Global <stat s="bonusExperience"/> while in <supp k="realm"/>'
-      whileMainSkillAndLocationKeyword:
-        text: '<stat s="bonusExperience"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
-      whileMainSkillAndRealm:
-        text: '<stat s="bonusExperience"/> while <supp k="skill"/> in <supp k="realm"/>.'
-      whileLocationKeyword:
-        text: 'Global <stat s="bonusExperience"/> while in <supp k="keyword"/> location.'
-      whileSkillGroup:
-        text: '<stat s="bonusExperience"/> while any <supp k="skillGroup"/> skill.'
-    travelingDistance:
-      whileTraveling:
-        text: '<stat s="travelingDistance"/>'
     inventorySpace:
       global:
         text: '<stat s="inventorySpace"/>'
@@ -163,29 +95,11 @@ singulars:
         text: 'Global <stat s="stepsRequired"/> if wearing at least <supp k="quantity"/> <supp k="keyword"/> items.'
       whileMainSkillAndLocationKeyword:
         text: '<stat s="stepsRequired"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
-      whileMainSkillAndRealm:
-        text: '<stat s="stepsRequired"/> while <supp k="skill"/> in <supp k="realm"/>.'
-      whileRealm:
-        text: 'Global <stat s="stepsRequired"/> while in <supp k="realm"/>'
-      whileLocationKeyword:
-        text: 'Global <stat s="stepsRequired"/> while in <supp k="keyword"/> location.'
-      whileSkillGroup:
-        text: '<stat s="stepsRequired"/> while any <supp k="skillGroup"/> skill.'
     noMaterialsConsumed:
       global:
         text: 'Global <stat s="noMaterialsConsumed"/>'
       whileMainSkill:
         text: '<stat s="noMaterialsConsumed"/> while <supp k="skill"/>'
-      whileTraveling:
-        text: '<stat s="noMaterialsConsumed"/> while travelling'
-      whileMainSkillAndLocationKeyword:
-        text: '<stat s="noMaterialsConsumed"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
-      whileMainSkillAndRealm:
-        text: '<stat s="noMaterialsConsumed"/> while <supp k="skill"/> in <supp k="realm"/>.'
-      whileLocationKeyword:
-        text: 'Global <stat s="noMaterialsConsumed"/> while in <supp k="keyword"/> location.'
-      whileSkillGroup:
-        text: '<stat s="noMaterialsConsumed"/> while any <supp k="skillGroup"/> skill.'
     fineMaterialOutcome:
       global:
         text: 'Global <stat s="fineMaterialOutcome"/>'
@@ -201,24 +115,13 @@ singulars:
         text: 'Global <stat s="fineMaterialOutcome"/> while in <supp k="keyword"/> location.'
       whileSkillGroup:
         text: '<stat s="fineMaterialOutcome"/> while any <supp k="skillGroup"/> skill.'
-    skillLevel:
-      global:
-        text: '<stat s="skillLevel"/> level'
-      whileMainSkill:
-        text: '<stat s="skillLevel"/> level while <supp k="skill"/>'
-      whileTraveling:
-        text: '<stat s="skillLevel"/> level while travelling'
   special:
     findGems:
       whileMining:
         text: '<stat s="findGems">chance to find gems</stat> while <supp k="skill"/>'
-      whileMainSkillAndLocationKeyword:
-        text: '<stat s="findGems">chance to find bird nests</stat> while <supp k="skill"/> in <supp k="keyword"/> location.'
     findBirdNests:
       whileWoodcutting:
         text: '<stat s="findBirdNests">chance to find bird nests</stat> while <supp k="skill"/>'
-      whileMainSkillAndLocationKeyword:
-        text: '<stat s="findBirdNests">chance to find bird nests</stat> while <supp k="skill"/> in <supp k="keyword"/> location.'
     findCollectibles:
       global:
         text: 'Global <stat s="findCollectibles">chance to find collectibles</stat>'
@@ -228,14 +131,6 @@ singulars:
         text: 'Global <stat s="findCollectibles">chance to find collectibles</stat> when <supp k="achievementPoints"/>'
       whenKeywordSetBonus:
         text: 'Global <stat s="findCollectibles">chance to find collectibles</stat> if wearing at least <supp k="quantity"/> <supp k="keyword"/> items.'
-      whileMainSkillAndLocationKeyword:
-        text: '<stat s="findCollectibles"/> while <supp k="skill"/> in <supp k="keyword"/> location.'
-      whileMainSkillAndRealm:
-        text: '<stat s="workEfficiency"/> while <supp k="skill"/> in <supp k="realm"/>.'
-      whileLocationKeyword:
-        text: 'Global <stat s="findCollectibles"/> while in <supp k="keyword"/> location.'
-      whileSkillGroup:
-        text: '<stat s="findCollectibles"/> while any <supp k="skillGroup"/> skill.'
     swapItem:
       global:
         text: '{from} you find turns into {to}'
@@ -269,8 +164,6 @@ singulars:
     gainAdventurersGuildToken:
       text: |-
           Chance to find <hl>1</hl> <object id="item-adventurer's_guild_token-dad84ad7-050a-4ec2-9bc7-7f2dae5c4a08" />
-    gainOneMoney:
-      text: "Chance to find <hl>1</hl> gold pieces"
     gainZeroToTenMoney:
       text: "Chance to find <hl>1</hl> to <hl>10</hl> gold pieces"
     rollGemPouchTable:
