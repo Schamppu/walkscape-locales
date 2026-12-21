@@ -6,654 +6,701 @@ singulars:
         requirement: Требуется <object id="recipe_cooking" />.
       smithing:
         smelting:
-          requirement: Требует материалы для плавки, выполняя <object id="smithing"
-            />.
+          requirement: Требует материалы для плавки, выполняя <object 
+            id="smithing" />.
           name: Плавка
     products:
       sandwich:
-        requirements: Требуется, чтобы <object id="sandwich" /> был приготовлен <object
-          id="recipe_cooking" />.
+        requirements: Требуется, чтобы <object id="sandwich" /> был приготовлен 
+          <object id="recipe_cooking" />.
         name: Рецепт сэндвича
-        requirement: Требуется <object id="sandwich" />, изготовленный используя <object
-          id="recipe_cooking" />.
+        requirement: Требуется <object id="sandwich" />, изготовленный используя
+          <object id="recipe_cooking" />.
   activities:
     woodcuttingTrees:
-      requirementLevel: Требуется активность по рубке деревьев с характеристиками
-        <keywordRequirements />.
+      requirementLevel: Требуется активность по рубке деревьев с 
+        характеристиками <keywordRequirements />.
       name: Рубка деревьев
       requirement: Требуется активность <object id="woodcuttingTrees" />.
+      desc: Активности, где вы рубите деревья.
     fishing:
       name: Рыбная ловля
       requirement: Требуется активность типа <object id="activity_fishing" />.
-      requirementLevel: Требуется активность по ловле рыбы с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется активность по ловле рыбы с характеристиками 
+        <keywordRequirements />.
+      desc: Активности, где вы ловите рыбу.
     miningOres:
       name: Добыча руды
       requirement: Требуется активность типа <object id="activity_mining" />.
-      requirementLevel: Требуется активность по добыче руды с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется активность по добыче руды с характеристиками 
+        <keywordRequirements />.
+      desc: Активности, где вы добываете руду.
     foragingPlants:
       name: Сбор растений
       requirement: Требуется активность типа <object id="activity_foraging" />.
-      requirementLevel: Требуется активность по сбору растений с характеристиками
-        <keywordRequirements />.
+      requirementLevel: Требуется активность по сбору растений с 
+        характеристиками <keywordRequirements />.
+      desc: Активности, где вы заниматесь собирательством.
   tools:
     skillBook:
       requirement: Требуется <object id="skillBook" />.
       name: Книга навыков
-      requirementlevel: Требуется книга навыков с характеристиками <keywordRequirements
-        />.
+      requirementlevel: Требуется книга навыков с характеристиками 
+        <keywordRequirements />.
       desc: Дает как бонус, так и штраф к определенному навыку.
     sickle:
       name: Серп
       requirement: Требуется <object id="sickle" />.
-      requirementLevel: Требуется серп с характеристиками <keywordRequirements />.
-      desc: Инструмент для сбора ресурсов, используемый в навыке <object id="foraging"
+      requirementLevel: Требуется серп с характеристиками <keywordRequirements 
         />.
+      desc: Инструмент для сбора ресурсов, используемый в навыке <object 
+        id="foraging" />.
     cookingPan:
       name: Сковорода
       requirement: Требуется <object id="cookingPan" />.
-      requirementLevel: Требуется сковорода с характеристиками <keywordRequirements
-        />.
-      desc: Очень полезен для приготовления еды! Сковороды дают бонусы к навыку <object
-        id="cooking" />.
+      requirementLevel: Требуется сковорода с характеристиками 
+        <keywordRequirements />.
+      desc: Очень полезен для приготовления еды! Сковороды дают бонусы к навыку 
+        <object id="cooking" />.
     fishingRod:
       name: Удочка
       requirement: Требуется <object id="fishingRod" />.
-      requirementLevel: Требуется удочка с характеристиками <keywordRequirements />.
-      desc: Удочки необходимы для рыбалки на удочку. Должны быть экипированы, чтобы
-        ловить рыбу.
+      requirementLevel: Требуется удочка с характеристиками <keywordRequirements
+        />.
+      desc: Удочки необходимы для рыбалки на удочку. Должны быть экипированы, 
+        чтобы ловить рыбу.
     fishingNet:
       name: Рыболовная сеть
       requirement: Требуется <object id="fishingNet" />.
-      requirementLevel: Требуется рыболовная сеть с характеристиками <keywordRequirements
-        />.
-      desc: Рыболовные сети необходимы для ловли сетью. Должны быть экипированы, чтобы
-        ловить рыбу.
+      requirementLevel: Требуется рыболовная сеть с характеристиками 
+        <keywordRequirements />.
+      desc: Рыболовные сети необходимы для ловли сетью. Должны быть экипированы,
+        чтобы ловить рыбу.
     pickaxe:
       name: Кирка
       requirement: Требуется <object id="pickaxe" />.
-      requirementLevel: Требуется кирка с характеристиками <keywordRequirements />.
-      desc: Кирки необходимы для добычи полезных ископаемых. Должны быть экипированы,
-        чтобы добывать руду и самоцветы.
+      requirementLevel: Требуется кирка с характеристиками <keywordRequirements 
+        />.
+      desc: Кирки необходимы для добычи полезных ископаемых. Должны быть 
+        экипированы, чтобы добывать руду и самоцветы.
     chisel:
       name: Стамеска
       requirement: Требуется <object id="chisel" />.
-      requirementLevel: Требуется стамеска с характеристиками <keywordRequirements
-        />.
-      desc: Стамески используются в <object id="carpentry" /> и <object id="trinketry"
-        /> и дают бонусы к этим навыкам.
+      requirementLevel: Требуется стамеска с характеристиками 
+        <keywordRequirements />.
+      desc: Стамески используются в <object id="carpentry" /> и <object 
+        id="trinketry" /> и дают бонусы к этим навыкам.
     screwdriver:
       name: Отвёртка
       requirement: Требуется <object id="screwdriver" />.
-      requirementLevel: Требуется отвёртка с характеристиками <keywordRequirements
-        />.
-      desc: Отвертки используются в <object id="crafting" /> и дают бонусы к этому
-        навыку.
+      requirementLevel: Требуется отвёртка с характеристиками 
+        <keywordRequirements />.
+      desc: Отвертки используются в <object id="crafting" /> и дают бонусы к 
+        этому навыку.
     smithingHammer:
       name: Кузнечный молот
       requirement: Требуется <object id="smithingHammer" />.
-      requirementLevel: Требуется кузнечный молот с характеристиками <keywordRequirements
-        />.
-      desc: Тяжелый молот, используемый для ковки металла. Полезен для <object id="smithing"
-        />.
+      requirementLevel: Требуется кузнечный молот с характеристиками 
+        <keywordRequirements />.
+      desc: Тяжелый молот, используемый для ковки металла. Полезен для <object 
+        id="smithing" />.
     knife:
       name: Нож
       requirement: Требуется <object id="knife" />.
-      requirementLevel: Требуется нож с характеристиками <keywordRequirements />.
-      desc: Острый, так что берегите пальцы! Полезен для резки вещей, а значит, и
-        для многих других применений.
+      requirementLevel: Требуется нож с характеристиками <keywordRequirements 
+        />.
+      desc: Острый, так что берегите пальцы! Полезен для резки вещей, а значит, 
+        и для многих других применений.
     ruler:
       name: Линейка
       requirement: Требуется <object id="ruler" />.
-      requirementLevel: Требуется линейка с характеристиками <keywordRequirements
-        />.
-      desc: Измерительный инструмент, используемый для точных измерений. Полезен для
-        <object id="carpentry" />.
+      requirementLevel: Требуется линейка с характеристиками 
+        <keywordRequirements />.
+      desc: Измерительный инструмент, используемый для точных измерений. Полезен
+        для <object id="carpentry" />.
     sander:
       name: Наждачка
       requirement: Требуется <object id="sander" />.
-      requirementLevel: Требуется наждачка с характеристиками <keywordRequirements
-        />.
-      desc: Инструмент, используемый для шлифовки поверхностей. Полезен для <object
-        id="trinketry" />.
+      requirementLevel: Требуется наждачка с характеристиками 
+        <keywordRequirements />.
+      desc: Инструмент, используемый для шлифовки поверхностей. Полезен для 
+        <object id="trinketry" />.
     woodcuttingHatchet:
       name: Топор
       requirement: Требуется <object id="woodcuttingHatchet" />.
-      requirementLevel: Требуется топор с характеристиками <keywordRequirements />.
-      desc: Топоры необходимы для рубки древесины. Должен быть экипирован, чтобы рубить
-        деревья.
+      requirementLevel: Требуется топор с характеристиками <keywordRequirements 
+        />.
+      desc: Топоры необходимы для рубки древесины. Должен быть экипирован, чтобы
+        рубить деревья.
     goldPan:
       requirement: Требуется <object id="goldPan" />.
       name: Старательский лоток
-      requirementLevel: Требуется старательский лоток с характеристиками <keywordRequirements
-        />.
-      desc: Прочные сита, используемые для отделения ценных металлов от осадка в воде.
+      requirementLevel: Требуется старательский лоток с характеристиками 
+        <keywordRequirements />.
+      desc: Прочные сита, используемые для отделения ценных металлов от осадка в
+        воде.
     magnetic:
       name: Магнитный
       requirement: Требуется <object id="magnetic" /> предмет.
-      requirementLevel: Требуется магнит с характеристиками <keywordRequirements />.
-      desc: Очень притягательный. Некоторые активности требуют предметов с магнитными
-        свойствами.
+      requirementLevel: Требуется магнит с характеристиками <keywordRequirements
+        />.
+      desc: Очень притягательный. Некоторые активности требуют предметов с 
+        магнитными свойствами.
     fishingCage:
       requirement: Требуется <object id="fishingCage" />.
       name: Рыболовная ловушка
-      requirementLevel: Требуется рыболовная ловушка с характеристиками <keywordRequirements
-        />.
-      desc: Рыболовные ловушки необходимы для ловли садком. Должны быть экипированы,
-        чтобы ловить рыбу.
+      requirementLevel: Требуется рыболовная ловушка с характеристиками 
+        <keywordRequirements />.
+      desc: Рыболовные ловушки необходимы для ловли садком. Должны быть 
+        экипированы, чтобы ловить рыбу.
     craftingTool:
       requirement: Требуется <object id="craftingTool" />.
       name: Инструмент для изготовления
-      requirementLevel: Требуется инструмент для изготовления с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется инструмент для изготовления с характеристиками
+        <keywordRequirements />.
       desc: Инструменты для изготовления включают гаечные ключи и отвертки.
     fishingSpear:
       requirement: Требуется <object id="fishingSpear" />.
       name: Рыболовное копьё
-      requirementLevel: Требуется рыболовное копьё с характеристиками <keywordRequirements
-        />.
-      desc: Гарпуны необходимы для подводной охоты. Должны быть экипированы, чтобы
-        ловить рыбу.
+      requirementLevel: Требуется рыболовное копьё с характеристиками 
+        <keywordRequirements />.
+      desc: Гарпуны необходимы для подводной охоты. Должны быть экипированы, 
+        чтобы ловить рыбу.
     tool:
       requirement: Требуется <object id="tool" />.
       name: Инструмент
-      requirementLevel: Требуется инструмент с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется инструмент с характеристиками 
+        <keywordRequirements />.
     cookingTool:
       requirement: Требуется <object id="cookingTool" />.
       name: Кухонный инструмент
-      requirementLevel: Требуется кухонный инструмент с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется кухонный инструмент с характеристиками 
+        <keywordRequirements />.
       desc: Кулинарные инструменты включают сковороды, ножи и разделочные доски.
     carpentryTool:
       requirement: Требуется <object id="carpentryTool" />.
       name: Плотницкий инструмент
-      requirementLevel: Требуется плотницкий инструмент с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется плотницкий инструмент с характеристиками 
+        <keywordRequirements />.
       desc: Плотницкие инструменты включают пилы и стамески.
     fishingTool:
       requirement: Требуется <object id="fishingTool" />.
       name: Рыболовный инструмент
-      requirementLevel: Требуется рыболовный инструмент с характеристиками <keywordRequirements
-        />.
-      desc: Рыболовные инструменты включают удочки, копья (гарпуны), сети и ловушки
-        (садки).
+      requirementLevel: Требуется рыболовный инструмент с характеристиками 
+        <keywordRequirements />.
+      desc: Рыболовные инструменты включают удочки, копья (гарпуны), сети и 
+        ловушки (садки).
     fishingLure:
       requirement: Требуется <object id="fishingLure" />.
       name: Рыболовная приманка
-      requirementLevel: Требуется рыболовная приманка с характеристиками <keywordRequirements
-        />.
-      desc: Вы можете использовать рыболовную приманку как средство для более легкого
-        привлечения рыбы.
+      requirementLevel: Требуется рыболовная приманка с характеристиками 
+        <keywordRequirements />.
+      desc: Вы можете использовать рыболовную приманку как средство для более 
+        легкого привлечения рыбы.
     cookingKnife:
       name: Кухонный нож
       requirement: Требуется <object id="cookingKnife" />.
-      requirementLevel: Требуется кухонный нож с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется кухонный нож с характеристиками 
+        <keywordRequirements />.
       desc: Кулинарные ножи используются для нарезки ингредиентов в кулинарии.
     cuttingBoard:
       name: Разделочная доска
       requirement: Требуется <object id="cuttingBoard" />.
-      requirementLevel: Требуется разделочная доска с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется разделочная доска с характеристиками 
+        <keywordRequirements />.
       desc: Используется как поверхность для нарезки ингредиентов.
     cookingSpices:
       name: Специи
       requirement: Требуются <object id="cookingSpices" />.
-      requirementLevel: Требуются специи с характеристиками <keywordRequirements />.
-      desc: Когда-то были очень дорогими. В наши дни полезны для кулинарных целей.
+      requirementLevel: Требуются специи с характеристиками <keywordRequirements
+        />.
+      desc: Когда-то были очень дорогими. В наши дни полезны для кулинарных 
+        целей.
     saw:
       name: Пила
       requirement: Требуется <object id="saw" />.
-      requirementLevel: Требуется пила с характеристиками <keywordRequirements />.
-      desc: Пилы используются в основном в <object id="carpentry" /> и дают бонусы
-        к этому навыку.
+      requirementLevel: Требуется пила с характеристиками <keywordRequirements 
+        />.
+      desc: Пилы используются в основном в <object id="carpentry" /> и дают 
+        бонусы к этому навыку.
     foragingTool:
       name: Инструмент для сбора
       requirement: Требуется <object id="foragingTool" />.
-      requirementLevel: Требуется инструмент для сбора с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется инструмент для сбора с характеристиками 
+        <keywordRequirements />.
       desc: Инструмент, используемый для сбора ресурсов.
     agilityTool:
       name: Инструмент для ловкости
       requirement: Требуется <object id="agilityTool" />.
-      requirementLevel: Требуется инструмент для ловкости с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется инструмент для ловкости с характеристиками 
+        <keywordRequirements />.
       desc: Инструмент, используемый для активностей, связанных с ловкостью.
     miningTool:
       name: Горный инструмент
       requirement: Требуется <object id="miningTool" />.
-      requirementLevel: Требуется горный инструмент с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется горный инструмент с характеристиками 
+        <keywordRequirements />.
       desc: Инструмент, используемый для добычи полезных ископаемых.
     smithingTool:
       name: Кузнечный инструмент
       requirement: Требуется <object id="smithingTool" />.
-      requirementLevel: Требуется кузнечный инструмент с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется кузнечный инструмент с характеристиками 
+        <keywordRequirements />.
       desc: Инструмент, используемый для кузнечного дела.
     trinketryTool:
       name: Ювелирный инструмент
       requirement: Требуется <object id="trinketryTool" />.
-      requirementLevel: Требуется ювелирный инструмент с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется ювелирный инструмент с характеристиками 
+        <keywordRequirements />.
       desc: Инструмент, используемый для ювелирного дела.
     woodcuttingTool:
       name: Инструмент для рубки леса
       requirement: Требуется <object id="woodcuttingTool" />.
-      requirementLevel: Требуется инструмент для рубки леса с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется инструмент для рубки леса с характеристиками 
+        <keywordRequirements />.
       desc: Инструмент, используемый для рубки леса.
     wrench:
       name: Гаечный ключ
       requirement: Требуется <object id="wrench" />.
-      requirementLevel: Требуется гаечный ключ с характеристиками <keywordRequirements
-        />.
-      desc: Инструмент, используемый для затягивания или ослабления болтов и гаек.
-        Полезен для <object id="crafting" />.
+      requirementLevel: Требуется гаечный ключ с характеристиками 
+        <keywordRequirements />.
+      desc: Инструмент, используемый для затягивания или ослабления болтов и 
+        гаек. Полезен для <object id="crafting" />.
     logSplitter:
       name: Колун
       requirement: Требуется <object id="item_log_splitter" />.
-      requirementlevel: Требуется колун с характеристиками <keywordRequirements />.
-      desc: Инструмент, который можно использовать для <object id="woodcutting" />
-        в дополнение к топорам.
+      requirementlevel: Требуется колун с характеристиками <keywordRequirements 
+        />.
+      desc: Инструмент, который можно использовать для <object id="woodcutting" 
+        /> в дополнение к топорам.
     huntingTrap:
       name: Охотничья ловушка
       requirement: Требуется <object id="huntingTrap" />.
-      requirementLevel: Требуется охотничья ловушка с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется охотничья ловушка с характеристиками 
+        <keywordRequirements />.
       desc: Ловушка, используемая для <object id="hunting" /> на животных.
     magnifyingLense:
       name: Увеличительная линза
       requirement: Требуется <object id="magnifyingLense" />.
-      requirementLevel: Требуется увеличительная линца с характеристиками <keywordRequirements
-        />.
-      desc: Увеличительные линзы полезны для некоторых навыков типа <skillType type="artisan"/>.
+      requirementLevel: Требуется увеличительная линца с характеристиками 
+        <keywordRequirements />.
+      desc: Увеличительные линзы полезны для некоторых навыков типа <skillType 
+        type="artisan"/>.
     cookingPot:
       name: Кастрюля
       requirement: Требуется <object id="cookingPot" />.
-      requirementLevel: Требуется кастрюля с характеристиками <keywordRequirements
-        />.
-      desc: Полезные инструменты для <object id="cooking" />. Также известны тем,
-        что похожи на чайники.
+      requirementLevel: Требуется кастрюля с характеристиками 
+        <keywordRequirements />.
+      desc: Полезные инструменты для <object id="cooking" />. Также известны 
+        тем, что похожи на чайники.
     localMap:
       name: Карта
       requirement: Требуется <object id="localMap" />.
-      requirementLevel: Требуется карта с характеристиками <keywordRequirements />.
-      desc: Предоставляет информацию о конкретной области мира, давая бонусы в этой
-        части света.
+      requirementLevel: Требуется карта с характеристиками <keywordRequirements 
+        />.
+      desc: Предоставляет информацию о конкретной области мира, давая бонусы в 
+        этой части света.
     huntingBow:
       name: Охотничий лук
       requirement: Требуется <object id="huntingBow" />.
-      requirementLevel: Требуется охотничий лук с характеристиками <keywordRequirements
-        />.
-      desc: Лук, используемый для <object id="hunting" /> на животных (и других вещей,
-        которые могут вас раздражать).
+      requirementLevel: Требуется охотничий лук с характеристиками 
+        <keywordRequirements />.
+      desc: Лук, используемый для <object id="hunting" /> на животных (и других 
+        вещей, которые могут вас раздражать).
     birdhouse:
       requirement: Требуется <object id="birdhouse" />.
       name: Скворечник
       desc: Возможно, скворечники появятся в игре позже.
-      requirementLevel: Требуется скворечник с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется скворечник с характеристиками 
+        <keywordRequirements />.
     toolbox:
-      desc: Ящики для инструментов используются для хранения ваших различных инструментов.
-        Полезны для навыков типа <skillType type="artisan" />.
-      requirementLevel: Требуется ящик для инструментов с характеристиками <keywordRequirements
-        />.
+      desc: Ящики для инструментов используются для хранения ваших различных 
+        инструментов. Полезны для навыков типа <skillType type="artisan" />.
+      requirementLevel: Требуется ящик для инструментов с характеристиками 
+        <keywordRequirements />.
       requirement: Требуется <object id="toolbox" />
       name: Ящик для инструментов
     scissors:
-      desc: Ножницы используются для кройки. Полезны для <object id="tailoring" />.
+      desc: Ножницы используются для кройки. Полезны для <object id="tailoring" 
+        />.
       name: Ножницы
       requirement: Требуются <object id="scissors" />.
-      requirementLevel: Требуются ножницы с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуются ножницы с характеристиками 
+        <keywordRequirements />.
     cuttingMat:
       requirement: Требуется <object id="cuttingMat" />.
       name: Раскройный коврик
       desc: Раскройные коврики полезны для <object id="tailoring" />.
-      requirementLevel: Требуется раскройный коврик с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется раскройный коврик с характеристиками 
+        <keywordRequirements />.
     needle:
-      requirementLevel: Требуется игла с характеристиками <keywordRequirements />.
-      name: Игла
-      desc: Инструмент, используемый для шитья. Полезен для <object id="tailoring"
+      requirementLevel: Требуется игла с характеристиками <keywordRequirements 
         />.
+      name: Игла
+      desc: Инструмент, используемый для шитья. Полезен для <object 
+        id="tailoring" />.
       requirement: Требуется <object id="needle" />.
     pliers:
-      desc: Плоскогубцы используются для точного захвата и сгибания. Полезны для <object
-        id="trinketry" />.
+      desc: Плоскогубцы используются для точного захвата и сгибания. Полезны для
+        <object id="trinketry" />.
       name: Плоскогубцы
       requirement: Требуются <object id="pliers" />.
-      requirementLevel: Требуются плоскогубцы с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуются плоскогубцы с характеристиками 
+        <keywordRequirements />.
     pins:
       name: Булавки
       desc: Булавки используются для <object id="tailoring" />.
       requirement: Требуются <object id="pins" />.
-      requirementLevel: Требуются булавки с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуются булавки с характеристиками 
+        <keywordRequirements />.
     fishingRodRest:
       name: Подставка для удочки
-      desc: Подставка для удочки делает рыбалку более расслабляющей. Полезна для <object
-        id="fishing" />.
-      requirementLevel: Требуется подставка для удочки с характеристиками <keywordRequirements
-        />.
+      desc: Подставка для удочки делает рыбалку более расслабляющей. Полезна для
+        <object id="fishing" />.
+      requirementLevel: Требуется подставка для удочки с характеристиками 
+        <keywordRequirements />.
       requirment: Требуется <object id="fishingRodRest" />.
     huntingNet:
       name: Охотничья сеть
       desc: Сеть используется для <object id="hunting" /> на животных.
       requirement: Требуется экипировать <object id="huntingNet" />.
-      requirementLevel: Требуется охотничья сеть с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется охотничья сеть с характеристиками 
+        <keywordRequirements />.
   gear:
     skillingGear:
       requirement: Требуется <object id="skillingGear" />.
       name: Тренировочная экипировка
-      requirementLevel: Требует тренировочную экипировку, которая имеет не менее <keywordRequirements
-        /> в своих требованиях.
+      requirementLevel: Требует тренировочную экипировку, которая имеет не менее
+        <keywordRequirements /> в своих требованиях.
     skis:
       requirement: Требуются <object id="skis" />.
       name: Лыжи
-      requirementLevel: Требуются лыжи с характеристиками <keywordRequirements />.
-      desc: Лыжи позволяют путешествовать по заснеженным местностям и открывают короткие
-        пути в Джарвонии. Они также необходимы для некоторых зимних активностей.
+      requirementLevel: Требуются лыжи с характеристиками <keywordRequirements 
+        />.
+      desc: Лыжи позволяют путешествовать по заснеженным местностям и открывают 
+        короткие пути в Джарвонии. Они также необходимы для некоторых зимних 
+        активностей.
     frisbee:
       name: Фрисби
-      requirementLevel: Требуется фрисби с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется фрисби с характеристиками <keywordRequirements
+        />.
       requirement: Требуется <object id="frisbee" />.
       desc: Фрисби используется для игры во, сюрприз, фрисби.
     lifeVest:
       name: Спасжилет
       requirement: Требуется <object id="lifevest" />.
-      requirementLevel: Требуется спасжилет с характеристиками <keywordRequirements
-        />.
-      desc: Удерживает вас на плаву в воде! Спасательные жилеты обязательны на лодке
-        (чтобы вы не утонули).
+      requirementLevel: Требуется спасжилет с характеристиками 
+        <keywordRequirements />.
+      desc: Удерживает вас на плаву в воде! Спасательные жилеты обязательны на 
+        лодке (чтобы вы не утонули).
     bugCatchingNet:
       name: Сачок для бабочек
       requirement: Требуется <object id="bugCatchingNet" />.
-      requirementLevel: Требуется сачок для бабочек с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется сачок для бабочек с характеристиками 
+        <keywordRequirements />.
       desc: Сачком можно ловить жуков!
     socks:
       name: Носки
       requirement: Необходимо надеть <object id="item_socks" />.
-      requirementLevel: Требуются носки с характеристиками <keywordRequirements />.
-      desc: Бывают разных цветов и узоров. Поиск случайных носков может помочь вам
-        получить достижение.
+      requirementLevel: Требуются носки с характеристиками <keywordRequirements 
+        />.
+      desc: Бывают разных цветов и узоров. Поиск случайных носков может помочь 
+        вам получить достижение.
     shield:
       name: Щит
       requirement: Требуется <object id="shield" />.
-      requirementLevel: Требуется щит с характеристиками <keywordRequirements />.
-      desc: Отлично подходят для рисования как большой холст, так и для отражения
-        удара.
+      requirementLevel: Требуется щит с характеристиками <keywordRequirements 
+        />.
+      desc: Отлично подходят для рисования как большой холст, так и для 
+        отражения удара.
     ring:
       name: Кольцо
       requirement: Требуется <object id="item_ring" />.
-      requirementLevel: Требуется кольцо с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется кольцо с характеристиками <keywordRequirements
+        />.
       desc: Надевается на палец.
     weapon:
       name: Оружие
       requirement: Требуется <object id="weapon" />.
-      requirementLevel: Требуется оружие с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется оружие с характеристиками <keywordRequirements
+        />.
       desc: Отлично подходят для нападения, а значит, и для защиты.
     amulet:
       name: Амулет
       requirement: Требуется <object id="item_amulet" />.
-      requirementLevel: Требуется амулет с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется амулет с характеристиками <keywordRequirements
+        />.
       desc: Амулеты носятся на шее.
     bellows:
       name: Мехи
       requirement: Требуются <object id="bellows" />.
-      requirementLevel: Требуются кузнечные мехи с характеристиками <keywordRequirements
-        />.
-      desc: Меха позволяют поддувать огонь кислородом, заставляя пламя разгораться
-        сильнее!
+      requirementLevel: Требуются кузнечные мехи с характеристиками 
+        <keywordRequirements />.
+      desc: Меха позволяют поддувать огонь кислородом, заставляя пламя 
+        разгораться сильнее!
     basket:
       requirement: Требуется <object id="basket" />.
       name: Корзина
-      requirementLevel: Требуется корзина с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется корзина с характеристиками 
+        <keywordRequirements />.
       desc: Корзины позволяют носить больше предметов в инвентаре.
     climbing:
       name: Альпинистское снаряжение
       requirement: Требуется <object id="climbingTool" />.
-      requirementLevel: Требуется альп.снаряжение с характеристиками <keywordRequirements
-        />.
-      desc: Снаряжение для лазания открывает короткие пути в горных районах и требуется
-        для некоторых видов деятельности, связанных с лазанием.
+      requirementLevel: Требуется альп.снаряжение с характеристиками 
+        <keywordRequirements />.
+      desc: Снаряжение для лазания открывает короткие пути в горных районах и 
+        требуется для некоторых видов деятельности, связанных с лазанием.
     underwater:
       name: Подводное
       requirement: Требуется <object id="item_underwater" />.
-      requirementLevel: Требуется подводное снаряжение с характеристиками <keywordRequirements
-        />.
-      desc: Подводные предметы дают преимущества, пока вы находитесь <object id="location_underwater"
-        />.
+      requirementLevel: Требуется подводное снаряжение с характеристиками 
+        <keywordRequirements />.
+      desc: Подводные предметы дают преимущества, пока вы находитесь <object 
+        id="location_underwater" />.
     arrows:
       name: Стрелы
       requirement: Требуются <object id="arrows" />.
-      requirementLevel: Требуются стрелы с характеристиками <keywordRequirements />.
-      desc: При использовании луков во время охоты или боя требуются стрелы в качестве
-        боеприпасов.
+      requirementLevel: Требуются стрелы с характеристиками <keywordRequirements
+        />.
+      desc: При использовании луков во время охоты или боя требуются стрелы в 
+        качестве боеприпасов.
   materials:
     logs:
       name: Бревно
       requirement: Требуется <object id="logs" />.
-      requirementLevel: Требуется бревно с характеристиками <keywordRequirements />.
-      desc: Может быть переработан в <object id="plank" />. Базовый материал, получаемый
-        при <object id="woodcutting" />.
+      requirementLevel: Требуется бревно с характеристиками <keywordRequirements
+        />.
+      desc: Может быть переработан в <object id="plank" />. Базовый материал, 
+        получаемый при <object id="woodcutting" />.
     bar:
       name: Слиток
       requirement: Требуется <object id="bar" />.
-      requirementLevel: Требуется слиток с характеристиками <keywordRequirements />.
-      desc: Может использоваться в различных рецептах <object id="smithing" /> и <skillType
-        type="artisan" />. Получается из <object id="ore" />.
+      requirementLevel: Требуется слиток с характеристиками <keywordRequirements
+        />.
+      desc: Может использоваться в различных рецептах <object id="smithing" /> и
+        <skillType type="artisan" />. Получается из <object id="ore" />.
     roughGem:
       name: Необработанный самоцвет
       requirement: Нужен <object id="rough_gem" />.
-      requirementLevel: Требуется необработанный самоцвет с характеристиками <keywordRequirements
-        />.
-      desc: Может быть обработан в <object id="cut_gem" />. Базовый ингредиент, получаемый
-        при <object id="mining" />.
+      requirementLevel: Требуется необработанный самоцвет с характеристиками 
+        <keywordRequirements />.
+      desc: Может быть обработан в <object id="cut_gem" />. Базовый ингредиент, 
+        получаемый при <object id="mining" />.
     fish:
       name: Рыба
       requirement: Требуется <object id="fish" />.
-      requirementLevel: Требуется рыба с характеристиками <keywordRequirements />.
-      desc: Может использоваться в различных рецептах <object id="cooking" />. Базовый
-        ингредиент, получаемый из <object id="fishing" />.
+      requirementLevel: Требуется рыба с характеристиками <keywordRequirements 
+        />.
+      desc: Может использоваться в различных рецептах <object id="cooking" />. 
+        Базовый ингредиент, получаемый из <object id="fishing" />.
     ore:
       name: Руда
       requirement: Требуется <object id="ore" />.
-      requirementLevel: Требуется руда с характеристиками <keywordRequirements />.
-      desc: Может быть переработана в <object id="bar" />. Основное сырье, добываемое
-        через <object id="mining" />.
+      requirementLevel: Требуется руда с характеристиками <keywordRequirements 
+        />.
+      desc: Может быть переработана в <object id="bar" />. Основное сырье, 
+        добываемое через <object id="mining" />.
     mushroom:
       name: Гриб
       requirement: Требуется <object id="mushroom" />.
-      requirementLevel: Требуется гриб с характеристиками <keywordRequirements />.
-      desc: Может перенести вас в совершенно новый мир! Грибы используются в различных
-        рецептах <object id="cooking" />.
+      requirementLevel: Требуется гриб с характеристиками <keywordRequirements 
+        />.
+      desc: Может перенести вас в совершенно новый мир! Грибы используются в 
+        различных рецептах <object id="cooking" />.
     trinket:
       name: Безделушка
       requirement: Требуется <object id="trinket" />.
-      requirementLevel: Требуется безделушка с характеристиками <keywordRequirements
+      requirementLevel: Требуется безделушка с характеристиками 
+        <keywordRequirements />.
+      desc: Безделушки используются в различных рецептах <object id="trinketry" 
         />.
-      desc: Безделушки используются в различных рецептах <object id="trinketry" />.
     cutGem:
       name: Огранённый самоцвет
       requirement: Нужен <object id="cut_gem" />.
-      requirementLevel: Требуется огранённый самоцвет с характеристиками <keywordRequirements
-        />.
-      desc: Может использоваться в различных рецептах <object id="trinketry" />. Получается
-        из <object id="rough_gem" />.
+      requirementLevel: Требуется огранённый самоцвет с характеристиками 
+        <keywordRequirements />.
+      desc: Может использоваться в различных рецептах <object id="trinketry" />.
+        Получается из <object id="rough_gem" />.
     plant:
       name: Растение
       requirement: Требуется <object id="plant" />.
-      requirementLevel: Требуется растение с характеристиками <keywordRequirements
+      requirementLevel: Требуется растение с характеристиками 
+        <keywordRequirements />.
+      desc: Может использоваться в различных рецептах типа <skillType 
+        type="artisan" />. Базовый материал, получаемый от <object id="foraging"
         />.
-      desc: Может использоваться в различных рецептах типа <skillType type="artisan"
-        />. Базовый материал, получаемый от <object id="foraging" />.
     nugget:
       name: Самородок
       requirement: Требуется <object id="nugget" />.
-      requirementLevel: Требуется самородок с характеристиками <keywordRequirements
-        />.
-      desc: Может быть переработан в <object id="bar" />. Основное сырье, добываемое
-        через <object id="mining" />.
+      requirementLevel: Требуется самородок с характеристиками 
+        <keywordRequirements />.
+      desc: Может быть переработан в <object id="bar" />. Основное сырье, 
+        добываемое через <object id="mining" />.
     plank:
       name: Доска
       requirement: Требуется <object id="plank" />.
-      requirementLevel: Требуется доска с характеристиками <keywordRequirements />.
-      desc: Может использоваться в различных рецептах <object id="crafting" />. Получается
-        из <object id="logs" />.
+      requirementLevel: Требуется доска с характеристиками <keywordRequirements 
+        />.
+      desc: Может использоваться в различных рецептах <object id="crafting" />. 
+        Получается из <object id="logs" />.
     gem:
       name: Самоцвет
       requirement: Требуется <object id="gem" />.
-      requirementLevel: Требуется самоцвет с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется самоцвет с характеристиками 
+        <keywordRequirements />.
       desc: Может использоваться в различных рецептах <object id="trinketry" />.
     ingredient:
       name: Ингредиент
       ingredient: Требуется <object id="ingredient" />.
-      requirementLevel: Требуется ингредиент с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется ингредиент с характеристиками 
+        <keywordRequirements />.
       desc: Используется как ингредиент в рецептах.
     misc:
       name: Разное
       requirement: Требуется предмет категории <object id="misc" />.
-      requirementLevel: Требуется предмет типа Разное с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется предмет типа Разное с характеристиками 
+        <keywordRequirements />.
       desc: Различные материалы, которые можно использовать в рецептах.
     offcut:
       name: Обрезки
       requirement: Требуются <object id="offcut" />.
-      requirementLevel: Требуются обрезки с характеристиками <keywordRequirements
-        />.
-      desc: Обрезок — это оставшийся кусок материала, который можно переработать в
-        нечто новое.
+      requirementLevel: Требуются обрезки с характеристиками 
+        <keywordRequirements />.
+      desc: Обрезок — это оставшийся кусок материала, который можно переработать
+        в нечто новое.
     processed:
       name: Обработанный
       requirement: Требуется <object id="processed" /> материал.
-      requirementLevel: Требуется обработанный материал с характеристиками <keywordRequirements
-        />.
-      desc: Материал, который был переработан из сырья, например, <object id="bar"
-        />, <object id="plank" />, <object id="fabric" /> или <object id="leather"
-        />.
+      requirementLevel: Требуется обработанный материал с характеристиками 
+        <keywordRequirements />.
+      desc: Материал, который был переработан из сырья, например, <object 
+        id="bar" />, <object id="plank" />, <object id="fabric" /> или <object 
+        id="leather" />.
     crustacean:
       requirement: Требуется <object id="crustacean" />.
       name: Ракообразное
-      desc: Моллюск, который можно использовать в различных рецептах <object id="cooking"
-        />.
-      requirementLevel: Требуется ракообразное с характеристиками <keywordRequirements
-        />.
+      desc: Моллюск, который можно использовать в различных рецептах <object 
+        id="cooking" />.
+      requirementLevel: Требуется ракообразное с характеристиками 
+        <keywordRequirements />.
     fabric:
       requirement: Требуется <object id="fabric" />.
       name: Ткань
-      desc: Лоскут ткани, который обычно используется в рецептах <object id="tailoring"
+      desc: Лоскут ткани, который обычно используется в рецептах <object 
+        id="tailoring" />.
+      requirementLevel: Требуется ткань с характеристиками <keywordRequirements 
         />.
-      requirementLevel: Требуется ткань с характеристиками <keywordRequirements />.
     fibrousPlant:
       name: Растение с волокнами
       requirement: Требуется <object id="fibrousPlant" />.
-      requirementLevel: Требуется растение с волокнами с характеристиками <keywordRequirements
-        />.
-      desc: Может использоваться в рецептах <object id="tailoring" />, чтобы создать
-        <object id="fabric" />. Обычно добывается при <object id="foraging" />.
+      requirementLevel: Требуется растение с волокнами с характеристиками 
+        <keywordRequirements />.
+      desc: Может использоваться в рецептах <object id="tailoring" />, чтобы 
+        создать <object id="fabric" />. Обычно добывается при <object 
+        id="foraging" />.
     hide:
       requirement: Требуется <object id="hide" />.
-      requirementLevel: Требуется шкура с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется шкура с характеристиками <keywordRequirements 
+        />.
       name: Шкура
-      desc: Кусок шкуры животного, который может быть использован в рецептах <object
-        id="tailoring" />, чтобы сделать <object id="leather" />. Добывается из активностей
-        типа <object id="hunting" />.
+      desc: Кусок шкуры животного, который может быть использован в рецептах 
+        <object id="tailoring" />, чтобы сделать <object id="leather" />. 
+        Добывается из активностей типа <object id="hunting" />.
     leather:
-      desc: Лоскут кожи, который может использоваться для <object id="tailoring" />.
-      requirementLevel: Требуется кожа с характеристиками <keywordRequirements />.
+      desc: Лоскут кожи, который может использоваться для <object id="tailoring"
+        />.
+      requirementLevel: Требуется кожа с характеристиками <keywordRequirements 
+        />.
       name: Кожа
       requirement: Требуется <object id="leather" />.
     huntingProduct:
       name: Охотничий трофей
       requirement: Требуется <object id="huntingProduct" />.
-      requirementLevel: Требуется охотничий трофей с характеристиками <keywordRequirements
-        />.
-      desc: Добыча, полученная в результате удачной охоты. Используется во многих
-        рецептах <skillType type="artisan" />.
+      requirementLevel: Требуется охотничий трофей с характеристиками 
+        <keywordRequirements />.
+      desc: Добыча, полученная в результате удачной охоты. Используется во 
+        многих рецептах <skillType type="artisan" />.
   consumables:
     cookedFish:
       name: Готовая рыба
       requirement: Требуется <object id="cookedFish" />.
-      requirementLevel: Требуется готовая рыба с характеристиками <keywordRequirements
-        />.
-      desc: Приготавливается из <object id="fish" />. Можно употребить для получения
-        временных бонусов.
+      requirementLevel: Требуется готовая рыба с характеристиками 
+        <keywordRequirements />.
+      desc: Приготавливается из <object id="fish" />. Можно употребить для 
+        получения временных бонусов.
     beverage:
       name: Напиток
       requirement: Требуется <object id="beverage" />.
-      requirementLevel: Требуется напиток с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется напиток с характеристиками 
+        <keywordRequirements />.
       desc: Напитки можно употреблять для получения временных бонусов.
     water:
       name: Вода
       requirement: Требуется <object id="water" />.
-      requirementLevel: Требуется вода с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется вода с характеристиками <keywordRequirements 
+        />.
       desc: Основное требование для жизни.
     memosphere:
       name: Мемосфера
       requirement: Требуется <object id="memosphere" />.
-      requirementLevel: Требуется мемосфера с характеристиками <keywordRequirements
-        />.
-      desc: Помогают вспомнить давно забытые утраченные искусства. Мемосферы можно
-        употреблять для мгновенного получения опыта.
+      requirementLevel: Требуется мемосфера с характеристиками 
+        <keywordRequirements />.
+      desc: Помогают вспомнить давно забытые утраченные искусства. Мемосферы 
+        можно употреблять для мгновенного получения опыта.
     food:
       name: Еда
       requirement: Требуется <object id="food" />.
-      requirementLevel: Требуется еда с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется еда с характеристиками <keywordRequirements 
+        />.
       desc: Еду можно употреблять для получения временных бонусов.
     fruit:
       name: Фрукт
       requirement: Требуется <object id="fruit" />.
-      requirementLevel: Требуется фрукт с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется фрукт с характеристиками <keywordRequirements 
+        />.
       desc: Фрукты можно употреблять для получения временных бонусов.
     alcohol:
       name: Алкоголь
       requirement: Требуется <object id="alcohol" />.
-      requirementLevel: Требуется алкоголь с характеристиками <keywordRequirements
-        />.
-      desc: Алкогольные напитки можно употреблять для получения временных бонусов,
-        но будьте осторожны, не переусердствуйте!
+      requirementLevel: Требуется алкоголь с характеристиками 
+        <keywordRequirements />.
+      desc: Алкогольные напитки можно употреблять для получения временных 
+        бонусов, но будьте осторожны, не переусердствуйте!
     sandwich:
       name: Сэндвич
       requirement: Требуется <object id="sandwich" />.
-      requirementLevel: Требуется сэндвич с характеристиками <keywordRequirements
-        />.
-      desc: Всё, что находится между двумя ломтиками хлеба — это сэндвич! Можно употреблять
-        для получения временных бонусов, требуется для определённых достижений.
+      requirementLevel: Требуется сэндвич с характеристиками 
+        <keywordRequirements />.
+      desc: Всё, что находится между двумя ломтиками хлеба — это сэндвич! Можно 
+        употреблять для получения временных бонусов, требуется для определённых 
+        достижений.
     fishingBait:
       name: Наживка
-      requirementLevel: Требуется наживка с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется наживка с характеристиками 
+        <keywordRequirements />.
       requirement: Требуется <object id="fishing_bait" />.
-      desc: Наживка — реальная еда. Рыба клюет, потому что чувствует запах и вкус.
-        Наживку можно насадить на крючок.
+      desc: Наживка — реальная еда. Рыба клюет, потому что чувствует запах и 
+        вкус. Наживку можно насадить на крючок.
   containers:
     chest:
       name: Сундук
       requirement: Требуется <object id="chest" />.
-      requirementLevel: Требуется сундук с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется сундук с характеристиками <keywordRequirements
+        />.
       desc: Сундуки содержат сокровища. Откройте и узнайте!
     skillingChest:
       name: Сундук навыков
       requirement: Требуется <object id="skillingChest" />.
-      requirementLevel: Требуется сундук навыков с характеристиками <keywordRequirements
-        />.
-      desc: Сундуки навыков содержат сокровища, связанные с определённым навыком.
+      requirementLevel: Требуется сундук навыков с характеристиками 
+        <keywordRequirements />.
+      desc: Сундуки навыков содержат сокровища, связанные с определённым 
+        навыком.
     regionalChest:
       name: Региональный сундук
       requirement: Требуется <object id="regionalChest" />.
-      requirementLevel: Требуется региональный сундук с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется региональный сундук с характеристиками 
+        <keywordRequirements />.
       desc: Региональные сундуки содержат сокровища из определённого региона.
   search:
     skills:
@@ -798,7 +845,8 @@ singulars:
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
       name: Сверхлёгкий
-      desc: Считается сверхлёгким весом, что означает максимальный размер стака 10000.
+      desc: Считается сверхлёгким весом, что означает максимальный размер стака 
+        10000.
     heavy:
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
@@ -814,141 +862,155 @@ singulars:
       name: Лесопилка
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
-      desc: Оборудование для переработки <object id="logs" /> в <object id="plank"
-        />, а также для других активностей, связанных с навыком <skill skill="carpentry"/>.
+      desc: Оборудование для переработки <object id="logs" /> в <object 
+        id="plank" />, а также для других активностей, связанных с навыком 
+        <skill skill="carpentry"/>.
     workshop:
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
       name: Мастерская
-      desc: Оборудование для превращения материалов в <object id="tool" /> и полезные
-        предметы, а также для других активностей, связанных с навыком <skill skill="crafting"/>.
+      desc: Оборудование для превращения материалов в <object id="tool" /> и 
+        полезные предметы, а также для других активностей, связанных с навыком 
+        <skill skill="crafting"/>.
     forge:
       requirement: <PLACEHOLDER>
       name: Кузница
       requirementLevel: <PLACEHOLDER>
-      desc: Оборудование для переработки <object id="ore" /> в <object id="bar" />,
-        а также для других активностей, связанных с навыком <skill skill="smithing"/>.
+      desc: Оборудование для переработки <object id="ore" /> в <object id="bar" 
+        />, а также для других активностей, связанных с навыком <skill 
+        skill="smithing"/>.
     kitchen:
       name: Кухня
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
-      desc: Оборудование для превращения <object id="ingredient" /> в <object id="food"
-        /> или <object id="beverage" />, а также для других активностей, связанных
-        с навыком <skill skill="cooking"/>.
+      desc: Оборудование для превращения <object id="ingredient" /> в <object 
+        id="food" /> или <object id="beverage" />, а также для других 
+        активностей, связанных с навыком <skill skill="cooking"/>.
     bench:
       name: Ювелирный верстак
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
-      desc: Оборудование для огранки <object id="gem" /> и создания ювелирных изделий,
-        таких как, <object id="item_ring" /> или <object id="item_amulet" />, а также
-        для других активностей, связанных с навыком <skill skill="trinketry"/>.
+      desc: Оборудование для огранки <object id="gem" /> и создания ювелирных 
+        изделий, таких как, <object id="item_ring" /> или <object 
+        id="item_amulet" />, а также для других активностей, связанных с навыком
+        <skill skill="trinketry"/>.
     loom:
       name: Ткацкий станок
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
-      desc: Оборудование для переработки волокон из <object id="fibrousPlant" /> и
-        <object id="hide" /> в <object id="fabric" /> и <object id="leather" />, а
-        также для других активностей, связанных с навыком <skill skill="tailoring"/>.
+      desc: Оборудование для переработки волокон из <object id="fibrousPlant" />
+        и <object id="hide" /> в <object id="fabric" /> и <object id="leather" 
+        />, а также для других активностей, связанных с навыком <skill 
+        skill="tailoring"/>.
   general:
     lightSource:
       name: Источник света
       requirement: Требуется <object id="lightSource" />.
-      requirementLevel: Требуется источник света с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется источник света с характеристиками 
+        <keywordRequirements />.
       desc: Освещает темноту. Требуется для определённых активностей и локаций.
     heatResist:
       name: Теплостойкий
       requirement: Требуется <object id="heat_resistant" /> предмет.
-      requirementLevel: Требуется что-то теплостойкое с характеристиками <keywordRequirements
-        />.
-      desc: Поддерживает прохладу в жарких зонах. Требуется для определённых активностей
-        и локаций.
+      requirementLevel: Требуется что-то теплостойкое с характеристиками 
+        <keywordRequirements />.
+      desc: Поддерживает прохладу в жарких зонах. Требуется для определённых 
+        активностей и локаций.
   misc:
     trash:
       name: Мусор
       requirement: Требуется <object id="trash" />.
-      requirementLevel: Требуется мусор с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется мусор с характеристиками <keywordRequirements 
+        />.
       desc: Может быть сокровищем для кого-то другого.
     currency:
       name: Деньги
       requirement: Требуются <object id="currency" />.
-      requirementLevel: Требуются деньги с характеристиками <keywordRequirements />.
+      requirementLevel: Требуются деньги с характеристиками <keywordRequirements
+        />.
       desc: Можно использовать для покупки вещей в магазинах.
     spectral:
       name: Призрачный
       requirement: Требуется <object id="spectral" /> предмет.
-      requirementLevel: Требуется призрачный предмет с характеристиками <keywordRequirements
-        />.
-      desc: Призрачные предметы наполнены потусторонними свойствами <object id="c7a75c46-f140-4116-b0b6-f74e5d763ef5"
-        />.
+      requirementLevel: Требуется призрачный предмет с характеристиками 
+        <keywordRequirements />.
+      desc: Призрачные предметы наполнены потусторонними свойствами <object 
+        id="c7a75c46-f140-4116-b0b6-f74e5d763ef5" />.
     cursed:
-      requirementLevel: Требуется проклятый предмет с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется проклятый предмет с характеристиками 
+        <keywordRequirements />.
       name: Проклятый
       requirement: Требуется <object id="cursed" /> предмет.
       desc: Проклятое оборудование дает негативные эффекты.
     upgradeable:
       name: Улучшаемый
-      desc: Предметы, которые можно улучшить! Может быть, стоит оставить их себе,
-        чтобы потом модернизировать?
+      desc: Предметы, которые можно улучшить! Может быть, стоит оставить их 
+        себе, чтобы потом модернизировать?
       requirement: Требуется <object id="upgradeable" /> предмет.
-      requirementLevel: Требуется улучшаемый предмет с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется улучшаемый предмет с характеристиками 
+        <keywordRequirements />.
     curiosity:
       name: Диковинка
       requirement: Требуется <object id="curiosity" />.
-      desc: Подобные диковинки ценятся местной Гильдией авантюристов. Они могут выдать
-        вам за это несколько жетонов Гильдии.
-      requirementLevel: Требуется диковинка с характеристиками <keywordRequirements
+      desc: Подобные диковинки ценятся местной Гильдией авантюристов. Они могут 
+        выдать вам за это несколько жетонов Гильдии.
+      requirementLevel: Требуется диковинка с характеристиками 
+        <keywordRequirements />.
+    blueprint:
+      requirement: Требуется <object id="blueprint" />.
+      name: Чертеж
+      desc: Чертежи дают вам доступ к новым рецептам.
+      requirementLevel: Требуется чертеж с характеристиками <keywordRequirements
         />.
   itemSets:
     treasureHunter:
       name: Комплект кладоискателя
-      requirementLevel: Требуется «комплект кладоискателя» с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется «комплект кладоискателя» с характеристиками 
+        <keywordRequirements />.
       requirement: Требуется комплект <object id="itemset_treasure_hunter" />.
       desc: Относится к комплекту одежды «кладоискатель».
     divingGear:
       name: Водолазное снаряжение
       requirement: Нужно <object id="itemset_diving_gear" />.
-      requirementLevel: Требуется водолазное снаряжение с характеристиками <keywordRequirements
-        />.
-      desc: Относится к водолазному снаряжению. Вам нужно водолазное снаряжение, чтобы
-        погружаться под воду.
+      requirementLevel: Требуется водолазное снаряжение с характеристиками 
+        <keywordRequirements />.
+      desc: Относится к водолазному снаряжению. Вам нужно водолазное снаряжение,
+        чтобы погружаться под воду.
     advancedDivingGear:
       name: Продвинутое водолазное снаряжение
       requirement: Нужно <object id="itemset_diving_gear_advanced" />.
-      requirementLevel: Требуется продвинутое водолазное снаряжение с характеристиками
-        <keywordRequirements />.
-      desc: Относится к продвинутому водолазному снаряжению. Вам нужно продвинутое
-        снаряжение, чтобы погружаться под воду в более опасных зонах.
+      requirementLevel: Требуется продвинутое водолазное снаряжение с 
+        характеристиками <keywordRequirements />.
+      desc: Относится к продвинутому водолазному снаряжению. Вам нужно 
+        продвинутое снаряжение, чтобы погружаться под воду в более опасных 
+        зонах.
     expertDivingGear:
       name: Экспертное водолазное снаряжение
       requirement: Нужно <object id="itemset_diving_gear_expert" />.
-      requirementLevel: Требуется экспертное водолазное снаряжение с характеристиками
-        <keywordRequirements />.
-      desc: Относится к экспертному водолазному снаряжению. Вам нужно экспертное водолазное
-        снаряжение, чтобы погружаться под воду в самых опасных зонах.
+      requirementLevel: Требуется экспертное водолазное снаряжение с 
+        характеристиками <keywordRequirements />.
+      desc: Относится к экспертному водолазному снаряжению. Вам нужно экспертное
+        водолазное снаряжение, чтобы погружаться под воду в самых опасных зонах.
     adventuringTools:
       name: Комплект инструментов авантюриста
-      requirementLevel: Требуется комплект инструментов путешественника с характеристиками
-        <keywordRequirements />.
+      requirementLevel: Требуется комплект инструментов путешественника с 
+        характеристиками <keywordRequirements />.
       requirement: Требуется комплект <object id="itemset_adventuring_tools" />.
       desc: Относится к комплекту «инструментов авантюриста».
     properGear:
       name: Приличная одежда
-      requirement: Требуются элементы одежды из комплекта <object id="itemset_proper_gear"
-        />.
-      requirementLevel: Требуется одежда из комплекта «приличное снаряжение» с характеристиками
-        <keywordRequirements />.
+      requirement: Требуются элементы одежды из комплекта <object 
+        id="itemset_proper_gear" />.
+      requirementLevel: Требуется одежда из комплекта «приличное снаряжение» с 
+        характеристиками <keywordRequirements />.
       desc: Относится к комплекту «приличная одежда».
   locations:
     underwater:
       name: Под водой
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
-      desc: Место, расположенное под водой. Для посещения потребуется <object id="itemset_diving_gear"
-        />!
+      desc: Место, расположенное под водой. Для посещения потребуется <object 
+        id="itemset_diving_gear" />!
     regional:
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
@@ -958,18 +1020,24 @@ singulars:
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
       name: Пустыня
-      desc: Место, расположенное в засушливой и жаркой песчаной местности. Для посещения
-        потребуется способность <object id="navigateDesert" />!
+      desc: Место, расположенное в засушливой и жаркой песчаной местности. Для 
+        посещения потребуется способность <object id="navigateDesert" />!
     ghostly:
       requirement: <PLACEHOLDER>
       name: Призрачное
       requirementLevel: <PLACEHOLDER>
-      desc: Место, связанное с духами. Оно усиливает любой <object id="spectral" />
-        предмет.
+      desc: Место, связанное с духами. Оно усиливает любой <object id="spectral"
+        /> предмет.
     snowy:
       name: Снежное
-      desc: Место с холодным климатом и с большим количество снега. <object id="skis"
-        /> обычно дают бонус в таких зонах!
+      desc: Место с холодным климатом и с большим количество снега. <object 
+        id="skis" /> обычно дают бонус в таких зонах!
+      requirement: <PLACEHOLDER>
+      requirementLevel: <PLACEHOLDER>
+    swampy:
+      name: Болотное
+      desc: Топкое, сумрачное место, где растения обычно буйно растут и иногда 
+        могут даже заслонять солнце.
       requirement: <PLACEHOLDER>
       requirementLevel: <PLACEHOLDER>
   achievements:
@@ -977,30 +1045,31 @@ singulars:
       requirement: нет
       requirementLevel: нет
       name: Процент выполненных достижений
-      desc: Получается в качестве награды за достижение определённого процента от
-        максимального количества очков достижений.
+      desc: Получается в качестве награды за достижение определённого процента 
+        от максимального количества очков достижений.
     reward:
       name: Награда за достижение
       requirement: Требуется <object id="achievement_reward" />.
-      requirementLevel: Требуется награда за достижения с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется награда за достижения с характеристиками 
+        <keywordRequirements />.
       desc: Получается в качестве награды за достижение.
   faction:
     reward:
       requirement: Требуется <object id="faction_reward" />.
       name: Награда фракции
-      requirementLevel: Требуется награда фракции с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется награда фракции с характеристиками 
+        <keywordRequirements />.
       desc: Получается в качестве награды от фракции.
   eggs:
     egg:
       name: Яйцо
       requirement: Требуется <object id="egg" />.
-      requirementLevel: Требуется яйцо с характеристиками <keywordRequirements />.
+      requirementLevel: Требуется яйцо с характеристиками <keywordRequirements 
+        />.
       desc: Очень плохо пахнут, если слишком долго лежат в инвентаре.
     petEgg:
       requirement: Требуется <object id="pet_egg" />.
-      requirementLevel: Требуется яйцо питомца с характеристиками <keywordRequirements
-        />.
+      requirementLevel: Требуется яйцо питомца с характеристиками 
+        <keywordRequirements />.
       name: Яйцо питомца
       desc: Можно активировать, чтобы получить питомца!

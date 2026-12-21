@@ -141,8 +141,8 @@ maps:
       'trinketry': <c>Korutyö</c>
       'woodcutting': <c>Puunhakkuu</c>
       'achievementPoints': <c>Saavutuspisteet</c>
-      "tailoring": <c>Vaatturointi</c>taso
-      "hunting": <c>Metsästys</c>taso
+      "tailoring": <c>Vaatturointi</c>
+      "hunting": <c>Metsästys</c>
     protectionLevel:
       "off": Älä suojaa
       "warn": Kysy ensin
@@ -919,10 +919,10 @@ singulars:
       requirements: Edellytykset
       rewards: Palkkiot
       levelActivity: Tason <c>{level}</c> <object id="{skill}"/>aktiviteetti
-      startActivity: Aloita aktiviteetti
-      travelAndStartActivity: Matkusta ja aloita aktiviteetti
-      queueActivity: Lisää aktiviteetti jonoon
-      cantStartActivity: Aktiviteetin aloittaminen ei onnistu
+      startActivity: Aloita
+      travelAndStartActivity: Matkusta ja aloita
+      queueActivity: Lisää jonoon
+      cantStartActivity: Aloittaminen ei onnistu
       requirementsNotMet: Vaatimuksia on täyttämättä
       noActivitiesInLocation: Kohteessa <object id="{location}"/> ei ole 
         aktiviteetteja.
@@ -940,7 +940,7 @@ singulars:
       fromConsumables: Hyödykkeistä
       abilities: Kyvyt
       fromGear: Käytössä olevat varusteet
-      changeActivity: Muuta toimintaa
+      changeActivity: Muuta
       baseEfficiency: Lähtökohtainen tehokkuus
       fromOverencumbered: Ylikuormittunut
       fromPets: Lemmikit
@@ -963,13 +963,25 @@ singulars:
         <hl>{quantity}x</hl> <object id="{skill}" /> tason <c>{level}</c> 
         <object id="{keyword}"/>
       noInputOptions: 'Repussasi ei ole tarvittavaa syötettä (<object id="{keyword}"/>)'
+      cantTravelThere: Täältä ei voi matkustaa sinne
+      cantTravel: Matkustaminen ei onnistu
+      requirementsNotMetTravel: Matkustat kohteeseen, mutta aktiviteetti ei ala,
+        ennen kuin täytät sen vaatimukset.
+      requirementsNotMetQueue: Laitamme tämän jonoon, mutta aloittaminen 
+        odottaa, että täytät vaatimukset.
+      inputNoneOwned: <object id="{input}"/> tarvitaan, eikä pankissasi ja 
+        repussasi ole mitään tähän soveltuvaa
+      inputInBank: <object id="{input}"/> on pankissa. Ota käyttöön ja aloita 
+        nostaa sen.
+      inputNoneOwnedNamed: '{name} vaaditaan, mutta mitään soveltuvaa ei ole repussasi
+        eikä pankissa'
+      inputInBankNamed: '{name} on pankissa'
     info:
-      consumablesUsage: Voit valita <c>ruoan</c> ja <c>rohdon</c> käytettäväksi 
-        aktiviteettiin.
+      consumablesUsage: Voit valita <c>ruoan</c> käytettäväksi aktiviteettiin.
       savedSteps: Jos keräät askelia kun sinulla ei ole mitään tehtävää 
-        käynnissä, askeleesi eivät mene hukkaan vaan ne säästetään. Kun hahmosi 
-        tekee taas jotain, kaikki askeleesi lasketaan kaksinkertaisina kunnes 
-        säästetyt askeleet on kulutettu loppuun.
+        käynnissä, askeleesi eivät mene hukkaan vaan ne säästetään. Kun valitset
+        hahmollesi taas aktiviteetin tehtäväksi, kaikki askeleesi lasketaan 
+        kaksinkertaisina kunnes säästetyt askeleet on kulutettu loppuun.
       noActivity: Et ole valinnut mitään aktiviteettia. <hl>Valitse jokin alla 
         olevista</hl>, tai pyyhkäise vasemmalle nähdäksesi kaiken mitä voit 
         tehdä tässä paikassa.
@@ -989,6 +1001,15 @@ singulars:
     options:
       completeUntilActions: Toista tietty määrä kertoja
       numberOfActions: Toimintojen määrä
+      depositFirst: Talleta lukitsemattomat esineet ensin
+      depositFirstDesc: Lisää jonoon käynnin lähimmälle pankille, tallettaa 
+        lukitsemattomat esineesi sinne, ja matkustaa kohteeseen aloittamaan 
+        tämän projektin.
+    guidesPrompt:
+      title: Oletko uusi täällä päin?
+      text: Vilkaise oppaitamme, jos et ole ihan varma, miten peliä pelataan.
+      open: Avaa oppaat
+      dismiss: Piilota tältä päivältä
   character:
     phrases:
       skills: Taidot
@@ -2134,6 +2155,19 @@ singulars:
       petNotFound: Valittua lemmikkiä ei löytynyt, oletko eläköinyt sen?
       summoningPet: Kutsutaan lemmikki <playerPet id="{pet}" />
       unknownError: Tuntematon virhe.
+      bankVisit: Käy pankissa (<object id="{location}"/>), ja laita päälle 
+        sopivat varusteet
+      bankVisitDeposit: Käy pankissa (<object id="{location}"/>), säilö reppusi 
+        tavarat, ja laita päälle sopivat varusteet
+      gearOnArrival: Vaihda matkavarusteista sopiviin varusteisiin
+      gearOnTheWay: Vaihda matkavarusteisiin
+      depositOnTheWay: Talleta lukitsemattomat esineet
+      depositOnTheWayGear: Talleta lukitsemattomat esineet, mukaanlukien 
+        ylimääräiset varustekappaleet ja työkalut
+      depositAt: Talleta lukitsemattomat esineet pankkiin (<object 
+        id="{location}"/>)
+      depositAtGear: Talleta pankkiin lukitsemattomat esineet, mukaanlukien 
+        ylimääräiset varustekappaleet (<object id="{location}"/>)
     options:
       depositUnlockedItems:
         desc: Tallettaa kaikki lukitsemattomat esineet repustasi pankkiin, jos 
@@ -2159,6 +2193,13 @@ singulars:
       summonPet:
         text: Kutsu lemmikki
         desc: Kutsuu lemmikkisi ennen toiminnon aloittamista.
+      cancelDeposit:
+        text: Peruuta talletus
+        desc: Mitään ei talleteta pankkiin matkalla.
+      cancelBankVisit:
+        text: Peruuta pankkivierailu
+        desc: Matkustaa eteenpäin tallettamatta ja nostamatta mitään, eikä 
+          vaihda varusteita.
     suggestions:
       crafting:
         onceCertainRarityIsCrafted: Kun saat tietyn harvinaisuusasteen esineen 
@@ -2689,3 +2730,81 @@ singulars:
       important: Tärkeä
       warning: Varoitus
       caution: Huomautus
+  autoGear:
+    steps:
+      focus: Optimoi varusteet
+      traveling: Tavoite
+      extras: Valmistelu
+      summary: Tiivistelmä
+      next: Seuraava
+      summaryButton: Tarkista
+      focusInfo: Mihin tarkoitukseen varusteesi valitaan. 'Tasapainoinen' sopii 
+        monenlaiseen aktiviteettiin.
+      useGearSet: Käytä varustesettiä
+      useGearSetDesc: Vaihtaa päälle yhden varusteseteistäsi juuri sellaisenaan
+      gearSetMissing: 'Puuttuvat varusteet jätettiin pukematta: {items}'
+      input: Syöte
+      consumable: Hyödyke
+      pet: Lemmikki
+      choosePet: Valitse lemmikki
+      petOut: On jo kutsuttu
+      petNeededTravel: Tarvitaan tänne matkustamiseen
+      petNeededActivity: Tarvitaan tähän aktiviteettiin
+      petEffectPauses: '{ability} on tauolla kunnes {pet} palaa hommiin.'
+      petChargesBack: '{amount} latausta palautuu.'
+      travelConsumable: Matkustushöydyke
+      travelConsumableTaken: Hyödykkeesi käyttää tämän paikan
+      alsoWhileTravelling: Käytetään myös matkustaessa
+      depositUnlocked: Talleta lukitsemattomat esineet
+      depositDesc: Tallettaa pankkiin esineet, joita et tarvitse. Lukitut 
+        esineet pysyvät mukanasi.
+      xp: '{skill} KP'
+      changes: Muutokset
+      endDesc:
+        bagFull: Jatkaa, kunnes reppuusi ei enää mahdu lisälöytöjä.
+        actions: Lopettaa tietyn asettamasi aktiviteettimäärän jälkeen.
+        steps: Lopettaa, kun olet käyttänyt asettamasi määrän askeleita.
+        consumables: Jatkaa, kunnes valitsemasi hyödyke loppuu.
+        quantity: Lopettaa, kun olet valmistanut valitsemasi määrän tuotteita.
+        quality: Jatkaa valmistamista, kunnes valitsemasi määrä tiettyä laatua 
+          on valmistunut tai materiaalit loppuvat kesken.
+    phrases:
+      equipAndStart: Pue ja aloita
+      equipAndTravel: Pue ja matkusta
+      equipAndQueue: Pue ja laita jonoon
+      travelQueuedAsk: "'Laita jonoon' lisää tämän matkan jonosi loppuun. 'Aloita'
+        korvaa nykyjonosi."
+      afterQueue: Jonosi perään
+      optionsOn: '{count} asetusta lisää'
+      itemsChange: '{count} esinettä vaihtuu'
+      bankNeeded: Tämän tarvitsemat esineet ovat pankissa, joten käydään ensin 
+        siellä.
+      gearForTheWay: Reitti sinne vaatii eri varusteita. Ne laitetaan päälle 
+        matkustusta varten ja vaihdetaan takaisin pois kun saavut.
+      noChangesWalk: Varusteesi ovat jo parhaat tänne matkustamiseen. Mitään ei 
+        muuteta.
+      travelHeader: Matkusta tänne, matkan vaatimissa varusteissa
+      walk: Matkalla
+      wayNeedsGear: Reitti kaipaa varusteita, jotka eivät ole ylläsi. Ne 
+        laitetaan matkan ajaksi päälle.
+      travelBagShort: Repussasi ei ole tilaa varusteille, jotka otat pois 
+        matkustaaksesi, joten ne jäävät tänne.
+      fasterTravelNoRoom: Repussa ei ole tilaa nopeamman matkustamisen 
+        varusteille
+      headerAt: Pue, <object id="{location}"/> ja aloita
+      goal: Tavoite
+      focus: Optimointi
+      additionalOptions: Lisäasetukset
+      bank: Pankki
+      changes: Mikä muuttuu
+      summary: Yhteenveto
+      attributeChanges: Ominaisuuksien muutokset
+      itemChanges: Esineiden muutokset
+      attributes: Ominaisuudet
+      items: Esineet
+      depositGear: Varusteet ja työkalut
+      noChanges: Sinulla on jo paras varustesetti ylläsi tähän.
+      working: Etsitään sinulle parhaat varusteet...
+      retry: Yritä uudelleen
+      visitBank: Käy ensin pankissa
+      bankRequired: Jotkin esineet, joita tarvitset, ovat pankissa.

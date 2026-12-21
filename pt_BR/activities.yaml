@@ -1,87 +1,517 @@
-{"singulars": {"agility": {"gdte": {"kayaking": {"name": "Andar de caiaque"}, "rooftopJumpingIntermediate": {
-          "desc": "Com a graça de um gato você viaja pela cidade, usando qualquer
-            arquitetura ao seu favor: paredes, telhados, varandas e postes. Tudo aos
-            seus pés.", "name": "Salto em telhados (intermediário)"}, "swimmingBeginner": {
-          "desc": "Disseram-lhe que nadar é uma forma de manter uma boa saúde, então,
-            depois de algumas aulas, você se sente confiante para tentar.", "name": "Natação
-            (iniciante)"}, "swimmingIntermediate": {"name": "Natação (intermediário)"}},
+{"singulars": {"agility": {"gdte": {"kayaking": {"name": "Andar de caiaque", 
+            desc: 'Você confere os remos, o assento e o estado geral do caiaque antes
+            de colocá-lo na água. Em você, capacete e roupa impermeável. O tempo não
+            poderia estar melhor: sol, temperatura agradável e uma brisa leve. Vamos
+            aproveitar uma boa remada!'}, "rooftopJumpingIntermediate": {"desc": "Com
+            a graça de um gato você viaja pela cidade, usando qualquer arquitetura
+            ao seu favor: paredes, telhados, varandas e postes. Tudo aos seus pés.",
+          "name": "Salto em telhados (intermediário)"}, "swimmingBeginner": {"desc": "Disseram-lhe
+            que nadar é uma forma de manter uma boa saúde, então, depois de algumas
+            aulas, você se sente confiante para tentar.", "name": "Natação (iniciante)"},
+        "swimmingIntermediate": {"name": "Natação (intermediário)", desc: 'Antes de
+            entrar na água, você confere as condições: força e direção do vento, presença
+            e tamanho das pedras, presença de pescadores, barcos ou animais perigosos.
+            Você até conversou com os moradores. Está tudo certo. Você vai nadar entre
+            as ondas.'}, treetopJumping: {desc: 'No alto das árvores, a adrenalina
+            toma conta de você enquanto salta de galho em galho, torcendo para que
+            não quebrem. A queda lá embaixo parece assustadora.', name: Salto 
+            entre copas}, exploreBogBottom: {name: Explorar o fundo do brejo, 
+            desc: 'Você segue seu mapa subaquático e explora o caminho escondido nas
+            profundezas turvas do fundo do brejo. Eles parecem virar e se retorcer
+            sem fim, mas estão levando você a algum lugar. É só continuar nadando.'}},
       "global": {"birdWatching": {"desc": "Observação de aves é uma janela para o
             reino das aves. Você pacientemente observa, aprendendo sobre as diversas
             espécies que enfeitam as árvores, os céus e as terras, apreciando a sua
             beleza e comportamento.", "name": "Observação de aves"}, "crossCountrySkiingBeginner": {
-          "name": "Esqui pelo país (Iniciante)"}, "crossCountrySkiingDifficult": {
-          "name": "Esqui pelo país (Difícil)"}, "crossCountrySkiingIntermediate": {
-          "name": "Esqui pelo país (Intermediário)"}, "frisbeeGolfingBeginner": {
-          "name": "Golfe de frisbee (Iniciante)"}, "frisbeeGolfingDifficult": {"name": "Golfe
-            de frisbee (Difícil)"}, "frisbeeGolfingIntermediate": {"name": "Golfe
-            de frisbee (Intermediário)"}, "guardDuty": {"desc": "Como um vigia no
-            Império Wallisiano, você tem contas a pagar, e é assim que você o faz.
-            Você guarda o reino, garantindo a bufunfa pela sua visão além do alcance.",
-          "name": "De vigia"}, "sandcastleBuilding": {"desc": "Construir castelos
-            de areia na praia tem tudo haver com criatividade descontraída. As suas
-            esculturas de areia podem não durar muito, mas são simples prazeres momentâneos.",
-          "name": "Construção de castelos de areia"}, "scientificTinkering": {"desc": "Quando
-            o assunto é experimentação científica, você é um entusiasta nato, preparando
-            as ideias em experimentos reais. Você tem mente aberta para novidades.",
-          "name": "Experimentações Científicas"}, exploreArea: {name: Explorar a
-            área}}, "jarvonia": {"mountainClimbingBeginner": {"desc": "Você se prepara
-            para a escalada. É um lindo dia, cheio de alegria e com vento fresco.
-            Ainda assim, enquanto você sobe cuidadosamente, seu pé vacila e você escorrega.
-            Que susto! Finalmente, você chega ao topo e sente o orgulho tomar conta.",
-          "name": "Montanhismo (iniciante)"}, "mountainClimbingIntermediate": {"name": "Montanhismo
-            (intermediário)"}, "rooftopJumpingBeginner": {"name": "Salto em telhados
-            (iniciante)"}}}, "carpentry": {"gdte": {"shipRepairIntermediate": {"desc": "Você
+          "name": "Esqui pelo país (Iniciante)", desc: 'Na sua jornada de iniciante
+            no esqui cross-country, cada deslize é cheio de encanto. As trilhas nevadas
+            são seu playground, onde você aprende o ritmo dos esquis e abraça a beleza
+            serena dos bosques de inverno.'}, "crossCountrySkiingDifficult": {"name": "Esqui
+            pelo país (Difícil)", desc: 'No esqui cross-country difícil, você desafia
+            os limites da resistência e da habilidade. Vencendo encostas íngremes
+            e enfrentando condições severas, você encontra euforia nessa jornada de
+            tirar o fôlego pela paisagem de inverno selvagem.'}, "crossCountrySkiingIntermediate": {
+          "name": "Esqui pelo país (Intermediário)", desc: 'O esqui skating traz uma
+            sensação de aventura. Você encara terrenos variados com uma confiança
+            recém-descoberta, cada passada mais forte e segura, enquanto explora as
+            vastas extensões cobertas de neve.'}, "frisbeeGolfingBeginner": {"name": "Golfe
+            de frisbee (Iniciante)", desc: 'Como iniciante no golfe de skydisc, cada
+            arremesso é uma nova descoberta. Você aprende a avaliar o vento e a contornar
+            as árvores, curtindo a simplicidade do jogo e a alegria de ver o disco
+            voar em direção à cesta.'}, "frisbeeGolfingDifficult": {"name": "Golfe
+            de frisbee (Difícil)", desc: 'Como jogador experiente no golfe de skydisc
+            difícil, cada percurso é um campo de batalha tático. Você executa arremessos
+            complexos, dominando a arte do efeito e da precisão, transformando paisagens
+            desafiadoras em vitórias triunfais.'}, "frisbeeGolfingIntermediate": {
+          "name": "Golfe de frisbee (Intermediário)", desc: 'No golfe de skydisc intermediário,
+            você desenvolve um senso apurado de estratégia. Cada percurso traz um
+            novo desafio, enquanto você curva o disco com habilidade em volta dos
+            obstáculos, aprimorando sua técnica a cada arremesso calculado.'}, "guardDuty": {
+          "desc": "Como um vigia no Império Wallisiano, você tem contas a pagar, e
+            é assim que você o faz. Você guarda o reino, garantindo a bufunfa pela
+            sua visão além do alcance.", "name": "De vigia"}, "sandcastleBuilding": {
+          "desc": "Construir castelos de areia na praia tem tudo haver com criatividade
+            descontraída. As suas esculturas de areia podem não durar muito, mas são
+            simples prazeres momentâneos.", "name": "Construção de castelos de areia"},
+        "scientificTinkering": {"desc": "Quando o assunto é experimentação científica,
+            você é um entusiasta nato, preparando as ideias em experimentos reais.
+            Você tem mente aberta para novidades.", "name": "Experimentações Científicas"},
+        exploreArea: {name: Explorar a área, desc: Você faz anotações numa folha
+            em branco enquanto explora os arredores. Isso será útil em 
+            explorações futuras.}, traveling: {name: Viajando, desc: 'Viajando de
+            <object id="{from}"/> para <object id="{to}"/>.'}, sledding: {name: 
+            Descida de trenó, desc: 'Ao agarrar as alças do trenó e tomar impulso,
+            você sente a adrenalina correr nas veias. O mundo vira um borrão ao seu
+            redor e, por um momento, você é um velocista do inverno conquistando a
+            colina coberta de neve.'}}, "jarvonia": {"mountainClimbingBeginner": {
+          "desc": "Você se prepara para a escalada. É um lindo dia, cheio de alegria
+            e com vento fresco. Ainda assim, enquanto você sobe cuidadosamente, seu
+            pé vacila e você escorrega. Que susto! Finalmente, você chega ao topo
+            e sente o orgulho tomar conta.", "name": "Montanhismo (iniciante)"}, "mountainClimbingIntermediate": {
+          "name": "Montanhismo (intermediário)", desc: 'Agora sim. Esta parede é quase
+            vertical e não há pontos de apoio fáceis. Você a escala com tenacidade,
+            sentindo os músculos sofrerem para lhe dar a força necessária. O topo
+            tem gosto de sangue e glória. Você grita com o ar que lhe resta.'}, "rooftopJumpingBeginner": {
+          "name": "Salto em telhados (iniciante)", desc: 'Você sobe num poste de luz
+            apagado e examina os arredores. Ouve passos por perto, então corre para
+            o telhado vizinho com um pulinho. Uma telha se solta e cai no chão, fazendo
+            barulho. Da próxima vez, você vai ter que tomar mais cuidado.'}, 
+          blackEyePeakSearchTeam: {name: Equipe de busca, desc: Ajude o Posto 
+            Avançado da Guilda dos Aventureiros a localizar e reunir informações
+            sobre pessoas desaparecidas que não voltaram da montanha.}, 
+          blackEyePeakRescueTeam: {name: Equipe de resgate, desc: Use as 
+            informações das equipes de busca para ir ativamente realizar 
+            operações de resgate.}}, syrenthia: {merfolkDancing: {name: Dança do
+            povo-sereia, desc: 'Executar a dança do povo-sereia como o povo submarino
+            faz exige muita habilidade. A cada tentativa, você melhora em se mover
+            em sintonia com os outros dançarinos, até alcançar um fluxo perfeito,
+            como um cardume de peixes em movimento sincronizado.'}, 
+          swimmingExpert: {name: Natação subaquática, desc: 'Nadar pelos vários caminhos
+            e cavernas da vasta cidade subaquática de Vastalume é um desafio. Você
+            precisa desviar das agitadas criaturas marinhas, conscientes ou não.'},
+        exploreUnderwaterCave: {desc: 'Você segue seu mapa subaquático e explora os
+            caminhos da caverna subaquática. Eles parecem virar e se retorcer sem
+            fim, mas estão levando você a algum lugar. É só continuar nadando.', 
+            name: Explorar a caverna subaquática}}, wrentmark: {adobeJumping: {
+            desc: 'Você salta pelos telhados das construções do deserto ao redor.
+            Percebe que precisa prestar atenção onde pisa enquanto corre por eles,
+            para não despencar sem querer sobre as barracas lá embaixo. Você se sente
+            uma espécie de acrobata do adobe.', name: Salto entre adobes}}, bats: {
+        springBatTracking: {desc: 'Os morcegos deixam a caverna voando rumo ao nordeste.
+            Você segue os morcegos desde seu lar de primavera, correndo dia e noite
+            para descobrir onde será o próximo lar deles. Talvez você demore a voltar
+            aqui.', name: Rastreamento de morcegos da primavera}}, wallisia: {
+          shorelineScramble: {desc: Você contorna as saliências da orla estreita
+            e dispara entre os destroços e formações rochosas próximos. Perder o
+            equilíbrio por aqui renderia um belo tchibum nas águas lá embaixo., 
+            name: Corrida pela orla}, ghostTag: {name: Pega-pega fantasma, desc: 'Você
+            corre atrás dos fantasmas animados de Wraithwater numa partida de pega-pega.
+            Toda vez que parece chegar perto, eles aproveitam para atravessar alguma
+            coisa. Parece que, contra esses oponentes, você nunca vai deixar de ser
+            o pegador.'}}}, "carpentry": {"gdte": {"shipRepairIntermediate": {"desc": "Você
             já deixou de ser aprendiz de carpinteiro, então já repara grandes embarcações
             sem dores de cabeça. O seu ajudante confia no seu trabalho. As suas ferramentas
-            são tão profissionais quanto você.", "name": "Reparo de navio (intermediário)"}},
-      "jarvonia": {"shipRepairBeginner": {"name": "Reparo de navio (beginner)"}, "woodCarving": {
-          "name": "Escultura em madeira"}, iceSculpting: {name: Escultura em 
-            gelo}}, wallisia: {townReconstruction: {name: Reconstrução da cidade}}},
-    "cooking": {"gdte": {"wineGrapeStomping": {"name": "Pisar nas uvas pro vinho"}},
-      "jarvonia": {"soupKitchenVolunteering": {"name": "Voluntariado no sopão"}},
-      wallisia: {controlledBurning: {name: Incêndio Controlado}}}, "crafting": {"jarvonia": {
-        "iceSculpting": {"name": "Escultura em gelo"}, "tinkering": {"name": "Ajustando"},
-        apprenticeForLoif: {name: Aprendiz de Loif}}}, "fishing": {"gdte": {"magnetFishing": {
-          "name": "Pesca magnética"}}, "jarvonia": {"lakeFishing": {"desc": "Com antecipação
-            no ar frio de inverno, você escolhe cuidadosamente sua isca e a lança
-            na superfície tranquila do lago."}, "pondFishing": {"desc": "Em meio à
-            paisagem de inverno, a lagoa tranquila brilha com uma beleza serena, suas
-            águas calmas convidam e prometem momentos de paz e tranquilidade."}, "seaFishingNet": {
+            são tão profissionais quanto você.", "name": "Reparo de navio (intermediário)"},
+        underwaterAqueductConstruction: {desc: Você constrói e reforça o 
+            encanamento natural de água que segue em direção ao Acampamento 
+            Halfling., name: Construção do aqueduto subaquático}}, "jarvonia": {"shipRepairBeginner": {
+          "name": "Reparo de navio (beginner)", desc: 'Você participa de reparos de
+            desgaste em embarcações pequenas. Madeiras, pregos, cordame, ferragens
+            e cordas estão à sua disposição. O mestre de obras dá as ordens e você
+            as executa com maestria. Talvez um dia seja você quem dá as ordens.'},
+        "woodCarving": {"name": "Escultura em madeira", desc: 'Dar forma à madeira
+            com um objeto afiado, como uma faca, é uma forma antiga de artesanato.
+            Há uma grande variedade de arte e iconografia: de pequenas estatuetas
+            e brinquedos a máscaras cerimoniais ou de guerra, grandes mosaicos e imponentes
+            totens.'}, iceSculpting: {name: Escultura em gelo, desc: 'Munido de ferramentas
+            de modelar gelo e serras, você transforma um bloco de gelo em outra coisa,
+            funcional ou artística. A efemeridade desta obra de arte é proporcional
+            à temperatura ambiente, e sua duração vai de minutos a permanente.'}},
+      wallisia: {townReconstruction: {name: Reconstrução da cidade, desc: 'Você ajuda
+            os moradores com os projetos de manutenção e reconstrução, para manter
+            todos com um teto decente. Dá muito trabalho e põe à prova seus conhecimentos
+            de carpintaria, mas parece estar melhorando a cidade aos poucos.'}}},
+    "cooking": {"gdte": {"wineGrapeStomping": {"name": "Pisar nas uvas pro vinho",
+          desc: 'Descalço, para não quebrar as sementes, você pisa nas uvas. Você
+            vai do centro da prensa para as bordas, facilitando a fermentação, já
+            que a pressão sobre a fruta permite o contato com as leveduras responsáveis
+            pelo processo.'}}, "jarvonia": {"soupKitchenVolunteering": {"name": "Voluntariado
+            no sopão", desc: 'Ainda com suas roupas do dia a dia, você veste um avental
+            e, seguindo as instruções do chef, começa a servir sopa quente a quem
+            mais precisa. Quando todos recebem sua porção, você sente uma mistura
+            de orgulho, humildade e espírito de comunidade.'}, vegetableChopping: {
+          name: Picar legumes, desc: 'É um ambiente estressante, com o chef gritando
+            com você e você sem a menor ideia do que fazer, mas de vez em quando você
+            pica um legume do jeito certo.'}}, wallisia: {controlledBurning: {
+            name: Incêndio Controlado, desc: 'Você planeja o caminho que o fogo precisa
+            seguir e espera as melhores condições do tempo. Quando chega o momento
+            certo, você ateia fogo com cuidado ao longo de um trajeto definido, monitorando
+            as chamas e apagando-as se forem além do planejado.'}}}, "crafting": {
+      "jarvonia": {"iceSculpting": {"name": "Escultura em gelo"}, "tinkering": {"name": "Ajustando",
+          desc: 'Você coça o queixo pensando em como consertar esta tralha. Você pensa
+            em mil jeitos de fazer isso, mas para a maioria faltam peças. Você olha
+            pela oficina procurando algo específico. Ali está! Mãos à obra.'}, 
+          apprenticeForLoif: {name: Aprendiz de Loif, desc: 'O velho Loif Ulfrand
+            precisa de muitas coisas, incluindo bebidas quentes, ferramentas afiadas
+            e um corte de cabelo. Mas, de vez em quando, você ganha alguma experiência
+            mexendo nas ferramentas dele quando ele cochila.'}}, syrenthia: {
+          underwaterBasketWeaving: {desc: 'Com destreza, você trança os pedaços finos
+            de coral num cesto. O processo é lento e tedioso, mas o resultado final
+            enche seu coração de orgulho da sua criação.', name: Cestaria 
+            subaquática}}}, "fishing": {"gdte": {"magnetFishing": {"name": "Pesca
+            magnética", desc: 'Tirar coisas da água com um ímã forte raramente paga
+            as contas, mas ajuda algumas boas causas: limpa o meio ambiente e ajuda
+            a solucionar crimes. Respeite as regras sobre o assunto e divirta-se!
+            Você pode puxar qualquer coisa!'}, bogFishingNet: {desc: 'Você lança a
+            rede no brejo. A água é turva, mas ainda dá para ver os peixes nadando.
+            Você espera pacientemente que eles caiam na rede.', name: Pesca no 
+            brejo (rede)}, bogFishingSpear: {name: Pesca no brejo (lança), desc: 'Debaixo
+            das águas do brejo, você prepara sua lança de pesca, pronto para atingir
+            qualquer peixe que chegue perto o bastante. A água turva dificulta a visão,
+            mas você está determinado a pegar alguma coisa.'}}, "jarvonia": {"lakeFishing": {
+          "desc": "Com antecipação no ar frio de inverno, você escolhe cuidadosamente
+            sua isca e a lança na superfície tranquila do lago.", name: Pesca em
+            lago}, "pondFishing": {"desc": "Em meio à paisagem de inverno, a lagoa
+            tranquila brilha com uma beleza serena, suas águas calmas convidam e prometem
+            momentos de paz e tranquilidade.", name: Pesca em lagoa}, "seaFishingNet": {
           "desc": "Ao longo da costa invernal, você encontra um ponto isolado e joga
             a sua rede nas calmas e frias águas, aproveitando a serena solidão da
             pesca marítima.", "name": "Pesca marítima (rede)"}, "seaFishingRod": {
-          "name": "Pesca marítima (vara)"}}}, "foraging": {"gdte": {"butterflyCatching": {
-          "name": "Caçar borboletas"}, "dumpsterDiving": {"name": "Mergulho no lixo"}},
-      "jarvonia": {"litterLooting": {"desc": "Em meio ao fervor da cidade, você mergulha
-            no lixo, na esperança de encontrar algo valioso."}, "seashellSearching": {
-          "desc": "Um vento cortante que vem da costa não consegue te parar na busca
-            por conchas. Algumas estão cobertas de gelo, presas na areia grossa. Outras
-            foram arrancadas pelas ondas ou por animais selvagens. Estão à espera
-            de irem para a coleção de um aventureiro.", "name": "Caça às conchas"}}},
-    "mining": {"global": {"mineCopperOre": {"desc": "As batidas da sua picareta ecoam
-            enquanto você busca por mais minérios de cobre."}, "mineFarganiteOre": {
-          "desc": "Com suor e lágrimas, você lentamente extrai um pouco de farganite,
-            apesar da sua tremenda dureza."}, "mineIronOre": {"desc": "Cada um dos
-            seus golpes revela a humilde beleza do minério de ferro, uma commodity
-            confiável com uma ampla gama de utilizações práticas."}}, "jarvonia": {
-        "goldPanning": {"name": "Garimpar ouro"}, "mineFarganiteOre": {"desc": "Com
-            suor em lágrimas, você lentamente extrai um pouco de farganita, apesar
-            da sua enorme dureza."}, "mineIronOre": {"desc": "Cada picaretada revela
-            a beleza  do minério de ferro; um produto útil para diversos tipos de
-            usos. "}, "mineTarsiliumOre": {"desc": "\nEm sua aventura para minerar
-            tarsilium, as profundas, ecoantes câmaras da terra tornam-se sua tela
-            e a descoberta de cada veio novo é como o desenterrar um pedaço da história."},
-        "spelunking": {"name": "Espeleologia"}, "surfaceSaltMining": {"desc": "Extrair
-            sal d'uma mina é um trabalho árduo, porque você pode se desidratar muito
-            rápido pelo contato com o sal. Felizmente para você, estes cristais de
-            halita (sal-gema) estão na superfície bem ventilada e soltam facilmente
-            quando são picaretadas.", "name": "Extração de sal na superfície"}}},
-    "smithing": {"jarvonia": {"horseshoeMaking": {"name": "Fabricar ferradura"}}},
+          "name": "Pesca marítima (vara)", desc: 'Ao longo da costa, você encontra
+            um cantinho isolado e lança sua vara nas águas calmas, aproveitando a
+            solidão tranquila da pesca marítima.'}, seaFishingCage: {desc: Uma 
+            corrente rica em nutrientes traz todo tipo de crustáceo para a área.,
+          name: Pesca marítima (gaiola)}, cleaningTheHolyFountain: {name: 
+            Limpeza da fonte sagrada, desc: 'Os líderes do templo confiam em você
+            o bastante para ajudar na manutenção da fonte sagrada. Eles deixam você
+            pescar nela com uma rede para manter a água limpa, conquistando o respeito
+            deles.'}}, syrenthia: {predatorHunting: {desc: 'Movido pela caçada, você
+            corta as águas profundas, atento a tudo ao redor. Cada fibra do seu ser
+            está pronta para atacar qualquer predador antes que ele ataque você.',
+          name: Pesca de predadores (lança)}, seaFishingSpear: {desc: 'Com a lança
+            bem firme na mão, você nada em círculos ao redor do naufrágio, sempre
+            atento a qualquer peixe grande que ouse chegar ao seu alcance.', 
+            name: Pesca marítima (lança)}}, wallisia: {isthmusSeaFishingNet: {
+            name: Pesca marítima no istmo (rede), desc: 'Nas águas costeiras do istmo,
+            você lança sua rede, buscando pegar uma variedade de criaturas que prosperam
+            nesta área.'}, ectoFishing: {desc: 'A água aqui brilha em tons estranhos
+            e sinistros, irradiando uma energia fantasmagórica. Você se pergunta o
+            que os peixes daqui comem e se está mesmo usando a ferramenta certa para
+            pegá-los. Sua mente divaga sobre tentar cozinhá-los depois, para ver se
+            são comestíveis.', name: Pesca de ectoplasma}, 
+          floodedRiverFishingRod: {desc: 'Você lança sua vara nas águas do rio alagado,
+            na esperança de pegar alguns peixes únicos que se adaptaram ao novo ambiente.',
+          name: Pesca no rio alagado (vara)}}}, "foraging": {"gdte": {"butterflyCatching": {
+          "name": "Caçar borboletas", desc: 'Capturar borboletas exige paciência e
+            uma boa rede. Embora persegui-las seja divertido, o mais eficiente é pegá-las
+            quando estão paradas. Admirá-las e soltá-las depois preserva seu papel
+            no delicado equilíbrio da natureza.'}, "dumpsterDiving": {"name": "Mergulho
+            no lixo"}, erdwiseDumpsterDiving: {desc: 'Em meio aos becos labirínticos
+            da cidade, você explora os cantos esquecidos, revirando bugigangas descartadas
+            na esperança de desenterrar tesouros escondidos entre os restos.', 
+            name: Revirar o lixo de Erdwise}, trellinDumpsterDiving: {name: 
+            Revirar o lixo de Trellin, desc: 'Em meio aos becos labirínticos da cidade,
+            você explora os cantos esquecidos, revirando bugigangas descartadas na
+            esperança de desenterrar tesouros escondidos entre os restos.'}, 
+          plainsForaging: {name: Forrageamento nas planícies, desc: 'Enquanto passeia
+            pelas planícies temperadas, você embarca numa jornada de descoberta, atravessando
+            uma paisagem onde os tesouros da natureza aguardam sob o sol suave e o
+            céu azul.'}, forestForaging: {name: Forrageamento na floresta, desc: 'Enquanto
+            vagueia pelo abraço tranquilo da floresta, você mergulha na harmonia do
+            bosque, colhendo os presentes da natureza que prosperam sob a copa suave.'},
+        summerCaveForaging: {name: Forrageamento na caverna de verão, desc: 'Os morcegos
+            fazem sua casa aqui no verão. Está escuro, melhor trazer uma luz.'}, 
+          swampForaging: {desc: Você procura flores e plantas valiosas pela 
+            terra e pela água turva., name: Forrageamento no pântano}}, "jarvonia": {
+        "litterLooting": {"desc": "Em meio ao fervor da cidade, você mergulha no lixo,
+            na esperança de encontrar algo valioso."}, "seashellSearching": {"desc": "Um
+            vento cortante que vem da costa não consegue te parar na busca por conchas.
+            Algumas estão cobertas de gelo, presas na areia grossa. Outras foram arrancadas
+            pelas ondas ou por animais selvagens. Estão à espera de irem para a coleção
+            de um aventureiro.", "name": "Caça às conchas"}, forestForaging: {
+            name: Forrageamento na floresta, desc: 'Em meio à floresta de inverno,
+            você se aventura com olhar atento, forrageando tesouros escondidos sob
+            o manto de neve e aproveitando a emoção de descobrir as oferendas comestíveis
+            da natureza.'}, plainsForaging: {name: Forrageamento nas planícies, 
+            desc: 'A cada passo suave pelas planícies, você mergulha na abundância
+            natural, colhendo frutas silvestres, sementes e brotos tenros que prosperam
+            no solo sob seus pés.'}, coastForaging: {name: Forrageamento no 
+            litoral, desc: 'Enquanto passeia pelas paisagens costeiras invernais,
+            você se torna um só com o frio, forrageando sustento e calor entre as
+            rochas cobertas de neve e as poças congeladas.'}, cliffForaging: {
+            name: Forrageamento no penhasco, desc: 'Na beira do penhasco altíssimo,
+            você explora com cuidado o terreno acidentado, em busca de ervas silvestres
+            da montanha, cogumelos resistentes e outros tesouros comestíveis que prosperam
+            neste ambiente elevado.'}, caveForaging: {name: Forrageamento na 
+            caverna de primavera, desc: 'Os morcegos fazem sua casa aqui na primavera.
+            Está escuro, melhor trazer uma luz.'}, glacierForaging: {name: 
+            Forrageamento na geleira, desc: 'Você procura por todos os cantos da geleira
+            vazia. Você aprende muito sobre si mesmo, mas será que há algo para encontrar
+            aqui?'}, hornOfRespiteTreasureHunt: {desc: A Guilda dos Aventureiros
+            lançou um desafio para encontrar alguns itens especiais pelo Cabo do
+            Repouso. Quanto tempo você vai levar para achar todos?, name: Caça 
+            ao tesouro}}, global: {litterLooting: {desc: 'Em meio ao vaivém da cidade,
+            você vasculha bugigangas descartadas, na esperança de achar uma joia escondida
+            entre os entulhos comuns.', name: Catar lixo}}, syrenthia: {
+          merfolkFarmForaging: {name: Forrageamento na fazenda do povo-sereia, 
+            desc: Seu acesso à Fazenda Marinha Comunitária dá a você liberdade 
+            para forragear nos infinitos campos de cultivo submarinos. Aqui você
+            encontra uma enorme variedade de plantas esperando para serem 
+            colhidas.}, wreckDiving: {name: Mergulho em naufrágio, desc: 'Você mergulha
+            fundo no naufrágio que é o túmulo de Casbrant, na esperança de encontrar
+            tesouros.'}, kelpForaging: {name: Forrageamento de algas, desc: 'Com uma
+            abundância de algas balançando ao seu redor, você inspeciona cada uma
+            minuciosamente antes de colher as melhores com cuidado.'}, 
+          seashellForaging: {name: Forrageamento de conchas, desc: 'Em busca de conchas
+            preciosas, você nada perto do fundo do mar. A maioria fica escondida sob
+            a areia, enquanto outras se agarram às fendas e reentrâncias das rochas
+            submarinas.'}}, wallisia: {graveyardForaging: {desc: 'Você caminha pelo
+            cemitério procurando coisas únicas e fora do lugar que se soltaram com
+            as enchentes da região. Não é roubar túmulo se não estiver mais no túmulo,
+            certo?', name: Forrageamento no cemitério}, dragonflyCatching: {name: 
+            Captura de libélulas, desc: Você usa sua rede para perseguir e 
+            capturar as libélulas que disparam de um lado para o outro pela 
+            área.}, floodedFieldScavenging: {name: Vasculhar o campo alagado, 
+            desc: 'Você atravessa os campos encharcados em busca de plantas e materiais
+            aproveitáveis que conseguiram sobreviver, e até prosperar, neste ambiente
+            úmido.'}}}, "mining": {"global": {"mineCopperOre": {"desc": "As batidas
+            da sua picareta ecoam enquanto você busca por mais minérios de cobre.",
+          name: Minerar minério de cobre}, "mineFarganiteOre": {"desc": "Com suor
+            e lágrimas, você lentamente extrai um pouco de farganite, apesar da sua
+            tremenda dureza.", name: Minerar minério de farganita}, "mineIronOre": {
+          "desc": "Cada um dos seus golpes revela a humilde beleza do minério de ferro,
+            uma commodity confiável com uma ampla gama de utilizações práticas.",
+          name: Minerar minério de ferro}, mineTarsiliumOre: {name: Minerar 
+            minério de tarsílio, desc: 'Na sua empreitada para minerar tarsílio, as
+            câmaras profundas e ecoantes da terra se tornam sua tela, e a descoberta
+            de cada novo veio parece desenterrar um pedaço da história.'}, 
+          mineTinOre: {desc: 'O som da sua picareta ecoa pelo local de mineração enquanto
+            você golpeia incansavelmente, revelando os veios ocultos de minério de
+            estanho à espera de serem descobertos.', name: Minerar minério de 
+            estanho}, mineTarsiliumOreUnderwater: {name: Minerar minério de 
+            tarsílio (subaquático), desc: "A luz é ruim debaixo d'água, mas não é
+            tão diferente de uma caverna. Com o tarsílio, é sempre difícil enxergar
+            o minério preto num ambiente escuro."}, mineCoal: {name: Minerar 
+            carvão, desc: 'Cada golpe da sua fiel picareta revela os veios de carvão,
+            essencial para fornecer combustível aos ferreiros do reino forjarem as
+            armas e armaduras que defendem o reino.'}}, "jarvonia": {"goldPanning": {
+          "name": "Garimpar ouro", desc: 'Esta é uma técnica rudimentar de mineração
+            de ouro que aproveita os depósitos sedimentares dos rios. Primeiro, a
+            bateia é mergulhada na areia do fundo. Depois, sacudindo-a com as mãos,
+            o cascalho se solta até restarem só a areia e possíveis pepitas de ouro.'},
+        "mineFarganiteOre": {"desc": "Com suor em lágrimas, você lentamente extrai
+            um pouco de farganita, apesar da sua enorme dureza."}, "mineIronOre": {
+          "desc": "Cada picaretada revela a beleza  do minério de ferro; um produto
+            útil para diversos tipos de usos. "}, "mineTarsiliumOre": {"desc": "\n\
+            Em sua aventura para minerar tarsilium, as profundas, ecoantes câmaras
+            da terra tornam-se sua tela e a descoberta de cada veio novo é como o
+            desenterrar um pedaço da história."}, "spelunking": {"name": "Espeleologia",
+          desc: Você rasteja pelo chão duro como um lagarto. Pensamentos 
+            sombrios nublam sua mente e quase paralisam você. Você consegue 
+            afastá-los por um momento e segue em frente. Logo um caminho novo e 
+            inexplorado se revela e enche você de alegria.}, "surfaceSaltMining": {
+          "desc": "Extrair sal d'uma mina é um trabalho árduo, porque você pode se
+            desidratar muito rápido pelo contato com o sal. Felizmente para você,
+            estes cristais de halita (sal-gema) estão na superfície bem ventilada
+            e soltam facilmente quando são picaretadas.", "name": "Extração de sal
+            na superfície"}, minePitTinOre: {name: Mineração de estanho na 
+            superfície, desc: Você encontrou afloramentos de rocha na superfície
+            que talvez contenham minério de estanho; vai precisar de garra e 
+            perseverança para extraí-lo.}, minePitCopperOre: {name: Mineração de
+            cobre na superfície, desc: 'Ainda na superfície, você minera afloramentos
+            de rocha que parecem vagamente conter minério de cobre; as rochas resistem
+            a entregar alguma coisa.'}, stoneQuarrying: {name: Extração de pedra,
+          desc: Rocha e pedra!}}, syrenthia: {mineVolcanicRock: {desc: "Brandir a
+            picareta debaixo d'água é um desafio, mas, de vez em quando, ao golpear
+            a rocha vulcânica, um pedaço grande o bastante se solta, e você o enfia
+            na mochila.", name: Minerar rocha vulcânica}, caveDiving: {desc: 
+            Você mergulha com coragem (ou estupidez) nas cavernas escuras e 
+            vastas. Esta é uma das atividades mais perigosas de toda Arenum. Com
+            certeza faz o coração disparar e a adrenalina correr nas veias., 
+            name: Mergulho em cavernas}, fossilMining: {name: Mineração de 
+            fósseis, desc: 'Atraído pelas maravilhas do passado, você concentra sua
+            atenção em encontrar fósseis antigos.'}, mineTarsiliumOre: {desc: "Surpreso
+            por encontrar minério de tarsílio debaixo d'água, você começa a minerá-lo
+            sem pensar duas vezes.", name: Minerar minério de tarsílio}}, gdte: {
+        underwaterAqueductDigging: {desc: 'Abra caminho para os carpinteiros que vêm
+            atrás de você. Remova os detritos do caminho, garantindo que a área não
+            desabe.', name: Escavação do aqueduto subaquático}}, wallisia: {
+          mineEctoRocks: {name: Minerar rochas de ectoplasma, desc: Afloramentos
+            de rochas grandes que parecem brilhar com a energia sinistra e 
+            fantasmagórica dos arredores. Você golpeia com a picareta na 
+            esperança de levar alguns pedaços para refinar.}}, wrentmark: {
+          mineSilverOre: {name: Minerar minério de prata, desc: 'Com o canto do olho,
+            você nota uma lasquinha de rochas cintilantes e começa a trabalhar para
+            seguir o veio de minério de prata ali dentro.'}, mineGoldOre: {name: 
+            Minerar minério de ouro, desc: 'Você nota reflexos dourados entre as rochas
+            e começa a minerar na hora, na esperança de encontrar o veio principal.'},
+        mineGemRocksLow: {name: Minerar rochas de gemas (baixo), desc: 'Uma rocha
+            que parece ter alguns traços de gemas chama sua atenção. Minerando-a,
+            talvez você encontre algumas.'}, mineVioliteOre: {name: Minerar 
+            minério de violita, desc: Você avalia as rochas roxas de violita à 
+            sua frente e planeja o melhor jeito de extrair o minério sem se 
+            machucar no processo.}, mineAdamantOre: {name: Minerar minério de 
+            adamante, desc: 'Diante das duras rochas de adamante, você tira seu melhor
+            equipamento para tentar arrancar o minério da rocha.'}, 
+          mineCrystalShards: {name: Minerar carvão cristalino, desc: 'Rochas tão grandes
+            e bonitas. Parece até um desperdício minerá-las, mas os pedaços em que
+            elas se partem são úteis demais para serem deixados de lado.'}}}, "smithing": {
+      "jarvonia": {"horseshoeMaking": {"name": "Fabricar ferradura", desc: 'Usando
+            um metal resistente, você forja uma ferradura que vai proteger o casco
+            de um cavalo em terrenos médios a duros. Embora pregos sejam usados para
+            fixá-la, o cavalo não sofre, já que o casco não é sensível, parecido com
+            uma unha humana bem grossa.'}, flameStoking: {name: Atiçar as chamas,
+          desc: 'Quando Helga toca o sino, você atiça as chamas. Uma vida simples.'}}},
     "woodcutting": {"jarvonia": {"cutMapleTrees": {"desc": "Com golpes firmes de seu
             machado, você trabalha para trazer abaixo os resilientes bordos, seus
-            troncos duros demandam persistência para serem superados."}, "cutPineTrees": {
-          "desc": "Você balança seu machado com determinação para derrubar os pinheiros."},
-        "firewoodMaking": {"name": "Lenharia"}}, global: {cutBambooLogs: {name: 
-            Cortar bambu}}}, unknown: {name: Desconhecido, desc: 'Você está fazendo
-        alguma coisa, mas o jogo não sabe o que é.'}, idle: {name: Ocioso}, 
-      hunting: {jarvonia: {rabbitTracking: {name: Rastreamento de coelhos}}}}}
+            troncos duros demandam persistência para serem superados.", name: 
+            Cortar bordos}, "cutPineTrees": {"desc": "Você balança seu machado com
+            determinação para derrubar os pinheiros.", name: Cortar pinheiros}, "firewoodMaking": {
+          "name": "Lenharia", desc: 'Com paciência, suor, esforço e seu fiel machado,
+            você racha as toras sem piedade. Se ao menos desse para rachá-las com
+            as próprias mãos... Você teria que ser um super-herói, no mínimo.'}, 
+          cutBirchTrees: {name: Cortar bétulas, desc: 'Você brande seu machado com
+            toda a força, determinado a derrubar as bétulas altíssimas.'}, 
+          cutWillowTrees: {name: Cortar salgueiros, desc: 'Os troncos largos destes
+            salgueiros estão se mostrando um desafio, mas com golpes habilidosos e
+            potentes você consegue derrubá-los um a um.'}, cutMangroveTrees: {
+            desc: 'Tomando cuidado para não tropeçar nas raízes emaranhadas, você
+            trabalha duro para conseguir algumas toras destas árvores de formato fascinante.',
+          name: Cortar mangues}, cutTeakTrees: {desc: 'Suor na testa, bolhas nos dedos,
+            mas você está determinado a conseguir algumas toras desta madeira durável
+            e resistente.', name: Cortar tecas}, cutSpruceTrees: {name: Cortar 
+            abetos, desc: 'Segurando firme o machado, você concentra sua força para
+            derrubar os abetos altíssimos.'}, branchTrimming: {desc: Limpar os 
+            galhos perto do chão ajuda a evitar incêndios florestais por estas 
+            bandas., name: Poda de galhos}, cutOakTrees: {desc: 'Com firmeza, você
+            golpeia os carvalhos altíssimos, cujos galhos espalhados se estendem como
+            um abraço da natureza.', name: Cortar carvalhos}}, global: {
+          cutBambooLogs: {name: Cortar bambu, desc: Você golpeia o bambu com o 
+            machado. Ele faz um estalo bem satisfatório.}, cutEctoTrees: {name: 
+            Cortar árvores de ectoplasma, desc: As árvores daqui parecem ter 
+            sido arrancadas de outro reino; seu aspecto sinistro e a energia 
+            fantasmagórica que emanam as tornam intimidadoras antes mesmo de 
+            você tentar derrubá-las. Você está ansioso para processar as toras 
+            que elas vão render.}, thicketClearing: {desc: Arbustos e matagais 
+            desgarrados bloquearam os caminhos dos moradores e precisam ser 
+            cortados constantemente para que possam passar livremente., name: 
+            Limpeza de matagal}, cutYewTrees: {name: Cortar teixos, desc: 'Os teixos
+            são robustos e exigem muito mais esforço até serem derrubados. Mas, com
+            tempo, você consegue derrubá-los e dividi-los em toras.'}, 
+          cutMahoganyTrees: {name: Cortar mognos, desc: 'Os mognos são altos e largos,
+            criando grandes áreas de sombra sob seus galhos. A casca é difícil de
+            atravessar mesmo com uma ferramenta de corte de lenha superior, mas o
+            tamanho intimidador não significa nada com o tempo e esforço suficientes.'}},
+      syrenthia: {coralCutting: {desc: 'Corais, alguns do tamanho de pequenas árvores,
+            cercam você. Você golpeia a base deles com o machado e os derruba um a
+            um. Diferente das árvores da superfície, eles não caem no chão: eles flutuam
+            para cima.', name: Corte de corais}}}, unknown: {name: Desconhecido, 
+        desc: 'Você está fazendo alguma coisa, mas o jogo não sabe o que é.'}, 
+      idle: {name: Ocioso, desc: Você não está fazendo nada. Seus passos estão 
+        indo para os Passos salvos.}, hunting: {jarvonia: {rabbitTracking: {name: 
+            Rastreamento de coelhos, desc: 'Você presta atenção nas plantas roídas,
+            nos gravetos quebrados e nas pegadas de coelho no chão enquanto procura
+            os bichinhos.'}, wolfHunting: {name: Caça ao lobo, desc: 'Você segue grandes
+            pegadas no chão em busca do caçador mais comum da floresta, o lobo. Seu
+            arco e flecha estão prontos para abater um.'}, bearHunting: {name: 
+            Caça ao urso, desc: Grandes marcas de garras nas árvores indicam que
+            você está no caminho certo para encontrar ursos nos arredores. Seus 
+            sentidos estão focados e seu corpo está pronto para abater um.}, 
+          deerHunting: {desc: 'Você procura fezes de cervo pela floresta, sinal certo
+            de que eles estão pelos arredores. Seu arco e flecha estão prontos para
+            abater um.', name: Caça ao cervo}, birdFeeding: {desc: 'Você usa algumas
+            plantas que tem consigo para atrair os pássaros locais, trazendo-os perto
+            o bastante para observá-los antes que peguem sua oferenda e deixem para
+            trás uma bagunça de penas.', name: Alimentar pássaros}, 
+          squirrelHunting: {name: Caça ao esquilo, desc: 'Você os vê o tempo todo,
+            mas agora eles tentam se esconder de você. Os esquilos são sua presa,
+            e suas flechas vão abatê-los.'}}, gdte: {birdWatching: {desc: 'Você observa
+            com atenção as aves da região e anota sua aparência, seus cantos, ninhos
+            e hábitos. Quando elas levantam voo, às vezes você as vê derrubar itens
+            interessantes.', name: Observação de aves}, invasiveSpeciesHunting: {
+          name: Caça a espécies invasoras, desc: O brejo está infestado de 
+            criaturas parecidas com vermes que não são nativas do habitat. Você 
+            procura com cuidado sinais delas e elimina todas que encontrar.}, 
+          halfmawTracking: {desc: Você sai para rastrear sinais da Halfmaw no 
+            pântano e informar seu paradeiro. Isso pode ajudar a guilda numa 
+            caçada de verdade contra ela mais tarde., name: Rastreamento da 
+            Halfmaw}, lizardHunting: {desc: 'Você procura qualquer pista das muitas
+            espécies de lagarto que vivem nos arredores. Caçá-las não é perigoso,
+            mas certamente é tedioso.', name: Caça ao lagarto}, alligatorHunting: {
+          desc: 'Você atravessa o pântano armado com seu arco e flechas, pronto para
+            transformar jacarés nos seus mais novos acessórios e talvez ainda ganhar
+            umas cicatrizes maneiras.', name: Caça ao jacaré}, halfmawHunt: {
+            desc: 'Com arco e flechas em punho, você atravessa o pântano em busca
+            da lendária Halfmaw. Ela já derrotou muitos caçadores antes de você, mas
+            você espera que esse destino não o alcance e que você seja o predador,
+            não a presa.', name: Caçada à Halfmaw}}, wallisia: {ectoSlimeHunting: {
+          name: Caça a gosmas de ectoplasma, desc: 'De vez em quando, você vê os rastros
+            de ectoplasma dos fantasmas se juntarem e formarem gosmas irritantes.
+            Com seu arco de caça e algumas flechas, você pode ajudar a desestabilizá-las.'},
+        unicornHunting: {name: Caça ao unicórnio, desc: 'Você sente que eles estão
+            observando você com aqueles olhares ameaçadoramente impassíveis, os chifres
+            apontados e prontos para atacar. Você os esmagaria com uma pedra se pudesse,
+            mas seu arco de caça e suas flechas vão ter que servir.'}}, 
+        syrenthia: {driftNetHunting: {name: Caça com rede de deriva, desc: 'Você desembaraça
+            a enorme rede antes de colocá-la na água. Ela pode pegar peixes e outras
+            criaturas aquáticas às centenas, se os deuses do mar sorrirem para você.'}},
+      global: {birdhouseTrappingIntermediate: {desc: 'Você coloca isca na casinha
+            de pássaro, pronta para ser armada e capturar várias espécies de aves.
+            Depois, você prende a casinha numa árvore. Com certeza vai atrair as criaturas
+            aladas.', name: Armadilha de casinha de pássaro (intermediário)}, 
+          crabTracking: {name: Rastreamento de caranguejos, desc: 'Caminhando pela
+            praia, você procura pistas de caranguejos por perto. Eles deixam marcas
+            características na areia, mas, infelizmente, elas costumam ser apagadas
+            pelas marés.'}, boxTrapping: {desc: 'Você monta uma armadilha simples
+            com uma caixa. Quando um bichinho passa por baixo, ela cai sobre ele,
+            prendendo-o dentro da caixa.', name: Armadilha de caixa}, 
+          birdhouseTrappingBeginner: {desc: 'Você monta uma casinha de pássaro equipada
+            com uma armadilha, que deixa o pássaro entrar mas não sair.', name: 
+            Armadilha de casinha de pássaro (iniciante)}}}, misc: {
+        emergencySwimEscape: {desc: 'Você perdeu seu equipamento de mergulho e o ar
+          está acabando. Você precisa nadar até a margem o mais rápido possível, mas
+          sem entrar em pânico. Você sabe que, se subir rápido demais, pode sofrer
+          de doença descompressiva.', name: Fuga de emergência a nado}, gdte: {
+          swampEmergencySwimEscape: {name: Fuga de emergência a nado (pântano), 
+            desc: 'Você perdeu seu equipamento de mergulho e o ar está acabando. Você
+            precisa nadar até a margem o mais rápido possível, mas sem entrar em pânico.
+            Você sabe que, se subir rápido demais, pode sofrer de doença descompressiva.'},
+        swampEmergencyDarkEscape: {name: Fuga de emergência no escuro (pântano), 
+            desc: Você perdeu sua fonte de luz e vai ter que achar a saída no 
+            escuro. Você precisa ter cuidado ao sair e evitar quaisquer 
+            criaturas perigosas que possam estar à espreita nas sombras.}, 
+          ventureIntoTheBog: {name: Aventurar-se no brejo, desc: 'Você se aventura
+            nas névoas sombrias além de Granfiddich, tentando encontrar os pontos
+            de referência que reconhece de quando seguiu os morcegos, para entrar
+            no brejo.'}, ventureIntoTheWoods: {desc: 'Você se aventura nas névoas
+            sombrias além de Salsfirth, com uma densa rede de folhagens bloqueando
+            seu caminho para a mata.', name: Aventurar-se na mata}, 
+          ventureIntoTheHideout: {desc: 'Você se aventura nas névoas sombrias além
+            do Porto de Blackspell, com raízes grossas e até árvores atravessando
+            os charcos e bloqueando seu caminho até o esconderijo.', name: 
+            Aventurar-se no esconderijo}, runForYourLife: {desc: 'Você se sente claustrofóbico
+            enquanto a escuridão se fecha ao seu redor e sente que está sendo observado.
+            Você começa a correr pela sua vida, sem nenhum senso de direção.', 
+            name: Corra pela sua vida}}, wallisia: {repairwraithwaterBankRebuild: {
+          name: Consertar o banco, desc: 'Usando um pouco de ectoplasma e suas habilidades
+            de carpintaria, você conserta o essencial do banco para que ele volte
+            a funcionar.'}}, wrentmark: {emergencyDesertEscape: {desc: Você 
+            perdeu seu camelo e logo vai sucumbir às forças do deserto. Você vai
+            ter que sair deste ambiente hostil como der., name: Fuga de 
+            emergência do deserto}, twophointohHunt: {desc: 'Você percorre a área
+            aparentemente estéril em busca de criaturas estranhas e coisas perdidas
+            nas areias. Talvez você tenha sorte e encontre um tesouro para sua coleção.
+            Embora você preferisse encontrar uma dessas criaturas raras, pelo bem
+            da Guilda dos Aventureiros.', name: Caçada ao Twophointoh}}}, 
+      trinketry: {gdte: {antiqueMarketAssessor: {desc: 'O mercado de antiguidades
+            do Porto de Blackspell é agitado, e leva tempo para encontrar compradores
+            e vendedores para várias mercadorias. De vez em quando, você encontra
+            uma negociação lucrativa com uma gema ou item raro.', name: 
+            Avaliador do mercado de antiguidades}}}, tailoring: {jarvonia: {
+          sailRepairBeginner: {desc: 'Usando agulha e linha resistentes, você costura
+            com cuidado vários remendos de tecido para consertar as velas do barco.
+            Não vão ficar novinhas em folha, mas com certeza vão durar um bom tempo.',
+          name: Reparo de vela pequena}}, gdte: {sailRepairIntermediate: {name: 
+            Reparo de vela grande, desc: 'A vela grande já enfrentou umas tempestades
+            brabas e está cheia de furos. Você trabalha rápido e com precisão para
+            remendar os furos, deixando-a quase nova.'}}}}}

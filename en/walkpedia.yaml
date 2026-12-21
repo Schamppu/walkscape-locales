@@ -1,65 +1,6 @@
 singulars:
   pages:
-    home:
-      info:
-        title: WalkPedia
-        description: WalkPedia is your character's personal journal. Here you can keep track of your character's learned knowledge, stats, and navigate the game content with ease.
-        tabText: Home
-    itemList:
-      info:
-        title: Items
-        description: Items are objects that can be collected, used, or sold. They can be found in the world, bought from vendors, or crafted by players.
-        tabText: Item list
-    locationList:
-      info:
-        title: Locations
-        description: Locations are places in the world that can be visited. They provide services and activities for your character to engage with.
-        tabText: Location list
-    skillList:
-      info:
-        title: Skills
-        description: Skills are leveled up while doing activities related to the skill. They unlock you new content and make you more efficient.
-        tabText: Skill list
-    activityList:
-      info:
-        title: Activities
-        description: Activities are repeating tasks that can be done in the world by walking in real life. They are the main way to get items and level up your skills.
-        tabText: Activity list
-    serviceList:
-      info:
-        title: Services
-        description: Services provide you with benefits in a location. Most commonly they enable you to do crafting.
-        tabText: Service list
-    recipeList:
-      info:
-        title: Recipes
-        description: Recipes are the way to craft items yourself. They usually require materials and a service.
-        tabText: Recipe list
-    characterList:
-      info:
-        title: Characters
-        description: Characters are the people you can meet in the world. They can give you quests, sell you items, and more.
-        tabText: Character list
-    buildingList:
-      info:
-        title: Buildings
-        description: Buildings are structures in the world that commonly provide you with shops and services such as banking.
-        tabText: Building list
-    shopList:
-      info:
-        title: Shops
-        description: Shops are places where you can buy and sell items. They are usually found in buildings.
-        tabText: Shop list
-    petList:
-      info:
-        title: Pets
-        description: Pets hatch from eggs found while walking. Walk with them to see them grow, and summon one to gain its attributes and abilities.
-        tabText: Pet list
     keywordList:
-      info:
-        title: Keywords
-        description: Keywords are used on many items, locations, services and activities. You can easily check from here for instance which items count as light sources.
-        tabText: Keyword list
       phrases:
         relatedToGear: 'Gear keywords'
         relatedToTools: 'Tool keywords'
@@ -80,24 +21,10 @@ singulars:
         referencedByBlueprints: 'Blueprints with this keyword'
         referencedByActivities: 'Activities with this keyword'
   contentPages:
-    item:
-      info:
-        title: Item <object id="{obj}">
     skill:
       info:
-        level: 'Level'
         xp: 'XP'
-        xpToNext: 'XP to next level'
-        xpTo99: 'XP to level 99'
-        stepsWalked: 'Steps walked'
-        ofTotalSteps: '% of total steps'
-        nextUnlock: 'Next unlock'
-        lastUnlock: 'Last unlock'
-        unlocks: All unlocks
-        unlocksDesc: See what content is unlocked by leveling up this skill.
-        fromLevelToLevel: 'From level <c>{from}</c> to level <c>{to}</c>'
         guide: Guide
-        statistics: Statistics
       guides:
         agility: >
           <object id="agility" /> is a utility skill that is essential for travel.
@@ -238,53 +165,10 @@ singulars:
       story: Story
       combat: Combat
     activity:
-      stepsWalked: Steps walked
       actionsCompleted: Actions completed
       rewardRolls: Reward rolls
-      stepsRequired: Steps required
-      maxWorkEfficiency: Max work efficiency
-      cosmeticsAvailable: Cosmetics left
-      petEggsAvailable: New pets left
-      xpGained: XP gained
-      level: LVL
-      each: each
-      stepsToLevelUp: 'Steps to level up:'
-      stepsTo99: 'Steps to level 99:'
-      itemsGained: Items gained
-      availableLocations: Available locations
-    item:
-      found: Found
-      inInventory: In inventory
-      inBank: In bank
-      fromActivites: From activities
-      fromChests: From chests
-      fromCrafting: From crafting
-      dropped: Dropped
-      opened: Opened
-      sold: Sold
-      purchased: Purchased
-      fromRewards: From rewards
-      fromSpecial: From special finds
-      receivedInTrades: Received in trades
-      givenInTrades: Given in trades
-      itemsGained: Items gained
-      abilities: Abilities
-      attributes: Attributes
-      notCrafted: (Not crafted)
-      requirements: Requirements
-      activitySources: Activity sources
-      chestSources: Chest sources
-      craftingSources: Crafting sources
     location:
       realm: Realm
-      activities: Activities
-    common:
-      unknown: This content is still unknown to your character. Keep exploring to see its full details!
-      rumors: Known rumours
-    keyword:
-      requiresThisKeyword: 'Content that require this keyword'
-    loading:
-      loading: Loading WalkPedia data...
     pet:
       eggsFound: Eggs found
       timesHatched: Times hatched
@@ -299,22 +183,6 @@ singulars:
       noRareOwned: You don't own a rare pet of this kind.
       noSources: No known source
       hatchesInto: Hatches into
-    recipe:
-      timesCrafted: Times crafted
-      itemsMade: Items made
-      stepsPerCraft: Steps per craft
-      xpPerCraft: XP per craft
-      materials: Materials
-      result: Result
-      qualitiesMade: Qualities made
-      craftingRequirements: Crafting requirements
-      requirementsToCraft: "The following must be met to craft <c>{name}</c>:"
-      whereToCraft: Where to craft
-      craftAnywhere: Needs no service, so it can be crafted anywhere.
-      or: or
-      usedIn: Used in
-    service:
-      requirementsToUse: "The following must be met to use <c>{name}</c>:"
 maps:
   phrases:
     item:
@@ -332,36 +200,5 @@ maps:
         "cosmeticDrop": Cosmetic drops
         "quest": Quest items
         "artifact": Artifacts
-  dataTypes:
-    "item": Item
-    "activity": Activity
-    "location": Location
-    "service": Service
-    "recipe": Recipe
-    "route": Travelling route
-    "achievement": Achievement
-plurals:
-  skillUnlocks:
-    itemRequirementsMet:
-      zero: '-'
-      one: '<c>{}</c> item requirement met'
-      two: '<c>{}</c> item requirements met'
-      few: '-'
-      many: '-'
-      other: '<c>{}</c> item requirements met'
-    recipeRequirementsMet:
-      zero: '-'
-      one: '<c>{}</c> recipe requirement met'
-      two: '<c>{}</c> recipe requirements met'
-      few: '-'
-      many: '-'
-      other: '<c>{}</c> recipe requirements met'
-    activityRequirementsMet:
-      zero: '-'
-      one: '<c>{}</c> activity requirement met'
-      two: '<c>{}</c> activity requirements met'
-      few: '-'
-      many: '-'
-      other: '<c>{}</c> activity requirements met'
 
       

@@ -1,14 +1,210 @@
 {"singulars": {"skilling": {"chestFind": {"whileMainSkill": {"name": "Riquezas inesperadas",
-"text": "<stat s=\"chestFind\"/> enquanto <supp k=\"skill\"/>"}, "whileTraveling": {
-"name": "Encontros fortuitos", "text": "<stat s=\"chestFind\"/> enquanto viaja"}},
-"craftingOutcome": {"whileMainSkill": {"text": "<stat s=\"craftingOutcome\"/> enquanto
-<supp k=\"skill\"/>"}}, "doubleAction": {"whileMainSkill": {"text": "<stat s=\"doubleAction\"\
-/> enquanto <supp k=\"skill\"/>"}}, "fineMaterialFind": {"whileMainSkill": {"text": "<stat
-s=\"fineMaterialFind\"/> enquanto <supp k=\"skill\"/>"}}, "noMaterialsConsumed": {
-"whileMainSkill": {"text": "<stat s=\"noMaterialsConsumed\"/> enquanto <supp k=\"\
-skill\"/>"}, "whileTraveling": {"text": "<stat s=\"noMaterialsConsumed\"/> enquanto
-viaja"}}, "skillLevel": {"global": {"text": "<stat s=\"skillLevel\"/> nível"}, "whileMainSkill": {
-"text": "<stat s=\"skillLevel\"/> nível enquanto <supp k=\"skill\"/>"}, "whileTraveling": {
-"text": "<stat s=\"skillLevel\"/> nível enquanto viaja"}}}, "special": {"findGems": {
-"whileMining": {"text": "<stat s=\"findGems\">chance de encontrar gemas</stat> enquanto
-<supp k=\"skill\"/>"}}}}}
+          "text": "<stat s=\"chestFind\"/> enquanto <supp k=\"skill\"/>"}, "whileTraveling": {
+          "name": "Encontros fortuitos", "text": "<stat s=\"chestFind\"/> enquanto
+            viaja"}, global: {text: <stat s="chestFind"/> global}, 
+          whenAchievementPoints: {text: <stat s="chestFind"/> global quando 
+            <supp k="achievementPoints"/>}, whileMainSkillAndRealm: {text: <stat
+            s="chestFind"/> durante <supp k="skill"/> em <supp k="realm"/>.}, 
+          whileMainSkillAndLocationKeyword: {text: <stat s="chestFind"/> durante
+            <supp k="skill"/> em local <supp k="keyword"/>.}, 
+          whenKeywordSetBonus: {text: <stat s="chestFind"/> global se estiver 
+            usando pelo menos <supp k="quantity"/> itens <supp k="keyword"/>.}, 
+          whileSkillGroup: {text: <stat s="chestFind"/> em qualquer habilidade 
+            de <supp k="skillGroup"/>.}, whileLocationKeyword: {text: <stat 
+            s="chestFind"/> global em local <supp k="keyword"/>.}, whileRealm: {
+            text: <stat s="chestFind"/> em <supp k="realm"/>}}, "craftingOutcome": {
+        "whileMainSkill": {"text": "<stat s=\"craftingOutcome\"/> enquanto <supp k=\"\
+            skill\"/>"}, whenKeywordSetBonus: {text: <stat s="craftingOutcome"/>
+            global se estiver usando pelo menos <supp k="quantity"/> itens <supp
+            k="keyword"/>.}, whileMainSkillAndLocationKeyword: {text: <stat 
+            s="craftingOutcome"/> durante <supp k="skill"/> em local <supp 
+            k="keyword"/>.}, global: {text: <stat s="craftingOutcome"/> global}, 
+          whileMainSkillAndRealm: {text: <stat s="craftingOutcome"/> durante 
+            <supp k="skill"/> em <supp k="realm"/>.}, whileRealm: {text: <stat 
+            s="craftingOutcome"/> em <supp k="realm"/>}, whileLocationKeyword: {
+            text: <stat s="craftingOutcome"/> global em local <supp 
+            k="keyword"/>.}}, "doubleAction": {"whileMainSkill": {"text": "<stat s=\"\
+            doubleAction\"/> enquanto <supp k=\"skill\"/>"}, 
+          whileMainSkillAndRealm: {text: <stat s="doubleAction"/> durante <supp 
+            k="skill"/> em <supp k="realm"/>.}, whileRealm: {text: <stat 
+            s="doubleAction"/> global em <supp k="realm"/>}, 
+          whileLocationKeyword: {text: <stat s="doubleAction"/> global em local 
+            <supp k="keyword"/>.}, whenKeywordSetBonus: {text: <stat 
+            s="doubleAction"/> global se estiver usando pelo menos <supp 
+            k="quantity"/> itens <supp k="keyword"/>.}, whileTraveling: {text: 
+            <stat s="doubleAction"/> ao viajar}, global: {text: <stat 
+            s="doubleAction"/> global}, whileTravelingAndRealm: {text: <stat 
+            s="doubleAction"/> ao viajar e em <supp k="realm"/>}, 
+          whileSkillGroup: {text: <stat s="doubleAction"/> em qualquer 
+            habilidade de <supp k="skillGroup"/>.}, 
+          whileMainSkillAndLocationKeyword: {text: <stat s="doubleAction"/> 
+            durante <supp k="skill"/> em local <supp k="keyword"/>.}}, "fineMaterialFind": {
+        "whileMainSkill": {"text": "<stat s=\"fineMaterialFind\"/> enquanto <supp
+            k=\"skill\"/>"}, whileMainSkillAndRealm: {text: <stat 
+            s="fineMaterialFind"/> durante <supp k="skill"/> em <supp 
+            k="realm"/>.}, global: {text: <stat s="fineMaterialFind"/> global}, 
+          whileLocationKeyword: {text: <stat s="fineMaterialFind"/> global em 
+            local <supp k="keyword"/>.}, whileRealm: {text: <stat 
+            s="fineMaterialFind"/> em <supp k="realm"/>}, whenAchievementPoints: {
+          text: <stat s="fineMaterialFind"/> global quando <supp 
+            k="achievementPoints"/>}, whileSkillGroup: {text: <stat 
+            s="fineMaterialFind"/> em qualquer habilidade de <supp 
+            k="skillGroup"/>.}, whenKeywordSetBonus: {text: <stat 
+            s="fineMaterialFind"/> global se estiver usando pelo menos <supp 
+            k="quantity"/> itens <supp k="keyword"/>.}, 
+          whileMainSkillAndLocationKeyword: {text: <stat s="fineMaterialFind"/> 
+            durante <supp k="skill"/> em local <supp k="keyword"/>.}}, "noMaterialsConsumed": {
+        "whileMainSkill": {"text": "<stat s=\"noMaterialsConsumed\"/> enquanto <supp
+            k=\"skill\"/>"}, "whileTraveling": {"text": "<stat s=\"noMaterialsConsumed\"\
+            /> enquanto viaja"}, whileMainSkillAndLocationKeyword: {text: <stat 
+            s="noMaterialsConsumed"/> durante <supp k="skill"/> em local <supp 
+            k="keyword"/>.}, whileSkillGroup: {text: <stat 
+            s="noMaterialsConsumed"/> em qualquer habilidade de <supp 
+            k="skillGroup"/>.}, global: {text: <stat s="noMaterialsConsumed"/> 
+            global}, whileMainSkillAndRealm: {text: <stat 
+            s="noMaterialsConsumed"/> durante <supp k="skill"/> em <supp 
+            k="realm"/>.}, whileLocationKeyword: {text: <stat 
+            s="noMaterialsConsumed"/> global em local <supp k="keyword"/>.}}, "skillLevel": {
+        "global": {"text": "<stat s=\"skillLevel\"/> nível"}, "whileMainSkill": {
+          "text": "<stat s=\"skillLevel\"/> nível enquanto <supp k=\"skill\"/>"},
+        "whileTraveling": {"text": "<stat s=\"skillLevel\"/> nível enquanto viaja"}},
+      workEfficiency: {global: {text: <stat s="workEfficiency"/> global}, 
+          whileRealm: {text: <stat s="workEfficiency"/> global em <supp 
+            k="realm"/>}, whileMainSkill: {text: <stat s="workEfficiency"/> 
+            durante <supp k="skill"/>}, whileTraveling: {text: <stat 
+            s="workEfficiency"/> ao viajar}, whileRealmAndTraveling: {text: 
+            <stat s="workEfficiency"/> ao viajar em <supp k="realm"/>}, 
+          whileRealmAndMainSkill: {text: <stat s="workEfficiency"/> durante 
+            <supp k="skill"/> em <supp k="realm"/>}, whileMainSkillAndRealm: {
+            text: <stat s="workEfficiency"/> durante <supp k="skill"/> em <supp 
+            k="realm"/>.}, whenKeywordSetBonus: {text: <stat 
+            s="workEfficiency"/> global se estiver usando pelo menos <supp 
+            k="quantity"/> itens <supp k="keyword"/>.}, 
+          whileMainSkillAndLocationKeyword: {text: <stat s="workEfficiency"/> 
+            durante <supp k="skill"/> em local <supp k="keyword"/>.}, 
+          whileHistoryData: {text: <stat s="workEfficiency"/> global enquanto 
+            <supp k="historyData"/>.}, whileLocationKeyword: {text: <stat 
+            s="workEfficiency"/> global em local <supp k="keyword"/>.}, 
+          whileSkillGroup: {text: <stat s="workEfficiency"/> em qualquer 
+            habilidade de <supp k="skillGroup"/>.}}, doubleRewards: {global: {
+            text: <stat s="doubleRewards"/> global}, whenAchievementPoints: {
+            text: <stat s="doubleRewards"/> global quando <supp 
+            k="achievementPoints"/>}, whileMainSkill: {text: <stat 
+            s="doubleRewards"/> durante <supp k="skill"/>}, whileRealm: {text: 
+            <stat s="doubleRewards"/> global em <supp k="realm"/>}, 
+          whenKeywordSetBonus: {text: <stat s="doubleRewards"/> global se 
+            estiver usando pelo menos <supp k="quantity"/> itens <supp 
+            k="keyword"/>.}, whileMainSkillAndLocationKeyword: {text: <stat 
+            s="doubleRewards"/> durante <supp k="skill"/> em local <supp 
+            k="keyword"/>.}, whileLocationKeyword: {text: <stat 
+            s="doubleRewards"/> global em local <supp k="keyword"/>.}, 
+          whileMainSkillAndRealm: {text: <stat s="doubleRewards"/> durante <supp
+            k="skill"/> em <supp k="realm"/>.}, whileActivity: {text: <stat 
+            s="doubleRewards"/> global ao fazer <supp k="activityType"/>.}, 
+          whileSkillGroup: {text: <stat s="doubleRewards"/> em qualquer 
+            habilidade de <supp k="skillGroup"/>.}}, experience: {global: {text: 
+            <stat s="bonusExperience"/> global}, whileMainSkill: {text: <stat 
+            s="bonusExperience"/> durante <supp k="skill"/>}, 
+          whileLocationKeyword: {text: <stat s="bonusExperience"/> global em 
+            local <supp k="keyword"/>.}, whileTraveling: {text: <stat 
+            s="bonusExperience"/> ao viajar}, whileMainSkillAndRealm: {text: 
+            <stat s="bonusExperience"/> durante <supp k="skill"/> em <supp 
+            k="realm"/>.}, whileRealm: {text: <stat s="bonusExperience"/> global
+            em <supp k="realm"/>}, whileMainSkillAndLocationKeyword: {text: 
+            <stat s="bonusExperience"/> durante <supp k="skill"/> em local <supp
+            k="keyword"/>.}, globalSkillXp: {text: <stat s="bonusExperience"/> 
+            global para <supp k="skill"/>}, whileSkillGroup: {text: <stat 
+            s="bonusExperience"/> em qualquer habilidade de <supp 
+            k="skillGroup"/>.}}, rollSpecialTable: {global: {text: <stat 
+            s="rollSpecialTable"/>}, whileMainSkill: {text: <stat 
+            s="rollSpecialTable"/> durante <supp k="skill"/>}}, stepsRequired: {
+          whileMainSkill: {text: <stat s="stepsRequired"/> durante <supp 
+            k="skill"/>}, global: {text: <stat s="stepsRequired"/> global}, 
+          whileMainSkillAndRealm: {text: <stat s="stepsRequired"/> durante <supp
+            k="skill"/> em <supp k="realm"/>.}, whileSkillGroup: {text: <stat 
+            s="stepsRequired"/> em qualquer habilidade de <supp 
+            k="skillGroup"/>.}, whileMainSkillAndLocationKeyword: {text: <stat 
+            s="stepsRequired"/> durante <supp k="skill"/> em local <supp 
+            k="keyword"/>.}, whileLocationKeyword: {text: <stat 
+            s="stepsRequired"/> global em local <supp k="keyword"/>.}, 
+          whenKeywordSetBonus: {text: <stat s="stepsRequired"/> global se 
+            estiver usando pelo menos <supp k="quantity"/> itens <supp 
+            k="keyword"/>.}, whileTraveling: {text: <stat s="stepsRequired"/> ao
+            viajar}, whileRealm: {text: <stat s="stepsRequired"/> global em 
+            <supp k="realm"/>}}, travelingDistance: {whileTraveling: {text: 
+            <stat s="travelingDistance"/>}}, inventorySpace: {global: {text: 
+            <stat s="inventorySpace"/>}}, fineMaterialOutcome: {whileMainSkill: {
+          text: <stat s="fineMaterialOutcome"/> durante <supp k="skill"/>}, 
+          whileTraveling: {text: <stat s="fineMaterialOutcome"/> ao viajar}, 
+          global: {text: <stat s="fineMaterialOutcome"/> global}, 
+          whileSkillGroup: {text: <stat s="fineMaterialOutcome"/> em qualquer 
+            habilidade de <supp k="skillGroup"/>.}, 
+          whileMainSkillAndLocationKeyword: {text: <stat 
+            s="fineMaterialOutcome"/> durante <supp k="skill"/> em local <supp 
+            k="keyword"/>.}, whileMainSkillAndRealm: {text: <stat 
+            s="fineMaterialOutcome"/> durante <supp k="skill"/> em <supp 
+            k="realm"/>.}, whileLocationKeyword: {text: <stat 
+            s="fineMaterialOutcome"/> global em local <supp k="keyword"/>.}}}, "special": {
+      "findGems": {"whileMining": {"text": "<stat s=\"findGems\">chance de encontrar
+            gemas</stat> enquanto <supp k=\"skill\"/>"}, 
+          whileMainSkillAndLocationKeyword: {text: <stat s="findGems">chance de 
+            encontrar ninhos de pássaro</stat> durante <supp k="skill"/> em 
+            local <supp k="keyword"/>.}}, findBirdNests: {whileWoodcutting: {
+            text: <stat s="findBirdNests">chance de encontrar ninhos de 
+            pássaro</stat> durante <supp k="skill"/>}, 
+          whileMainSkillAndLocationKeyword: {text: <stat 
+            s="findBirdNests">chance de encontrar ninhos de pássaro</stat> 
+            durante <supp k="skill"/> em local <supp k="keyword"/>.}}, 
+        findCollectibles: {whileMainSkillAndLocationKeyword: {text: <stat 
+            s="findCollectibles"/> durante <supp k="skill"/> em local <supp 
+            k="keyword"/>.}, whenKeywordSetBonus: {text: <stat 
+            s="findCollectibles">chance de encontrar colecionáveis</stat> global
+            se estiver usando pelo menos <supp k="quantity"/> itens <supp 
+            k="keyword"/>.}, whileMainSkill: {text: <stat s="findCollectibles"/>
+            durante <supp k="skill"/>}, whileMainSkillAndRealm: {text: <stat 
+            s="workEfficiency"/> durante <supp k="skill"/> em <supp k="realm"/>.},
+        whileSkillGroup: {text: <stat s="findCollectibles"/> em qualquer 
+            habilidade de <supp k="skillGroup"/>.}, global: {text: <stat 
+            s="findCollectibles">chance de encontrar colecionáveis</stat> global},
+        whileLocationKeyword: {text: <stat s="findCollectibles"/> global em 
+            local <supp k="keyword"/>.}, whenAchievementPoints: {text: <stat 
+            s="findCollectibles">chance de encontrar colecionáveis</stat> global
+            quando <supp k="achievementPoints"/>}}, swapItem: {global: {text: '{from}
+            que você encontrar vira {to}'}, whileMainSkill: {text: '{from} vira {to}
+            durante <supp k="skill"/>'}, toExperience: {text: '{from} que você encontrar
+            vira {xp} de experiência em {skill}'}, toExperienceFromEffort: {text: '{from}
+            que você encontrar vira experiência em {skill}'}, toTables: {text: '{from}
+            que você encontrar vira um achado especial'}}, swapItemNotes: {
+          nonFine: {text: Apenas materiais não-<itemTag tag="fine"/> são 
+            convertidos.}}, doubleItem: {global: {text: 'Chance de encontrar {items}
+            em dobro'}, whileMainSkill: {text: 'Chance de encontrar {items} em dobro
+            durante <supp k="skill"/>'}}, dropAsFine: {global: {text: '{items} que
+            você encontrar podem ser finos'}, whileMainSkill: {text: '{items} que
+            você encontrar podem ser finos durante <supp k="skill"/>'}}, 
+        countsAsService: {global: {text: 'Conta como {services} em qualquer lugar'}}},
+    custom: {gainAdventurersGuildToken: {text: Chance de encontrar <hl>1</hl> 
+          <object 
+          id="item-adventurer's_guild_token-dad84ad7-050a-4ec2-9bc7-7f2dae5c4a08"
+          />}, gainZeroToTenMoney: {text: Chance de encontrar <hl>1</hl> a 
+          <hl>10</hl> moedas de ouro}, rollGemPouchTable: {text: Chance de 
+          encontrar <hl>1</hl> <object id="rough_gem" />}, gainCoinPouch: {text: 
+          Chance de encontrar <hl>1</hl> <object 
+          id="item-coin_pouch-6bd55382-c174-46dd-a559-11c97335f479" />}, 
+        findFishingBait: {text: Chance de encontrar <hl>1</hl> isca de pesca}, 
+        gainOneMoney: {text: Chance de encontrar <hl>1</hl> moedas de ouro}, 
+        findCrustacean: {text: Chance de encontrar <hl>1</hl> <object 
+          id="crustacean" />}, trashTable: {text: Chance de encontrar <hl>1</hl>
+          tranqueira aleatória}, findBirdNest: {text: Chance de encontrar 
+          <hl>1</hl> <object 
+          id="item-bird_nest-c459d244-4ef3-41c1-a911-01e18efaeec1" />}, 
+        findFiberPlant: {text: Chance de encontrar <hl>1</hl> <object 
+          id="fibrousPlant" /> básico}, gainSeashells: {text: Chance de 
+          encontrar <hl>1</hl> a <hl>10</hl> <object 
+          id="item-sea_shell-cca66264-23a4-4c86-96f5-eb9ff16abf36" />}, 
+        findTreasureChest: {text: Chance de encontrar <hl>1</hl> <object 
+          id="skillingChest" />}, findGoldNugget: {text: Chance de encontrar 
+          <hl>1</hl> <object 
+          id="item-gold_ore-549788bf-8087-4d66-aed2-5bd75078625f" />}, findEcto: {
+        text: Chance de encontrar <hl>1</hl> <object 
+          id="c7a75c46-f140-4116-b0b6-f74e5d763ef5" />}, bonusXPToForaging: {
+          text: experiência de <skill skill="foraging" /> em qualquer ação}}}}
