@@ -17,6 +17,18 @@ singulars:
         block: Bloquear usuário
       changeRole: Mudar permissão
       unblock: Desbloquear usuário
+    confirmDescription:
+      removeFriend: Tem certeza de que quer desfazer a amizade?
+      changeRole: Tem certeza de que quer tornar <hl>{characterName}</hl> 
+        <hl>{partyRole}</hl>?
+      leaveParty: Tem certeza de que quer sair do grupo?
+      cancelInvite: Tem certeza de que quer cancelar este convite de amizade?
+      leaveAndDestroyParty: Tem certeza de que quer sair e desfazer o grupo? 
+        Esta ação não pode ser desfeita.
+      inviteResponse:
+        block: Tem certeza de que quer bloquear este usuário? Usuários 
+          bloqueados não podem mais enviar convites de amizade para você.
+      unblock: Tem certeza de que quer desbloquear este usuário?
   relationship:
     friends: Vocês são amigos
     blocked: Você bloqueou esse usuário
@@ -29,9 +41,28 @@ singulars:
       owner: Dono
   party:
     manage: Gerenciar
+    role: Cargo
   createParty:
     input:
       partyName: Nome do grupo
+      catchphrase: Lema
+      catchphraseHint: Lema (opcional)
+    rules:
+      mayContain: '<bp />Pode conter: {list}'
+      noTrailingSpaces: <bp />Não pode começar nem terminar com espaço
+  trading:
+    actions:
+      buttonLabels:
+        inviteToTrade: Convidar para troca
+        goToTrades: Ir para as trocas
+    status:
+      currentlyTrading: Trocando com este jogador no momento
+      invitePendingTo: Convite pendente para este personagem
+      invitePendingFrom: Convite pendente deste personagem
+    phrases:
+      title: Trocas
+  status:
+    loadingInvites: Verificando convites...
 plurals:
   createParty:
     rules:
@@ -40,8 +71,12 @@ plurals:
         two: '-'
         few: '-'
         many: '-'
+        other: <bp />Pelo menos {} caracteres
+        one: <bp />Pelo menos {} caractere
       maxChar:
         zero: '-'
         two: '-'
         few: '-'
         many: '-'
+        one: <bp />No máximo {} caractere
+        other: <bp />No máximo {} caracteres
