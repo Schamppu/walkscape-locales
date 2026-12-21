@@ -1,1 +1,644 @@
-{}
+singulars:
+  info:
+    netEarnings: |-
+      <c>Ganho líquido</c> é a sua riqueza gerada menos a sua riqueza gasta: o quanto o próprio ato de jogar deixou você mais rico.
+
+      Trocas e correio nunca contam.
+    wealthSpent: |-
+      <c>Riqueza gasta</c> é o valor em moedas que as suas ações consumiram: materiais gastos na fabricação, comida consumida, itens que você descartou e o que pagou a mais por um item além do que ele vale. O ganho líquido é a riqueza gerada menos a riqueza gasta.
+
+      Trocas e correio nunca contam, então dar itens não a aumenta.
+    tradeBalance: |-
+      <c>Saldo de trocas</c> é o que as trocas com outros jogadores acrescentaram à sua riqueza, pelos preços de hoje: os itens e moedas que você recebeu menos os que deu. Itens que voltaram pelo mesmo caminho se anulam, então um empréstimo devolvido não conta nada.
+
+      Ele faz parte da sua riqueza total, mas nunca da sua riqueza gerada, e fica negativo quando você deu mais do que recebeu.
+    claimCosmeticDrop: Resgatar um item cosmético <c>o consome</c> e desbloqueia
+      permanentemente o cosmético para o seu personagem, para você usá-lo pelo 
+      guarda-roupa. Não é possível desfazer, e um cosmético que você já 
+      desbloqueou não vai cair de novo.
+    bankUsage: |-
+      Manter pressionados os botões de depositar ou retirar deposita ou retira até <c i=0>1000</c> itens de uma vez. Você pode usar a busca do banco para encontrar itens rapidamente. Dá para buscar por <c i=0>nome, palavras-chave, habilidades ou espaços</c>.
+
+      <c i=0>Seu banco tem espaço ilimitado!</c>
+
+      Você também pode usar a opção <icon i="Favorited"/> <c i=1>Favoritos</c> para mostrar só os seus itens favoritos.
+    swapToTablesSources: 'Este atributo converte estes itens em um achado especial
+      quando você os encontra:'
+    swapToXpSources: 'Este atributo converte estes itens em experiência quando você
+      os encontra:'
+    wealthEarned: |-
+      <c>Riqueza gerada</c> é o valor em moedas que você criou jogando: coletando materiais, fabricando itens, saqueando baús e vendendo para lojas. Ela só aumenta.
+
+      Trocas e correio nunca contam, então emprestar ou presentear itens não a aumenta.
+    claimPet: Depois de resgatar o seu mascote, ele será adicionado aos seus 
+      mascotes, e você poderá chocá-lo e invocá-lo a qualquer momento. Não é 
+      possível trocar mascotes resgatados, pois eles ficam <c>vinculados ao seu 
+      personagem</c>.
+    claimBlueprint: Resgatar um projeto <c>o consome</c> e desbloqueia 
+      permanentemente as receitas que ele ensina. Não é possível desfazer.
+    inventoryUsage: |
+      Manter pressionada uma pilha de itens <c i=0>abre o modo de seleção múltipla</c>, que permite selecionar várias pilhas de uma vez para descartar ou depositar.
+
+      O botão <c i=0>Opções</c>, embaixo, permite mudar a forma como as pilhas de itens são exibidas.
+
+      <bp/><icon i="Deposit"/> <hl>Tudo</hl>: deposita todos os itens do inventário no banco, se houver um disponível no seu local.
+
+      <bp/><icon i="Bank small"/> <hl>Banco</hl>: abre o seu banco e permite fazer depósitos ou retiradas, se estiverem disponíveis no seu local.
+
+      <bp/><icon i="Sort"/> <hl>Ordenar</hl>: ordena o seu inventário.
+    swapXpFromEffort: 'Este atributo converte itens em experiência. Veja o que você
+      ganha com cada item:'
+    lockFavoriteItem: |-
+      <icon i="Favorited"/> <c i=0>Favorito</c>: você não pode descartar nem vender este item. Ainda pode usá-lo para fabricar e em outras ações; ao entregá-lo num trabalho, o jogo pergunta antes.
+
+      <icon i="Locked"/> <c i=1>Bloquear</c>: você não pode vender, descartar nem depositar este item enquanto ele estiver bloqueado, e ele nunca é entregue num trabalho. Ainda pode usá-lo para fabricar e em outras ações.
+
+      Bloquear ou favoritar um item vale para todos os itens iguais no seu inventário e no banco. Você também pode desbloquear ou desfavoritar itens pelo inventário ou pelo banco.
+    worldMapIcons: |-
+      <image id="bank"/> <hl>Banco</hl>: deposite e retire itens no banco.
+
+      <image id="deposit"/> <hl>Caixa de depósito</hl>: como acima, mas só dá para depositar.
+
+      <image id="store"/> <hl>Loja</hl>: compre e venda coisas!
+
+      <image id="mysteriousMerchant"/> <hl>Mercador Misterioso</hl>: um fino fornecedor de mercadorias exóticas.
+
+      <image id="jobBoard"/> <hl>Quadro de trabalhos</hl>: trabalhos semanais para caminhantes em busca de recompensas e reputação.
+
+      <image id="barber"/> <hl>Barbeiro</hl> e <image id="wardrobe"/> <hl>Guarda-roupa</hl>: mude a sua aparência.
+
+      <image id="forge"/> <image id="kitchen"/><image id="workshop"/> <image id="sawmill"/><image id="loom"/> <image id="trinketry"/> <hl>Estações de fabricação</hl>: fabrique receitas de metalurgia, culinária, artesanato, carpintaria, alfaiataria e quinquilharias.
+
+      A cor da borda de um ícone mostra o nível do serviço: <image id="forge"/> <serviceTier tier="basic"/> ou <image id="forgeAdvanced"/> <serviceTier tier="advanced"/>.
+
+      <icon path="assets/icons/location_badges/unexplored_badge.png" size="16"/> <hl>Inexplorado</hl>: você ainda não visitou este local.
+
+      <icon path="assets/icons/location_badges/rumor_badge.png" size="16"/> <hl>Rumor</hl>: você ouviu rumores sobre este local.
+    swapToItemSources: 'Este atributo converte estes itens quando você os encontra:'
+    attributeTypes: |
+      <bp/><icon i="Gear alt"/>  <c i=0>Equipamento equipado</c>: atributos do equipamento que está equipado.
+
+      <bp/><icon i="Tools alt"/>  <c i=1>Ferramentas equipadas</c>: atributos das ferramentas que estão equipadas.
+
+      <bp/><icon i="Collectible"/>  <c i=2>Colecionáveis</c>: atributos permanentes dos colecionáveis.
+
+      <bp/><icon i="Dev services"/>  <c i=3>Serviços</c>: atributos dos serviços do seu local atual.
+
+      <bp/><icon i="Pets"/>  <c i=4>Mascotes</c>: atributos do seu mascote invocado.
+
+      <bp/><icon i="Fine material"/>  <c i=5>Bônus de insumo fino</c>: bônus por usar materiais finos.
+
+      <bp/><icon i="Material"/>  <c i=6>Insumo de material</c>: atributos dos materiais de insumo selecionados para uma atividade.
+
+      <bp/><icon i="Consumables"/>  <c i=7>Consumíveis</c>: atributos dos consumíveis que estão sendo consumidos.
+
+      <bp/><icon i="Level up"/>  <c i=8>Nível de habilidade</c>: atributos do seu nível de habilidade (por exemplo, estar acima do nível exigido).
+
+      <bp/><icon i="Abilities"/>  <c i=9>Habilidades</c>: atributos das suas habilidades.
+
+      <bp/><icon i="Player effect"/>  <c i=10>Efeitos ativos</c>: atributos dos efeitos ativos no momento.
+    inventoryFull: Seu inventário está cheio! Em todas as atividades, exceto 
+      viajar, estar sobrecarregado deixa as suas ações mais lentas. Você pode ir
+      ao banco guardar itens ou descartar alguns itens do inventário para abrir 
+      espaço.
+    mailbox: Na sua caixa de correio, você pode resgatar os itens que recebe de 
+      eventos, de trocas com outros jogadores e assim por diante.
+    trading: |
+      Veja todas as trocas ativas e o status delas.
+      <bp/> As trocas podem ser feitas de qualquer lugar, usando os itens do seu <icon i="Bank small"/> Banco. Os itens adicionados à troca saem do seu banco, e os itens retirados da troca voltam para lá.
+      <bp/>As trocas começam selecionando um personagem na página <socialPage /> e enviando a ele um <c>convite de troca</c>.
+      <bp/> Uma troca é concluída quando os dois participantes <icon i="Accept small"/> aceitam as ofertas na mesa. Qualquer mudança feita pela outra parte exige que você aceite de novo.
+      <bp/> Os itens de uma troca <icon i="Accept small"/> concluída ou <icon i="Cross small"/> recusada são enviados para a sua <icon i="Mailbox general"/> caixa de correio.
+      <bp/> Você só pode ter uma troca ativa com cada personagem por vez.
+      <bp/> Visite o nosso <a href="https://discord.gg/Kk6VecJFEk" c="lightPurple">Discord</a> para ajudar nas negociações do que você quer comprar ou vender.
+  guides:
+    gettingStarted:
+      title: Primeiros passos
+      intro: WalkScape se joga caminhando. Você escolhe uma <action 
+        id="activity">atividade</action> para o seu personagem, e os passos que 
+        você dá na vida real concluem as ações dela. Estes primeiros passos 
+        colocam você em movimento.
+      stepsTitle: Primeiros passos
+      step3: Você pode fabricar qualquer ferramenta básica com o que coletar, ou
+        pegar materiais grátis na Cabana do Herbert. Fabricar ferramentas 
+        básicas não exige <action id="guide/crafting">serviços</action>.
+      step2: Escolha uma das atividades disponíveis em <location 
+        id="location-disenchanted_forest-bbaede29-74fb-4536-9c08-0693ffb0267d"/>
+        e comece a caminhar. Para <skill skill="woodcutting"/>, por exemplo, 
+        você precisa equipar um machado para poder começar.
+      tip: Os passos que você dá sem nenhuma atividade escolhida ficam como 
+        passos guardados, até o seu limite de passos guardados.
+      step1: Na página do local, visite a <action 
+        id="building/building-helpful_herbert's_hut-0ed43eaa-cf25-4452-b915-c07e4f4eac86">Cabana
+        de Herbert Prestativo</action> e toque em <hl>Orientação</hl> para pedir
+        ajuda. Ele tem um presente para você começar.
+      step4: Quando se sentir pronto, toque no minimapa para abrir o mapa-múndi 
+        e <action id="guide/travelling">viaje</action> para o próximo lugar que 
+        quiser explorar!
+      summary: Como começar a jogar?
+    steps:
+      title: Como os passos são contados
+      intro: O jogo lê os seus passos do celular ou de um relógio inteligente 
+        compatível e os transforma em <action 
+        id="guide/activities">ações</action> quando você abre o jogo.
+      sourceAppleText: O seu relógio sincroniza com o Apple Health de tempos em 
+        tempos, então os passos podem chegar atrasados.
+      sourceWatchText: Lê os passos que o seu relógio sincroniza com o Apple 
+        Health. Alguns relógios precisam de outro aplicativo para 
+        sincronizá-los.
+      sourceHealthConnectText: Precisa de um aplicativo que sincronize os passos
+        do seu relógio com o Health Connect, como o Garmin Connect.
+      summary: De onde vêm os seus passos?
+      sourcesTitle: Fontes de passos
+      sourcesText: Você pode escolher de onde vêm os seus passos e mudar isso a 
+        qualquer momento nas configurações do jogo.
+      sourcePhoneText: O padrão. Os passos são atualizados em tempo real, e você
+        precisa levar o celular.
+      sourceSamsungText: Lê os passos que o Samsung Health informa.
+      savedTitle: Passos guardados
+      statesText: Os passos que você dá sem nenhuma atividade vão para os seus 
+        passos guardados, até o seu limite de passos guardados. Enquanto você 
+        tiver passos guardados, eles são gastos dobrando os passos que você dá 
+        quando volta a ter uma atividade selecionada.
+      stateActive: <bold>Com uma atividade:</bold> cada ação tira metade dos 
+        passos dela dos seus passos guardados.
+      stateIdle: <bold>Sem atividade:</bold> cada passo que você dá é guardado.
+      limitsText: O seu limite de passos guardados cresce com o seu <action 
+        id="guide/skills">nível de personagem</action> a partir do nível 10. 
+        Cada novo nível aumenta o seu limite de passos guardados em 
+        <hl>1.000</hl> passos.
+      limitsSteps: Limite de passos guardados
+      note2: Cada passo que você dá conta uma vez para o seu nível de 
+        personagem, guardado ou não.
+      note1: Os passos que você deu com o jogo fechado são carregados quando 
+        você o abre, e um resumo mostra o que eles fizeram.
+      saved3: Mudar ou parar uma atividade devolve os passos da ação não 
+        concluída como passos guardados.
+      stateFull: <bold>Cheio:</bold> os passos além do seu limite não são 
+        guardados.
+      limitsLevel: Nível de personagem
+    activities:
+      runs2: <stat s="workEfficiency"/> faz uma ação levar menos passos, até 
+        atingir a eficiência máxima daquela atividade.
+      intro: Uma <action id="activity">atividade</action> é o que o seu 
+        personagem faz enquanto você caminha. Cada ação de uma atividade leva um
+        certo número de passos. As ações concluídas dão <icon 
+        path="assets/icons/text/general_icons/experience.png"/> <action 
+        id="guide/skills">experiência</action> e podem render <icon 
+        path="assets/icons/text/general_icons/materials.png"/> itens como 
+        recompensa.
+      note2: Passar do número de <action id="guide/bank">espaços do 
+        inventário</action> deixa você sobrecarregado, o que torna todas as 
+        atividades mais lentas, exceto viajar.
+      note3: Uma ação sempre leva pelo menos <hl>10</hl> passos.
+      needs: Uma atividade pode exigir um nível de habilidade, uma ferramenta ou
+        algum tipo de item.
+      title: Atividades e ações
+      runs1: As atividades se repetem até você pará-las ou até o seu <action 
+        id="guide/bank">inventário ficar cheio</action> (por padrão). <action 
+        id="guide/crafting">Fabricar</action> e <action 
+        id="guide/travelling">viajar</action> terminam quando o trabalho acaba, 
+        por exemplo, quando os materiais se esgotam ou quando você chega ao 
+        destino.
+      summary: O que o seu personagem faz enquanto você caminha?
+      note1: Cada nível de habilidade acima do requisito de habilidade principal
+        de uma atividade dá <hl>+1,25%</hl> de <stat s="workEfficiency"/> extra 
+        no que você está fazendo, até <hl>20 níveis</hl>.
+    skills:
+      title: Habilidades e níveis
+      summary: Como funcionam as habilidades e os níveis?
+      levels3: Permitem equipar <action id="item">equipamentos e 
+        ferramentas</action> que os exigem.
+      xpText: Cada nível exige mais experiência que o anterior. A tabela mostra 
+        a experiência que uma habilidade precisa para cada nível e os passos que
+        o seu personagem precisa para o mesmo nível.
+      note1: Alguns equipamentos e mascotes contam como níveis extras de uma 
+        habilidade enquanto você os usa.
+      levelsText: Os níveis de habilidade abrem mais do jogo para você conforme 
+        sobem.
+      levels1: Desbloqueiam novas <action id="activity">atividades</action>.
+      intro: Você sobe o nível de uma habilidade fazendo as atividades e 
+        receitas dela. O nível máximo é <hl>99</hl>.
+      xpTitle: Experiência para chegar a um nível
+      levelsTitle: O que os níveis de habilidade fazem
+      levels5: Algumas rotas e títulos também os exigem.
+      levels4: Níveis acima do requisito de uma atividade dão <stat 
+        s="workEfficiency"/>, e acima do requisito de uma receita dão <stat 
+        s="qualityOutcome"/>.
+      levels2: Desbloqueiam novas <action id="recipe">receitas</action>.
+      groupsText: Cada habilidade é de Coleta, Artesanal ou Utilitária. Abra uma
+        habilidade para ver o que os níveis dela desbloqueiam.
+      xpLevel: Nível
+      xpCharacter: Passos do personagem
+      character: O seu nível de personagem sobe a cada passo que você dá. Ele 
+        abre mais espaços de ferramenta e permite guardar mais passos.
+      note2: <skill skill="agility"/> é a única habilidade Utilitária. Ela deixa
+        as <action id="guide/travelling">viagens</action> mais rápidas.
+      xpSkill: Experiência da habilidade
+    gear:
+      title: Equipamentos, ferramentas e atributos
+      intro: Equipamentos e ferramentas dão atributos, como <stat 
+        s="workEfficiency"/> ou <stat s="chestFind"/>. Um item só funciona 
+        enquanto está equipado.
+      slotsTitle: Espaços de ferramenta
+      slotsCount: Espaços de ferramenta
+      summary: O que equipamentos e ferramentas fazem?
+      others: Alguns <action id="guide/achievements">colecionáveis</action>, 
+        <action id="guide/crafting">serviços</action>, <action 
+        id="guide/pets">mascotes</action>, <action 
+        id="guide/consumables">consumíveis</action>, <action 
+        id="guide/skills">níveis de habilidade</action> e habilidades também dão
+        atributos.
+      attrSteps: Passos e velocidade
+      attributesTitle: Todos os atributos
+      slots: Você começa com <hl>3</hl> espaços de ferramenta e ganha mais 
+        conforme o seu personagem sobe de nível. A tabela mostra o nível de 
+        personagem que abre cada espaço e os passos necessários.
+      note1: Uma porcentagem multiplica a chance base. <hl>10%</hl> a mais de 
+        <stat s="fineMaterialFind"/> transforma <hl>1 em 100</hl> em <hl>1,1 em 
+        100</hl>.
+      attrOther: Outros
+      note2: Uma <action id="guide/qualities">qualidade</action> melhor de um 
+        item dá atributos melhores.
+      slotsLevel: Nível de personagem
+      when: Muitos atributos têm requisitos para estar ativos. Por exemplo, um 
+        machado pode dar <stat s="workEfficiency"/> apenas enquanto você faz 
+        <skill skill="woodcutting"/>.
+      slotsSteps: Passos
+      attributesText: Cada atributo e o que ele faz, agrupados pelo que ajudam.
+      attrFinding: Descoberta
+      attrCrafting: Fabricação
+      attrRewards: Recompensas
+    qualities:
+      summary: Como funcionam as qualidades e o Fino?
+      title: Qualidades de itens e Fino
+      intro: 'Equipamentos e ferramentas fabricados têm seis qualidades: <itemQuality
+        quality="common" type="crafted" onlyQuality="true"/>, <itemQuality quality="uncommon"
+        type="crafted" onlyQuality="true"/>, <itemQuality quality="rare" type="crafted"
+        onlyQuality="true"/>, <itemQuality quality="epic" type="crafted" onlyQuality="true"/>,
+        <itemQuality quality="legendary" type="crafted" onlyQuality="true"/> e <itemQuality
+        quality="ethereal" type="crafted" onlyQuality="true"/>. Uma qualidade melhor
+        tem atributos melhores. Os outros itens sempre saem iguais.'
+      betterTitle: Como obter uma qualidade melhor
+      betterText: Um item recebe a sua qualidade quando você o fabrica. Três 
+        coisas aumentam as suas chances de uma melhor.
+      better1: Cada nível além do nível exigido por uma <action 
+        id="recipe">receita</action> de fabricação dá <stat 
+        s="qualityOutcome"/>.
+      better2: <stat s="qualityOutcome"/> pode aumentar as suas chances de 
+        qualidades mais altas.
+      better3: Materiais <itemTag tag="fine"/> aumentam muito a sua chance de um
+        resultado de qualidade mais alta.
+      fineTitle: Fino
+      fine: Materiais e consumíveis <itemTag tag="fine"/> são uma versão melhor 
+        do mesmo item. Ao coletar, você encontra um a cada <hl>100</hl> por 
+        padrão, e <stat s="fineMaterialFind"/> melhora as chances.<li>Um 
+        material processado feito a partir de materiais finos também será um 
+        material fino.</li><li>Materiais finos e normais não podem ser 
+        misturados numa mesma fabricação.</li>
+    crafting:
+      basic: Fabricar ferramentas básicas não exige nenhum serviço.
+      pointsTitle: Como a fabricação funciona
+      steps: As receitas de fabricação levam passos como qualquer atividade. 
+        Elas terminam quando a quantidade escolhida fica pronta ou quando os 
+        materiais acabam.
+      servicesText: Estes são os serviços básicos de cada tipo. Abra um para ver
+        as receitas dele e onde encontrá-lo.
+      pointsText: Algumas coisas para saber antes de fabricar.
+      tiers: Os serviços têm níveis diferentes, como <serviceTier tier="basic"/>
+        ou <serviceTier tier="advanced"/>. A borda do ícone dele no mapa-múndi 
+        mostra qual é.
+      title: Fabricação e serviços
+      summary: Como funcionam as receitas e os serviços?
+      intro: Você pode transformar itens usando <action 
+        id="recipe">receitas</action> de fabricação. A maioria das receitas 
+        precisa de um <action id="service">serviço</action>, como uma <action 
+        id="service/service-basic_forge-0eeda0aa-614d-4ce9-a5b4-0e5c4ea17d33">forja</action>
+        ou uma <action 
+        id="service/service-basic_kitchen-084de2eb-c5ce-4c05-8958-9817def4975c">cozinha</action>,
+        para que você possa fazê-las. Você encontra serviços diferentes em 
+        <action id="location">locais</action> diferentes.
+      page: A página de uma receita na WalkPedia lista os itens que ela exige, o
+        que ela faz e os locais que têm os serviços necessários.
+      servicesTitle: Serviços
+      note1: Ative <hl>Usar o banco</hl> na página de fabricação para pegar 
+        materiais do seu banco quando a estação tiver um.
+    bank:
+      title: Banco e inventário
+      summary: Como funcionam o inventário e o banco?
+      intro: O seu inventário tem <bold>28 espaços</bold>. O espaço do banco é 
+        ilimitado, mas você só pode acessá-lo em locais que têm banco.
+      pointsTitle: Carregando itens
+      pointsText: Algumas coisas mudam quanto você consegue carregar.
+      noSpace: Baús e colecionáveis não ocupam espaço no inventário. Você abre 
+        os baús pela sua Tesouraria e encontra os colecionáveis em Itens 
+        especiais, na página de Conquistas.
+      stacksTitle: Quantos cabem num espaço
+      space: <stat s="inventorySpace"/> adiciona espaços.
+      keywordsText: Algumas palavras-chave mudam quantos itens cabem num espaço.
+      stacks: Itens do mesmo tipo se empilham num só espaço, até um limite. 
+        Quantos cabem depende do tipo de item.
+      stacksCount: Num espaço
+      keywordsKind: Palavra-chave
+      keywordsTitle: Palavras-chave de peso
+      note1: 'Uma pilha além dos seus espaços deixa você sobrecarregado: as ações
+        ficam mais lentas, exceto viajar, e as <action id="guide/activities">atividades</action>
+        param por padrão.'
+      note2: Qualidades diferentes e itens finos não dividem a mesma pilha.
+      stacksKind: Tipo de item
+      note3: Uma caixa de depósito só recebe itens.
+    pets:
+      title: Mascotes e ovos
+      stepsTitle: Do ovo ao mascote
+      intro: Os mascotes nascem de ovos que você encontra caminhando. Invoque um
+        <action id="pet">mascote</action> para ganhar os atributos e as 
+        habilidades dele. Estes passos levam um ovo do momento em que é 
+        encontrado até a invocação.
+      summary: Como os ovos chocam e os mascotes crescem?
+      step2: Abra o ovo e resgate-o. Um mascote resgatado fica vinculado ao seu 
+        personagem e não pode ser <action id="guide/trading">trocado</action>.
+      step4: Depois de chocado, invoque um mascote para ganhar os atributos e as
+        habilidades dele. Só é possível invocar um mascote por vez.
+      step1: Encontre um ovo fazendo atividades.
+      step3: Escolha o ovo que quer chocar e caminhe para chocá-lo.
+      eggXp: Experiência do ovo
+      xpTitle: Experiência
+      eggXpText: Os passos de cada ação que você conclui contam para chocar o 
+        ovo resgatado e escolhido.
+      note1: Um mascote ganha atributos e habilidades conforme sobe de nível.
+      note3: Um ovo pronto para chocar para de ganhar passos até você chocá-lo.
+      petXpText: O seu mascote invocado também ganha experiência com os passos 
+        de cada ação que você conclui, quando você cumpre os requisitos de 
+        experiência dele.
+      note2: Cerca de um a cada dez ovos é um ovo <itemTag tag="rareEgg"/>.
+      petXp: Experiência do mascote
+      note4: Resgatar um ovo exige conexão com a internet.
+    consumables:
+      lasts: Um consumível dura um certo número de passos. Uma ação dupla não 
+        gasta mais dele.
+      pointsText: Um consumível funciona por um tempo e depois acaba.
+      intro: Os consumíveis dão atributos temporários. Você pode ter uma <icon 
+        path="assets/icons/text/general_icons/food.png"/> comida em uso enquanto
+        faz atividades.
+      summary: Como funcionam a comida e as habilidades?
+      title: Consumíveis e habilidades
+      pointsTitle: Quanto tempo duram
+      pause: Você pode pausar um consumível ao mudar de atividade e retomá-lo 
+        quando voltar.
+      abilitiesTitle: Habilidades
+      abilities: Habilidades são ações especiais com efeito instantâneo. Depois 
+        de usar uma, você precisa esperar o tempo de recarga ou carregá-la.
+      note3: A comida é gasta conforme você conclui ações, então caminhar sem 
+        atividade não a consome.
+      note1: Equipamentos, mascotes e algumas atividades têm habilidades ligadas
+        a eles.
+      note2: Habilidades do mesmo tipo compartilham o tempo de recarga e não se 
+        acumulam. Por exemplo, não dá para carregar habilidades em cópias do 
+        mesmo item e usá-las separadamente.
+    jobs:
+      summary: Como funcionam os quadros de trabalhos?
+      factsTitle: Bom saber
+      step1: Aceite um trabalho em qualquer <action id="board">quadro de 
+        trabalhos</action> que você já visitou. Você pode ter <hl>5</hl> ao 
+        mesmo tempo.
+      step3: Vá até o local do quadro de trabalhos e entregue os itens para 
+        receber as recompensas.
+      title: Como funcionam os trabalhos
+      intro: Os quadros de trabalhos publicam trabalhos novos toda semana. 
+        Aceite um trabalho, leve o que ele pede até o local do quadro e receba o
+        pagamento. Estes passos mostram como funciona um trabalho.
+      stepsTitle: O básico
+      factsText: Todo trabalho segue as mesmas poucas regras.
+      weeks: Um trabalho que você aceitou ainda pode ser entregue por 4 semanas 
+        depois do fim da semana dele.
+      note2: Itens <itemTag tag="fine"/> só contam para trabalhos que pedem 
+        itens finos.
+      note1: Um trabalho que pede um item fabricado também aceita uma <action 
+        id="guide/qualities">qualidade</action> melhor dele. Você entrega uma 
+        única qualidade para o trabalho inteiro.
+      step2: Junte os itens. Leve-os com você ou guarde-os no seu <action 
+        id="guide/bank">banco</action> e retire-os quando tiver o suficiente.
+      pays: Concluir trabalhos recompensa você com baús e reputação de facção.
+      once: Você pode entregar cada trabalho uma vez por semana.
+      levels: Um nível mais alto com a <action 
+        id="guide/factions">facção</action> do quadro libera mais trabalhos 
+        nele.
+      note3: Dispense um trabalho para escondê-lo. Você pode trazê-lo de volta 
+        nas configurações do quadro de trabalhos.
+    factions:
+      title: Facções e reputação
+      tiers: Cada nível de reputação dá recompensas e um <action 
+        id="title">título</action> para usar no seu personagem.
+      pointsText: A reputação com uma facção dá recompensas conforme cresce.
+      pointsTitle: Recompensas
+      listText: Estas são as facções com as quais você pode ganhar reputação. 
+        Abra uma para ver os níveis e as recompensas.
+      intro: A reputação é o quanto uma facção reconhece você. <action 
+        id="guide/jobs">Trabalhos</action> e algumas atividades podem aumentar a
+        sua reputação.
+      note1: Baús não ocupam espaço no inventário. Abra-os pela sua <action 
+        id="guide/bank">Tesouraria</action>.
+      repeating: As facções têm recompensas repetidas a cada <hl>3</hl> pontos 
+        de reputação, que dão os baús próprios da facção.
+      note2: As atividades dão só um pouco de reputação a cada ação. Os 
+        trabalhos são os que dão mais.
+      listTitle: Facções
+      summary: Como funciona a reputação?
+    achievements:
+      title: Conquistas e títulos
+      pointsText: Estes são os pontos de conquista que cada conquista dá, de 
+        acordo com a dificuldade. Eles contam depois que a conquista é 
+        resgatada. Cada colecionável que você possui dá <achievementPoints 
+        points="1"/> e só pode ser obtido uma vez.
+      intro: Conclua uma <action id="achievement">conquista</action> cumprindo 
+        os requisitos dela. As conquistas dão <achievementPoints/>, que você 
+        resgata junto com outras possíveis recompensas. Ao atingir certas 
+        quantidades de pontos de conquista, você desbloqueia recompensas.
+      pointsTitle: Pontos de conquista
+      pointsDifficulty: Dificuldade
+      pointsPoints: Pontos
+      titlesTitle: Títulos
+      summary: Como funcionam as conquistas e os títulos?
+      titlesUnlockedText: Seus para sempre depois de conquistados. Chegue ao 
+        nível 99 numa habilidade, dê muitos passos, colecione itens ou conclua 
+        certas conquistas.
+      titlesExclusive: Exclusivos
+      note1: As recompensas da trilha de pontos de conquista são resgatadas 
+        manualmente na página Pontos de conquista.
+      titlesUnlocked: Desbloqueados
+      titlesExclusiveText: Por apoiar o WalkScape ou por eventos especiais. Você
+        fica com eles enquanto cumprir os requisitos.
+      titlesFactionsText: Um para cada nível de reputação que você alcança com 
+        uma <action id="guide/factions">facção</action>.
+      note3: Alguns títulos ficam em segredo até você conquistá-los.
+      titles: O seu <action id="title">título</action> aparece junto do seu 
+        nome, para você e para os outros jogadores, e a cor dele tinge o seu 
+        nome. Há três tipos de títulos.
+      note2: Os pontos dos colecionáveis não precisam ser resgatados.
+      titlesFactions: Facções
+    trading:
+      stepsTitle: Uma troca
+      step1: Selecione um personagem na página Social ou Classificações e envie 
+        um convite de troca.
+      title: Trocas e correio
+      mail: O correio guarda itens, moedas e cosméticos vindos de trocas, 
+        eventos e da equipe do WalkScape. Resgate-os em qualquer local com caixa
+        de correio. Todo banco tem uma.
+      summary: Como trocar com outros jogadores?
+      intro: Você pode trocar itens e moedas com outro jogador. Convide-o pela 
+        página <socialPage/> ou <leaderboardsPage/> e faça a sua oferta a partir
+        do seu <action id="guide/bank">banco</action>. Uma troca funciona assim.
+      step4: O que você recebe vai para a sua caixa de correio.
+      step3: Os dois jogadores aceitam a oferta. Se algum deles mudá-la, os dois
+        aceitam de novo.
+      step2: Adicione itens e moedas à sua oferta. Uma oferta comporta até 
+        <hl>6</hl> pilhas de itens.
+      mailTitle: Correio
+      note3: Mascotes resgatados e alguns itens não podem ser trocados.
+      note4: Trocas e correio nunca contam para a sua riqueza.
+      note2: Os itens que você oferece saem do seu banco. Se a troca for 
+        cancelada ou recusada, eles voltam para a sua caixa de correio.
+      note1: Você pode ter uma troca aberta com cada personagem.
+      note5: Trocar exige conexão com a internet.
+    locations:
+      summary: O que um lugar pode oferecer?
+      intro: Cada local tem as suas próprias <action 
+        id="activity">atividades</action>, <action 
+        id="building">construções</action> e <action 
+        id="service">serviços</action>. A página do Local mostra o que ele 
+        oferece.
+      title: Locais e construções
+      offersTitle: O que você encontra lá
+      shops: Lojas
+      offersText: A maioria dos locais tem algumas destas coisas.
+      banksText: Os bancos guardam os seus itens. Uma caixa de depósito só os 
+        recebe.
+      boardsText: Os quadros de trabalhos publicam trabalhos semanais em troca 
+        de recompensas e reputação.
+      banks: Bancos
+      shopsText: As lojas compram e vendem itens.
+      boards: Quadros de trabalhos
+      looks: Barbeiros e guarda-roupas
+      services: Serviços
+      servicesText: Os serviços, como forjas, cozinhas e oficinas, permitem 
+        fabricar.
+      mailbox: Caixa de correio
+      mailboxText: Todo banco tem uma caixa de correio para a sua 
+        correspondência.
+      looksText: Barbeiros e guarda-roupas mudam a aparência do seu personagem.
+      peopleText: Muitos personagens contam rumores que ajudam você a encontrar 
+        coisas.
+      note1: Algumas construções só aparecem depois que você cumpre os 
+        requisitos delas.
+      people: Personagens
+    travelling:
+      title: Viagens
+      intro: Você viaja caminhando. Toque no minimapa para abrir o mapa-múndi, 
+        escolha um lugar, e os seus passos levam você pela rota.
+      points: <li>Uma rota mais longa leva mais passos.</li><li>Os níveis de 
+        <skill skill="agility"/> deixam as viagens mais rápidas.</li><li>Estar 
+        sobrecarregado não deixa as viagens mais lentas.</li><li>Você pode mudar
+        o destino no meio do caminho.</li><li>Um lugar que você ainda não 
+        visitou aparece como <icon 
+        path="assets/icons/location_badges/unexplored_badge.png" size="16"/> 
+        <hl>Inexplorado</hl> no mapa, e um de que você só ouviu falar aparece 
+        como <icon path="assets/icons/location_badges/rumor_badge.png" 
+        size="16"/> <hl>Rumor</hl>.</li><li>Algumas rotas exigem algo antes, 
+        como um item ou um nível de habilidade. A rota mostra o que é 
+        preciso.</li>
+      summary: Como ir de um lugar a outro?
+    completion:
+      goalsKind: Tipo
+      summary: O que conta como concluído na WalkPedia?
+      stepsTitle: Etapas de uma meta
+      goalsText: Cada tipo de verbete tem as suas próprias metas. Uma meta 
+        alcançada em etapas as lista depois do nome.
+      intro: A WalkPedia registra o que você encontrou e fez. Cada verbete tem 
+        metas, e cada meta é alcançada em pequenas etapas.
+      progress: Abra <action id="completion">Conclusão</action> na página 
+        inicial para ver quanto de cada tipo já foi concluído. O <action 
+        id="log">Registro de descobertas</action> lista o que você encontrou, 
+        dia a dia.
+      goalsGoal: Meta
+      title: Conclusão na WalkPedia
+      goalSteps: '{goal} ({steps})'
+      note1: Fixe um verbete para mantê-lo na página inicial.
+maps:
+  tips:
+    "0": Estar sobrecarregado só deixa as suas atividades mais lentas, mas não 
+      afeta as viagens.
+    "5": O botão da pinça, embaixo na tela, abre a <hl>interface de 
+      fabricação</hl>.
+    "4": Manter um item pressionado abre as opções de seleção múltipla no 
+      inventário.
+    "3": 'Atributos com o símbolo de porcentagem <hl>%</hl> são multiplicativos (por
+      exemplo: +10% em descoberta de materiais finos dá 1,1/100).'
+    "6": Tocar no minimapa, no canto superior direito, abre o mapa completo com 
+      as opções de viagem.
+    "7": Você encontra as <hl>conquistas</hl> e os <hl>itens colecionáveis</hl> 
+      obtidos tocando no seu personagem, no canto superior esquerdo.
+    "1": A chance base de encontrar materiais <itemTag tag="fine"/> é de 
+      <hl>1/100</hl>, e você pode aumentá-la com equipamentos e ferramentas 
+      melhores.
+    "14": 'Se houver manutenção, não se preocupe: normalmente os seus passos continuam
+      contando durante a parada. Confira os avisos no <a href="https://discord.gg/Kk6VecJFEk"
+      c="lightPurple">Discord</a> para ter certeza!'
+    "10": O <hl>menu de hambúrguer</hl>, no canto inferior direito (ou inferior 
+      esquerdo no modo canhoto), tem a sua <hl>WalkPedia</hl> para ajudar a 
+      acompanhar o seu progresso total.
+    "8": Cada colecionável que você encontra dá 1 <hl>ponto de conquista</hl> 
+      extra!
+    "2": A chance base de encontrar a maioria dos baús é de <hl>1/250</hl>, e 
+      você pode aumentá-la com equipamentos e ferramentas melhores.
+    "9": Muitos NPCs podem contar <hl>rumores</hl> que ajudam a encontrar coisas
+      no jogo.
+    "13": O espaço do banco é ilimitado; se estiver preocupado com o uso de 
+      alguma coisa, guarde no banco!
+    "12": Não esqueça de <hl>equipar</hl> os seus itens para obter os efeitos 
+      deles; a maioria não funciona só por estar no inventário.
+    "11": Preste atenção aos detalhes de cada conquista — algumas só contam para
+      o desbloqueio se o drop vier diretamente de uma atividade.
+    "15": Confira o nosso <a href="https://portal.walkscape.app" 
+      c="lightGreen">Portal</a>, o <a href="https://www.reddit.com/r/walkscape" 
+      c="lightRed">Reddit</a> e o <a href="https://discord.gg/Kk6VecJFEk" 
+      c="lightPurple">Discord</a> para ver avisos, atualizações e diários de 
+      desenvolvimento.
+    "17": O <hl>resultado de qualidade</hl> ajuda a aumentar as chances de itens
+      de qualidade melhor, mostradas no fim das <hl>receitas</hl> na 
+      <hl>interface de fabricação</hl>.
+    "19": Cada nível de habilidade acima do requisito de habilidade principal de
+      uma <hl>receita</hl> na <hl>interface de fabricação</hl> dá <hl>Resultado 
+      de qualidade</hl> adicional.
+    "16": Encontrou algo quebrado ou tem uma sugestão? Conte para nós no <a 
+      href="https://discord.gg/Kk6VecJFEk" c="lightPurple">Discord</a>! Os seus 
+      relatos ajudam a melhorar o jogo!
+    "18": Cada nível de habilidade acima do requisito de habilidade principal de
+      uma <hl>atividade</hl> dá +1,25% de <hl>Eficiência de trabalho</hl> extra 
+      no que você está fazendo, até 20 níveis.
+    "20": Equipar um conjunto de equipamentos estando num banco retira 
+      automaticamente todos os itens dele do banco.
+    "22": Quer descobrir algo específico sobre o jogo e não se importa com 
+      spoilers? Confira a <a href="https://wiki.walkscape.app" 
+      c="yellow">Wiki</a>!
+    "21": Atividades de caça que exigem insumos ganham <hl>bônus</hl> ao usar as
+      versões <itemTag tag="fine"/> deles! Confira na interface o que eles dão!
+    "23": Está gostando do jogo? É graças a todos os nossos apoiadores no <a 
+      href="https://www.patreon.com/WalkScape" c="yellow">Patreon</a> e no <a 
+      href="https://buymeacoffee.com/walkscape" c="yellow">Buy Me A Coffee</a>!
+    "25": Habilidades do mesmo tipo compartilham o mesmo tempo de recarga e não 
+      se acumulam por você ter várias do mesmo tipo.
+    "24": Atividades de caça que exigem insumos dão <hl>o dobro</hl> de sorteios
+      na tabela de saque principal!
+  skillTypes:
+    "utility": As habilidades utilitárias incluem <skill skill="agility"/>.
+    "gathering": As habilidades de coleta incluem <skill skill="foraging"/>, 
+      <skill skill="fishing"/>, <skill skill="hunting"/>, <skill 
+      skill="mining"/> e <skill skill="woodcutting"/>.
+    "artisan": As habilidades artesanais incluem <skill skill="cooking"/>, 
+      <skill skill="crafting"/>, <skill skill="carpentry"/>, <skill 
+      skill="smithing"/>, <skill skill="tailoring"/> e <skill 
+      skill="trinketry"/>.
+  tipsGooglePlay:
+    "23": Está gostando do jogo? É graças a todos os nossos apoiadores! Você 
+      pode se tornar um pelo Google Play, em <action id="support">Apoie o 
+      jogo</action>.
