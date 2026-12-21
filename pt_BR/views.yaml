@@ -4,22 +4,1793 @@
           'face': 'Rosto', 'faceAccessorie': 'Acessórios de rosto', 'facepaint': 'Pintura
             facial', 'hair': 'Penteado', 'headwear': 'Chapéus', 'none': 'Nenhum',
           'nose': 'Nariz', 'outfit': 'Roupa'}, 'raceTypes(map)': {'human': 'Humano',
-          'none': 'Nenhum'}}}}, 'plurals': {'activity': {'phrases': {'stepsToLevelUp': {
-          'two': '-', 'zero': '-'}}}}, 'singulars': {'pfpCreation': {'buttons': {
-        'choose': 'Escolher', 'hideHat': 'Escondendo equipamentos para a cabeça',
-        'randomize': 'Randomizar', 'showHat': 'Mostrando equipamentos para cabeça'},
-      'phrases': {'currentSelection': 'Seleção atual'}}, activity: {phrases: {
-          fromPets: Mascotes, options: Opções, abilities: Habilidades, 
-          changeActivity: Mudar atividade, rewards: Recompensas, startActivity: 
-          Começar atividade, travelAndStartActivity: Viajar e começar atividade, 
-          guideTip: Dica do dia}, options: {numberOfActions: Número de ações}}, 
-      queue: {options: {summonPet: {text: Invocar mascote}, removeFromQueue: {
-            text: Remover da fila, desc: Remove essa ação e futuras ações da 
-            fila.}}, types: {activity: Atividade, crafting: Criando, traveling: 
-          Viajando}, phrases: {queue: Fila, queuedActions: Ações em fila}, 
-        suggestedOptions: {startActivity: Atividade, startTraveling: Viajar}}, 
-      character: {phrases: {stepsToNextLevel: 'Passos para o próximo nível<c>{steps}</c>',
-        savePicture: Salvar imagem, stepsOfLastWeek: Passos dos últimos 7 dias}},
-    permissions: {deviceSource: {appleWatch: Apple Watch, samsungHealth: Samsung
-          Health}, phrases: {connect: Conectar}}, locales: {phrases: {language: 
-          Idioma, chooseALanguage: Escolha um idioma da lista abaixo.}}}}
+          'none': 'Nenhum'}, optionTypes: {"background": Fundo, "none": Nenhum, "headwear": 
+            Itens de cabeça, "body": Corpo, "backAccessory": Acessórios de 
+            costas, "facepaint": Pintura facial, "faceAccessory": Acessórios de 
+            rosto, "nose": Nariz, "eyes": Olhos, "face": Rosto, "eyeAccessory": 
+            Acessórios de olhos, "hair": Penteado, "outfit": Roupa}, raceTypes: {
+          "human": Humano, "none": Nenhuma}, expressions: {"normal": Normal, "angry": 
+            Bravo, "veryAngry": Muito bravo, "smirk": Sorriso maroto, "laughing": 
+            Rindo, "smile": Sorriso, "sad": Triste, "surprise": Surpresa}, 
+          bodyTypes: {"none": Nenhum, "masculine": A (Masculino), "feminine": B 
+            (Feminino)}}}, shop: {phrases: {itemType: {"container": Recipientes, "material": 
+            Materiais, "consumable": Consumíveis, "crafted": Fabricados, "loot": 
+            Saque, "tool": Ferramentas, "cosmetic": Cosméticos, "collectible": 
+            Colecionáveis, "gear": Equipamentos, "cosmeticDrop": Itens 
+            cosméticos, "special": Especiais, "egg": Ovos de mascote, "blueprint": 
+            Projetos, "lore": Itens de história, "quest": Itens de missão, "artifact": 
+            Artefatos, "currency": Moedas}}}, character: {stepsTime: {"daily": 
+          Passos por dia, "hourly": Passos por hora, "monthly": Passos por mês}, 
+        stepGraph: {best: 'Melhor {steps}', average: 'Média {steps}'}}, settings: {
+      categories: {"character": Personagem, "gameplay": Jogabilidade, "account": 
+          Conta, "accessibility": Acessibilidade, "graphics": Gráficos, "characterSpecific": 
+          Específico do personagem}, boolSettings: {"spriteOutlines": Renderizar
+          contornos, "showRecipesServicesAreMet": Requisitos de serviço 
+          cumpridos, "warningBeforeClaimingExperience": Avisar antes de resgatar
+          recompensas de experiência, "showStepSourceInActivityView": Mostrar a 
+          escolha da fonte de passos na tela de atividade, "showFpsCounter": 
+          Mostrar contador de FPS, "activityInformationOpen": Mostrar mais 
+          informações da atividade, "showDailyTips": Mostrar dicas diárias, "showRecipesRequirementsAreMet": 
+          Requisitos de nível cumpridos, "inventoryCollapsed": Inventário 
+          compacto, "leftHandedMode": Modo canhoto, "shaderOutlineRendering": 
+          Renderizar contornos com shaders, "showCompletedAchievements": Mostrar
+          conquistas concluídas, "showRecipesMaterialsAreMet": Requisitos de 
+          materiais cumpridos, "askBeforeDownloads": Perguntar antes de baixar 
+          atualizações, "haptics": Resposta tátil, "alwaysStopWhenInventoryFull": 'Parar
+          quando sobrecarregado, por padrão', "toggleAgilityXp": Desativar ganho
+          de XP de Agilidade ao viajar, "autoGearPickConsumable": Equipar e 
+          iniciar escolhe um consumível, "guidesAllRead": Todos os guias lidos, "autoGearFewerSwaps": 
+          Equipar e iniciar faz menos trocas, "showConnectionIndicator": Mostrar
+          indicador de qualidade da conexão, "autoGearKeepBagSpace": Equipar e 
+          iniciar preserva o espaço da sua bolsa, "autoGearVisitBank": Equipar e
+          iniciar visita um banco antes, "autoGearDepositInventory": Equipar e 
+          iniciar deposita o seu inventário, "autoGearDepositGear": Equipar e 
+          iniciar também deposita equipamentos e ferramentas, "autoGearAdvanced": 
+          Equipar e iniciar mostra todas as opções, "autoGearFasterWalk": 
+          Equipar e iniciar usa equipamentos para viajar mais rápido}, 
+        enumSettings: {"achievementFilter": Mostrar conquistas, "leaderboardFilter": 
+          Mostrar, "jobProtectQualityFrom": Proteger a partir de, "language": 
+          Idioma, "stepDataTime": Período, "jobProtectQualityLevel": Proteger 
+          qualidades e raridades altas, "leaderboardType": Classificações, "jobProtectKeepCount": 
+          Quantidade reservada, "jobProtectKeepLevel": Manter uma reserva, "jobQualityChoice": 
+          Quando várias qualidades servem, "autoGearFindFocus": Achados que o 
+          Equipar e iniciar procura primeiro, "autoGearRecipeGoal": Objetivo do 
+          Equipar e iniciar para receitas, "autoGearActivityGoal": Objetivo do 
+          Equipar e iniciar para atividades}, languages: {"pt": Português, "it": 
+          Italiano, "fi": Finlandês, "nl-NL": Holandês, "es": Espanhol, "en": 
+          Inglês, "tr": Turco, "sv": Sueco, "zh_Hans": Chinês (simplificado), "pl": 
+          Polonês, "de": Alemão, "fr": Francês}, stepCountNotifications: {"everyHundred": 
+          A cada cem, "never": Nunca, "everyTenThousand": A cada dez mil, "always": 
+          Sempre, "everyThousand": A cada mil}, custom: {"dataSource": Fonte dos
+          dados de passos}, visibilitySettings: {"friends": Só amigos, "private": 
+          Privado, "public": Público}, jobQualityChoice: {"lowest": Usar a mais 
+          baixa, "alwaysAsk": Sempre perguntar}, leaderboardType: {"totalLevel": 
+          <c>Nível</c> total, "foraging": Nível de <c>Forrageamento</c>, "woodcutting": 
+          Nível de <c>Corte de Lenha</c>, "smithing": Nível de <c>Metalurgia</c>,
+        "trinketry": Nível de <c>Quinquilharias</c>, "totalXp": 
+          <c>Experiência</c> total, "agility": Nível de <c>Agilidade</c>, "totalSteps": 
+          Total de <c>passos</c>, "carpentry": Nível de <c>Carpintaria</c>, "fishing": 
+          Nível de <c>Pesca</c>, "crafting": Nível de <c>Artesanato</c>, "cooking": 
+          Nível de <c>Culinária</c>, "mining": Nível de <c>Mineração</c>, "achievementPoints": 
+          <c>Pontos de conquista</c>, "hunting": Nível de <c>Caça</c>, "tailoring": 
+          Nível de <c>Alfaiataria</c>}, leaderboardFilter: {"friends": Amigos, "everyone": 
+          Todos}, notificationImportance: {"urgent": Toca um som ou vibra e 
+          aparece como notificação flutuante., "low": 'Sem som, sem vibração e não
+          aparece na barra de status.', "high": Toca um som ou vibra}, keepCount: {
+        "two": '2', "one": '1', "ten": '10', "five": '5'}, protectionLevel: {"off": 
+          Desligado, "warn": Perguntar antes, "never": Sempre}}, achievements: {
+        phrases: {difficulty: {"normal": Normal, "extreme": Extremo, "easy": 
+            Fácil, "hard": Difícil}, difficultyTitle: {"normal": Conquistas 
+            normais, "hard": Conquistas difíceis, "easy": Conquistas fáceis, "extreme": 
+            Conquistas extremas}}}, cooldown: {time: {"days": '{days}<c>d</c>', "seconds": '{seconds}<c>s</c>',
+        "weeks": '{weeks}<c>sem</c>', "hours": '{hours}<c>h</c>', "minutes": '{minutes}<c>min</c>'}},
+    locales: {grammaticalGender: {"feminine": Feminino, "neutral": Neutro, "masculine": 
+          Masculino}}, announcements: {categories: {"devblog": DevBlog, "changelog": 
+          Registro de alterações, "update": Atualização, "system": Sistema}}, 
+      skillTypes: {"artisan": Artesão, "gathering": Coleta, "combat": Combate, "utility": 
+        Utilidade}, abilities: {types: {"emergency": Emergência, "active": Ativa,
+        "consumable": Consumível, "activity": Atividade, "passive": Passiva}}, 
+      mysteriousMerchant: {chestTypes: {"guild": Baús de guilda, "regional": 
+          Baús de facção, "skilling": Baús de habilidade}}, pets: {stages: {"juvenile": 
+          Jovem, "egg": Ovo, "adult": Adulto}}}, 'plurals': {'activity': {'phrases': {
+        'stepsToLevelUp': {'two': '-', 'zero': '-', few: '-', one: Passo para 
+            subir de nível, many: '-', other: Passos para subir de nível}, 
+          stepsRequired: {one: Passo necessário, zero: '-', many: '-', two: 
+            Passos necessários, few: '-', other: Passos necessários}, 
+          stepsToCraft: {many: '-', other: Passos para fabricar, one: Passo para
+            fabricar, zero: '-', two: Passos para fabricar, few: '-'}, 
+          stepsRemainingInTotal: {zero: '-', one: Passo restante no total, many: '-',
+          other: Passos restantes no total, few: '-', two: Passos restantes no 
+            total}, actionsToLevelUp: {other: Ações para subir de nível, many: '-',
+          few: '-', zero: '-', two: Ações para subir de nível, one: Ação para 
+            subir de nível}, actionsRemaining: {few: '-', one: Ação restante, 
+            two: Ações restantes, zero: '-', other: Ações restantes, many: '-'}, 
+          stepsUntilArrival: {few: '-', many: '-', two: Passos até a chegada, 
+            one: Passo até a chegada, zero: '-', other: Passos até a chegada}, 
+          steps: {one: '{} passo', zero: '-', two: '{} passos', few: '-', many: '-',
+          other: '{} passos'}, actions: {zero: '-', other: '{} ações', one: '{} ação',
+          two: '{} ações', many: '-', few: '-'}, stepsRequiredPerAction: {zero: '-',
+          other: '<icon i="Steps"/> <c>{} passos</c> necessários por ação', few: '-',
+          two: '<icon i="Steps"/> <c>{} passos</c> necessários por ação', one: '<icon
+            i="Steps"/> <c>{} passo</c> necessário por ação', many: '-'}, 
+          workEfficiency: {zero: '-', other: Eficiência de trabalho, one: 
+            Eficiência de trabalho, two: Eficiência de trabalho, few: '-', many: '-'}}},
+    crafting: {menu: {recipes: {zero: '{} receitas', two: '{} receitas', few: '{}
+            receitas', one: '{} receita', many: '{} receitas', other: '{} receitas'},
+        recipesWord: {two: receitas, one: receita, few: receitas, many: receitas,
+          zero: receitas, other: receitas}}, goals: {quality: {zero: 'Até {} {quality}
+            ou melhor', other: 'Até {} {quality} ou melhor', many: 'Até {} {quality}
+            ou melhor', two: 'Até {} {quality} ou melhor', one: 'Até {} {quality}
+            ou melhor', few: 'Até {} {quality} ou melhor'}, qualityExact: {few: 'Até
+            {} {quality}', one: 'Até {} {quality}', two: 'Até {} {quality}', 
+            other: 'Até {} {quality}', many: 'Até {} {quality}', zero: 'Até {} {quality}'}}},
+    inventory: {info: {consumableDuration: {two: 'A atividade <object id="{activity}"
+            alwaysShow="true"/> exige <c>{steps}</c> passos por ação. A quantidade
+            escolhida de consumíveis daria efeito a <c>{actions} ações</c>.', 
+            other: 'A atividade <object id="{activity}" alwaysShow="true"/> exige
+            <c>{steps}</c> passos por ação. A quantidade escolhida de consumíveis
+            daria efeito a <c>{actions} ações</c>.', few: '-', one: 'A atividade <object
+            id="{activity}" alwaysShow="true"/> exige <c>{steps}</c> passos por ação.
+            A quantidade escolhida de consumíveis daria efeito a <c>{actions} ação</c>.',
+          zero: 'A atividade <object id="{activity}" alwaysShow="true"/> exige <c>{steps}</c>
+            passos por ação. A quantidade escolhida de consumíveis daria efeito a
+            <c>{actions} ações</c>.', many: '-'}}}, achievements: {phrases: {
+          achievementPoint: {one: '{} ponto de conquista', few: '-', other: '{} pontos
+            de conquista', zero: '-', two: '{} pontos de conquista', many: '-'}}},
+    location: {phrases: {players: {one: '<c>{}</c> jogador', few: '-', many: '-',
+          zero: '-', two: '<c>{}</c> jogadores', other: '<c>{}</c> jogadores'}, 
+          playersHere: {one: '<c>{}</c> jogador aqui', few: '-', zero: '-', two: '<c>{}</c>
+            jogadores aqui', many: '-', other: '<c>{}</c> jogadores aqui'}, 
+          playersDoingActivity: {zero: '-', two: '<c>{}</c> jogadores fazendo a atividade',
+          one: '<c>{}</c> jogador fazendo a atividade', other: '<c>{}</c> jogadores
+            fazendo a atividade', few: '-', many: '-'}}}, gearSets: {phrases: {
+          selected: {zero: '-', many: '-', few: '-', other: '<hl>{}</hl> selecionados',
+          one: '<hl>{}</hl> selecionado', two: '<hl>{}</hl> selecionados'}}}}, 'singulars': {
+    'pfpCreation': {'buttons': {'choose': 'Escolher', 'hideHat': 'Escondendo equipamentos
+          para a cabeça', 'randomize': 'Randomizar', 'showHat': 'Mostrando equipamentos
+          para cabeça', enableEyeAccessory: Ativar acessório de olhos, 
+          enableFacepaint: Ativar pintura facial, enableBackAccessory: Ativar 
+          acessório de costas, enableFaceAccessory: Ativar acessório de rosto, 
+          enableDynamicBackground: Ativar fundo dinâmico}, 'phrases': {'currentSelection': 'Seleção
+          atual', defaultExpression: Expressão padrão, dynamicBackground: O 
+          fundo dinâmico muda a imagem de fundo conforme o local do seu 
+          personagem., variants: Variantes, colorOptions: Opções de cor, race: 
+          Raça, homeRegion: Região de origem, variant: 'Variante {number}'}}, 
+      activity: {phrases: {fromPets: Mascotes, options: Opções, abilities: 
+          Habilidades, changeActivity: Mudar atividade, rewards: Recompensas, 
+          startActivity: Começar atividade, travelAndStartActivity: Viajar e 
+          começar atividade, guideTip: Dica do dia, notAffectingTraveling: (não 
+          afeta a eficiência de viagem), stopWhenOverEncumbered: Parar quando 
+          sobrecarregado, inputs: Insumos, inventoryIsOverLimit: O inventário 
+          passou do limite!, cantTravel: Não é possível viajar, noActivity: 
+          Nenhuma atividade, inputsNotMet: Requisitos de insumos não cumpridos, 
+          consumables: Consumíveis, inputNoneOwned: 'Você não tem <object id="{input}"/>
+          na bolsa nem no banco', requirements: Requisitos, levelActivity: 'Atividade
+          de nível <c>{level}</c> de <object id="{skill}"/>', inputInBank: 'Você tem
+          <object id="{input}"/> no banco. Equipar e iniciar vai buscar.', 
+          workEfficiencyPenalty: 'Eficiência de trabalho base <c>-{penalty}%</c>',
+        savedStepsUsed: Passos guardados usados, fromCollectibles: Colecionáveis,
+        noActivitiesInLocation: 'Não há atividades em <object id="{location}"/>.',
+        queueActivity: Pôr na fila, fromServices: Bônus de serviço, 
+          cantTravelThere: Não dá para viajar até lá daqui, inputInBankNamed: 'Você
+          tem {name} no banco', cantStartActivity: Não é possível iniciar, 
+          fromOverLevels: 'Nível acima do exigido <numberProgress current="{current}"
+          max="{max}" />', savedSteps: Passos guardados, inputNoneOwnedNamed: 'Você
+          não tem {name} na bolsa nem no banco', requirementsNotMetTravel: 'Você vai
+          viajar até lá, mas a atividade só começa quando você cumprir os requisitos.',
+        fromInputAttributes: Atributos dos insumos, requirementsNotMetQueue: 'Ela
+          entra na sua fila, mas só começa quando você cumprir os requisitos.', 
+          requirementsNotMet: Requisitos não cumpridos, activitiesInLocation: 'Atividades
+          disponíveis em <object id="{location}"/>', workEfficiency: Eficiência 
+          de trabalho, locationIsUnknown: 'Local desconhecido. Depois de explorar
+          este local, você poderá ver as atividades daqui.', fromGear: 
+          Equipamentos em uso, agilityBonus: 'Nível de Agilidade <c>{level}</c>',
+        fromConsumables: Consumíveis, baseEfficiency: Eficiência base, 
+          maxWorkEfficiency: Eficiência de trabalho máxima, noInputOptions: 'Você
+          não tem <object id="{keyword}"/> no inventário para usar como insumo', 
+          fromEffects: Efeitos ativos, availableInput: '(<c>{quantity}x</c> disponíveis)',
+        fromFineInputs: Insumos finos, fromOverencumbered: Sobrecarregado, 
+          requiresInputOptional: '(Opcional) Usa <hl>{quantity}x</hl> <object id="{keyword}"/>',
+        requiresInputWithLevel: 'Precisa de <hl>{quantity}x</hl> <object id="{keyword}"/>
+          (<object id="{skill}" /> nível <c>{level}</c>)', allAttributes: 
+          Mostrar todos os atributos, requiresInputWithLevelOptional: '(Opcional)
+          Usa <hl>{quantity}x</hl> <object id="{keyword}"/> (<object id="{skill}"
+          /> nível <c>{level}</c>)', requiresInput: 'Precisa de <hl>{quantity}x</hl>
+          <object id="{keyword}"/>', activeEffects: Efeitos ativos, 
+          requirementsNotMetForInput: 'Requisitos de <object id="{item}"/> não cumpridos',
+        fineInputBenefit: Beneficia-se do uso de <c>insumos finos</c>, 
+          inputAttributes: 'Beneficia-se do uso de <object id="{item}"/>'}, 
+        options: {numberOfActions: Número de ações, depositFirst: Depositar 
+          itens desbloqueados primeiro, completeUntilActions: Concluir um número
+          de ações, depositFirstDesc: 'Põe na fila uma viagem até o banco mais próximo,
+          deposita lá os seus itens desbloqueados e depois segue viagem e inicia isto.'},
+      guidesPrompt: {title: Novo por aqui?, dismiss: Ocultar por hoje, text: 
+          Confira os guias se não souber bem como jogar., open: Abrir guias}, 
+        info: {savedSteps: Os passos guardados evitam que passos sejam 
+          desperdiçados e se acumulam quando você caminha sem nenhuma atividade 
+          ativa. Eles são gastos dobrando os passos que você dá quando volta a 
+          ter uma atividade selecionada., noActivity: Nenhuma atividade 
+          selecionada no momento. <hl>Escolha uma abaixo</hl> ou deslize para a 
+          esquerda para ver tudo o que está disponível neste local., 
+          consumablesUsage: Você pode escolher uma <c>comida</c> para usar 
+          durante as atividades.}, rewards: {reputation: '<bp />Reputação com <object
+          id="{faction}" /> <c>+{amount}</c>', lore: '<bp /><icon i="Lore item"/>
+          <c>{count} itens de história</c> que podem ser encontrados', cosmetics: '<bp
+          /><icon i="Wardrobe action"/> <c>{count} cosméticos</c> que podem ser encontrados',
+        collectibles: '<bp /><icon i="Collectibles"/> <c>{count} colecionáveis</c>
+          que podem ser encontrados', experience: '<bp /><c>{xp} </c>de experiência
+          em <object id="{skill}"/>', rarePetEggs: '<bp /><icon i="Pet egg"/> <c>{count}
+          ovos de mascote raros</c> com um novo mascote', petEggs: '<bp /><icon i="Pet
+          egg"/> <c>{count} ovos de mascote</c> com um novo mascote'}}, queue: {
+        options: {summonPet: {text: Invocar mascote, desc: Invoca o seu mascote 
+            antes de iniciar esta ação.}, removeFromQueue: {text: Remover da 
+            fila, desc: Remove essa ação e futuras ações da fila.}, 
+          switchGearSet: {desc: Troca para um conjunto de equipamentos 
+            selecionado antes de iniciar esta ação., text: Trocar de conjunto de
+            equipamentos}, depositUnlockedItems: {desc: 'Deposita no banco todos os
+            itens desbloqueados do seu inventário, se houver banco em algum dos locais
+            pelos quais você passar.', text: Depositar itens desbloqueados}, 
+          cancelDeposit: {text: Cancelar depósito, desc: Nada vai para o banco 
+            no caminho.}, withdrawGearSet: {desc: 'Retira um conjunto de equipamentos
+            do banco, se houver banco em algum dos locais pelos quais você passar.',
+          text: Retirar conjunto de equipamentos}, cancelGearSetSwitch: {text: 
+            Cancelar troca de conjunto, desc: Cancela a troca de conjunto de 
+            equipamentos escolhida para esta ação.}, cancelSummonPet: {desc: 
+            Cancela a invocação do mascote para esta ação., text: Cancelar 
+            invocação do mascote}, cancelBankVisit: {desc: 'Segue viagem sem depositar,
+            trocar de equipamento nem retirar nada.', text: Cancelar visita ao 
+            banco}}, types: {activity: Atividade, crafting: Criando, traveling: 
+          Viajando}, phrases: {queue: Fila, queuedActions: Ações em fila, 
+          switchingToGearSet: 'Trocando para o conjunto de equipamentos <c>{name}</c>',
+        untilInventoryFull: Fazendo até o inventário encher, bankVisit: 'Banco em
+          <object id="{location}"/>, depois vestir o equipamento otimizado', 
+          unknownError: Erro desconhecido., noGearSetFound: Conjunto de 
+          equipamentos escolhido não encontrado. Você o apagou?, noPathFound: 
+          Nenhum caminho encontrado até o destino., forXActions: 'Fazendo por <c>{count}</c>
+          ações', activityInLocation: '<object id="{activity}"/> em <object id="{location}"/>',
+        petNotFound: Mascote escolhido não encontrado. Você o aposentou?, 
+          summoningPet: 'Invocando o mascote <playerPet id="{pet}" />', 
+          gearOnArrival: Trocar o equipamento de viagem pelo equipamento 
+          otimizado, gearOnTheWay: Trocar para o equipamento de viagem, 
+          travelingTo: 'De <object id="{from}"/> para <object id="{to}"/>', 
+          inputNotMet: Requisitos de insumos não cumpridos, depositOnTheWayGear: 'Depositar
+          itens desbloqueados, incluindo equipamentos e ferramentas sobressalentes',
+        depositOnTheWay: Depositar itens desbloqueados, depositAt: 'Depositar itens
+          desbloqueados em <object id="{location}"/>', bankVisitDeposit: 'Banco em
+          <object id="{location}"/>, depositar o inventário e depois vestir o equipamento
+          otimizado', depositAtGear: 'Depositar itens desbloqueados, incluindo equipamentos
+          e ferramentas sobressalentes, em <object id="{location}"/>'}, 
+        suggestedOptions: {startActivity: Atividade, startTraveling: Viajar, 
+          startCrafting: Fabricação}, suggestions: {activity: {
+            onceAllActionsAreCompleted: 'Quando todas as ações forem concluídas, quer
+            fazer alguma coisa?', onceInventoryIsFull: 'Quando o seu inventário encher,
+            quer fazer alguma coisa?'}, crafting: {onceAllItemsAreCrafted: 'Quando
+            todos os itens forem fabricados, quer fazer alguma coisa?', 
+            onceCertainRarityIsCrafted: 'Quando você fabricar uma certa raridade ou
+            usar todos os materiais, quer fazer alguma coisa?'}, traveling: {
+            onceYouArriveTo: 'Adicionar ação à fila em <object id="{location}"/>?'}}},
+    character: {phrases: {stepsToNextLevel: 'Passos para o próximo nível <c>{steps}</c>',
+        savePicture: Salvar imagem, stepsOfLastWeek: Passos dos últimos 7 dias, 
+          totalLevel: Nível total de habilidades, skills: Habilidades, 
+          savePictureDialogTitle: Salvar imagem do personagem, levelUpChip: 'Personagem
+          {level}', level: 'Nível do personagem: <c>{level}</c>'}, info: {
+          eachLevelIncreasesStepBank: 'Cada nível de personagem depois do nível <c>{level}</c>
+          aumenta em <c>{amount}</c> o máximo de passos guardados.', 
+          skillBreakdown: Aqui está o resumo completo de todas as habilidades 
+          que o seu personagem evoluiu ao longo da jornada. Toque em qualquer 
+          habilidade para ver informações mais detalhadas sobre ela e o que ela 
+          desbloqueia.}}, permissions: {deviceSource: {appleWatch: Apple Watch, 
+          samsungHealth: Samsung Health, phone: Celular, watch: Outro vestível, 
+          featureDisabled: A troca de fontes de passos foi desativada 
+          remotamente por enquanto. O pedômetro padrão do celular será usado., 
+          watchAndroid: Health Connect, healthConnectPhone: Celular (Health 
+          Connect)}, phrases: {connect: Conectar, noDeviceFoundAndroid: Nenhum 
+          dispositivo encontrado. Verifique se você tocou no botão <c>Conectar 
+          ao Health Connect</c> acima e concedeu permissão para ler os dados do 
+          Health Connect., connectSamsungHealth: Conectar ao Samsung Health, 
+          connectHealthConnect: Conectar ao Health Connect, noDeviceFound: 
+          Nenhum dispositivo encontrado. Verifique se você tocou no botão 
+          <c>Conectar ao Apple Health</c> acima e concedeu permissão para ler os
+          dados do Apple Health., installHealthConnect: Instalar o Health 
+          Connect, connectAppleHealth: Conectar ao Apple Health, 
+          youNeedToGivePermissions: Você precisa conceder as permissões a seguir
+          para entrar no jogo. Toque nas permissões para concedê-las., 
+          pedometerPermissionExplanation: Precisamos desta permissão para usar 
+          os dados do contador de passos do seu dispositivo., 
+          connectHealthConnectExplanation: 'Você precisa se conectar ao Google Connect
+          para lermos os passos sincronizados pelo seu relógio e vermos quais dispositivos
+          você conectou. Se for a sua primeira vez no WalkScape, será pedida permissão
+          para ler os dados do Google Connect.', pedometerPermission: Permissão 
+          do contador de passos, installHealthConnectExplanation: O Health 
+          Connect é necessário para ler os passos dos seus vestíveis. Instale-o 
+          primeiro tocando no botão acima e depois conecte-se a ele., 
+          connectAppleHealthExplanation: 'Você precisa se conectar ao Apple Health
+          para lermos os passos sincronizados pelo seu relógio e vermos quais dispositivos
+          você conectou. Se for a sua primeira vez no WalkScape, será pedida permissão
+          para ler os dados do Apple Health.', connectSamsungHealthExplanation: 'Se
+          você usa vestíveis Samsung, precisa se conectar ao Samsung Health para lermos
+          os passos sincronizados pelo seu relógio. Se for a sua primeira vez no WalkScape,
+          será pedida permissão para ler os dados do Samsung Health.', 
+          comingSoonToAndroid: Em breve no Android, youCanChangeAnyTime: Você 
+          pode mudar a fonte de contagem de passos em <c>Configurações do 
+          jogo</c> a qualquer momento., samsungHealthConnectedInfo: Samsung 
+          Health conectado! O jogo vai ler tanto os passos dos vestíveis 
+          conectados ao Samsung Health quanto os passos do seu celular., 
+          changeStepCountingSource: Mudar a fonte de contagem de passos, 
+          stepCountingSource: Fonte de contagem de passos, exactAlarmPermission: 
+          Permissão de alarme, continueWillEnable: O botão Continuar será 
+          ativado depois que você conceder as permissões necessárias acima.}, 
+        deviceInfo: {appleWatch: "O <icon i=\"Apple watch small\" /> <c>Apple Watch</c>
+          é diferente de alguns <icon i=\"Watch small\" /> <c>outros relógios</c>
+          porque sincroniza os seus passos com o Apple Health de tempos em tempos.
+          O WalkScape lê do Apple Health os passos sincronizados pelo seu <icon i=\"\
+          Apple watch small\" /> <c>Apple Watch</c> ou por qualquer outro relógio.\n\
+          \n<bp /> <c i=2>O Apple Watch sincroniza os seus passos com o Apple Health
+          de tempos em tempos.</c> Você não verá os seus passos sendo atualizados
+          ao vivo no jogo, e eles podem chegar com atraso.\n\n<bp /> Você precisa
+          conceder uma permissão extra para ler os dados do Apple Health e conectar
+          o seu relógio.\n\n<bp /> Só os passos registrados pelo seu relógio contam
+          no jogo.\n", phone: "<icon i=\"Phone small\" /> <c>Celular</c> é a fonte
+          de contagem de passos padrão e recomendada para o WalkScape. Para atividades
+          esportivas intensas, recomendamos usar <icon i=\"Watch small\" /> <c>um
+          relógio</c> como fonte de contagem de passos. Para a maioria dos jogadores,
+          usar o <icon i=\"Phone small\" /> <c>Celular</c> é a melhor opção.\n\n<bp
+          /> <c i=1>Os seus passos são atualizados ao vivo no jogo enquanto você caminha.</c>\n\
+          \n<bp /> Para os seus passos contarem, <c>você precisa estar com o celular</c>.
+          Isso pode ser difícil durante esportes mais intensos.\n", watch: "O WalkScape
+          lê do <c>Apple Health</c> os passos sincronizados nele pelo seu <icon i=\"\
+          Watch small\" /> <c>relógio</c>. Dependendo do fabricante, pode ser preciso
+          sincronizar os passos manualmente de outro app para o <c>Apple Health</c>.\n\
+          \n<bp /> <c i=2>Pode ser preciso sincronizar os seus passos com o Apple
+          Health manualmente por meio de outros apps</c> para que algum passo conte
+          no WalkScape.\n\n<bp /> O processo de sincronização de passos com o <c>Apple
+          Health</c> depende do fabricante. Isso pode exigir alguma configuração extra
+          e conhecimento técnico.\n\n<bp /> Você precisa conceder uma permissão extra
+          para ler os dados do Apple Health e conectar o seu relógio.\n\n<bp /> Só
+          os passos registrados pelo seu relógio contam no jogo.\n", 
+          watchAndroid: "O WalkScape lê os seus passos do <c>Health Connect</c>. Para
+          sincronizar os passos do seu <icon i=\"Watch small\" /> <c>relógio</c>,
+          você precisa instalar um app de terceiros que sincronize os passos com o
+          <c>Health Connect</c>, como Fitbit, Garmin Connect ou Galaxy Health.\n\n\
+          <bp /> <c i=2>Você precisa sincronizar os seus passos com o Health Connect
+          por meio de outros apps</c> para que algum passo conte no WalkScape.\n\n\
+          <bp /> O processo de sincronização de passos com o <c>Health Connect</c>
+          depende do fabricante. Isso pode exigir alguma configuração extra e conhecimento
+          técnico.\n\n<bp /> Você precisa conceder permissões extras para ler os dados
+          do <c>Health Connect</c> e conectar o seu relógio.\n\n<bp /> Só os passos
+          registrados pelo seu relógio contam no jogo.", samsungHealth: "O WalkScape
+          lê os seus passos do <c>Samsung Health</c>. Os passos de todos os seus <icon
+          i=\"Watch small\" /> <c>vestíveis</c> compatíveis com o Samsung Health e
+          os passos do seu <icon i=\"Phone small\" /> <c>celular</c> são sincronizados
+          com o jogo.\n\n<bp /> <c i=2>Você precisa sincronizar os seus passos com
+          o Samsung Health pelos seus vestíveis</c> para que algum passo conte no
+          WalkScape.\n\n<bp /> Você precisa conceder permissões extras para ler os
+          dados do <c>Samsung Health</c> e sincronizar os seus passos com o jogo.\n\
+          \n<bp /> Só os passos registrados pelo Samsung Health contam no jogo."}},
+    locales: {phrases: {language: Idioma, chooseALanguage: Escolha um idioma da 
+          lista abaixo., helpToTranslate: O WalkScape é <c>traduzido pela 
+          comunidade</c>. Ajude-nos a traduzir o jogo para mais idiomas e a 
+          ampliar as traduções atuais visitando o <a 
+          href="https://wiki.walkscape.app/wiki/Localization">Guia de 
+          tradução</a>. Toda ajuda é muito bem-vinda! ❤️, percentExplanation: A 
+          % mostra quanto já foi traduzido., selectGrammaticalGender: Selecione 
+          o gênero gramatical, grammaticalGenderExplanation: O gênero gramatical
+          escolhido afeta como os textos da interface do jogo se referem a você.,
+        youCanChangeAnyTime: Você pode mudar o idioma em <c>Configurações do 
+          jogo</c> a qualquer momento.}}, jobs: {help: {cardBag: Quantos você 
+          carrega na bolsa., step2: 'Junte os itens. Carregue-os, ou guarde-os no
+          banco e retire-os quando tiver o suficiente.', step1: 'Pegue um trabalho
+          em qualquer quadro que você já visitou. Você pode ter <c>{count}</c> ao
+          mesmo tempo.', title: Como funcionam os trabalhos, intro: 'Os quadros de
+          trabalhos publicam novos trabalhos toda semana. Pegue um trabalho, leve
+          o que ele pede até o local do quadro de trabalhos e receba o pagamento.',
+        cardAsk: O item que o trabalho pede. Toque nele para ver onde 
+          encontrá-lo., cardTitle: Lendo um trabalho, stepsTitle: O básico, 
+          step3: Vá até o local do quadro de trabalhos e entregue os itens para 
+          receber as recompensas., cardCount: 'Quantos você tem, de quantos o trabalho
+          pede.', cardLabel: 'A qualidade que o trabalho pede, ou <itemTag tag="fine"/>
+          quando ele pede um item fino. Outras qualidades não contam, exceto as melhores
+          que o trabalho aceita como substitutas.', qualitiesText: 'Um trabalho que
+          pede um item fabricado também aceita uma qualidade melhor dele no lugar.
+          Entregue uma única qualidade para o trabalho inteiro: não dá para misturar.
+          Uma qualidade da qual você tem o suficiente aparece marcada.', 
+          cardStrip: 'Uma borda verde indica que o trabalho está pronto: você pode
+          entregá-lo no quadro de trabalhos com o que tem. Uma marrom indica que você
+          o pegou, mas ainda faltam itens.', qualitiesTitle: Qualidades melhores,
+        cardBank: Quantos o seu banco guarda. Toque para ver o que você tem da 
+          qualidade exigida e de cada substituto., cardRewards: O que o trabalho
+          paga. Toque no trabalho para ver todas as recompensas e as qualidades 
+          que ele aceita., fineTitle: Itens finos, accept: 'Aceita o trabalho. Você
+          não precisa estar no local do quadro de trabalhos, desde que já o tenha
+          visitado.', handIn: Entrega os itens no local do quadro de trabalhos e
+          recebe as recompensas., fineText: "Itens <itemTag tag=\"fine\"/> só contam
+          para trabalhos que pedem itens finos.\n<bp/>Encontre-os ao coletar. A chance
+          padrão é de 1 em 100.\n<bp/><stat s=\"fineMaterialFind\"/> nos seus equipamentos
+          e ferramentas melhora essa chance.", acceptTitle: Aceitar, 
+          withdrawSomeTitle: Retirar alguns, abandonTitle: Desistir, 
+          dismissButton: Oculta dos quadros um trabalho que você não pegou., 
+          handInTitle: Entregar, withdraw: 'Retira do seu banco os itens de que o
+          trabalho precisa, para você levá-los até o local do quadro de trabalhos.',
+        buttonsTitle: Botões, withdrawTitle: Retirar, withdrawSome: 'Aparece no lugar
+          de Retirar quando você não tem tudo o que o trabalho precisa. Pega o que
+          o seu banco tem para ele, para você levar até o local do quadro de trabalhos.',
+        abandon: Desiste do trabalho e libera o espaço dele para outro., 
+          dismissButtonTitle: Dispensar, handInAllText: 'Entrega de uma vez todos
+          os trabalhos prontos neste quadro. Antes, aparece uma janela com os itens
+          que você vai entregar.', dismissedTitle: Trabalhos dispensados, 
+          dismissedText: Dispense um trabalho que você não quer e ele some dos 
+          quadros. Você pode trazê-los de volta nas configurações do quadro de 
+          trabalhos., locked: 'O trabalho precisa de itens que você protegeu: um item
+          bloqueado, ou um que as configurações do quadro de trabalhos mantêm. Toque
+          para ver o motivo.', marksTitle: Marcas dos itens, markInUse: 'Em uso pela
+          sua fabricação, atividade ou comida atual.', markLocked: Bloqueado. Um
+          item bloqueado nunca é entregue nem retirado para um trabalho., 
+          levelsTitle: Níveis de facção, markFavorite: Favoritado. O trabalho 
+          pergunta antes de entregá-lo., example: Exemplo, levelsText: 'Alguns trabalhos
+          precisam de um nível mais alto com a facção do quadro, mas também pagam
+          mais. Eles aparecem no fim de cada quadro, agrupados pelo nível que exigem.
+          Quadros que você não visitou ficam bloqueados até você ir lá.', 
+          confirmTitle: Confirmar, confirmText: 'As suas mudanças aparecem na hora,
+          mas nada é enviado até você tocar em Confirmar. Se fechar os quadros de
+          trabalhos com mudanças não confirmadas, você terá de escolher entre confirmá-las
+          ou descartá-las.'}, phrases: {hasNoBank: Não há banco neste local., 
+          hasNoItemsInInventory: Não há itens elegíveis no seu inventário., 
+          openJournal: Abrir diário, youMustBeInLocationToCollect: 'Você precisa estar
+          no mesmo local que <object id="{obj}"/> para receber as recompensas.', 
+          youMustBeInLocation: 'Você precisa estar no mesmo local que <object id="{obj}"/>
+          para devolver itens.', rewards: Recompensas de conclusão, acceptedJobs: 'Trabalhos
+          aceitos no momento <chip><c i=0>{count}</c>/<c i=1>{maxCount}</c></chip>',
+        itemsFromInventory: Itens do inventário, acceptJob: Aceitar trabalho, 
+          hasNoItemsInBank: Não há itens elegíveis no seu banco., 
+          noJobsAvailable: 'Não há trabalhos disponíveis neste local no momento. Novos
+          trabalhos estarão disponíveis em:', itemsFromBank: Itens do banco, 
+          give: Entregar, currentlyAcceptedJobs: Trabalhos aceitos no momento, 
+          refreshesIn: 'Renova em:', abandonJob: Abandonar trabalho, 
+          collectRewards: Receber recompensas, giveItems: Entregar itens, 
+          refreshIn: 'O quadro de trabalhos será renovado em:', browseJobBoards: 
+          Ver trabalhos, jobAlreadyAccepted: Você aceitou este trabalho., 
+          cannotWithdraw: 'O seu local atual, <object id="{obj}"/>, não tem banco.
+          A retirada de itens para trabalhos está desativada.', availableJobInfo: 'Para
+          aceitar ou concluir trabalhos, você precisa estar no local deles.', 
+          atLocation: 'Disponível em <object id="{obj}"/>', availableJobs: 
+          Trabalhos disponíveis, cannotAcceptMore: Você não pode aceitar mais 
+          trabalhos., youAreAtLocation: Você está no local deste quadro de 
+          trabalhos., accepted: Aceito, readyToHandIn: Pronto para entregar, 
+          ready: Pronto, travelToJobBoard: 'Viajar para <object id="{obj}"/>', 
+          complete: Concluir, acceptedJobsHere: '<c>{count}</c> para entregar aqui',
+        travelToHandIn: Entregar no local, needMore: 'Faltam {count}', 
+          readyToGive: Pronto para entregar, rewardsLabel: Recompensas, 
+          stateTravel: Viajar, rewardLineReputation: '{amount} de reputação com {name}',
+        unstage: Desfazer, rewardLineOther: '{name}', notVisited: Ainda não 
+          visitado, readyFromBank: 'Pronto · {count} do seu banco', confirmBatch: 
+          Confirmar, handInAt: 'Entregar em {location}', rewardsLabelCount: 'Recompensas
+          ({count})', clearStaged: Limpar, chooseHandIn: Escolha quais itens 
+          entregar, fromBank: do banco, staged: Separado, confirmAndContinue: 
+          Confirmar e continuar, rewardLineCoins: '{amount} moedas', 
+          rewardLineXp: '{amount} de experiência em {name}', rewardLineItem: '{count}
+          × {name}', chooseWithdraw: Escolha quais itens retirar, 
+          confirmAndClose: Confirmar e fechar, toAbandon: para abandonar, 
+          toAccept: para aceitar, toHandIn: para entregar, noAcceptedJobs: Você 
+          não tem trabalhos em andamento., difficulty: {"extreme": Extremo, "hard": 
+            Difícil, "mediocre": Mediano, "easy": Fácil}, nothingActionableHere: 'Nada
+          a fazer daqui agora. Você pode aceitar trabalhos de qualquer quadro que
+          já visitou, mas precisa estar no local do quadro de trabalhos para entregar
+          um.', filterHere: Aqui, newJobsUnlocked: Novos trabalhos desbloqueados,
+        filterCanFulfil: Tenho os itens, deliver: Entregar, filterUnavailable: 
+          Mostrar indisponíveis, filterAccepted: Em andamento, tabAvailable: 
+          Disponíveis, filterActionable: Disponíveis aqui, withdrawOnConfirm: 
+          Retirado ao confirmar, filterAll: Todos os trabalhos, tabDone: 
+          Concluídos, nextLevelOpens: 'O nível {level} libera mais trabalhos em {boards}.',
+        allJobsOpen: Todos os trabalhos destes quadros estão liberados para 
+          você., infoAccept: Aceitar. Funciona em qualquer quadro que você já 
+          visitou., infoHandIn: Entregar. Só no local do quadro de trabalhos., 
+          infoWithdraw: 'Retira do seu banco os itens de que o trabalho precisa, sem
+          pegar o trabalho. Aparece num banco longe do quadro de trabalhos.', 
+          infoAbandon: Desistir do trabalho., infoReset: Tempo restante até 
+          todos os quadros serem renovados com novos trabalhos., infoBank: O seu
+          banco só conta nos quadros que têm um., infoStanding: O seu nível com 
+          cada facção., bankInCount: Retirado do seu banco quando você entregar 
+          o trabalho., filterInProgress: Em andamento, noJobsDone: Você não 
+          entregou nenhum trabalho esta semana., noJobsMatchFilters: Nenhum 
+          trabalho corresponde aos seus filtros. Tente limpar alguns., filters: 
+          Filtros, infoUnavailable: Trabalhos <c>indisponíveis</c> precisam de 
+          um nível de facção mais alto. Quadros que você não visitou ficam 
+          bloqueados., unlocksAtLevel: 'Desbloqueia no nível {level} com {faction}.
+          <numberProgress current="{current}" max="{max}" /> de reputação.', 
+          clearFilters: Limpar todos os filtros, sortByBoard: Por quadro de 
+          trabalhos, sort: Ordenar, sortByProgress: Mais perto de concluir, 
+          sortHardest: Mais difíceis primeiro, sortEasiest: Mais fáceis primeiro,
+        rewardsTitle: Recompensas, difficultyTitle: Dificuldade, moreRewards: '+<c>{count}</c>',
+        boardTitle: Quadro de trabalhos, alternativeOption: '{count} × {quality}',
+        aJob: Um trabalho, orInstead: ou, lockedJobs: 'Mais <c>{count}</c> trabalhos
+          liberados no nível {level} com {faction}.', withdrawAll: 'Retirar tudo ({count})',
+        weekUnavailable: Não foi possível carregar os trabalhos desta semana., 
+          retry: Tentar de novo, handInWithin: Entregar dentro de, jobsThisWeek: '<c>{count}</c>
+          trabalhos nesta semana', visitToUnlock: 'Visite {location} para ver e pegar
+          os trabalhos deste quadro.', handInAll: 'Entregar tudo ({count})', 
+          allBoards: Todos os quadros, bankHere: O seu banco conta neste quadro.,
+        noBoardHere: Não há quadro de trabalhos aqui. Escolha um para ver os 
+          trabalhos dele., withdrawAllLabel: Retirar tudo, handedInTitle: 
+          Trabalhos entregues, dismiss: Dispensar, handInAllLabel: Entregar tudo,
+        readyHereTitle: Prontos para entregar aqui, giveUp: Desistir, 
+          substitutesTitle: Substitutos, withdrawAllTitle: 'Retirar para {count} trabalhos?',
+        rewardNameCoins: Moedas, readyToComplete: Pronto para concluir, 
+          requiredTitle: Exigido, rewardsPrefix: 'Recompensas:', handInAllTitle: 'Entregar
+          {count} trabalhos?', finishJobChanges: Confirme ou cancele primeiro as
+          mudanças nos seus trabalhos., rewardNameXp: 'Experiência em {name}', 
+          rewardNameReputation: 'Reputação com {name}'}, maps: {rewardKinds: {"item": 
+            Itens, "skillExperience": Experiência, "factionReputation": 
+            Reputação, "coins": Moedas}}, rejections: {alreadyAccepted: '{job} já
+          foi aceito.', unknownJob: '{job} não está mais no quadro, então foi desfeito.',
+        noBank: 'Não há banco aqui para retirar os itens de {job}.', noFreeSlots: 'Não
+          há espaço livre de trabalho para {job}. Entregue ou abandone um trabalho
+          antes.', alreadyTaken: '{job} já foi feito nesta semana.', 
+          notEnoughItems: 'Não sobraram itens suficientes para entregar {job}.', 
+          notAccepted: '{job} não está mais aceito, então foi desfeito.', 
+          counterNotMet: '{job} ainda não está concluído.', notAtLocation: '{job}
+          só pode ser entregue no local do quadro de trabalhos.', notApplied: 'Não
+          foi possível alterar {job}. Tente de novo.', levelTooLow: 'Alcance um nível
+          mais alto com a facção do quadro para pegar {job}.', expired: 'O prazo de
+          entrega de {job} passou, então foi desfeito.', goalBroken: '{job} pede um
+          item que não existe mais.', locationNotVisited: 'Visite o quadro de trabalhos
+          antes de pegar {job}.'}, dialogs: {abandonJob: {title: Abandonar 
+            trabalho, text: Tem certeza de que quer abandonar este trabalho? 
+            Você perderá todo o progresso e as recompensas dele.}, 
+          leaveUnconfirmed: {title: Mudanças não confirmadas, textLeave: 'As mudanças
+            nos seus trabalhos ainda não foram confirmadas. Confirmar antes de sair,
+            ou descartá-las?', text: 'As mudanças nos seus trabalhos ainda não foram
+            confirmadas. Confirmar antes de fechar, ou descartá-las?'}}, 
+        protection: {warnWithdrawTitle: Retirar itens protegidos?, 
+          withdrawAnyway: Retirar mesmo assim, warnTitle: Entregar itens 
+          protegidos?, handInAll: Entregar tudo, handInAnyway: Entregar mesmo 
+          assim, skipThese: Pular estes, reasonLocked: Bloqueado, skipProtected: 
+          Pular protegidos, blockedSetting: As configurações do quadro de 
+          trabalhos protegem os itens de que este trabalho precisa., 
+          blockedLocked: Itens bloqueados nunca são entregues. Desbloqueie o 
+          item nos detalhes dele para entregá-lo., blockedShort: Protegido, 
+          reasonFavourited: Favoritado, openSettings: Abrir configurações, 
+          reasonQuality: '{quality} ou melhor', reasonKeep: 'Deixa você com menos
+          de {count}', blockedTitle: Não dá para entregar isto}, settings: {
+          protectTitle: Proteger itens ao entregar ou retirar, title: 
+          Configurações do quadro de trabalhos, qualityFromInfo: 'Itens fabricados
+          da qualidade escolhida e de todas as melhores ficam protegidos de serem
+          entregues em trabalhos, conforme definido acima. Isso inclui trabalhos que
+          pedem exatamente essa qualidade.', keepLevelInfo: Mantém uma reserva 
+          de cada item quando você entrega ou retira para trabalhos. "Perguntar 
+          antes" pergunta antes de ficar abaixo dela; "Sempre" impede uma 
+          entrega ou retirada que ficaria., keepCountInfo: 'Quantos manter, somando
+          a sua bolsa e o banco. Cada qualidade, e os itens finos, contam separadamente.',
+        chooseTitle: Escolha de itens, qualityChoiceInfo: 'Quando mais de uma qualidade
+          pode pagar um trabalho, ao entregar e ao retirar. "Sempre perguntar" deixa
+          você escolher; "Usar a mais baixa" pega a mais baixa que servir.', 
+          fixedRules: Itens bloqueados nunca são entregues. Itens favoritados 
+          sempre perguntam antes., dismissedInfo: Trabalhos dispensados ficam 
+          ocultos nos quadros. Os novos trabalhos de cada semana começam 
+          visíveis., qualityLevelInfo: 'Protege itens fabricados de alta qualidade,
+          e outros itens de alta raridade, de serem entregues ou retirados para trabalhos.
+          "Perguntar antes" pergunta antes de usar um; "Sempre" os deixa de fora.',
+        dismissedTitle: Trabalhos dispensados, showDismissed: 'Mostrar de novo os
+          trabalhos dispensados ({count})'}}, creditRating: {flavors: {sss: 
+          Riqueza incalculável., aa: Rico de verdade., s: Um titã do comércio., 
+          ss: Absurdamente rico., aaa: Nadando em moedas., sssPlus: Agora é o 
+          banco que presta contas a você., b: Se saindo muito bem., a: Uma 
+          fortuna respeitável., nearlyBankrupt: O banco está realmente 
+          preocupado com você., f: Mal dá para pagar as contas., c: Modestamente
+          confortável., d: Se virando para fechar o mês.}, tiers: {f: F, 
+          nearlyBankrupt: Quase falido, d: D, sssPlus: SSS+, a: A, aa: AA, sss: 
+          SSS, c: C, aaa: AAA, s: S, ss: SS, b: B}}, bankStatistics: {phrases: {
+          bankWealth: Riqueza no banco, collectionProgress: '{owned} de {total} itens
+          obtidos', title: Estatísticas do banco, collection: Coleção, itemTypes: 
+          Tipos de itens que você tem, nextTier: 'Próximo: {tier}', 
+          inventoryWealth: Inventário e equipados, totalWealth: Riqueza total, 
+          maxTier: Nível máximo alcançado!, nextTierLabel: Próximo, 
+          wealthComposition: Composição da riqueza, mostValuable: Item mais 
+          valioso, itemsOwned: Total de itens, gearRarity: Equipamentos e 
+          ferramentas por raridade, coins: Moedas, statistics: Estatísticas, 
+          coinsEarnedSelling: Moedas ganhas com vendas, trades: Trocas, 
+          coinsSpentBuying: Moedas gastas em compras, incomeFromSelling: Renda 
+          com vendas, periodDay: Dia, creditRating: Classificação de crédito, 
+          uniqueItems: Itens únicos, netWorth: Patrimônio líquido, sinceDay: 
+          desde ontem, tradeBalance: Saldo de trocas, periodWeek: Semana, 
+          netEarnings: Ganhos líquidos, fromTrades: De trocas, earnings: Ganhos, 
+          wealthHistory: Histórico de riqueza, earnedWealth: Riqueza obtida, 
+          periodMonth: Mês, usedUp: Riqueza gasta, sinceWeek: desde a semana 
+          passada, thisDay: Hoje, historyEmpty: O seu histórico de riqueza 
+          começa a ser registrado agora., thisWeek: Esta semana, lifetimeGiven: 
+          Valor dado em trocas, topReceived: Mais valioso recebido, received: 
+          Recebido, sinceMonth: desde o mês passado, lifetimeReceived: Valor 
+          recebido em trocas, topGiven: Mais valioso dado, trading: Trocas, 
+          thisMonth: Este mês, noChange: Sem mudança, given: Dado, coinsTraded: 
+          Moedas trocadas (líquido), tradeBalancePlayers: Trocas entre jogadores,
+        tradeBalanceNow: Saldo de trocas a preços de hoje, itemCount: '{count}×'}},
+    autoGear: {steps: {extras: Preparação, input: Insumo, summary: Revisão, 
+          consumable: Consumível, choosePet: Escolha um mascote, gearSetMissing: 'Você
+          não tem, então não será vestido: {items}', summaryButton: Revisar, 
+          traveling: Objetivo, pet: Mascote, petOut: Já invocado, focus: Foco, 
+          useGearSetDesc: Veste um dos seus conjuntos de equipamentos exatamente
+          como você o salvou, useGearSet: Usar um conjunto de equipamentos, 
+          focusInfo: Para que o seu equipamento é escolhido. Equilibrado serve 
+          para a maioria das atividades., next: Próximo, petNeededTravel: 
+          Necessário para viajar até lá, petNeededActivity: Necessário para esta
+          atividade, travelConsumable: Consumível de viagem, petChargesBack: '{amount}
+          cargas são devolvidas.', petEffectPauses: '{ability} fica em pausa até {pet}
+          voltar.', endDesc: {consumables: Continua até acabar o consumível que 
+            você escolheu., quality: Continua fabricando até fazer a quantidade 
+            definida da qualidade escolhida ou até os materiais acabarem., 
+            quantity: Para quando você tiver fabricado a quantidade que definiu.,
+          actions: Para depois do número de ações que você definiu., steps: Para
+            quando você tiver dado os passos que definiu., bagFull: Continua até
+            o seu inventário não ter espaço para o que você encontrar.}, 
+          alsoWhileTravelling: Também usado durante as viagens, 
+          travelConsumableTaken: O seu consumível usa este espaço, changes: 
+          Mudanças, depositDesc: Põe no banco os itens de que você não precisa 
+          aqui. Itens bloqueados ficam com você., depositUnlocked: Depositar 
+          itens desbloqueados, xp: 'XP de {skill}'}, phrases: {equipAndQueue: 
+          Equipar e pôr na fila, equipAndStart: Equipar e iniciar, 
+          travelQueuedAsk: Pôr na fila adiciona esta viagem depois da sua fila. 
+          Iniciar substitui a sua fila., advanced: Avançado, headerAt: 'Equipar e
+          iniciar em <object id="{location}"/>', optionsOn: 'Mais {count} opções ativadas',
+        equipAndTravel: Equipar e viajar, focus: Foco, bank: Banco, summary: 
+          Resumo, noChanges: Você já está usando o seu melhor equipamento para 
+          isto., bankRequired: Alguns dos itens de que você precisa estão no 
+          banco., bankOnTheWay: 'Banco mais próximo: <object id="{location}"/>, no
+          seu caminho', atBank: 'Você está num banco, então os itens saem direto dele.',
+        depositInventory: Depositar inventário, nothingFromBank: 'Nada a retirar do
+          banco, então você vai direto para lá.', afterQueue: Depois da sua fila,
+        itemsChange: '{count} itens mudam', fromBank: Do banco, replacesQueue: 
+          Isto substitui a sua fila., bankNeeded: 'O que isto precisa está no banco,
+          então primeiro vem uma visita ao banco.', noBank: Nenhum banco ao seu 
+          alcance daqui., noChangesWalk: O seu equipamento já é o melhor para 
+          viajar por este caminho. Nada muda., gearForTheWay: O caminho até lá 
+          pede outro equipamento. Ele é vestido para a viagem e trocado de volta
+          quando você chega., travelHeader: Viajar até lá com o equipamento para
+          o caminho, walk: Viagem, wayNeedsGear: O caminho pede um equipamento 
+          que você não está usando. Ele é vestido para a viagem., 
+          fasterTravelNoRoom: Sem espaço no inventário para o equipamento de 
+          viagem mais rápida, goal: Objetivo, travelBagShort: 'Não há espaço no inventário
+          para o equipamento que você tira para viajar, então ele fica aqui.', 
+          additionalOptions: Opções adicionais, changes: O que muda, itemChanges: 
+          Mudanças de itens, attributeChanges: Mudanças de atributos, items: 
+          Itens, attributes: Atributos, depositGear: Equipamentos e ferramentas, 
+          working: Procurando o seu melhor equipamento..., visitBank: Visitar um
+          banco primeiro, retry: Tentar de novo, bankRoute: 'Banco mais próximo: <object
+          id="{location}"/> <steps n="{steps}" sign="+"/>', 
+          craftsLimitedByMaterials: 'Você tem materiais para <c>{count}</c>.', 
+          otherSources: Outras fontes, craftsLimitedByBag: 'Só cabem <c>{count}</c>
+          na sua bolsa.', craftAmount: Fabricações, craftStack: +1 pilha, 
+          bagOverflow: Fabricar tudo isso pode encher a sua bolsa além do 
+          espaço. Você ficaria sobrecarregado e mais lento até liberar espaço., 
+          inventorySize: Tamanho do inventário, noStatsHere: Não dá nada aqui., 
+          emptySlot: Vazio}, helpPage: {bankTitle: O banco, focusText: 'Equilibrado
+          serve para a maioria das atividades. Os outros levam uma coisa ao máximo
+          que o seu equipamento permite, como ações mais rápidas, mais saque ou mais
+          XP. O resumo mostra o que o novo equipamento muda.', wayTitle: 
+          Equipamento para o caminho, step2: 'Ele escolhe o equipamento entre o que
+          você veste, carrega e guarda no banco, de acordo com o foco que você escolheu.',
+        step1: 'Escolha uma atividade ou receita e toque em Equipar e iniciar, abaixo
+          do Iniciar dela.', focusTitle: O foco, step3: 'Quando algo está só no banco,
+          ele viaja primeiro até o banco mais próximo e retira.', wayText: "Alguns
+          caminhos pedem equipamento, como fontes de luz no escuro ou equipamento
+          de mergulho embaixo d'água. O Equipar e iniciar veste esse equipamento para
+          a viagem, a partir do inventário ou de um banco, e volta para o melhor equipamento
+          quando você chega. Ative Equipamento para viagem mais rápida para também
+          vestir o que reduz os passos de viagem.", step4: 'Ele viaja até lá, veste
+          o equipamento e inicia. Você vê cada passo na fila.', bankText: 'Visitar
+          um banco primeiro retira os equipamentos e itens de que o plano precisa.
+          Você também pode deixar o seu inventário lá para liberar espaço. Num banco,
+          os itens saem direto dele.', title: Como funciona o Equipar e iniciar, 
+          stepsTitle: O que ele faz, travelText: 'Viajar no mapa-múndi abre a mesma
+          tela só para a viagem. Toque em Viajar para ir como está, ou deixe que ele
+          vista o equipamento que o caminho pede.', modesTitle: Simples e 
+          Avançado, travelTitle: Viagem, modesText: 'O Simples mostra o foco, uma
+          linha de resumo e o botão. O Avançado mostra todas as opções, como quando
+          a atividade termina, o banco e regras extras para escolher o equipamento.
+          A sua escolha fica salva.', intro: 'O Equipar e iniciar escolhe o melhor
+          equipamento que você tem para uma atividade ou fabricação, veste e inicia.
+          Ele retira o que precisa de um banco no caminho e viaja até lá com o equipamento
+          que libera o caminho.'}, goal: {ends: {steps: Parar depois de um 
+            número de passos, bagFull: Até o inventário encher, actions: 
+            Concluir ações, consumables: Até os consumíveis acabarem}, short: {
+            bagFull: Até encher, steps: Passos, actions: Ações, consumables: Até
+            acabar}, consumable: {none: Nenhum consumível, title: Consumível, 
+            autoDesc: Escolhe o melhor que combina com o seu foco, auto: Melhor 
+            para o seu foco, amount: Quantos, autoNone: Nenhum dos seus ajuda 
+            aqui}, inputsFirst: 'Os insumos acabam depois de ~{actions} ações.', 
+          fillsFirst: 'A sua bolsa enche depois de umas {actions} ações. A atividade
+          continua, porque Sempre parar quando o inventário encher está desativado.',
+        fullFirst: 'A sua bolsa enche depois de umas {actions} ações, o que encerra
+          a atividade antes.', actionsAbout: '~{actions} ações', endsCount: {
+            actions: 'Concluir {count} ações', steps: 'Parar depois de {count} passos'}},
+      help: {visitBank: Para num banco no caminho para retirar os equipamentos e
+          itens de que o plano precisa., depositGear: 'Equipamentos e ferramentas
+          também vão para o banco, incluindo o que você tirar. Os que os requisitos
+          da atividade podem usar ficam com você.', plan: 'Cada passo que o Equipar
+          e iniciar põe na fila, em ordem, com os passos de cada um. Toque em um para
+          ver os detalhes.', additionalOptions: Regras extras para escolher o 
+          equipamento. A maioria dos jogadores nunca precisa delas., focus: 'Para
+          que o seu equipamento é escolhido. Equilibrado serve para a maioria das
+          atividades, e os outros levam uma coisa ao máximo que o seu equipamento
+          permite.', craftAmount: Quantos fabricar. Os materiais que faltam na 
+          sua bolsa são retirados do banco., summary: 'Como o novo equipamento muda
+          a atividade: atributos, passos por ação, XP por passo e os itens que mudam.',
+        depositInventory: 'Deixa os itens da sua bolsa no banco para liberar espaço.
+          O que a atividade usa, os itens bloqueados e os equipamentos e ferramentas
+          ficam com você.', goal: 'Quando a atividade termina, e um consumível para
+          usar nela.'}, niches: {fasterWalk: {name: Equipamento para viagem mais
+            rápida, desc: 'Também veste equipamento que reduz os passos de viagem,
+            não só o que o caminho pede. Mais coisa para carregar, trocada de volta
+            quando você chega. Comida que conta como equipamento de mergulho é levada
+            junto quando você tem bastante.'}, keepBagSpace: {name: Manter 
+            espaço na bolsa, desc: 'Nunca uma bolsa menor que a atual, e uma maior
+            quando nada mais diferencia os equipamentos.'}, pickConsumable: {
+            name: Escolher um consumível, desc: 'Usa o consumível que mais ajuda o
+            seu foco, quantos a execução precisar. Toque na linha abaixo para escolher
+            um você mesmo.'}, unmet: {keepBagSpace: 'Nenhum equipamento seu mantém
+            a bolsa deste tamanho aqui, então este plano não mantém.'}, 
+          fewerSwaps: {name: Menos trocas, desc: 'Mantém o que você está vestindo,
+            a menos que a troca ajude mais de 5%.'}}, plan: {routeEnd: Onde será
+          feito, routeEndWalk: Para onde você vai, travelGear: Usado durante a 
+          viagem, through: 'Passando por {count} paradas', savedSteps: '-{steps} passos',
+        title: Plano, arrivalSwap: o seu melhor equipamento é vestido, swapHere: 
+          O equipamento de viagem muda aqui, route: Rota, steps: '{steps} passos',
+        inGearNow: Com o equipamento que você usa agora, visitRow: Visitar um 
+          banco, wayGearOff: Equipar o equipamento da atividade, routeBank: O 
+          banco, visit: Visita ao banco, legSteps: '+{steps} passos', bankAt: 'Banco
+          em <object id="{location}"/>', routeStart: Você começa aqui, intoBank: 
+          Para o banco, inNewGear: Com o seu novo equipamento, ends: {
+            consumables: Ações até acabar, bagFull: Ações até o inventário 
+            encher, steps: Ações nesses passos, actions: Ações, crafts: 
+            Fabricações, inputs: Ações até os insumos acabarem}, outOfBank: Do 
+          banco, nothing: Nada, bagAfter: A sua bolsa depois, luck: 'De uma execução
+          com sorte a uma sem sorte, conforme saem as ações duplas', xpAtLeast: 'XP
+          de {skill}, no mínimo', stepsAverage: passos em média, stops: Paradas 
+          no caminho, estimate: Estimativa, endless: 'Nada do que isto dropa enche
+          a sua bolsa, então continua até você parar.', stepsRange: 'De {low} a {high},
+          conforme saem as ações duplas', level: 'Nível de {skill}'}, outcome: {
+          items: Itens feitos, xp: XP, qualities: Chances de qualidade, steps: 
+          Passos, saved: Fabricações que não usam materiais}, problems: {unknown: 
+          Não foi possível definir o seu equipamento., targetUnreachable: Você 
+          não pode viajar até lá de onde está., gearSetCantDo: Este conjunto de 
+          equipamentos não consegue fazer isto., missingGear: Você não tem o 
+          equipamento de que isto precisa., requirementsNotMet: Você não cumpre 
+          os requisitos para isto., missingMaterials: Você não tem os materiais.,
+        noBankReachable: 'O que você precisa está no banco, e nenhum banco está ao
+          seu alcance daqui.', targetGone: Isto não pode mais ser feito., 
+          bagFull: A sua bolsa não tem espaço para os materiais., missingInputs: 
+          Você não tem o que isto usa.}, findGoals: {birdNests: {name: Encontrar
+            ninhos de pássaro, desc: 'Encontra mais ninhos de pássaro e, depois, os
+            outros achados.'}, chests: {name: Encontrar baús, desc: 'Encontra mais
+            baús e, depois, os outros achados.'}, gems: {name: Encontrar gemas, 
+            desc: 'Encontra mais gemas e, depois, os outros achados.'}, 
+          collectibles: {name: Encontrar colecionáveis, desc: Encontra mais cedo
+            os colecionáveis que faltam.}}, goals: {fasterActions: {name: Ações 
+            mais rápidas, desc: Conclui ações com menos passos.}, balanced: {
+            desc: 'Alcança primeiro a eficiência de trabalho máxima, depois um pouco
+            de tudo. Escolha este se estiver em dúvida.', name: Equilibrado}, 
+          finds: {desc: 'Encontra mais baús, gemas, ninhos de pássaro e colecionáveis.',
+          name: Achados}, saveMaterials: {desc: Gasta menos materiais., name: 
+            Economizar materiais}, fineMaterials: {name: Materiais finos, desc: 
+            Encontra mais materiais finos.}, betterQuality: {desc: Fabrica itens
+            de qualidade mais alta., name: Qualidade melhor}, moreLoot: {name: 
+            Mais saque, craftName: Mais itens, craftDesc: Faz o máximo de itens 
+            pelos seus passos., desc: Obtém o máximo de saque pelos seus passos.},
+        moreXp: {desc: Sobe de nível mais rápido., name: Mais XP}}, metrics: {
+          workEfficiency: Eficiência de trabalho, xpPerStep: XP por passo, 
+          stepsPerAction: Passos por ação, doubleRewards: Recompensas duplas, 
+          doubleAction: Ação dupla, findsPer: {gems: Gemas a cada 1.000 passos, 
+            collectibles: Encontrar colecionáveis, chests: Baús a cada 1.000 
+            passos, birdNests: Ninhos de pássaro a cada 1.000 passos}, 
+          expectedQuality: Qualidade média, short: {stepsPerAction: por ação, 
+            xpPerStep: por passo}, fineChance: Chance de fino, 
+          findsPerThousandSteps: Achados a cada 1.000 passos, 
+          noMaterialsConsumed: Nenhum material usado}}, characterCard: {phrases: {
+        username: Nome de usuário, idle: Guardando passos... (ocioso), title: 
+          Título, currentActivity: Atividade atual}}, rules: {title: Regras do 
+        jogo, changed: As regras do jogo mudaram. Leia e aceite-as novamente., 
+        intro: O WalkScape é para quem caminha. Leia as regras e aceite-as para 
+        jogar., scrollToAccept: Leia até o fim, items: {realSteps: {title: Só 
+            passos reais, text: 'No WalkScape, os passos são gerados caminhando com
+            as suas pernas. Somos totalmente contra qualquer método de gerar passos
+            sem caminhar e desencorajamos a divulgação deles na nossa comunidade (Reddit,
+            Portal, Discord). As únicas exceções são situações em que a perna se move
+            naturalmente de um jeito que conta como passos (como pedalar), e só enquanto
+            o ritmo de passos for baixo o bastante para não permitir abuso.'}, 
+          oneDevice: {text: 'Esperamos que cada jogador jogue numa conta, num dispositivo.
+            Não compartilhe o seu dispositivo ou a sua conta com mais ninguém. O uso
+            de emuladores ou jogar em vários dispositivos ao mesmo tempo não é permitido.
+            Não rode várias instâncias do jogo no mesmo dispositivo.', title: 1 
+            dispositivo = 1 conta = 1 pessoa}, officialOnly: {text: 'Jogue apenas
+            versões distribuídas pelos canais oficiais. Não tente criar seus próprios
+            pacotes, builds ou distribuições do jogo, nem baixar ou compartilhar builds
+            não oficiais distribuídas por outras pessoas.', title: Só 
+            distribuições oficiais}, playNice: {title: Jogue limpo :), text: 'O WalkScape
+            é um jogo social, jogado num mundo virtual, mas com pessoas reais. Esperamos
+            que todos os Caminhantes se tratem com respeito, seja no jogo, nas nossas
+            redes sociais ou na vida real. Qualquer forma de assédio e discriminação
+            é absolutamente proibida.'}, reportExploits: {text: 'Não compartilhe nem
+            incentive trapaças ou o uso de exploits com outros jogadores. Se encontrar
+            bugs ou exploits graves no jogo, denuncie-os à equipe pelos canais oficiais
+            de denúncia ou marcando diretamente um membro da equipe.', title: 
+            Denuncie exploits e mau comportamento}}, accept: Eu aceito, 
+        reportText: 'Se você vir um comportamento suspeito ou que quebre as regras,
+        pode nos denunciar.', reportTitle: Denunciar problemas, joinDiscord: 
+        Entrar no Discord, emailTeam: Enviar e-mail para a equipe}, wardrobe: {
+        phrases: {noBackAccessories: Você não tem nenhum acessório de costas., 
+          noFaceAccessories: Você não tem nenhum acessório de rosto., 
+          noEyeAccessories: Você não tem nenhum acessório de olhos., noHeadwear: 
+          Você não tem nenhum item de cabeça.}}, rewards: {phrases: {
+          alreadyClaimed: Já resgatado}}, achievements: {info: {viewDescription: 'Desbloqueie
+          conquistas para ganhar <hl>pontos de conquista</hl>. Ao atingir certas quantidades
+          de pontos de conquista, você desbloqueia recompensas especiais. Algumas
+          conquistas também dão recompensas próprias ao serem desbloqueadas.', 
+          collectibleItems: 'Itens colecionáveis são drops raros que você obtém no
+          jogo, principalmente em atividades. <c i=0>Cada colecionável dá</c> <c i=1>um</c>
+          <icon i="Achievement Point"/> <c i=1>Ponto de conquista</c>. Os colecionáveis
+          não ocupam espaço no inventário e ficam sempre com o seu personagem.', 
+          loreItems: 'Itens de história são itens como livros, cartas e outros escritos
+          que você pode encontrar. Eles não ocupam espaço no inventário e você pode
+          lê-los quando quiser.', noLoreItems: Você não tem itens de história., 
+          totalProgressUnlocks: Você ganha estas recompensas com base no seu 
+          progresso total em conquistas e perde o acesso aos itens se mais 
+          pontos de conquista ficarem disponíveis., noCollectibleItems: Você não
+          tem itens colecionáveis., specialItems: 'Itens especiais, como <icon i="Collectible"/>
+          <c>colecionáveis</c> e <icon i="Lore Item"/> <c>itens de história</c>, são
+          coletados ao longo da sua jornada no WalkScape. Você pode conferi-los aqui.
+          Os colecionáveis dão progresso em pontos de conquista.', 
+          checkPointUnlocks: Estas conquistas ficam disponíveis em certos marcos
+          de pontos de conquista. Você não perde o acesso a elas mesmo que mais 
+          pontos de conquista fiquem disponíveis.}, phrases: {rewardProgress: 
+          Progresso das recompensas, notUnlocked: Conquista bloqueada, 
+          checkPointUnlocks: Desbloqueios por marco, totalProgressUnlocks: 
+          Desbloqueios por progresso total, collectibles: Colecionáveis, 
+          showRewards: Mostrar recompensas, collectiblesCount: 'Colecionáveis <icon
+          i="Achievement Point"/> <c i=0>{count}</c> <c i=1>/ {maxCount}</c>', 
+          filterReady: Prontas, loreItemsCount: Itens de história, 
+          filterCompleted: Concluídas, filterAll: Todas, unclaimedRewards: 'Recompensas
+          não resgatadas: ', emptyReady: Nada para desbloquear agora. Cumpra os 
+          requisitos de uma conquista e ela aparece aqui., filterInProgress: Em 
+          andamento, emptyCompleted: Nenhuma conquista concluída ainda. 
+          Desbloqueie uma e resgate as recompensas para vê-la aqui., unlocked: 
+          Desbloqueada, emptyInProgress: Todas as conquistas daqui foram 
+          concluídas!, tapForNext: Toque para o próximo cartão, skipToEnd: Pular
+          para o fim, achievementFinished: Conquista desbloqueada, 
+          moreRequirements: '+{count} requisitos', claimAllSummary: '{count} conquistas
+          desbloqueadas', achievementProgress: Progresso da conquista, 
+          claimInAchievements: Resgate em Conquistas, claimAllRewards: '{count} recompensas
+          resgatadas', achievementPointsLabel: Pontos de conquista}}, 
+      downloadAsk: {dontAskAgain: Não perguntar de novo, language: Este idioma 
+        precisa ser baixado antes de ser usado., content: 'O jogo precisa baixar <c>{size}</c>
+        de conteúdo novo.', notNow: Agora não, neededTitle: Atualização 
+        necessária, download: Baixar, title: Baixar atualização?, languageTitle: 
+        Baixar idioma?, neededText: 'Esta atualização (<c>{size}</c>) é necessária
+        para jogar. Baixe-a para continuar.', changeInSettings: Você pode mudar 
+        isso nas configurações.}, titles: {info: {secret: Continue jogando para 
+          descobrir este título., viewDescription: 'O seu título aparece junto do
+          seu nome, para você e para outros jogadores, e a cor dele tinge o seu nome.
+          Títulos <c>Exclusivos</c> vêm de apoiar o WalkScape ou de eventos especiais
+          e ficam com você enquanto você se qualificar. Títulos <c>Desbloqueados</c>
+          são seus para sempre depois de conquistados. Títulos de <c>Facção</c> são
+          os níveis de reputação que você alcançou.'}, phrases: {factions: 
+          Facções, apply: Aplicar, applyFailedTitle: Título não alterado, 
+          pageTitle: Títulos, buttonCount: 'Títulos <c i=0>{owned}</c> <c i=1>/ {total}</c>',
+        exclusive: Exclusivos, unlocked: Desbloqueados, applyFailed: Não foi 
+          possível alterar o seu título agora. Tente novamente., revert: 
+          Reverter, requirements: Requisitos, preview: Prévia, leaveText: As 
+          mudanças no seu título não foram aplicadas., leaveTitle: Sair sem 
+          aplicar?, recentlyUnlocked: Desbloqueados recentemente, heldWhile: 
+          Você só mantém este título enquanto cumprir os requisitos dele., 
+          titleGained: Novo título, allTitles: Todos os títulos, statusLabel: 
+          Mostrar, unknownTitle: Título desconhecido, factionTierRequirement: 'Nível
+          {tier} com {faction}. <numberProgress current="{current}" max="{max}" />
+          de reputação.', noWayYet: Ainda não há como obter este título., 
+          statusLocked: Bloqueados, sortName: Nome, factionTier: 'Nível {tier} com
+          <c>{faction}</c>', rewardFromAchievement: 'Recompensa da conquista {achievement}',
+        sortUnlockDate: Data de desbloqueio, sortSource: Origem, statusAll: 
+          Todos, resetFilters: Redefinir, secretTitle: Título secreto, 
+          statusOwned: Obtidos, filters: Filtros, noTitles: Nenhum título 
+          corresponde., sortLabel: Ordenar por, sortFaction: Facção e nível, 
+          sourceLabel: Origem}, sources: {requirements: Requisitos, 
+          achievementPoints: Pontos de conquista, factionReputation: Reputação 
+          de facção, defaultUnlock: Título inicial, factionRepeatingReward: 
+          Recompensas de facção, achievement: Conquistas}, sourceLines: {
+          achievementPoints: Recompensa na trilha de pontos de conquista., 
+          factionReputation: 'Recompensa no nível {tier} de reputação com <c>{faction}</c>.',
+        defaultUnlock: Dado a todo personagem novo., achievement: 'Recompensa da conquista
+          <c>{name}</c>.', factionRepeatingReward: 'Recompensa recorrente de <c>{faction}</c>.'},
+      tiers: {walker: Caminhante, none: Nenhum, seriousWalker: Caminhante Sério, 
+          superSeriousWalker: Caminhante Super Sério, cultLeader: Líder do Culto,
+        cultFollower: Seguidor do Culto}}, crafting: {phrases: {specialRecipes: 
+          Receitas especiais, materials: Materiais, rewards: Recompensas, 
+          requiresOneOfTheFollowing: Exige um dos materiais a seguir., 
+          requirementsNotMet: Você não cumpre os requisitos., recipes: Receitas, 
+          requirements: Requisitos, showingRecipiesThatUses: Mostrando receitas 
+          que usam, otherFolder: Outros, noMaterials: Você não tem materiais 
+          disponíveis para fabricar no momento., noServiceRequirements: Nenhum 
+          requisito de serviço., pageTitle: Fabricação, allSkills: Todas as 
+          habilidades, noMaterialsThatCouldBeUsed: Nenhum material no seu 
+          inventário pode ser usado para fabricar., requiresMaterial: Exige um 
+          material., requiresService: Exige um serviço., openInCrafting: Abrir 
+          na fabricação, filters: Filtros, resetFilters: Redefinir, 
+          noRecipesMatch: Nenhuma receita corresponde., sortHeld: Mais em posse, 
+          showReadyHere: Prontas aqui, sortLabel: Ordenar por, or: ou, max: Máx.,
+        showCraftable: Fabricáveis, readyCount: '{count} prontas', 
+          craftedFirstHeading: Fabricados antes, materialsNeeded: Materiais 
+          necessários, sortName: Nome, swappableHeading: Substituíveis, 
+          materialDetails: Ver detalhes, gainedFromActivity: Obtido em atividade,
+        heldCount: '×{count}', gainedFromRecipe: Obtido em receita, perCraft: '{count}
+          por fabricação', travelAndStart: Viajar e iniciar, addToQueue: Pôr na 
+          fila, anyOneOf: Qualquer um destes, foundAt: 'Encontrado em {place}', 
+          useBank: Usar o banco, useBankResultsHint: 'Guarda no banco o que você fabricar
+          e encontrar, em estações com banco.', queueStartsAt: 'Depois da sua fila,
+          em {place}', useBankHint: 'Pega materiais do banco e guarda nele o que você
+          fabricar e encontrar, em estações com banco.', resultsToBank: Os 
+          resultados vão para o seu banco}, menu: {searchRecipes: Buscar 
+          receitas, results: Resultados, sortCrafts: Mais fabricações, level: 'Nv.
+          {level}', searchMaterials: Buscar materiais, recent: Recentes, view: 
+          Visualização, grid: Grade, bank: Banco, noMaterialsMatch: Nenhum 
+          material corresponde., list: Lista, searchResults: Resultados da busca,
+        usesMaterial: Usa}, helpPage: {title: Como funciona a fabricação, intro: 'Escolha
+          uma receita, diga quantas e comece com o que você tem. O Equipar e iniciar
+          planeja o resto: pega materiais do banco, fabrica antes os que faltam e
+          viaja até uma estação.', stepsTitle: O que ele faz, step1: Escolha uma
+          receita e defina quantas fabricar., step4: O Equipar e iniciar também 
+          veste o seu melhor equipamento para cada fabricação e o equipamento 
+          que um caminho pede durante a viagem., step2: 'Os materiais vêm do seu inventário
+          e depois do banco. Com Usar o banco ativado, os resultados vão para o banco
+          quando a estação tiver um.', step3: 'Quando a estação fica em outro lugar,
+          ele viaja até lá, passando antes por um banco se precisar retirar algo.',
+        coloursText: 'Receitas em <c>verde</c> você pode fabricar onde está. As em
+          <c>bege</c> a fila consegue alcançar, com viagem, visita ao banco ou materiais
+          fabricados antes. As em <c>vermelho</c> você ainda não pode.', 
+          coloursTitle: As cores, materialsText: 'Cada linha mostra o que as fabricações
+          usam, o que o seu inventário e o banco têm e o que sobra depois. Normal
+          e Fino são abas acima das linhas; Fino usa só materiais finos. O botão de
+          troca escolhe outro material que faz o mesmo.', numberTitle: Quantas, 
+          materialsTitle: Materiais, numberText: 'Fabrique uma quantidade selecionada,
+          até acabar um consumível que você está usando ou até sair um resultado da
+          qualidade que você escolher. O máximo é o que o seu inventário e o seu banco
+          têm.', buttonsText: 'Iniciar usa o equipamento que você está vestindo e
+          substitui a sua fila; Viajar e iniciar viaja até lá antes. Equipar e iniciar
+          veste o seu melhor equipamento e planeja o resto, com visitas ao banco e
+          materiais fabricados antes. Pôr na fila adiciona a fabricação depois da
+          sua fila.', buttonsTitle: Iniciar e a fila, rewardsTitle: Recompensas, 
+          bankTitle: Banco, rewardsText: 'O que as fabricações produzem em média,
+          a chance de cada qualidade e a XP. Um ícone de banco indica que vai para
+          o seu banco.', optionsTitle: Opções, bankText: 'Usar o banco pega materiais
+          dele e guarda nele o que você fabricar, quando a estação tiver um. Itens
+          bloqueados ficam no seu inventário. O cartão avisa quando os resultados
+          lotariam o seu inventário.', optionsText: Parar quando sobrecarregado 
+          encerra a fabricação quando o seu inventário enche.}, goals: {amount: 
+          Quantidade selecionada, exactlyOn: Só esta qualidade conta, quality: 'Até
+          {quality} ou melhor', exactlyOff: Qualidades melhores também contam, 
+          asMany: O máximo possível, qualityPick: Qualidade, making: Quantidade, 
+          consumable: Até o consumível acabar, untilQuality: Até a qualidade, 
+          qualityOrBetter: '{quality}+', orBetter: Ou melhor, qualityExact: 'Até {quality}',
+        exactly: Exatamente esta qualidade, untilLevel: 'Até o nível {level}'}, 
+        planProblems: {gone: Esta receita não existe mais no jogo., 
+          hiddenBlueprint: 'Aprenda primeiro: {blueprint}.', hidden: Você ainda 
+          não cumpre os requisitos desta receita., level: O seu nível é baixo 
+          demais para esta receita., materials: 'Materiais insuficientes, mesmo com
+          o banco e fabricando.', materialsHeld: Materiais insuficientes., 
+          station: Nenhuma estação para esta receita está ao seu alcance., 
+          hiddenRequirements: Você ainda não cumpre os requisitos desta receita.,
+        fine: Materiais finos insuficientes para uma fabricação.}, errors: {
+          notSameQuality: Os materiais precisam ser todos finos ou todos normais,
+        noService: Requisito de serviço não cumprido, noMaterials: Faltam 
+          materiais de fabricação, skillRequirementsNotMet: Requisitos de 
+          habilidade não cumpridos, recipeNotUnlocked: Esta receita não está 
+          desbloqueada}, queueProblems: {full: A sua fila está cheia., 
+          materialsHeld: Uma fabricação na fila usa estes materiais.}, info: {
+          viewDescription: 'Escolha uma receita para fabricar. As em <c>verde</c>
+          você pode fazer aqui mesmo, as em <c>bege</c> a fila consegue alcançar (viajando,
+          visitando um banco ou fazendo os materiais antes), e as em <c>vermelho</c>
+          você ainda não pode.'}}, abilities: {phrases: {useAbility: Usar 
+          habilidade, abilities: Habilidades, useConsumable: Usar consumível, 
+          noAction: Nenhuma ação, holdToUse: Segure para usar, useAll: Usar tudo,
+        holdToCast: Segure para lançar, useAllCompleted: Você se sente mais 
+          habilidoso., holdToUseAll: Segure para usar tudo, effectLeft: 'Efeito restante:',
+        useAllInfo: 'Usa de uma vez tudo o que você carrega de <object id="{keyword}"/>.',
+        noCharges: Sem cargas. Carregue a habilidade para usá-la., alreadyHere: 'Você
+          já está em <object id="{location}"/>. A habilidade não pode ser usada para
+          viajar até aqui.', effectPausedReturned: 'Em pausa até este mascote voltar.
+          Cargas devolvidas: {amount}', cannotUseMore: Você não pode usar esta 
+          habilidade. Talvez você já esteja sob o efeito dela e ultrapassaria a 
+          duração máxima., chargesReturned: 'Cargas devolvidas: {amount}', 
+          pausedEffects: Efeitos em pausa, lastsFor: 'O efeito dura:', 
+          effectFull: O efeito já está com a duração máxima. Use a habilidade de
+          novo quando ele tiver diminuído um pouco., effectPaused: Em pausa até 
+          este mascote voltar., pausedUntilPet: 'Em pausa até {pet} voltar', 
+          pausedMore: '+{count} em pausa'}, info: {abilitiesInfo: 'Habilidades são
+          ações especiais que você pode usar para ganhar benefícios instantâneos no
+          jogo. Elas têm um tempo de recarga que você precisa esperar antes de usá-las
+          de novo. Quando você troca de mascote, as cargas cujo efeito ainda não começou
+          voltam para a habilidade, e o resto espera pelo mascote.', 
+          youHaveNoAbilities: '<hl>Você não tem habilidades</hl>. Certos equipamentos
+          do jogo concedem habilidades que você pode usar para ganhar algum benefício
+          instantâneo, com tempo de recarga.'}}, cooldowns: {phrases: {
+          followingMustBeTrueToUse: 'Requisitos de uso não cumpridos:', cooldown: 
+          Tempo de recarga, followingMustBeTrueToTick: 'O seguinte precisa ser verdade
+          para o tempo de recarga diminuir:', noCooldown: Sem tempo de recarga., 
+          cooldownReady: 'Tempo de recarga: pronto', cooldownRemaining: 'Tempo de
+          recarga restante:', source: Origem, inputNextCharge: 'Próxima carga:', 
+          notEnoughCoins: Você não tem moedas suficientes para usar neste tempo 
+          de recarga., inputCharges: 'Cargas:', requirements: Requisitos, 
+          charges: Cargas, noInputsAvailable: 'Você não tem <object id="{item}"/>
+          disponível para usar neste tempo de recarga.', coins: Moedas, 
+          cooldownRequirements: Requisitos do tempo de recarga, inputAtMax: Máx.,
+        cooldownCharged: 'Você carregou a habilidade <object id="{ability}"/> em <c>{target}</c>!'},
+      info: {inputCooldownInfo: 'Esta habilidade é carregada usando itens. Uma carga
+          completa exige <icon i="input" size="16" vp="3.0" />  <hl>{amount}</hl>.'},
+      inputs: {coins: '<bp /><chip><icon i="input" size="16" vp="3.0" />  <hl>{amount}</hl>
+          </chip> obtidos com <hl>{coins}</hl> moedas', item: '<bp /><chip><icon i="input"
+          size="16" vp="3.0" />  <hl>{amount}</hl> </chip> obtidos com <object id="{item}"
+          />'}}, faction: {phrases: {openFaction: Abrir facção, unclaimedRewards: 'Recompensas
+          não resgatadas {count}', repeatingReward: Recompensa recorrente, 
+          nextRewardUnlocked: 'Próxima recompensa desbloqueada:'}}, journal: {
+        info: {jobInfo: 'Tarefas simples e repetíveis dos <c>quadros de trabalhos</c>.
+          Você pode ter {count} em andamento ao mesmo tempo.'}, phrases: {jobs: 
+          Trabalhos}}, treasury: {phrases: {noItems: Você não tem tesouros para 
+          abrir. Você pode obter baús em várias atividades., openAll: Abrir 
+          todos, openChest: Abrir}}, shop: {phrases: {buying: Comprando, 
+          resetTrade: Redefinir troca, selling: Vendendo, bought: Comprado, sold: 
+          Vendido, buyBack: Recomprar}}, help: {relatedTitle: Veja também}, 
+      inventory: {info: {noItemsFound: Nenhum item do seu inventário serve neste
+          espaço., noItemEquipped: Nenhum item equipado. \n\n Você pode equipar 
+          um item selecionando-o na lista abaixo e tocando em "Equipar"., 
+          noItemSelected: Nenhum item selecionado. \n\n Selecione um item na 
+          lista abaixo para compará-lo com o item atual e equipá-lo.}, phrases: {
+        longPressTip: <c>Dica:</c> manter pressionada uma pilha de itens 
+          seleciona todas as pilhas parecidas., claimBlueprint: Resgatar projeto,
+        dropItems: Descartar itens?, recipeLearned: Nova receita aprendida, 
+          claimCosmeticDrop: Resgatar cosmético, treasury: Tesouraria, 
+          selectedStacks: '<c>{stacks}</c> pilhas selecionadas', slots: 'Espaços <c>{slots}</c>',
+        slotsCount: 'Espaços:', itemsInUse: Você selecionou itens que já estão 
+          em uso. Não é possível descartar nem guardar no banco itens em uso., 
+          areYouSureToDrop: Tem certeza de que quer descartar os itens? Eles 
+          somem para sempre ao serem descartados., checkBank: Banco, 
+          requirementsNotMet: Requisitos não cumpridos., cantEquip: Não é 
+          possível equipar., cantBeDropped: O item não pode ser descartado., 
+          allItemsInUse: Todos estes itens estão em uso no momento e não podem 
+          ser descartados., oneOrMoreCantBeDropped: Um ou mais itens não podem 
+          ser descartados., attributes: Atributos, equipToRingTwo: Equipar no 
+          espaço de anel 2, requires: Exige, abilities: Habilidades, 
+          equipToRingOne: Equipar no espaço de anel 1, durationInSteps: 'Ativo por
+          <c>{steps}</c> <icon i="Steps" /> passos', consumables: Consumíveis, 
+          enableWhenBack: Reativar ao iniciar uma atividade em que foi usado 
+          antes, noConsumableSelected: Nenhum consumível selecionado. Você pode 
+          escolher um abaixo., noConsumables: Nenhum consumível no seu 
+          inventário., noFoodConsumables: Nenhuma <hl>comida</hl> no seu 
+          inventário., inUse: Em uso, equipToToolSlot: 'Equipar no espaço de ferramenta
+          {id}', selectedConsumable: Consumível selecionado, duration: Duração, 
+          noItemEquipped: Nenhum item equipado, allSkills: Todas as habilidades, 
+          disableWhenChanging: Desativar ao trocar de atividade, emptySlot: 
+          Espaço vazio, noItemSelected: Nenhum item selecionado, hatchesInto: 
+          Choca e vira, mail: Correio, inputAttributes: Atributos de insumo, 
+          depositAll: Tudo, noPotionConsumables: Nenhuma <hl>poção</hl> no seu 
+          inventário.}, blueprintLearnedLines: {onTheWay: 'Vem coisa nova por aí,
+          {name}.', bright: 'Uma ideia brilhante para a próxima fabricação de {name}!',
+        studied: '{name} estudou o projeto de cabo a rabo.', clever: 'Que esperteza,
+          {name}! Uma nova receita para testar.', makers: 'Artesãos de toda parte
+          invejariam {name} agora.', knowHow: '{name} ganhou um conhecimento fresquinho.',
+        newRecipe: '{name} aprendeu uma nova receita!', tryIt: '{name} mal pode esperar
+          para testar esta!', notes: '{name} anotou cada detalhe.', memorised: '{name}
+          já sabe os passos de cor.'}, options: {expandInventory: Expandir 
+          inventário, showGear: Mostrar equipamentos, showMaterials: Mostrar 
+          materiais, showConsumables: Mostrar consumíveis}}, gear: {phrases: {
+          combatModifiers: Modificadores de combate, skillModifiers: 
+          Modificadores de habilidade, noPermanentModifiers: Nenhum modificador 
+          permanente., noSkillModifiers: Nenhum modificador de habilidade dos 
+          itens equipados., noCombatModifiers: Nenhum modificador de combate dos
+          itens equipados., permanentModifiers: Modificadores permanentes, 
+          noItemSelected: Nenhum item selecionado, toolSlots: Espaços de 
+          ferramenta, selectedItem: (Item selecionado), gearSlots: Espaços de 
+          equipamento, comparedItem: (Item comparado), noItemEquipped: Nenhum 
+          item equipado}, info: {gearInfo: Equipe equipamentos para melhorar os 
+          atributos do seu personagem. Toque em qualquer espaço de equipamento 
+          abaixo para ver quais itens do inventário você pode equipar nele., 
+          toolInfo: 'Equipe ferramentas para melhorar os atributos do seu personagem.
+          No começo, você tem três espaços de ferramenta. Você desbloqueia mais <c>subindo
+          o nível do seu personagem</c>.'}}, bank: {defaultLayout: {categories: {
+          ores: Minérios, processed: Processados, trinkets: Quinquilharias, 
+            materialsMisc: Diversos, curiosity: Curiosidades, planks: Tábuas, 
+            logs: Toras, huntingProducts: Produtos de caça, arrows: Flechas, 
+            gems: Gemas, gearCape: Capa, bars: Barras, rawFish: Peixes crus, 
+            ingredients: Ingredientes, plants: Plantas, gearHands: Mãos, 
+            gearHead: Cabeça, gearChest: Peitoral, gearBack: Costas, gearNeck: 
+            Pescoço, gearLegs: Pernas, gearSecondary: Secundário, gearRings: 
+            Anéis, toolsAgility: Agilidade, gearFeet: Pés, toolsSmithing: 
+            Metalurgia, gearPrimary: Primário, toolsHunting: Caça, toolsForaging: 
+            Forrageamento, toolsTailoring: Alfaiataria, toolsMining: Mineração, 
+            toolsFishing: Pesca, toolsCooking: Culinária, toolsCrafting: 
+            Artesanato, toolsCarpentry: Carpintaria, toolsWoodcutting: Corte de 
+            Lenha, toolsTrinketry: Quinquilharias, toolsGlobal: Global, 
+            toolsTraveling: Viagem, toolsRegional: Regional, cookedFish: Peixes 
+            cozidos, foods: Comidas, drinks: Bebidas, fishingBaits: Iscas de 
+            pesca, petEggs: Ovos de mascote}, tabs: {consumables: Consumíveis, 
+            gear: Equipamentos, materials: Materiais, tools: Ferramentas, misc: 
+            Diversos}}, phrases: {noItemsInventory: Nenhum item no seu 
+          inventário., deposit: Depositar, withdraw: Retirar, youAreNotAtABank: 
+          <c>Você não está em um local com banco</c>. Só é possível usar o banco
+          depois de viajar até um local que tenha um., noItemsBank: Nenhum item 
+          no seu banco.}, multiSelect: {depositSelected: Depositar, 
+          withdrawSelected: Retirar, moveHint: 'No modo de seleção múltipla, você
+          pode tocar para selecionar vários itens diferentes de uma vez. Você pode
+          arrastá-los para organizar no modo de edição, ou usar o menu de contexto
+          nos cabeçalhos das categorias para movê-los para outra categoria.', 
+          selectedCount: '{count} selecionados', selectAll: Selecionar tudo, 
+          moveSelectedHere: 'Mover {count} para cá', deselectAll: Desmarcar tudo},
+      layout: {settingsEmpty: Mais configurações em breve., tabFavorites: 
+          Favoritos, settingShowFavoritesTab: Mostrar aba Favoritos, 
+          settingCondensedList: Lista compacta, tabMostRecent: Mais recentes, 
+          settingShowMostRecentTab: Mostrar aba Mais recentes, reorder: 
+          Reorganizar, settingSwapTapActions: Inverter toque e toque longo, 
+          settingShowCategoryQuantity: Mostrar contagem de itens nas categorias, 
+          settingShowGradients: Mostrar gradientes nos itens, settingGridColumns: 
+          Colunas da grade, settingShowTabQuantity: Mostrar contagem de itens 
+          nas abas, settingAlwaysStartCollapsed: Sempre começar recolhido, 
+          settingShowTypeIcons: Mostrar ícones de tipo de item, 
+          settingShowFavorites: Mostrar marcadores de favorito, 
+          settingsBehaviorTitle: Comportamento, settingsDisplayTitle: Exibição, 
+          settingsTitle: Configurações do banco, settingConfirmBeforeApply: 
+          Revisar antes de concluir, settingShowPlaceholders: Mostrar espaços 
+          reservados no modo de edição, settingAnimateCollapse: Animar ao 
+          recolher, settingLockUnfilteredCategories: Bloquear itens em 
+          categorias sem filtro, settingsConfirmationsTitle: Confirmações, 
+          sortDescending: Decrescente, sortModes: {levelRequirement: Nível 
+            exigido, alphabetical: Alfabética, defaultOrder: Padrão, mostRecent: 
+            Mais recentes, rarity: Raridade, quantity: Quantidade, coinValue: 
+            Valor em moedas}, filterTitle: Filtrar itens, sortTitle: Ordenar 
+          itens, settingsResetView: Redefinir visualização, 
+          settingAlwaysSaveEdits: Salvar mudanças de layout automaticamente ao 
+          sair, sortAscending: Crescente, sortModesTitle: Ordenar por, 
+          settingAlwaysSaveTransactions: Confirmar transações automaticamente ao
+          sair, filterGlobalTitle: Geral, filterHighestQuality: Só a qualidade 
+          mais alta, filterEnable: Ativar filtros, clearAllFilters: Limpar todos
+          os filtros, filterNoResults: Nenhum resultado corresponde aos seus 
+          filtros, searchNoResults: A busca não encontrou resultados, 
+          inventoryFilterVisibilityTitle: Visibilidade, filterSkillsTitle: 
+          Habilidades, filterTypesTitle: Tipos de item, filterQualityTitle: 
+          Qualidade, filterAttributesTitle: Atributos, 
+          inventoryFilterShowFavorited: Mostrar favoritados, filterTraveling: 
+          Viagem, reorderBlockedFilter: Limpe os filtros para reorganizar os 
+          itens, filterRareEgg: Ovo raro, inventoryFilterTitle: Filtrar 
+          inventário, inventoryFilterShowLocked: Mostrar bloqueados, 
+          inventoryFilterTypesTitle: Tipos de item, reorderBlockedSearch: Limpe 
+          a busca para reorganizar os itens, filterMiscTitle: Diversos, 
+          reorderBlockedSort: Limpe a ordenação para reorganizar os itens, 
+          narrowedDragHint: 'Você pode arrastar itens para outras categorias e abas.
+          Limpe a busca, os filtros e a ordenação para reordenar dentro de uma.',
+        reorderBlockedActive: 'Limpe a busca, os filtros e a ordenação para reorganizar
+          os itens', filterAttributeNames: {workEfficiency: Eficiência de 
+            trabalho, rollSpecialTable: Rolagens na tabela especial, chestFind: 
+            Descoberta de baús, bonusMoney: Moedas bônus, fineMaterialFind: 
+            Descoberta de materiais finos, qualityOutcome: Resultado de 
+            qualidade, doubleRewards: Recompensas em dobro, extraLootRolls: 
+            Rolagens de saque extras, stepsRequired: Passos necessários, 
+            inventorySpace: Espaço no inventário, travelingDistance: Distância 
+            de viagem, bonusExperience: Experiência bônus, findGems: Descoberta 
+            de gemas, randomEncounters: Encontros aleatórios, findBirdNests: 
+            Descoberta de ninhos de pássaro, doubleItem: Duplicação de item, 
+            doubleAction: Ação dupla, findCollectibles: Descoberta de 
+            colecionáveis, fineMaterialOutcome: Resultado fino de receita, 
+            skillLevel: Nível de habilidade, noMaterialsConsumed: Nenhum 
+            material consumido, dropAsFine: Achado fino, swapItem: Troca de item},
+        changesSaved: As suas mudanças foram salvas, itemsReassigned: Os itens 
+          foram reordenados com base nos seus filtros, reorderBlockedBoth: Limpe
+          a busca e os filtros para reorganizar os itens, withdrawLimit: 'Você pode
+          retirar no máximo {count} de uma vez', inventoryTitle: Inventário, 
+          applyNotAtBank: Você precisa estar num banco para retirar, 
+          applyWithdrawals: Concluir, withdrawStaged: '{count} separados', 
+          depositComplete: Itens depositados no seu banco, depositedAll: Todos 
+          os itens depositados, inventoryEmpty: O seu inventário está vazio, 
+          withdrawAvailable: '{count} no banco', applyNotAtBankDeposit: Você 
+          precisa estar num banco para depositar, applyComplete: Transações do 
+          banco aplicadas, withdrawNotAtBank: Você não pode retirar itens fora 
+          de um banco, withdrawComplete: Itens retirados para o seu inventário, 
+          processing: "Processando e salvando na nuvem\n\nAguarde...", 
+          defaultHint: 'Layout de banco padrão, sempre disponível.', 
+          depositAvailable: '{count} no inventário', depositStaged: '{count} separados',
+        emptySlot: 'Espaço de layout vazio {index}/{total}', editBlockedPending: 
+          Retire os itens separados antes de editar, slotsFull: Todos os espaços
+          de layout estão cheios. Exclua um para abrir espaço., depositNotAtBank: 
+          Você não pode depositar itens fora de um banco, slotName: 'Layout {index}',
+        savingLayout: "Salvando o layout do banco na nuvem\n\nAguarde...", 
+          chooseLayout: Escolha um layout, activeLayout: Ativo, 
+          renameLayoutTitle: Renomear layout, renameLayout: Renomear layout, 
+          defaultName: Padrão, layoutsTitle: Layouts, switchLayout: Trocar 
+          layout, switchBlockedEditing: Termine a edição antes de trocar de 
+          layout, createLayoutTitle: Novo layout, createFromTitle: Começar novo 
+          layout a partir de..., layoutCreated: Layout criado, 
+          createFromDefaultHint: Uma cópia da organização padrão, 
+          createFromDefault: Layout padrão, blankTabName: Itens, 
+          createFromBlankHint: Uma aba vazia para você organizar, inspect: 
+          Revisar transações separadas, inspectEmpty: Nenhum item separado, 
+          deleteLayoutTitle: Excluir layout?, export: Exportar, inspectTitle: 
+          Transações separadas, createFromImportHint: Cole um layout que você 
+          exportou ou recebeu, layoutDeleted: Layout excluído, createFromBlank: 
+          Layout em branco, deleteLayoutBody: '{name} será excluído para sempre.',
+        createFromImport: Importar da área de transferência, noItemsYet: Ainda 
+          sem itens, layoutExported: Layout copiado para a área de transferência,
+        filters: {title: Filtros, empty: Ainda sem filtros, kindGearType: Tipo 
+            de equipamento, labelItemType: 'Tipo de item: {value}', add: 
+            Adicionar filtro, cancel: Cancelar, noMatches: Nenhuma 
+            correspondência, labelKeyword: 'Palavra-chave: {value}', search: 'Buscar
+            {kind}', kindItemType: Tipo de item, kindKeyword: Palavra-chave, 
+            kindSkill: Habilidade, kindGlobal: Global, kindRegional: Regional, 
+            labelGearType: 'Tipo de equipamento: {value}', labelRegional: 
+            Regional, labelGlobal: Global, labelSkill: 'Habilidade: {value}'}, 
+          importFailed: Nenhum layout válido na área de transferência., 
+          deleteTab: Excluir aba, rename: Renomear, editCategory: Editar 
+          categoria, inspectDepositing: Depositando, newCategory: Nova categoria,
+        uncategorized: Sem categoria, inspectSummary: '{stacks} pilhas · {items} itens',
+        inspectWithdrawing: Retirando, emptyBank: O seu banco está vazio, 
+          editTab: Editar aba, newTab: Nova aba, emptyTab: Ainda não há itens 
+          aqui. Eles aparecerão aqui depois que você depositar algo., addTab: 
+          Adicionar aba, options: Opções, addCategory: Adicionar categoria, 
+          increase: 'Adicionar {count}', inspectInventory: 'Inventário: {used}/{max}
+          espaços', decrease: 'Remover {count}', picker: {confirm: Confirmar, 
+            valueNone: Nenhum, nameLabel: Nome, lockItemsLabel: Bloquear itens, 
+            shapeRoundedRect: Arredondado, sectionFiltersTitle: Filtros, 
+            lockItemsDesc: Mantém os itens desta categoria no lugar ao organizar
+            automaticamente., sectionIconTitle: Escolher ícone, sectionNameTitle: 
+            Editar nome, showIfEmptyDesc: Mantém esta categoria visível mesmo 
+            quando não tem itens., preview: Prévia, showIfEmptyLabel: Mostrar 
+            quando vazia, sectionColourTitle: Escolher cor, rowName: Nome, 
+            sectionBackgroundTitle: Escolher fundo, shapeCircle: Círculo, 
+            rowIcon: Ícone, rowColour: Cor, rowBackground: Fundo, rowFilters: 
+            Filtros, shapeNone: Nenhum, shapeSquare: Quadrado, searchIcons: 
+            Buscar ícones}, discardChangesTitle: Descartar mudanças?, 
+          discardChangesBody: Você tem mudanças não salvas no layout do banco. 
+          Sair agora vai descartá-las., exitWithdrawTitle: Sair sem retirar?, 
+          exitWithdrawBody: Você tem itens separados para retirar que ainda não 
+          foram retirados. Sair agora vai devolvê-los ao seu banco., 
+          leaveTransactionsTitle: Sair do banco?, leaveTransactionsBody: Você 
+          tem itens separados para transferir que ainda não foram concluídos., 
+          deleteCategoryBody: Os itens desta categoria serão movidos para Sem 
+          categoria., actionDiscardChanges: Descartar mudanças, 
+          actionLeaveWithoutSaving: Sair, leaveEditsTitle: Sair da edição?, 
+          rememberLeaveAndTransfer: Sempre transferir sem perguntar, 
+          actionLeaveAndSave: Sair e salvar, exitEditTitle: Terminar a edição?, 
+          exitEditBody: Você tem mudanças não salvas no layout do banco., 
+          leaveEditsBody: Você tem mudanças não salvas no layout do banco., 
+          rememberLeaveAndSave: Sempre salvar sem perguntar, deleteCategoryTitle: 
+          Excluir categoria?, actionSaveChanges: Salvar mudanças, 
+          actionKeepEditing: Continuar editando, actionLeaveWithoutTransferring: 
+          Sair, actionLeaveAndTransfer: Sair e transferir, deleteTabTitle: 
+          Excluir aba?, cannotDeleteTabTitle: Não é possível excluir a aba, 
+          cannotDeleteLastTabBody: Você precisa manter pelo menos uma aba., 
+          deleteTabBody: Esta aba será removida do seu banco., 
+          cannotDeleteTabBody: Só abas vazias podem ser excluídas. Mova ou 
+          remova os itens dela antes., cannotDeletePrimaryTabBody: 'Esta é a aba padrão,
+          para onde vão os itens não organizados. Ela não pode ser excluída.'}}, 
+      tools: {phrases: {emptyToolSlot: Espaço de ferramenta vazio, 
+          noToolEquipped: Nenhuma ferramenta equipada neste espaço., 
+          lockedToolSlot: 'Espaço de ferramenta bloqueado até o <c>nível de personagem
+          {level}</c>.'}}, currencies: {info: {noCurrencies: 'Você não tem moedas
+          no momento. Você pode ganhar moedas com <c>guildas</c>, com o <c>Mercador
+          Misterioso</c> e com outras <c>fontes especiais</c>.', 
+          thereAreNoPaidCurrencies: As moedas do jogo <c>nunca</c> poderão ser 
+          compradas <c>com dinheiro real</c>.}, phrases: {currencies: Moedas, 
+          goldCoins: Moedas de ouro}}, characterCreation: {phrases: {typeAName: 
+          Digite um nome, bodyTypeB: B, characterName: Nome do personagem, 
+          chooseABodyType: Escolha um tipo de corpo, bodyType: Tipo de corpo, 
+          startsOutIn: 'A sua jornada começa em <c>{location}</c>.', race: Raça, 
+          bodyTypeA: A}, info: {rememberSwipe: Lembre-se de que você pode 
+          deslizar para trás para mudar as opções escolhidas a qualquer momento 
+          durante a criação do personagem.}}, trade: {phrases: {trade: TROCA, 
+          buying: 'Comprando {amount}', total: Total, selling: 'Vendendo {amount}',
+        restockIn: 'Reabastece em: '}}, settings: {categories: {dataSource: {
+            title: Fonte de dados, requiresPermissionIos: 'Se a lista abaixo não mostrar
+            nenhum dispositivo externo, verifique se você deu ao app permissão para
+            usar os dados de passos do Apple Health em Ajustes ➤ Privacidade e Segurança
+            ➤ Saúde ➤ (em Apps) WalkScape, e se o Apple Health registrou passos nesses
+            dispositivos nos últimos 7 dias.', changeWarning: {description: 'Atenção:
+              isso pode causar perda de passos por volta do momento da mudança.',
+            title: Mudar a fonte de dados?}, otherSource: Outra fonte, thisPhone: 
+            Este celular, lastSync: 'Última sincronização: {timestamp}'}, 
+          account: {visibility: Visibilidade do perfil, title: Conta, 
+            supporterVisibility: Visibilidade de apoiador}, character: {
+            anonOnLeaderboard: Anonimizar nas classificações, hideSteps: Ocultar
+            passos, title: Personagem, exportData: Exportar dados do personagem 
+            para a área de transferência}, gameplay: {title: Jogabilidade, 
+            stopWhenOverEncumberedDefault: 'Parar quando sobrecarregado, por padrão'},
+        closedBeta: {clearStepsGraph: Limpar gráfico de passos, useThisToClear: 
+            Use isto se quiser zerar o seu gráfico de passos. Útil se você 
+            ganhou passos por causa de bugs e quer zerar o gráfico., title: Beta
+            fechado}, notifications: {title: Notificações, stepCountInterval: 
+            Intervalo das notificações, notificationType: Tipo de notificação, 
+            stepCountNotifications: Notificações de contagem de passos}, locales: {
+          chooseALanguageInfo: Toque no botão acima para abrir o menu de seleção
+            de idioma., changeLanguage: Mudar idioma, title: Idioma}}, phrases: {
+        settings: Configurações, exitToCharacterSelection: Sair para a seleção 
+          de personagem, connectionInfoIos: 'Se os seus vestíveis não aparecem na
+          lista acima, verifique se você deu ao WalkScape permissão para usar os dados
+          de passos do Apple Health em <c>Ajustes ➤ Privacidade e Segurança ➤ Saúde
+          ➤ (em Apps) WalkScape</c>, e se o Apple Health registrou passos nesses dispositivos
+          nos últimos 7 dias.', lastCloudSave: 'Último salvamento no servidor em {lastSave}',
+        stepSourceInfoDesc: Veja mais informações sobre as fontes de passos e as
+          diferenças entre elas tocando no botão abaixo., comingSoonToAndroid: 'O
+          suporte a relógios inteligentes no Android chega em breve. Por enquanto,
+          só o celular é aceito como fonte de contagem de passos.', 
+          stepSourceInfo: Informações sobre fontes de passos, 
+          connectionInfoAndroid: 'Se os seus vestíveis não aparecem na lista acima,
+          verifique se você deu ao WalkScape permissão para usar os dados de passos
+          do Health Connect em <c>Configurações ➤ Segurança e privacidade ➤ Privacidade
+          ➤ Health Connect ➤ Permissões de apps </c>, e se o Health Connect registrou
+          passos nesses dispositivos nos últimos 7 dias.', 
+          updateAvailableSources: Atualizar fontes disponíveis, gameVersion: 'Versão
+          do jogo {version}', manageSupport: Gerenciar o seu apoio, exported: 
+          Dados do personagem copiados para a área de transferência}}, gearSets: {
+      phrases: {copyCurrentlyEquippedGear: Copiar equipamentos equipados agora, 
+          gearSets: Conjuntos de equipamentos, forRecipes: 'Para receitas: ', 
+          noActivitiesSelected: Nenhuma atividade selecionada, noRecipesSelected: 
+          Nenhuma receita selecionada, forActivities: 'Para atividades: ', 
+          forSkill: 'Para habilidade: ', noSkillSelected: Nenhuma habilidade 
+          selecionada, showAttributes: Mostrar atributos, optionsAndFilters: 
+          Opções e filtros, noItemSelected: Nenhum item selecionado, sortBy: 'Ordenar
+          por: ', level: 'Nv. ', tools: Ferramentas, toolSlot: Espaço de 
+          ferramenta, gear: Equipamentos, unequipTools: Desequipar ferramentas, 
+          unequipGear: Desequipar equipamentos, name: Nome, newSetDefaultName: 
+          Meu novo conjunto, noStatSelected: Nenhum atributo selecionado, 
+          default: Padrão, reorderGearSets: Reordenar conjuntos de equipamentos, 
+          hideItems: Ocultar itens, showItems: Mostrar itens, 
+          importedGearSetDefaultName: Conjunto importado}, errors: {keywordError: 'O
+          conjunto de equipamentos já tem: <object id="{keyword}" />', 
+          duplicateItem: O item já está no conjunto de equipamentos}, info: {
+          gearSetManageShortDesc: 'Para criar, importar ou editar os seus conjuntos
+          de equipamentos, toque em <c i=0>Gerenciar</c>.', noGearSetsManage: 
+          Você ainda não criou nenhum conjunto de equipamentos. Crie o primeiro 
+          tocando no botão <c i=0>Criar novo</c> abaixo., gearSetsListDesc: 'Aqui
+          você gerencia os seus conjuntos de equipamentos. Se quiser <c i=0>criar
+          um novo</c>, toque no botão abaixo. Você também pode <c i=1>copiar os equipamentos
+          que está usando</c> ao criar um conjunto novo.', youDontHaveAnyItems: 'Nenhum
+          item. Ou você não conhece nem tem itens deste tipo, ou os seus filtros e
+          a busca não encontraram nada que sirva.', noGearSets: Você ainda não 
+          criou nenhum conjunto de equipamentos., gearSetsDescription: Conjuntos
+          de equipamentos ajudam você a trocar rapidamente entre equipamentos 
+          diferentes., gearSetManageDesc: 'Escolha abaixo um conjunto de equipamentos
+          para equipar. Para criar, importar ou editar os seus conjuntos, toque em
+          <c i=0>Gerenciar</c>.', gearSetReorderDesc: Você pode reordenar os 
+          seus conjuntos de equipamentos arrastando e soltando na lista abaixo., 
+          noGearSetsList: Você ainda não tem conjuntos de equipamentos. Escolha 
+          <c i=0>Gerenciar</c> para criar ou importar novos conjuntos.}}, 
+      location: {phrases: {factions: Facções, jobs: Trabalhos, buildings: 
+          Construções, activities: Atividades, services: Serviços, noActivites: 
+          Nenhuma atividade disponível neste local., tapToShowRoutes: Toque para
+          mostrar as rotas, routes: Rotas, jobBoard: Quadro de trabalhos, owner: 
+          Dono, showingRoutesFrom: 'Destinos de viagem a partir de <object id="{from}"/>.',
+        escape: Fuga, noRoutesFromLocation: 'Nenhum destino de viagem a partir de
+          <object id="{from}"/>.'}}, pfpEditor: {phrases: {browseToFind: Navegue
+          para ver onde encontrá-los., newLook: Novo visual, switchedOff: Ative 
+          acima para usar e mudar., noneOwned: Você ainda não tem nenhum destes.,
+        unsavedLook: O seu novo visual ainda não foi salvo.}, help: {browse: 
+          Toque em um para experimentar. Os bloqueados mostram onde podem ser 
+          encontrados., wardrobe: Use de graça qualquer cosmético que você 
+          tenha. Os bloqueados mostram onde podem ser encontrados., barber: 'Mude
+          o seu penteado, rosto, cores e pintura facial. Todos os estilos estão aqui
+          para experimentar, e o novo visual custa {price} moedas na hora da compra.'},
+      buttons: {undo: Desfazer, browseAll: Ver todos, reset: Redefinir}, 
+        newLookLines: {fashion: '{name} está no auge da moda!', better: '{name} nunca
+          esteve tão bem!', runway: '{name} está pronto para a passarela.', 
+          compliments: '{name} vai ouvir elogios o dia todo.', heads: 'Todo mundo
+          vai virar a cabeça por onde {name} passar.', sharp: 'Que estilo, {name}!',
+        realm: 'O reino inteiro vai falar de {name}.', whoIsThat: 'Quem é? Ah, é {name}!',
+        mirror: 'Até o espelho ficou impressionado, {name}.', trend: '{name} acabou
+          de lançar uma nova tendência.'}, sources: {achievement: Conquista, 
+          shop: Loja, rewardTrack: Trilha de recompensas}}, worldMap: {phrases: {
+        activities: Atividades, route: Rota, currentLocation: Local atual, 
+          noActivities: Não há atividades disponíveis neste local., youreHere: 
+          Você está neste local agora., services: Serviços, changeRouteWarning: 
+          Mudar a rota vai cancelar a viagem atual e devolver você ao local 
+          anterior. Tem certeza?, routeRequirementsNotMet: 'Rotas do caminho escolhido
+          têm requisitos não cumpridos:', youAreInspectingFromMap: 'Você está <c>inspecionando
+          pelo mapa-múndi</c>. Para interagir, você precisa estar no próprio local
+          e abrir isto pela tela principal do local.', youHaveNotExplored: Você 
+          ainda não explorou este local. Você verá informações sobre ele depois 
+          de visitá-lo uma vez., pointsOfInterest: Pontos de interesse, 
+          routeFromTo: 'De <location i="{fromID}"/> para <location i="{toID}"/>',
+        buildings: Construções, afterExploring: 'Depois de explorar o local, você
+          poderá ver os pontos de interesse dele.', information: Informações}, 
+        options: {hideAll: Ocultar tudo, locations: Mostrar locais, friends: 
+          Mostrar amigos, routes: Mostrar rotas, regions: Mostrar regiões, 
+          labels: Mostrar nomes, cosmeticServiceIcons: Mostrar serviços 
+          cosméticos, playerCharacter: Mostrar o seu personagem, serviceIcons: 
+          Mostrar ícones de serviços}}, stats: {info: {stats: Estatísticas de 
+          cada passo que você deu pelo mundo de Arenum., chartWarning: {title: 
+            Imprecisões nos gráficos, description: 'Vários jogadores relataram que
+            os seus gráficos de passos estão imprecisos, por causa de grandes mudanças
+            internas numa atualização anterior. Se os gráficos mostrarem números bem
+            diferentes de outras fontes, este é o motivo mais provável. A lógica do
+            jogo em si deve continuar funcionando como antes, e os problemas dos gráficos
+            serão corrigidos em atualizações futuras.'}, reputation: A reputação
+          mede o quanto você é conhecido nas diferentes facções do WalkScape.}, 
+        phrases: {reputation: Reputação, totalSkillXp: XP total de habilidades, 
+          totalSteps: Total de passos, highestStepsIn24Hours: Mais passos em 24 
+          h, recordedFrom: 'Registrado de <c>{from}</c> a <c>{to}</c>.', 
+          statUpdatesWithDelay: Esta estatística é atualizada com um atraso de 
+          até <c>uma hora</c>., lastUpdated: 'Última atualização: <c>{updatedAt}</c>.',
+        stats: Estatísticas}}, wrapped: {savedToDownloads: Salvo em Downloads, 
+        pictureFailed: Não foi possível gerar a imagem. Tente de novo., 
+        introLead: 'O seu {year} no WalkScape, um passo de cada vez', skillXp: '{skill}
+        {xp}', bubble: 'Retrospectiva {year}', introTitle: 'Vamos relembrar, {name}.',
+      xp: '+{xp} XP', bestDayLine: '{day}. As suas botas ainda falam desse dia.',
+      mostDoneLead: E teve uma atividade que você fez mais do que qualquer outra,
+      bestDayCaption: passos em um dia, mi: '≈ {mi} mi', busiestLine: '{month} foi
+        o seu mês mais movimentado.', timesCaption: ações concluídas, stepsLead: 'Este
+        ano, você deu', recipeLead: E a sua receita favorita foi, stepsCaption: 
+        passos, placesCaption: novos lugares encontrados, crafted: 'Feita {count}
+        vezes', introHint: Toque para começar, placesLead: O seu mapa cresceu 
+        este ano, km: '≈ {km} km', chestsCaption: baús abertos, rarestFind: O 
+        seu achado mais raro, bestDayLead: O seu maior dia do ano, walkerLead: 'Pensando
+        bem, o seu tipo de caminhante é…', routeLead: A sua rota mais percorrida,
+      milestonesLead: Alguns momentos de orgulho do seu ano, skillLead: A 
+        habilidade à qual você sempre voltava foi, findsLead: Tesouros apareciam
+        por onde você passava, routeSteps: '{steps} passos por ela', 
+        landmarksLead: Todos esses passos fazem diferença, landmarksCaption: É 
+        mais ou menos o mesmo que, marathonTimes: '{times}× uma maratona', 
+        finlandPart: '{percent}% do comprimento da Finlândia', finlandTimes: '{times}×
+        o comprimento da Finlândia', marathonPart: '{percent}% de uma maratona', 
+        usaTimes: '{times}× a travessia dos EUA', usaPart: '{percent}% da travessia
+        dos EUA', earthTimes: '{times}× a volta ao mundo', greatWallTimes: '{times}×
+        a Grande Muralha da China', moonTimes: '{times}× o caminho até a Lua', 
+        earthPart: '{percent}% da volta ao mundo', greatWallPart: '{percent}% da Grande
+        Muralha da China', artisanLine: Mais feliz numa bancada com uma boa 
+        pilha de materiais., earthOnce: Uma volta inteira ao mundo, gatherer: O 
+        Coletor, beastTamerLine: Nunca anda sozinho. Sempre tem um mascote 
+        trotando atrás., greatWallOnce: A Grande Muralha da China inteira, 
+        quizLead: Hora do quiz relâmpago, gathererLine: 'Se cresce, você já colheu.
+        Provavelmente duas vezes.', summaryLead: 'Este foi o seu {year}', 
+        beastTamer: O Domador de Feras, quizWrong: 'Quase. {skill} ficou com o primeiro
+        lugar de mansinho.', usaOnce: A travessia inteira dos EUA, trailLead: O 
+        seu ano no mapa, wandererLine: Nunca fica muito tempo no mesmo lugar. O 
+        mapa inteiro é a sua casa., adventurerLine: 'Sempre há mais um baú por aí,
+        e você vai encontrá-lo.', wanderer: O Andarilho, quizQuestion: Qual 
+        habilidade você mais treinou?, artisan: O Artesão, collector: O 
+        Colecionador, trailCaption: 'Lugares novos, na ordem em que você os encontrou',
+      quizRight: 'Na mosca. {skill} sempre teve o seu coração.', marathonOnce: 
+        Uma maratona inteira, hardWorkerLine: Mais um trabalho no quadro? 
+        Considere feito., steps: Passos, finlandOnce: O comprimento da Finlândia,
+      moonPart: '{percent}% do caminho até a Lua', trailMore: '+{count}', 
+        merchantLine: 'Você sabe o preço de tudo, e os lojistas sabem o seu nome.',
+      marathonerLine: As suas botas já rodaram mais chão que muita carroça., 
+        adventurer: O Aventureiro, merchant: O Mercador, summaryOutro: 'Continue caminhando
+        e se hidratando em {next}.', marathoner: O Maratonista, moonOnce: Todo o
+        caminho até a Lua, collectorLine: 'Um de cada, por favor. Dois se forem brilhantes.',
+      hardWorker: O Trabalhador Incansável, bestDay: Melhor dia, newPlaces: 
+        Lugares novos, dailyAverage: Média diária, percent: '{n}%', collectibles: 
+        Colecionáveis, chests: Baús, next: Próximo, bestDayOn: 'Melhor dia, {day}',
+      titles: Títulos, pickAchievement: Conquista, pickCollectible: Colecionável,
+      decimal: ',', millionShort: '{n} mi', thousands: ., progress: O seu ano, 
+        pickTitle: Título, explored: Explorado, thousandShort: '{n} mil'}, 
+      tutorial: {phrases: {noMoreMessages: Não há mais mensagens do tutorial, 
+          youWillGain: Você receberá os seguintes itens se escolher esta opção.}},
+    leaderboards: {phrases: {show: Mostrar, last: Último, everyone: Todos, me: 
+          Eu, friends: Amigos, leaderboards: Classificações, loadingPage: 
+          Carregando página..., totalExperience: Experiência total, 
+          achievementPoints: Pontos de conquista, totalSteps: Total de passos, 
+          first: Primeiro, totalLevel: Nível total de habilidades}}, mainMenu: {
+        newMenu: {forgotPassword: Esqueceu a senha?, play: Jogar, steps: '{steps}
+          passos', noAccount: Ainda não tem conta?, tooManyRequests: 
+          Solicitações demais. Tente de novo em alguns minutos., unsupported: 
+          Esta versão do jogo não consegue mostrar esta tela. Atualize o jogo 
+          para continuar., loginFailed: Não foi possível entrar. Confira o seu 
+          e-mail e a senha., charactersNotRefreshed: 'Não foi possível falar com o
+          servidor, então os seus personagens podem estar desatualizados.', 
+          resent: Enviado de novo. Olhe também na pasta de spam., readTerms: Ler
+          os termos, weakPassword: Esta senha é fácil demais de adivinhar. Tente
+          uma mais longa., resendNeedsEmail: Entre com o seu endereço de e-mail 
+          para receber um novo link., deleteCharacter: 'Excluir {name}', 
+          loadingCharacter: 'Carregando {name}...', registerTitle: Crie a sua 
+          conta do WalkScape, emailOnly: E-mail, username: Nome de usuário, 
+          passwordRule: 'Pelo menos {count} caracteres', acceptTerms: Aceito os 
+          termos de serviço e a política de privacidade, notVerified: O seu 
+          e-mail ainda não foi verificado. Abra o link que enviamos e tente de 
+          novo., verifiedNoAccess: 'A sua conta está pronta, mas ainda não tem acesso
+          ao beta fechado.', verified: Já abri, verifyTitle: Confira o seu 
+          e-mail, emailInvalid: Confira o seu endereço de e-mail., verifyBody: 'Enviamos
+          um link para <hl>{email}</hl>. Abra-o para verificar a sua conta e depois
+          volte aqui.', usernameTaken: Este nome de usuário já está em uso. 
+          Tente outro., haveAccount: Já tem uma conta?, createAccount: Criar 
+          conta, resend: Enviar de novo, emailTaken: 'Este e-mail já tem uma conta.
+          Entre, ou redefina a sua senha.', backToLogIn: Voltar para o login, 
+          resetSent: 'Enviamos um link para {email}. Ele vale por uma hora.', 
+          sendLink: Enviar o link, tryAgain: Tentar de novo, accessInvitedTitle: 
+          Você entrou!, accessWaitlistedTitle: Você está na lista de espera, 
+          resetBody: 'Escreva o e-mail da sua conta, e enviaremos um link para criar
+          uma nova senha.', applyForBeta: Entrar na lista de espera, 
+          purchasePending: Aguardando a loja..., accessNoneBody: 'Entre na lista de
+          espera, ou apoie o WalkScape para jogar na hora.', accessInvitedBody: 
+          O seu acesso ao beta fechado está pronto., purchaseFailed: A compra 
+          não foi concluída., resetTitle: Redefinir a senha, resetFailed: Não 
+          foi possível enviar o link. Você também pode redefinir a senha em 
+          portal.walkscape.app., purchaseCancelled: A compra foi cancelada. Nada
+          foi cobrado., accessExpiredTitle: O seu acesso ao beta fechado 
+          terminou, accessExpiredBody: 'Apoie o WalkScape para continuar jogando,
+          ou entre na lista de espera de novo.', purchaseCompleted: Obrigado! O 
+          seu acesso está pronto., accessNoneTitle: Você ainda não está no beta 
+          fechado, redeemCode: Resgatar um código, managePurchases: Gerenciar 
+          assinaturas, languageApplying: 'Preparando {language}...', 
+          accountDeleted: A sua conta foi excluída. Obrigado por caminhar com a 
+          gente., deleteAccount: Excluir conta, languageFailed: Não foi possível
+          baixar o idioma. Confira a sua conexão e tente de novo., downloadSpeed: '{speed}/s',
+        restorePurchases: Restaurar compras, alreadySupporter: Você já apoia o 
+          WalkScape. Restaure as suas compras para jogar., downloadSize: '{done} /
+          {total}', deleteAccountBody: 'Isto exclui a sua conta e tudo o que há nela,
+          em todos os dispositivos:', deleteAccountType: 'Digite {word} para excluir
+          a sua conta.', downloadEta: {underMinute: Falta menos de um minuto, 
+            fewSeconds: Faltam poucos segundos, seconds: 'Faltam cerca de {count}
+            segundos', hours: 'Faltam cerca de {count} h', minutes: 'Faltam cerca
+            de {count} min'}, translatedPercent: '{percent}%', 
+          languageDownloaded: Neste dispositivo, downloadJoin: '{first} · {second}',
+        purchaseFailures: {unavailable: Compras do Google Play não estão 
+            disponíveis neste dispositivo ou conta. Verifique se você entrou no 
+            Google Play e se instalou o WalkScape pelo Google Play., generic: 'Algo
+            deu errado com esta compra. Nada foi cobrado. Tente de novo mais tarde,
+            ou fale com a gente se continuar acontecendo.', notResponding: O 
+            Google Play não está respondendo agora. Tente de novo daqui a pouco.,
+          network: Não foi possível falar com o Google Play. Confira a sua 
+            conexão e tente de novo., tierUnavailable: Este nível não está 
+            disponível para a sua conta ou país no momento., outdated: Esta 
+            versão do Google Play não aceita assinaturas. Atualize o Google Play
+            e tente de novo.}, downloadStatus: {waiting: Aguardando a conexão…, 
+            resuming: Continuando de onde parou, retrying: 'Conexão perdida, tentando
+            de novo', finishing: Finalizando…}, access: {renews: Renova até você
+            cancelar no Google Play., ownedByOtherAccount: Esta assinatura do 
+            Google Play pertence a outra conta do WalkScape. Entre nessa conta 
+            para usá-la., storeUnreachable: 'Não foi possível acessar o Google Play
+            agora, então os níveis de apoiador não são mostrados. Tente de novo daqui
+            a pouco.', supporterBenefits: Benefícios de apoiador, benefits: {
+              instantAccess: Jogue na hora, studio: Apoie um estúdio 
+              independente da Finlândia, keepAccess: Mantenha o acesso mesmo se 
+              cancelar, title: 'O título do seu nível, e todos os títulos abaixo dele',
+            discord: Um canal no Discord só para apoiadores}, waitlist: {
+              joinedBody: Você receberá um e-mail assim que for aceito no Beta 
+              Fechado., title: Entrar na lista de espera, body: Mandamos um 
+              e-mail quando você entrar., joined: Você entrou na lista de 
+              espera. Você receberá um e-mail assim que for aceito no Beta 
+              Fechado., card: 'Você vai <bold>jogar de graça</bold> quando abrirem
+              vagas no Beta Fechado, geralmente em 1 a 4 semanas. Mandamos um e-mail
+              quando você entrar.', joinedTitle: Você entrou na lista de espera},
+          perMonth: por mês, yearly: Anual, storeEmpty: Os níveis de apoiador 
+            ainda não estão à venda no Google Play., monthly: Mensal, perYear: 
+            por ano, supportBody: 'Para <bold>jogar na hora</bold>, apoie o jogo.
+            O WalkScape é financiado inteiramente pela comunidade, e você mantém o
+            acesso mesmo se parar de apoiar.', expired: {body: 'Entre de novo na lista
+              de espera para <bold>jogar de graça</bold> quando abrirem vagas no Beta
+              Fechado, geralmente em 1 a 4 semanas. Mandamos um e-mail quando você
+              entrar.'}, thanks: 'Todo o dinheiro vai para o desenvolvimento do WalkScape,
+            que não existiria sem os seus apoiadores. Obrigado, somos muito gratos!',
+          none: {body: 'Entre na lista de espera para <bold>jogar de graça</bold>
+              quando abrirem vagas no Beta Fechado, geralmente em 1 a 4 semanas. Mandamos
+              um e-mail quando você entrar.'}}, languageDownloadsWhenPicked: 
+          Baixa ao ser escolhido, deleteAccountTitle: Excluir a sua conta?, 
+          loadFailed: Não foi possível carregar o personagem. Tente de novo., 
+          support: {changeNow: Muda agora, owned: 'Você apoia o WalkScape como {tier}.
+            Obrigado!', changeAtRenewal: Muda na renovação, body: 'Apoiar mantém o
+            WalkScape caminhando. Escolha um nível, pago por mês ou por ano.', 
+            checking: Verificando a compra com o servidor…, changesAtRenewal: O 
+            seu novo nível começa quando o atual for renovado., current: Atual, 
+            through: {store: Você apoia o WalkScape pelo Google Play. Obrigado! 
+              Você pode mudar o seu nível abaixo., googlePlay: Você apoia o 
+              WalkScape pelo Google Play. Obrigado!, patreon: Você apoia o 
+              WalkScape pelo Patreon. Obrigado!, buyMeACoffee: Você apoia o 
+              WalkScape pelo Buy Me a Coffee. Obrigado!}, otherGoogleAccount: O 
+            seu nível foi comprado com outra conta Google. Mude ou cancele no 
+            Google Play nessa conta., completed: Obrigado por apoiar o 
+            WalkScape!, booked: Na renovação, otherAccountOwns: A sua conta 
+            Google já paga um nível de apoiador em outra conta do WalkScape.}, 
+          stepSource: {phoneCounter: Contador de passos do celular, 
+            phoneCounterInfo: Os passos que o seu celular conta. Todas as fontes
+            precisam dele., appInfo: Lê os passos que o seu relógio sincroniza 
+            com ele., devicesNone: Nenhum dispositivo encontrado. Verifique se o
+            app do seu relógio sincroniza os passos com o Health Connect e 
+            atualize de novo., connected: Conectado, devices: Dispositivos, 
+            devicesLook: Atualize as fontes disponíveis para ver de quais 
+            dispositivos ele tem passos.}, deletionConsequences: {characters: 
+            Todos os personagens e o progresso deles, purchases: 'O seu status de
+            apoiador. Excluir a conta não cancela uma assinatura do Google Play, então
+            cancele no Google Play antes.', name: 'O nome da sua conta, que fica livre
+            para outras pessoas'}, news: {name: Notícias, older: Notícias 
+            anteriores, months: {"3": mar, "6": jun, "7": jul, "8": ago, "4": 
+              abr, "2": fev, "9": set, "1": jan, "11": nov, "5": mai, "10": out, "12": 
+              dez}, failed: Não foi possível carregar as notícias., readMore: 
+            Ler mais, empty: Ainda não há notícias., linkTitle: Abrir este link?,
+          important: Importante, read: Ler, linkText: 'Ele abre fora do jogo, no seu
+            navegador.', saved: Notícias salvas. Sem conexão., date: '{day} {month}
+            {year}'}}, phrases: {areYouSureYouWantToDelete: 'Tem certeza de que quer
+          excluir <hl>{name}</hl>?', downloadingLocalisations: Baixando 
+          traduções atualizadas, areYouAbsolutelySure: 'Tem certeza absoluta? Depois
+          desta etapa, você perderá o seu personagem para sempre.', lostInternet: 
+          O seu dispositivo perdeu a conexão com a internet. Aguardando 
+          conexão..., chooseCharacter: 'Escolha o seu personagem, ou crie um novo.',
+        authenticating: Autenticando..., noInternet: Sem conexão com a internet, 
+          deletingCharacter: Excluir o seu personagem é <hl>irreversível</hl>., 
+          downloadingContent: Baixando novo conteúdo do jogo, pleaseWait: 
+          Aguarde..., ifYouAreSure: 'Se tiver certeza, escreva <c>EXCLUIR</c> no campo
+          e toque em continuar.', email: E-mail / Nome de usuário, 
+          createCharacter: Criar um novo personagem, logOut: Sair, support: 
+          Apoie o jogo, dontDoIt: Não faça isso se não tiver certeza., iAmSure: 
+          Tenho certeza, loadingGame: Carregando o jogo... aguarde!, deleteWord: 
+          EXCLUIR, logIn: Entrar, register: Cadastrar, restart: Reiniciar, 
+          testFlight: Você pode baixar a versão mais recente pelo 
+          <c>TestFlight</c>., password: Senha, pleaseEnterCredentials: Digite os
+          dados da sua conta do WalkScape., welcomeToWalkscape: 'Boas-vindas ao WalkScape,
+          <hl>forasteiro</hl>. Entre na sua conta.', noBetaAccess: Sem acesso ao
+          beta., googlePlay: Atualizar pelo Google Play, accountPage: Página da 
+          conta}, loadingStates: {startingProcesses: Iniciando os processos do 
+          jogo, loadingGameData: Carregando os dados do jogo, precomputing: 
+          Pré-calculando os dados do jogo, startingToLoadGame: Começando a 
+          carregar o jogo, processingStepHistory: Processando o histórico de 
+          passos, settingUpStepManager: Configurando o gerenciador de passos, 
+          loadingDevicePermissions: Carregando as permissões do dispositivo, 
+          loadingGuideState: Carregando o estado do guia, reportingErrorToSentry: 
+          Relatando erro ao Sentry, settingUpPlayerMetadata: Configurando os 
+          metadados do jogador, settingUpCensusManager: Configurando o 
+          gerenciador de censo, startingNetworkProcess: Iniciando o processo de 
+          rede, startingPlayerManagerProcess: Iniciando o processo do 
+          gerenciador do jogador, startingGameManagerProcess: Iniciando o 
+          processo do gerenciador do jogo, authenticating: Autenticando, 
+          initializingGameData: Inicializando os dados do jogo, 
+          awaitingForRemoveConfig: Aguardando a configuração remota, 
+          loadingPlayerData: Carregando os dados do jogador, 
+          settingUpTutorialManager: Configurando o gerenciador do tutorial, 
+          loadingLocaleState: Carregando o estado do idioma, spawningIsolate: 
+          Criando isolate..., loadingSteps: Carregando os passos, 
+          startingErrorManagerProcess: Iniciando o processo do gerenciador de 
+          erros, changingMainCharacter: Trocando o personagem principal, 
+          startingSettingsManagerProcess: Iniciando o processo do gerenciador de
+          configurações, startingEventManagerProcess: Iniciando o processo do 
+          gerenciador de eventos, updatingStepReadTime: Atualizando o horário de
+          leitura dos passos, startingSentry: Iniciando o Sentry..., 
+          loadingStepHistoryData: Carregando os dados do histórico de passos, 
+          settingUpOnlineSettingsManager: Configurando o gerenciador de 
+          configurações online, startingTimeManagerProcess: Iniciando o processo
+          do gerenciador de tempo, startingAuthProcess: Iniciando o processo de 
+          autenticação, startingNotificationManagerProcess: Iniciando o processo
+          do gerenciador de notificações, startingOTAManagerProcess: Iniciando o
+          processo do gerenciador de recursos, loadingLocalStorage: Carregando o
+          armazenamento local...}, isolates: {mainIsolate: Isolate principal, 
+          workerIsolate: Isolate de trabalho}}, social: {phrases: {
+          anonymousWalker: Caminhante anônimo, friends: Amigos, manageFriends: 
+          Gerenciar social, pendingInvites: Convites pendentes, playersNotLoaded: 
+          Não foi possível carregar os jogadores., noFriendsHere: Nenhum amigo 
+          seu está aqui agora., countResultsFound: '{count} resultados encontrados',
+        noPlayersHere: Nenhum jogador aqui agora., enterAtLeastChars: Digite 
+          pelo menos 3 caracteres para buscar.}}, party: {phrases: {members: 
+          Membros do grupo, askToJoin: Pedir para entrar, pullDownToRefresh: 
+          Puxe para baixo para atualizar, timeRemaining: 'Tempo restante: {time}',
+        playersWantToJoin: Jogadores querem entrar no seu grupo, 
+          cancelJoinRequest: Cancelar pedido para entrar}}, rumors: {phrases: {
+          unlockedWalkpediaEntries: Verbetes da Walkpedia desbloqueados, 
+          backToRumors: Voltar aos rumores, rumorsFromCharacter: 'Rumores de <c>{characterName}</c>'}},
+    whileAway: {phrases: {actionsCompleted: Ações concluídas, switchedToGearSet: 'Trocou
+          para o conjunto de equipamentos <c>{name}</c>', consumablesUsed: 
+          Consumível usado, switchedToImportedGearSet: Trocou para o conjunto de
+          equipamentos importado, fromProc: 'De <c>{proc}</c>', fromSource: 'De <object
+          id="{source}"/>', gearSetDoesNotExist: O conjunto de equipamentos não 
+          existe mais, autoGearSwitched: 'Equipar e iniciar trocou <c>{count}</c>
+          itens para <object id="{target}"/>', stepsWhileYouWereAway: Passos 
+          enquanto você estava fora, none: Nenhum, whileYouWereAway: Enquanto 
+          você estava fora..., fromAttribute: 'Do atributo {attribute}', 
+          startedActivityNoLocation: 'Iniciou a atividade <object id="{activity}"/>',
+        startedNewActivity: 'Iniciou a atividade <object id="{activity}"/> em <object
+          id="{location}"/>', switchedToPet: 'Invocou <playerPet id="{pet}"/>', 
+          swapConverted: Convertido, actionCancelled: Ação cancelada, inputsUsed: 
+          Insumos usados, chargeGained: 'Ganhou carga para <object id="{ability}"/>',
+        petDoesNotExist: 'O mascote não existe mais, não foi possível invocá-lo.',
+        banked: Guardado no banco}}, activityHistory: {phrases: {previousResults: 
+          Resultados de atividades anteriores, markAsRead: Marcar como lido, 
+          noHistory: Ainda não há resultados de atividades anteriores., new: 
+          Novo, lasted: 'Durou {duration}', title: Histórico de atividades, 
+          runningFor: 'Em andamento há {duration}', endedAt: 'Terminou {time}', 
+          currentActivity: Resultados da atividade, startedAt: 'Começou {time}', 
+          tapForDetails: Toque para ver os detalhes, currentActivityInfo: 'Mostra
+          os resultados da sua <c>atividade atual</c> conforme ela avança: os passos
+          dados, a XP ganha e os itens encontrados até agora. Quando a atividade termina,
+          eles vão para os resultados anteriores.', previousResultsInfo: Um 
+          histórico das suas <c>atividades concluídas recentemente</c>. Toque em
+          qualquer resultado para ver tudo o que você ganhou. Registros marcados
+          como <c>Novo</c> ainda não foram abertos.}, types: {crafting: 
+          Fabricação, idle: Ocioso, activity: Atividade, traveling: Viagem}}, 
+      markdown: {callouts: {note: Nota, caution: Cuidado, tip: Dica, important: 
+          Importante, warning: Aviso}}, pets: {phrases: {hatching: Chocagem, 
+          pets: Mascotes, claimPet: Resgatar mascote, noEggIsHatching: Nenhum 
+          ovo de mascote está chocando agora. Escolha um ovo de mascote para 
+          começar a <c>chocá-lo</c>!, chooseEgg: Escolher ovo, currentlyHatching: 
+          Chocando agora, noPetSummoned: Nenhum mascote invocado agora. 
+          <c>Invoque um mascote</c> para que ele siga você e conceda os 
+          atributos e habilidades dele!, petEggs: Ovos de mascote, canEvolve: 
+          Pode crescer, summonPet: Invocar mascote, summonedPet: Mascote 
+          invocado, level: 'Nv. <c>{level}</c>', canHatch: Pode chocar, 
+          dismissPet: Dispensar mascote, changePet: Trocar mascote, unlockedAt: 
+          Desbloqueado em, unlocked: Desbloqueado, hatch: Chocar, abilities: 
+          Habilidades, evolve: Crescer, attributes: Atributos, pet: Mascote, 
+          requirementsToGainXPNeeded: 'É preciso cumprir o seguinte para <c>{name}</c>
+          ganhar XP:', requirementsToGainXPNotMet: '<c>{name}</c> não pode ganhar
+          XP', maxLevel: Nível máximo, requirementsToHatchNeeded: 'É preciso cumprir
+          o seguinte para <c>{name}</c> chocar:', requirementsToHatchNotMet: '<c>{name}</c>
+          não pode chocar', egg: Ovo, openHatching: Abrir chocagem, 
+          noPetSelected: Nenhum mascote selecionado, noEggSelected: Nenhum ovo 
+          selecionado, retire: Aposentar, openPets: Abrir mascotes, totalXp: XP 
+          total, currentXp: XP atual, ownedFor: Seu há, maxLevelProgress: 
+          Progresso até o nível máximo, currentLevelProgress: Progresso do nível
+          atual, hatchedAt: Chocado em, claimedAt: Resgatado em, xpToNextLevel: 
+          XP até o próximo nível, destroy: Destruir, xpToMaxLevel: XP até o 
+          nível máximo, xpToHatch: XP para chocar, nextLevel: Próximo nível, 
+          hatchingProgress: Progresso da chocagem, actionsToHatch: Ações para 
+          chocar, actionsToNextLevel: Ações até o próximo nível, hasEvolved: '<c>{name}</c>
+          cresceu e agora está na fase <petStage id="{stage}"/>!', hasHatched: '<c>{name}</c>
+          chocou e agora está na fase <petStage id="{stage}"/>!', isHatching: '<c>{name}</c>
+          está chocando!', noEggs: Você não tem ovos de mascote resgatados., 
+          isAdvancing: '<c>{name}</c> está crescendo!', noPets: Você não tem 
+          mascotes. Você pode conseguir mascotes encontrando ovos de mascote e 
+          chocando-os., noPetsFound: Nenhum mascote corresponde à sua busca., 
+          noEggsFound: Nenhum ovo corresponde à sua busca.}}, announcements: {
+        phrases: {new: Novo}}, mysteriousMerchant: {info: {favoritedItem: Você 
+          <icon i="Favorited"/> <c>favoritou</c> este item.\nTem certeza de que 
+          quer vendê-lo?}, dialogue: {chooseChest: Sábia escolha! De qual baú 
+          você quer <c>trocar itens</c>?, greeting: 'Que bom ver você, <player />!
+          Tenho alguns <c>itens raros</c> e <c>serviços</c> que podem interessar.
+          Acompanhei as suas aventuras por Arenum e preciso dizer: você tem um belo
+          talento para explorar. Que tal fazermos uma <c>trocazinha</c>?', 
+          tradeChestItems: 'Posso trocar o seu <c>saque de baús</c> por algumas <c>fichas
+          de baú</c>. E, por algumas fichas, posso trocar com você os itens que você
+          talvez quisesse tirar desses baús. A uma <c>taxa razoável</c>, claro!',
+        chestChosen: 'Ah, então você quer trocar itens de <object id="{chest}"/>.
+          Excelente escolha! Agora me diga se quer trocar algum item do seu <c>banco</c>
+          ou <c>inventário</c>. Ou se quer comprar algo com as suas <c>fichas de baú</c>!'},
+      phrases: {tradeChestItems: Trocar itens de baú, trade: Trocar, 
+          tradingChestItem: Trocando item de baú, buyWithChips: Comprar com 
+          fichas, tradeChestChosen: Trocar itens de baú, sellFromBank: Vender do
+          banco, sellFromInventory: Vender do inventário, ownedCurrency: Moeda 
+          que você tem, totalBuyingPrice: 'Total pela compra de <c>{amount}</c> itens',
+        sellingPrice: 'Preço de venda ({rarity})', sell: Vender, 
+          totalSellingPrice: 'Total pela venda de <c>{amount}</c> itens', 
+          buyingPrice: 'Preço de compra ({rarity})', noChestSelected: Nenhum baú
+          selecionado., sellItems: Vender itens, buy: Comprar, purchaseForTokens: 
+          Comprar com fichas, buyItems: Comprar itens}}, mailbox: {messages: {
+          birthday2: {subject: Feliz segundo aniversário!, text: Mais um ano se 
+            passou! Aqui vai uma lembrancinha para comemorar o seu segundo 
+            aniversário!\n\n- Herbert}, birthday3: {text: 'Ora, vejam só quem está
+            fazendo três! Não sucumba à escuridão, aqui vai algo para você não se
+            render aos poderes vigentes.\n\n- Herbert', subject: Feliz terceiro 
+            aniversário!}, tradeCompleted: {subject: 'Troca com {characterName} concluída',
+          text: 'As suas negociações com <c><bold>{characterName}</bold></c> chegaram
+            a uma conclusão bem-sucedida! <action id="receipt">Ver recibo</action>\n\nEm
+            troca da sua oferta, você recebeu', textNothingReceived: 'As suas negociações
+            com <c><bold>{characterName}</bold></c> chegaram a uma conclusão bem-sucedida!
+            <action id="receipt">Ver recibo</action>\n\nVocê não recebeu nada em troca.'},
+        birthday1: {text: Feliz aniversário! Aqui vai uma lembrancinha para 
+            ajudar você a comemorar!\n\n- Herbert, subject: Feliz primeiro 
+            aniversário!}, tradeRejected: {text: 'As suas negociações com <c><bold>{characterName}</bold></c>
+            foram recusadas, e a sua oferta foi devolvida.', subject: 'Troca com {characterName}
+            recusada'}}, phrases: {noMessage: (Sem mensagem), noMessages: 
+          Nenhuma mensagem na sua caixa de correio., noSubject: (Sem assunto), 
+          mailbox: Caixa de correio, notAtMailbox: Fora de uma caixa de correio, 
+          alreadyClaimed: Já resgatado}, info: {notAtMailbox: Você não está num 
+          local com caixa de correio. Você só pode resgatar a sua 
+          correspondência num local que tenha uma. Todos os bancos têm caixa de 
+          correio.}}, attributeListing: {phrases: {overlevelingFromAgility: 'Do nível
+          <c>{level}</c> de <object id="agility" />.', overlevelingWithNumber: 'O
+          nível da habilidade está <c>+{level}</c> acima do exigido.', 
+          andMoreItems: '<bp />e mais <c>{count}</c>', noAttributes: Nenhum 
+          atributo ativo., noAttributesTip: 'Você não tem atributos ativos de equipamentos,
+          ferramentas ou outras fontes, ou os seus filtros não encontraram nenhum
+          atributo que sirva.', allAttributes: Todos os atributos}, options: {
+          showInactiveAttributes: Mostrar atributos inativos}}, ironfoot: {
+        phrases: {relinquishWarning: 'O seu personagem é um <c>Ironfoot</c> no momento.
+          Para trocar com outros jogadores, você precisa abrir mão do status de <c>Ironfoot</c>.
+          Esse processo é irreversível.', relinquishConfirmWord: Renunciar, 
+          cannotTradeWith: Personagens <c><bold>Ironfoot</bold></c> não podem 
+          ser convidados para trocas., selfIronfoot: O seu personagem é um 
+          <c><bold>Ironfoot</bold></c>}, buttons: {relinquish: Renunciar ao 
+          Ironfoot}}, connectionQuality: {phrases: {good: A conexão está boa., 
+          degraded: Conexão lenta detectada., reconnecting: Reconectando ao 
+          servidor…, offline: Sem conexão com o servidor., poor: Conexão muito 
+          lenta detectada., turnOff: Você pode desligar o indicador de qualidade
+          da conexão nas configurações.}, short: {unknown: Verificando, good: 
+          Boa, poor: Muito lenta, reconnecting: Reconectando, degraded: Lenta, 
+          offline: Offline}, latency: '{ms} ms'}, popupBubbles: {phrases: {
+          arrivedToLocation: 'Você chegou a <object id={location} />', 
+          overEncumbered: O seu inventário está cheio e você está 
+          sobrecarregado.}}}}

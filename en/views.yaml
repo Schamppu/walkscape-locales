@@ -91,9 +91,8 @@ singulars:
       open: Open guides
       dismiss: Hide for today
     info:
-      consumablesUsage: You can choose a <c>food</c> to use while doing activities.
-      noActivity: No activity currently selected. <hl>Choose one below</hl>, or swipe left to see everything available in this location.
-      savedSteps: Saved steps prevent steps from being wasted and are accumulated by walking when no activity is active. They get drained by doubling the steps you take when you have an activity selected again.
+      noActivity: "<hl>Choose an activity below</hl>, or swipe left to see them all."
+      savedSteps: Walking with no activity saves your steps. With an activity on, they double your steps until they run out.
     phrases:
       consumables: Consumables
       noActivity: No activity
@@ -125,7 +124,7 @@ singulars:
       inputNoneOwnedNamed: "No {name} in your bag or bank"
       inputInBankNamed: "Your {name} is in the bank"
       noActivitiesInLocation: 'There are no activities in <object id="{location}"/>.'
-      locationIsUnknown: "Location is unknown. Once you have explored this location, you will be able to see activities here."
+      locationIsUnknown: "You haven't been here yet. Visit it to see its activities."
       activitiesInLocation: 'Available activities in <object id="{location}"/>'
       guideTip: Tip of the day
       workEfficiency: "Work efficiency"
@@ -157,12 +156,43 @@ singulars:
       activeEffects: 'Active effects'
     rewards:
       experience: '<bp /><c>{xp} </c><object id="{skill}"/> experience'
-      collectibles: '<bp /><icon i="Collectibles"/> <c>{count} collectibles</c> that can be found'
+      # {count} is how many, by plural form: "1 collectible", "2 collectibles". The same for lore, cosmetics, petEggs and rarePetEggs.
+      collectibles:
+        zero: '<bp /><icon i="Collectibles"/> <c>{count} collectibles</c> that can be found'
+        one: '<bp /><icon i="Collectibles"/> <c>{count} collectible</c> that can be found'
+        two: '<bp /><icon i="Collectibles"/> <c>{count} collectibles</c> that can be found'
+        few: '<bp /><icon i="Collectibles"/> <c>{count} collectibles</c> that can be found'
+        many: '<bp /><icon i="Collectibles"/> <c>{count} collectibles</c> that can be found'
+        other: '<bp /><icon i="Collectibles"/> <c>{count} collectibles</c> that can be found'
       reputation: '<bp /><object id="{faction}" /> reputation <c>+{amount}</c>'
-      lore: '<bp /><icon i="Lore item"/> <c>{count} lore items</c> that can be found'
-      cosmetics: '<bp /><icon i="Wardrobe action"/> <c>{count} cosmetics</c> that can be found'
-      petEggs: '<bp /><icon i="Pet egg"/> <c>{count} pet eggs</c> with a new pet'
-      rarePetEggs: '<bp /><icon i="Pet egg"/> <c>{count} rare pet eggs</c> with a new pet'
+      lore:
+        zero: '<bp /><icon i="Lore item"/> <c>{count} lore items</c> that can be found'
+        one: '<bp /><icon i="Lore item"/> <c>{count} lore item</c> that can be found'
+        two: '<bp /><icon i="Lore item"/> <c>{count} lore items</c> that can be found'
+        few: '<bp /><icon i="Lore item"/> <c>{count} lore items</c> that can be found'
+        many: '<bp /><icon i="Lore item"/> <c>{count} lore items</c> that can be found'
+        other: '<bp /><icon i="Lore item"/> <c>{count} lore items</c> that can be found'
+      cosmetics:
+        zero: '<bp /><icon i="Wardrobe action"/> <c>{count} cosmetics</c> that can be found'
+        one: '<bp /><icon i="Wardrobe action"/> <c>{count} cosmetic</c> that can be found'
+        two: '<bp /><icon i="Wardrobe action"/> <c>{count} cosmetics</c> that can be found'
+        few: '<bp /><icon i="Wardrobe action"/> <c>{count} cosmetics</c> that can be found'
+        many: '<bp /><icon i="Wardrobe action"/> <c>{count} cosmetics</c> that can be found'
+        other: '<bp /><icon i="Wardrobe action"/> <c>{count} cosmetics</c> that can be found'
+      petEggs:
+        zero: '<bp /><icon i="Pet egg"/> <c>{count} pet eggs</c> with a new pet'
+        one: '<bp /><icon i="Pet egg"/> <c>{count} pet egg</c> with a new pet'
+        two: '<bp /><icon i="Pet egg"/> <c>{count} pet eggs</c> with a new pet'
+        few: '<bp /><icon i="Pet egg"/> <c>{count} pet eggs</c> with a new pet'
+        many: '<bp /><icon i="Pet egg"/> <c>{count} pet eggs</c> with a new pet'
+        other: '<bp /><icon i="Pet egg"/> <c>{count} pet eggs</c> with a new pet'
+      rarePetEggs:
+        zero: '<bp /><icon i="Pet egg"/> <c>{count} rare pet eggs</c> with a new pet'
+        one: '<bp /><icon i="Pet egg"/> <c>{count} rare pet egg</c> with a new pet'
+        two: '<bp /><icon i="Pet egg"/> <c>{count} rare pet eggs</c> with a new pet'
+        few: '<bp /><icon i="Pet egg"/> <c>{count} rare pet eggs</c> with a new pet'
+        many: '<bp /><icon i="Pet egg"/> <c>{count} rare pet eggs</c> with a new pet'
+        other: '<bp /><icon i="Pet egg"/> <c>{count} rare pet eggs</c> with a new pet'
     options:
       completeUntilActions: Complete for a number of actions
       numberOfActions: Number of actions
@@ -171,10 +201,7 @@ singulars:
   queue:
     types:
       traveling: Travelling
-      activity: Activity
-      crafting: Crafting
     phrases:
-      queue: Queue
       queuedActions: Queued actions
       travelingTo: <object id="{from}"/> to <object id="{to}"/>
       untilInventoryFull: Doing until inventory is full
@@ -205,9 +232,6 @@ singulars:
       cancelDeposit:
         text: Cancel deposit
         desc: Nothing goes into the bank on the way.
-      withdrawGearSet:
-        text: Withdraw gear set
-        desc: Withdraws a gear set from the bank if one is available in any of the locations you go through.
       removeFromQueue:
         text: Remove from queue
         desc: Removes this action and all following actions from queue.
@@ -228,14 +252,8 @@ singulars:
       startCrafting: Crafting
       startTraveling: Travel
     suggestions:
-      traveling:
-        onceYouArriveTo: Add action to queue in <object id="{location}"/>?
       activity:
         onceInventoryIsFull: Once your inventory is full, would you like to do something?
-        onceAllActionsAreCompleted: Once all actions are completed, would you like to do something?
-      crafting:
-        onceAllItemsAreCrafted: Once all items are crafted, would you like to do something?
-        onceCertainRarityIsCrafted: Once you've crafted a certain rarity or used all materials, would you like to do something?
   autoGear:
     steps:
       focus: Focus
@@ -282,6 +300,8 @@ singulars:
       optionsOn: "{count} more options on"
       itemsChange: "{count} items change"
       bankNeeded: What this needs is in the bank, so a bank visit comes first.
+      bankLocked: Can't start without a bank visit
+      useBankHint: Takes gear, food and materials from the bank, and stores what you make
       gearForTheWay: The way there asks for other gear. It is put on for travelling and swapped back when you arrive.
       noChangesWalk: Your gear is already the best for travelling this way. Nothing changes.
       travelHeader: Travel there, in the gear for the way
@@ -450,13 +470,13 @@ singulars:
     findGoals:
       chests:
         name: Find chests
-        desc: Find more chests, and the other finds after.
+        desc: Find more chests
       gems:
         name: Find gems
-        desc: Find more gems, and the other finds after.
+        desc: Find more gems
       birdNests:
         name: Find bird nests
-        desc: Find more bird nests, and the other finds after.
+        desc: Find more bird nests
       collectibles:
         name: Find collectibles
         desc: Find the collectibles you're missing sooner.
@@ -503,11 +523,18 @@ singulars:
         gems: Gems per 1,000 steps
         birdNests: Bird nests per 1,000 steps
         collectibles: Find collectibles
+      findsPerAction: Finds per action
+      rewardsPer100Steps: Rewards per 100 steps
+      perAction:
+        chests: Chests per action
+        gems: Gems per action
+        birdNests: Bird nests per action
+        collectibles: Collectibles per action
       expectedQuality: Average quality
       noMaterialsConsumed: No materials used
   character:
     info:
-      skillBreakdown: Here is the total breakdown of all of the skills your character has leveled up throughout your journey. Tap on any of the skills to see more detailed information about them and what they unlock.
+      skillBreakdown: Your skills and their levels. Tap a skill to see more and what it unlocks.
       eachLevelIncreasesStepBank: "Each character level after level <c>{level}</c> increases the maximum amount of saved steps by <c>{amount}</c>."
     phrases:
       skills: Skills
@@ -547,7 +574,7 @@ singulars:
       connectSamsungHealth: Connect to Samsung Health
       connect: Connect
       connectAppleHealthExplanation: You need to connect to Apple Health so that we can read steps synced by your watch, and to see which devices you have connected. If this is your first time using WalkScape, you will be asked for a permission to read data from Apple Health.
-      connectHealthConnectExplanation: You need to connect to Google Connect so that we can read steps synced by your watch, and to see which devices you have connected. If this is your first time using WalkScape, you will be asked for a permission to read data from Google Connect.
+      connectHealthConnectExplanation: Connect to Health Connect to use steps from your watch. You'll be asked for permission the first time.
       connectSamsungHealthExplanation: If you use Samsung wearables, you need to connect to Samsung Health in order to read steps synced by your watch. If this is your first time using WalkScape, you will be asked for a permission to read data from Samsung Health.
       installHealthConnectExplanation: Health Connect is required to read steps from your wearables. You need to install it first by pressing the button above, and then connect to it.
       samsungHealthConnectedInfo: Samsung Health is connected! Both steps from your wearables connected to Samsung Health and steps from your phone will be read by the game.
@@ -661,9 +688,6 @@ singulars:
     download: Download
     neededTitle: Update needed
     neededText: This update (<c>{size}</c>) is needed to play. Download it to continue.
-  rewards:
-    phrases:
-      alreadyClaimed: Already claimed
   wardrobe:
     phrases:
       noHeadwear: You don't own any headwear.
@@ -752,8 +776,6 @@ singulars:
       requirements: Requirements
       achievement: Achievements
       achievementPoints: Achievement points
-      factionReputation: Faction reputation
-      factionRepeatingReward: Faction rewards
       defaultUnlock: Starting title
     sourceLines:
       achievement: Reward from the <c>{name}</c> achievement.
@@ -815,6 +837,12 @@ singulars:
       useBankHint: Takes materials from the bank and puts what you craft and find in it, at stations with a bank.
       useBankResultsHint: Puts what you craft and find in the bank, at stations with a bank.
       queueStartsAt: "After your queue, at {place}"
+      # {count} is how many crafts the bag alone makes: "Without the bank, your bag makes 20".
+      bankNeedBagMakes: "Without the bank, your bag makes <c>{count}</c>"
+      # {travelAndStart} is the button's own label, "Travel & start".
+      bankNeedTravel: "{travelAndStart} takes them from the bank"
+      # {useBank} is the switch's own label, "Use the bank".
+      bankNeedTurnOn: "Turn on \"{useBank}\" to take them"
     menu:
       searchRecipes: Search recipes
       searchMaterials: Search materials
@@ -825,32 +853,11 @@ singulars:
       view: View
       list: List
       grid: Grid
+      categories: Categories
       bank: Bank
       noMaterialsMatch: No materials match.
       searchResults: Search results
       usesMaterial: Uses
-    helpPage:
-      title: How crafting works
-      intro: Pick a recipe, say how many, and start from what you hold. Equip & start plans the rest. It takes materials from your bank, crafts the ones you lack first and travels to a station.
-      stepsTitle: What it does
-      step1: Pick a recipe and set how many to craft.
-      step2: Materials come from your inventory, then the bank. With Use the bank on, results go into the bank where the station has one.
-      step3: When the station is elsewhere, it travels there, past a bank first if it needs to take something out.
-      step4: Equip & start also puts on your best gear for each craft, and the gear a way asks for when travelling.
-      coloursTitle: The colours
-      coloursText: <c>Green</c> recipes you can craft where you are. <c>Beige</c> ones the queue can get you to, with travelling, a bank visit or materials crafted first. <c>Red</c> ones you can't yet.
-      materialsTitle: Materials
-      materialsText: "Each row shows what the crafts use, what your inventory and bank hold, and what's left after. Normal and Fine are tabs above the rows; Fine uses Fine materials only. The swap button picks another material that does the same."
-      numberTitle: How many
-      numberText: Craft a selected quantity, until a consumable you have on runs out, or until a result of the quality you pick. The most is what your inventory and your bank hold.
-      buttonsTitle: Start and the queue
-      buttonsText: "Start uses the gear you wear and replaces your queue; Travel & start travels there first. Equip & start puts on your best gear and plans the rest, with bank visits and materials crafted first. Queue adds the craft after your queue."
-      rewardsTitle: Rewards
-      rewardsText: What the crafts make on average, each quality's chance, and the XP. A bank icon means it goes to your bank.
-      bankTitle: Bank
-      bankText: Use the bank takes materials from it and puts what you craft into it, where the station has one. Locked items stay in your inventory. The card warns you when results would overfill your inventory.
-      optionsTitle: Options
-      optionsText: Stop when overencumbered ends crafting when your inventory is full.
     goals:
       amount: Selected quantity
       quality: "Until {quality} or better"
@@ -881,8 +888,6 @@ singulars:
     queueProblems:
       materialsHeld: A queued craft uses these materials.
       full: Your queue is full.
-    info:
-      viewDescription: Pick a recipe to craft. <c>Green</c> ones you can make right here, <c>beige</c> ones the queue can get you to (travelling, a bank visit or making the materials first), <c>red</c> ones you can't yet.
     errors:
       notSameQuality: "Materials must either all be fine or normal"
       noService: "Service requirement is not met"
@@ -905,7 +910,7 @@ singulars:
       useAllInfo: Uses every <object id="{keyword}"/> you carry at once.
       useAllCompleted: You feel more skilled.
       alreadyHere: You are already in <object id="{location}"/>. Ability cannot be used to travel here.
-      cannotUseMore: You cannot use this ability. You might be already under the effect of this ability and would exceed the maximum length.
+      cannotUseMore: You can't use this now. One more would make its effect last longer than it can.
       lastsFor: "Effect lasts for:"
       effectLeft: "Effect left:"
       effectFull: The effect is already as long as it can be. Use the ability again once it has run down a little.
@@ -921,11 +926,6 @@ singulars:
     info:
       inputCooldownInfo: 'This ability is charged by using items. One full charge requires <icon i="input" size="16" vp="3.0" />  <hl>{amount}</hl>.'
     phrases:
-      followingMustBeTrueToUse: "Requirements to use are not met:"
-      followingMustBeTrueToTick: "Following must be true for the cooldown to decrease:"
-      cooldownRemaining: "Cooldown remaining:"
-      cooldownReady: "Cooldown: Ready"
-      noCooldown: "No cooldown."
       cooldown: "Cooldown"
       source: "Source"
       charges: "Charges"
@@ -946,7 +946,6 @@ singulars:
       openFaction: Open faction
       unclaimedRewards: Unclaimed rewards {count}
       repeatingReward: Repeating reward
-      nextRewardUnlocked: "Next reward unlocked:"
   journal:
     info:
       jobInfo: Simple, repeatable tasks from <c>job boards</c>. You can have {count} in progress at once.
@@ -956,7 +955,6 @@ singulars:
     phrases:
       noItems: You have no treasures to open. You can gain chests from various activities.
       openChest: Open
-      openAll: Open all
   jobs:
     phrases:
       rewards: Completion rewards
@@ -1090,8 +1088,6 @@ singulars:
       rewardNameReputation: "{name} reputation"
       rewardNameXp: "{name} experience"
       rewardNameCoins: Coins
-      handInAllTitle: "Hand in {count} jobs?"
-      withdrawAllTitle: "Withdraw for {count} jobs?"
     maps:
       rewardKinds:
         "item": Items
@@ -1114,9 +1110,6 @@ singulars:
       expired: "{job} is past its hand-in time, so it was taken back."
       notApplied: "{job} could not be changed. Try again."
     dialogs:
-      abandonJob:
-        title: Abandon job
-        text: Are you sure you want to abandon this job? You will lose all progress and rewards from this job.
       leaveUnconfirmed:
         title: Unconfirmed changes
         text: Your job changes are not confirmed yet. Confirm them before closing, or discard them?
@@ -1137,12 +1130,10 @@ singulars:
       reasonFavourited: Favourited
       reasonQuality: "{quality} or better"
       reasonKeep: Leaves you fewer than {count}
-      skipProtected: Skip protected
     settings:
       title: Job board settings
       protectTitle: Protect items when handing in or withdrawing
-      chooseTitle: Choosing items
-      qualityLevelInfo: Protects crafted items of a high quality, and other items of a high rarity, from being handed in or withdrawn for jobs. Ask first asks before one is used; Always keeps them out.
+      qualityLevelInfo: Protects your high quality and high rarity items from jobs. Ask first asks before using one. Always keeps them out.
       qualityFromInfo: Crafted items of the chosen quality and every better one are protected from being handed in for jobs, as set above. This includes jobs that ask for exactly that quality.
       keepLevelInfo: Keeps a reserve of every item when you hand in or withdraw for jobs. Ask first asks before going below it; Always stops a hand-in or withdrawal that would.
       keepCountInfo: How many to keep, counting your bag and bank together. Each quality, and Fine items, count apart.
@@ -1161,7 +1152,7 @@ singulars:
       cardTitle: Reading a job
       cardAsk: The item the job asks for. Tap it to see where you can find it.
       cardCount: "How many you have, out of how many the job asks for."
-      cardLabel: "The quality the job asks for, or <itemTag tag=\"fine\"/> when it asks for a Fine item. Other qualities don't count, except the better ones the job takes as substitutes."
+      cardLabel: "The quality needed, or <itemTag tag=\"fine\"/> for Fine. Only it counts, or a better one the job accepts."
       cardBag: How many you carry in your bag.
       cardBank: "How many your bank holds. Tap it to see what you own of the quality required and of every substitute."
       cardRewards: What the job pays. Tap the job to see every reward and the qualities it takes.
@@ -1237,28 +1228,21 @@ singulars:
       equipToToolSlot: Equip to tool slot {id}
       emptySlot: Empty slot
       allSkills: All skills
-      noItemEquipped: No item equipped
-      noItemSelected: No item selected
       duration: Duration
       durationInSteps: Active for <c>{steps}</c> <icon i="Steps" /> steps
+      # {steps}: a number, the steps kept from a food eaten partway.
+      stepsKeptFromBefore: +{steps} steps kept from before
+      # {action}: a bare id (an activity or recipe), drawn as its tag.
+      noEffectFor: No effect for <object id="{action}"/>
       inUse: In use
       disableWhenChanging: Disable when changing activity
       enableWhenBack: Re-enable when starting an activity where previously used
-      selectedConsumable: Selected consumable
       consumables: Consumables
       noConsumableSelected: No consumable selected. You can select one from below.
-      noConsumables: No consumables in your inventory.
-      noFoodConsumables: No <hl>food</hl> in your inventory.
-      noPotionConsumables: No <hl>potions</hl> in your inventory.
       depositAll: All
       hatchesInto: Hatches into
       inputAttributes: Input attributes
       mail: Mail
-    options:
-      expandInventory: Expand inventory
-      showMaterials: Show materials
-      showGear: Show gear
-      showConsumables: Show consumables
     blueprintLearnedLines:
       newRecipe: "{name} learned a new recipe!"
       studied: "{name} studied the blueprint from cover to cover."
@@ -1272,8 +1256,6 @@ singulars:
       tryIt: "{name} can't wait to try this one out!"
   gear:
     phrases:
-      combatModifiers: Combat modifiers
-      noCombatModifiers: No combat modifiers from equipped items.
       skillModifiers: Skill modifiers
       noSkillModifiers: No skill modifiers from equipped items.
       permanentModifiers: Permanent modifiers
@@ -1282,23 +1264,15 @@ singulars:
       noItemSelected: No item selected
       gearSlots: Gear slots
       toolSlots: Tool slots
-      comparedItem: (Compared item)
-      selectedItem: (Selected item)
     info:
       gearInfo: Equip gear to improve your character's attributes. You can tap on any gear slot below and see what items you can equip to that slot from your inventory.
       toolInfo: Equip tools to improve your character's attributes. At the beginning, you have three tool slots available. You unlock more tool slots <c>by leveling up your character</c>.
   currencies:
     phrases:
-      currencies: Currencies
       goldCoins: Gold coins
     info:
       noCurrencies: You have no currencies at the moment. You can earn currencies from <c>guilds</c>, <c>Mysterious Merchant</c> and from other <c>special sources</c>.
       thereAreNoPaidCurrencies: In-game currencies <c>will never</c> be purchaseable <c>with real money</c>.
-  tools:
-    phrases:
-      emptyToolSlot: Empty tool slot
-      noToolEquipped: No tool equipped to this slot.
-      lockedToolSlot: Locked tool slot until <c>character level {level}</c>.
   bank:
     defaultLayout:
       tabs:
@@ -1353,17 +1327,11 @@ singulars:
         foods: Foods
         drinks: Drinks
         petEggs: Pet Eggs
-    phrases:
-      noItemsInventory: No items in your inventory.
-      noItemsBank: No items in your bank.
-      deposit: Deposit
-      withdraw: Withdraw
-      youAreNotAtABank: <c>You are not at a location that has a bank</c>. You can only use the bank once you travel to a location that has a bank.
     multiSelect:
       selectedCount: "{count} selected"
       withdrawSelected: Withdraw
       depositSelected: Deposit
-      moveHint: In multi-select mode you can tap to select multiple different items at once. You can drag to organize them in edit-mode or press the context menu on category headers to move them into a different category.
+      moveHint: Tap items to select several. Move them with a category header's menu, or drag them in edit mode.
       moveSelectedHere: "Move {count} here"
       selectAll: Select all
       deselectAll: Deselect all
@@ -1430,7 +1398,7 @@ singulars:
       reorderBlockedBoth: Clear the search and filters to rearrange items
       reorderBlockedSort: Clear the sorting to rearrange items
       reorderBlockedActive: Clear the search, filters and sorting to rearrange items
-      narrowedDragHint: You can drag items to other categories and tabs. Clear the search, filters and sorting to reorder within one.
+      narrowedDragHint: Drag items to another category or tab. Clear the search, filters and sorting to reorder them.
       changesSaved: Your changes have been saved
       itemsReassigned: Items were reordered based on your filters
       filterAttributeNames:
@@ -1460,7 +1428,7 @@ singulars:
       inventoryTitle: Inventory
       inventoryEmpty: Your inventory is empty
       withdrawAvailable: "{count} in bank"
-      withdrawLimit: "You can withdraw max {count} at once"
+      withdrawLimit: "You can withdraw up to {count} at once"
       withdrawStaged: "{count} staged"
       applyWithdrawals: "Complete"
       applyNotAtBank: You must be at a bank to withdraw
@@ -1474,7 +1442,7 @@ singulars:
       depositStaged: "{count} staged"
       depositNotAtBank: You cannot deposit items while not at a bank
       editBlockedPending: Withdraw your staged items before editing
-      processing: "Processing and saving to cloud\n\nPlease wait..."
+      processing: "Saving your bank\n\nPlease wait..."
       savingLayout: "Saving the bank layout to cloud\n\nPlease wait..."
       slotName: "Layout {index}"
       switchLayout: Switch layout
@@ -1520,7 +1488,7 @@ singulars:
       addTab: Add tab
       newTab: New tab
       noItemsYet: No items yet
-      emptyTab: No items here yet. You'll see items here once you've deposited something.
+      emptyTab: No items yet. Deposit something to see it here.
       emptyBank: Your bank is empty
       editCategory: Edit category
       editTab: Edit tab
@@ -1570,7 +1538,7 @@ singulars:
         lockItemsLabel: Lock items
         lockItemsDesc: Keep this category's items in place when auto-organizing.
       discardChangesTitle: Discard changes?
-      discardChangesBody: You have unsaved changes to your bank layout. Leaving now will discard the changes.
+      discardChangesBody: Your bank layout changes aren't saved. Leaving now loses them.
       exitWithdrawTitle: Exit without withdrawing?
       exitWithdrawBody: You have items staged to withdraw that haven't been withdrawn yet. Leaving now will return the items to your bank.
       leaveTransactionsTitle: Leave the bank?
@@ -1600,9 +1568,6 @@ singulars:
     phrases:
       trade: TRADE
       restockIn: "Restock in: "
-      buying: Buying {amount}
-      selling: Selling {amount}
-      total: Total
   characterCreation:
     phrases:
       bodyType: Body type
@@ -1613,52 +1578,20 @@ singulars:
       characterName: Character name
       startsOutIn: Your journey begins in <c>{location}</c>.
       typeAName: Please type in a name
-    info:
-      rememberSwipe: Remember that you can swipe back to change chosen options at any time during character creation.
   settings:
     categories:
-      dataSource:
-        title: Data Source
-        thisPhone: This phone
-        otherSource: Other source
-        requiresPermissionIos: If the dropdown below doesn't show any external devices, make sure you have granted the app permission to use step data from Apple Health in Settings ➤ Privacy & Security ➤ Health ➤ (under Apps) WalkScape and that Apple Health has registered steps on those devices in the past 7 days.
-        lastSync: "Last sync: {timestamp}"
-        changeWarning:
-          title: Change data source?
-          description: Please note that this may lead to a loss of steps around the time of change.
       account:
-        title: Account
         visibility: Profile visibility
         supporterVisibility: Supporter visibility
       character:
-        title: Character
         anonOnLeaderboard: Anonymize on leaderboard
         hideSteps: Hide steps
         exportData: Export character data to clipboard
-      gameplay:
-        title: Gameplay
-        stopWhenOverEncumberedDefault: Stop when overencumbered by default
-      closedBeta:
-        title: Closed Beta
-        useThisToClear: Use this if you want to reset you steps graph. Useful if you've gained steps from bugs and want a reset to the graph.
-        clearStepsGraph: Clear steps graph
-      notifications:
-        title: Notifications
-        stepCountInterval: Notification interval
-        stepCountNotifications: Step count notifications
-        notificationType: Notification type
-      locales:
-        title: Language
-        chooseALanguageInfo: Press the button above to open language selection menu.
-        changeLanguage: Change language
     phrases:
       settings: Settings
       exitToCharacterSelection: Exit to character selection
-      stepSourceInfoDesc: See more information about the step sources and their differences by pressing the button below.
-      stepSourceInfo: Step source information
       connectionInfoIos: If your wearables are not showing up in the list above, make sure you have granted WalkScape permission to use step data from Apple Health in <c>Settings ➤ Privacy & Security ➤ Health ➤ (under Apps) WalkScape</c> and that Apple Health has registered steps on those devices in the past 7 days.
       connectionInfoAndroid: If your wearables are not showing up in the list above, make sure you have granted WalkScape permission to use step data from Health Connect in <c>Settings ➤ Security & Privacy ➤ Privacy ➤ Health Connect ➤ App permissions </c> and that Health Connect has registered steps for those devices in the past 7 days.
-      comingSoonToAndroid: Smart watch support for Android is coming soon. Currently, only the phone is supported as a step counting source.
       gameVersion: Game version {version}
       lastCloudSave: "Last Server Save at {lastSave}"
       updateAvailableSources: Update available sources
@@ -1668,11 +1601,7 @@ singulars:
     phrases:
       gearSets: Gear sets
       copyCurrentlyEquippedGear: Copy currently equipped gear
-      forActivities: "For activities: "
-      forRecipes: "For recipes: "
       forSkill: "For skill: "
-      noActivitiesSelected: No activities selected
-      noRecipesSelected: No recipes selected
       noSkillSelected: No skill selected
       optionsAndFilters: Options & filters
       sortBy: "Sort by: "
@@ -1682,29 +1611,23 @@ singulars:
       showAttributes: Show attributes
       gear: Gear
       tools: Tools
-      name: Name
-      unequipGear: Unequip gear
-      unequipTools: Unequip tools
       noItemSelected: No item selected
       noStatSelected: No stat selected
       newSetDefaultName: My New Gear Set
       importedGearSetDefaultName: Imported Gear Set
       reorderGearSets: Reorder gear sets
-      showItems: Show items
-      hideItems: Hide items
     errors:
       keywordError: 'Gear set already has: <object id="{keyword}" />'
       duplicateItem: "Item already exists in the gear set"
     info:
       gearSetsDescription: Gear sets help you to quickly switch between different gear.
-      gearSetManageDesc: "Choose a gear set you want to equip from below. To create, import or edit your gear sets, you can press <c i=0>Manage</c>."
+      gearSetManageDesc: "Pick a gear set to equip. Tap <c i=0>Manage</c> to create, import or edit sets."
       gearSetReorderDesc: "You can reorder your gear sets by dragging and dropping them in the list below."
-      gearSetManageShortDesc: "To create, import or edit your gear sets, you can press <c i=0>Manage</c>."
-      gearSetsListDesc: "You can manage your gear sets here. If you want to <c i=0>create a new one</c>, click the button below. You can also <c i=1>copy your currently equipped gear</c> when creating a new gear set."
+      gearSetsListDesc: "Manage your gear sets here. <c i=0>Create new</c> makes one, and you can <c i=1>copy your equipped gear</c> into it."
       noGearSetsManage: "You haven't created any gear sets yet. Create your first one by pressing the <c i=0>Create new</c> button below."
       noGearSetsList: "You don't have any gear sets yet. Choose <c i=0>Manage</c> to create or import new gear sets."
       noGearSets: "You haven't created any gear sets yet."
-      youDontHaveAnyItems: "No items. You either don't know or have any items of this type, or your filters and search didn't return anything that fits."
+      youDontHaveAnyItems: "No items to show. Check your search and filters."
   location:
     phrases:
       activities: Activities
@@ -1715,7 +1638,6 @@ singulars:
       routes: Routes
       tapToShowRoutes: Tap to show routes
       jobBoard: Job board
-      jobs: Jobs
       owner: Owner
       showingRoutesFrom: Travel destinations from <object id="{from}"/>.
       noRoutesFromLocation: No travel destinations from <object id="{from}"/>.
@@ -1757,32 +1679,16 @@ singulars:
       enableBackAccessory: Enable back accessory
       enableEyeAccessory: Enable eye accessory
       enableFacepaint: Enable facepaint
-      enableDynamicBackground: Enable dynamic background
     phrases:
-      dynamicBackground: Dynamic background changes your background image based on your character's location.
       defaultExpression: Default expression
       variants: Variants
       colorOptions: Colour options
-      homeRegion: Home region
-      race: Race
-      variant: Variant {number}
   worldMap:
     phrases:
-      activities: Activities
-      services: Services
-      buildings: Buildings
-      pointsOfInterest: Points of interest
-      afterExploring: After exploring the location, you'll be able to see the points of interest of this location.
-      information: Information
-      routeRequirementsNotMet: "Routes in your selected path have requirements that are not met:"
-      youHaveNotExplored: You haven't explored this location yet. You'll see information about this location after you've visited it once.
-      routeFromTo: '<location i="{fromID}"/> to <location i="{toID}"/>'
-      route: Route
-      youreHere: You're currently in this location.
+      youHaveNotExplored: You haven't been here yet. Visit it once to see more.
       currentLocation: Current location
       noActivities: There are no activities available in this location.
-      changeRouteWarning: Changing your route will cancel your current travel and return you to the previous location. Are you sure?
-      youAreInspectingFromMap: You are <c>inspecting from the world map</c>. To interact, you need to be in the location itself and open this from the main location view.
+      youAreInspectingFromMap: You're <c>looking from the world map</c>. Travel here to use this shop.
     options:
       hideAll: Hide All
       regions: Show Regions
@@ -1801,18 +1707,14 @@ singulars:
       highestStepsIn24Hours: Highest steps in 24h
       statUpdatesWithDelay: This stat updates with a delay of up to <c>one hour</c>.
       recordedFrom: Recorded from <c>{from}</c> to <c>{to}</c>.
-      lastUpdated: "Last updated at: <c>{updatedAt}</c>."
       reputation: Reputation
     info:
       stats: Collection of statistics from every step you have taken through the world of Arenum.
       reputation: Reputation is a measure of how well-known you are in the different factions of WalkScape.
-      chartWarning:
-        title: Inaccuracies in charts
-        description: Several players have reported issues with their step charts being inaccurate, caused by major behind-the-scenes changes in a previous update. If you encounter problems where the charts show significantly different readings than other sources, this is the most likely reason. The game logic itself should still work as before and the chart issues will be addressed in future updates.
   tutorial:
     phrases:
       noMoreMessages: No more tutorial messages
-      youWillGain: You will gain the following item(s) if you select this option.
+      youWillGain: Pick this to get these items.
   wrapped:
     bubble: Wrapped {year}
     savedToDownloads: Saved to Downloads
@@ -1912,13 +1814,6 @@ singulars:
     millionShort: '{n}M'
   leaderboards:
     phrases:
-      show: Show
-      everyone: Everyone
-      friends: Friends
-      leaderboards: Leaderboards
-      first: First
-      me: Me
-      last: Last
       loadingPage: Loading page...
       totalSteps: Total steps
       totalLevel: Total skill level
@@ -1957,7 +1852,7 @@ singulars:
       verifiedNoAccess: Your account is ready, but it has no closed beta access yet.
       resendNeedsEmail: Log in with your e-mail address to get a new link.
       resetTitle: Reset your password
-      resetBody: Write the e-mail of your account, and we send you a link to set a new password.
+      resetBody: Enter your account's e-mail and we'll send you a link to set a new password.
       sendLink: Send the link
       resetSent: "We sent a link to {email}. It works for an hour."
       backToLogIn: Back to log in
@@ -2064,7 +1959,7 @@ singulars:
         appInfo: Reads the steps your watch syncs to it.
         devices: Devices
         devicesLook: Update available sources to see the devices it has steps from.
-        devicesNone: No device found. Check your watch's app syncs steps to Health Connect, then update again.
+        devicesNone: No device found. Sync your watch's steps to Health Connect, then tap Update available sources.
       deletionConsequences:
         characters: Every character and its progress
         purchases: Your supporter status. Deleting the account does not cancel a Google Play subscription, so cancel it in Google Play first.
@@ -2104,10 +1999,10 @@ singulars:
       lostInternet: Your device has lost internet connection. Waiting for a connection...
       areYouSureYouWantToDelete: Are you sure you want to delete <hl>{name}</hl>?
       dontDoIt: Don't do it if you are not sure.
-      ifYouAreSure: If you are sure, write <c>DELETE</c> to the field and press continue.
+      ifYouAreSure: If you're sure, type <c>DELETE</c> in the box and press Delete.
       deleteWord: DELETE
       deletingCharacter: Deleting your character is <hl>irreversible</hl>.
-      areYouAbsolutelySure: Are you absolutely sure? After this step, you will permanently lose your character.
+      areYouAbsolutelySure: Are you absolutely sure? Your character will be gone for good.
       iAmSure: I am sure
       downloadingLocalisations: Downloading updated localisations
       downloadingContent: Downloading new game content
@@ -2165,7 +2060,6 @@ singulars:
       workerIsolate: Worker Isolate
   social:
     phrases:
-      manageFriends: Manage social
       pendingInvites: Pending invites
       friends: Friends
       enterAtLeastChars: Enter at least 3 characters to search.
@@ -2196,10 +2090,8 @@ singulars:
       switchedToImportedGearSet: Switched to imported gear set
       gearSetDoesNotExist: The gear set no longer exists
       consumablesUsed: Consumable used
-      actionsCompleted: Actions completed
       none: None
       fromProc: "From <c>{proc}</c>"
-      fromSource: 'From <object id="{source}"/>'
       fromAttribute: "From attribute {attribute}"
       swapConverted: Converted
       startedNewActivity: Started activity <object id="{activity}"/> in <object id="{location}"/>
@@ -2247,8 +2139,8 @@ singulars:
       claimPet: Claim pet
       petEggs: Pet eggs
       chooseEgg: Choose egg
-      noEggIsHatching: No pet egg is currently hatching. Select a pet egg to start <c>hatching it</c>!
-      noPetSummoned: No pet is currently summoned. <c>Summon a pet</c> to have it follow you around and grant you its attributes and abilities!
+      noEggIsHatching: No pet egg is hatching. Select one to start <c>hatching it</c>!
+      noPetSummoned: No pet summoned. <c>Summon a pet</c> to get its attributes and abilities!
       currentlyHatching: Currently hatching
       summonedPet: Summoned pet
       level: Lvl. <c>{level}</c>
@@ -2268,8 +2160,6 @@ singulars:
       requirementsToHatchNotMet: <c>{name}</c> cannot hatch
       requirementsToGainXPNeeded: "The following must be met for <c>{name}</c> to gain XP:"
       requirementsToHatchNeeded: "The following must be met for <c>{name}</c> to hatch:"
-      pet: Pet
-      egg: Egg
       noEggSelected: No egg selected
       noPetSelected: No pet selected
       openPets: Open pets
@@ -2288,7 +2178,6 @@ singulars:
       nextLevel: Next level
       xpToHatch: XP to hatch
       actionsToNextLevel: Actions to next level
-      actionsToHatch: Actions to hatch
       hatchingProgress: Hatching progress
       isHatching: <c>{name}</c> is hatching!
       isAdvancing: <c>{name}</c> is growing!
@@ -2317,8 +2206,8 @@ singulars:
       ownedCurrency: "Owned currency"
       sellingPrice: "{rarity} selling price"
       buyingPrice: "{rarity} buying price"
-      totalSellingPrice: "Total for selling <c>{amount}</c> x items"
-      totalBuyingPrice: "Total for buying <c>{amount}</c> x items"
+      totalSellingPrice: "Total for selling <c>{amount}</c> items"
+      totalBuyingPrice: "Total for buying <c>{amount}</c> items"
       sell: Sell
       buy: Buy
       buyItems: Buy items
@@ -2329,18 +2218,16 @@ singulars:
     phrases:
       allAttributes: All attributes
       noAttributes: No active attributes.
-      noAttributesTip: You don't have any active attributes from gear, tools or other sources, or your filters didn't return any attributes that fit.
+      noAttributesTip: No active attributes. Your search or filters may hide them.
       overlevelingWithNumber: 'Skill level is <c>+{level}</c> over requirement.'
       overlevelingFromAgility: 'From <object id="agility" /> level <c>{level}</c>.'
-      andMoreItems: "<bp />and <c>{count}</c> more"
     options:
       showInactiveAttributes: Show inactive attributes
   mailbox:
     info:
-      notAtMailbox: You're currently not at a location with a mailbox. You can only claim your mail when you're at a location that has a mailbox. All banks have a mailbox.
+      notAtMailbox: You can only claim mail at a mailbox. Every bank has one.
     phrases:
       mailbox: Mailbox
-      noMessages: No messages in your mailbox.
       noSubject: (No subject)
       noMessage: (No message)
       alreadyClaimed: Already claimed
@@ -2388,14 +2275,16 @@ singulars:
       offline: Offline
 plurals:
   crafting:
+    phrases:
+      # {} is how many materials the bag lacks that the bank holds: "Bank needed for 2 materials".
+      bankNeededFor:
+        zero: "Bank needed for <c>{}</c> materials"
+        one: "Bank needed for <c>{}</c> material"
+        two: "Bank needed for <c>{}</c> materials"
+        few: "Bank needed for <c>{}</c> materials"
+        many: "Bank needed for <c>{}</c> materials"
+        other: "Bank needed for <c>{}</c> materials"
     menu:
-      recipes:
-        zero: "{} recipes"
-        one: "{} recipe"
-        two: "{} recipes"
-        few: "{} recipes"
-        many: "{} recipes"
-        other: "{} recipes"
       recipesWord:
         zero: recipes
         one: recipe
@@ -2420,6 +2309,24 @@ plurals:
         few: "Until {} {quality}"
         many: "Until {} {quality}"
         other: "Until {} {quality}"
+  jobs:
+    phrases:
+      # {count} is how many jobs are ticked; at none the title is handInAllLabel.
+      handInAllTitle:
+        zero: "Hand in {count} jobs?"
+        one: "Hand in {count} job?"
+        two: "Hand in {count} jobs?"
+        few: "Hand in {count} jobs?"
+        many: "Hand in {count} jobs?"
+        other: "Hand in {count} jobs?"
+      # {count} is how many jobs are ticked; at none the title is withdrawAllLabel.
+      withdrawAllTitle:
+        zero: "Withdraw for {count} jobs?"
+        one: "Withdraw for {count} job?"
+        two: "Withdraw for {count} jobs?"
+        few: "Withdraw for {count} jobs?"
+        many: "Withdraw for {count} jobs?"
+        other: "Withdraw for {count} jobs?"
   inventory:
     info:
       consumableDuration:
@@ -2533,13 +2440,6 @@ plurals:
         few: "-"
         many: "-"
         other: '<icon i="Steps"/> <c>{} steps</c> required per action'
-      workEfficiency:
-        zero: "-"
-        one: Work efficiency
-        two: Work efficiency
-        few: "-"
-        many: "-"
-        other: Work efficiency
   gearSets:
     phrases:
       selected:
@@ -2555,9 +2455,7 @@ maps:
       itemType:
         "material": Materials
         "container": Containers
-        "loot": Loot
         "consumable": Consumables
-        "crafted": Crafted
         "collectible": Collectibles
         "cosmetic": Cosmetics
         "special": Special
@@ -2604,6 +2502,7 @@ maps:
       "showConnectionIndicator": Show connection quality indicator
       "haptics": Haptic feedback
       "askBeforeDownloads": Ask before downloading updates
+      "craftingUncategorizedList": Uncategorized list
       "toggleAgilityXp": Disable Agility XP gain from Travelling
       "autoGearVisitBank": Equip & start visits a bank first
       "autoGearDepositInventory": Equip & start deposits your inventory
@@ -2630,12 +2529,6 @@ maps:
       "autoGearFindFocus": Equip & start finds to look for first
     custom:
       "dataSource": Step data source
-    stepCountNotifications:
-      "never": Never
-      "always": Always
-      "everyHundred": Every hundred
-      "everyThousand": Every thousand
-      "everyTenThousand": Every ten thousand
     languages:
       "en": English
       "de": German
@@ -2653,10 +2546,6 @@ maps:
       "private": Private
       "friends": Friends only
       "public": Public
-    notificationImportance:
-      "low": No sound, no vibration and doesn't show up in status bar.
-      "high": Makes a sound or vibrates
-      "urgent": Makes a sound or vibrates and appears as a heads up notification.
     leaderboardFilter:
       "everyone": Everyone
       "friends": Friends
@@ -2696,11 +2585,6 @@ maps:
         "normal": Normal
         "hard": Hard
         "extreme": Extreme
-      difficultyTitle:
-        "easy": Easy achievements
-        "normal": Normal achievements
-        "hard": Hard achievements
-        "extreme": Extreme achievements
   characterCreation:
     phrases:
       optionTypes:

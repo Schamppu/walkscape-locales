@@ -567,6 +567,20 @@ singulars:
       rewardsTitle: Награды
     menu:
       bank: Банк
+    goals:
+      quality: До {quality} или лучше
+      consumable: Пока расходники не закончатся
+      qualityPick: Качество
+      untilQuality: До качества
+      making: Количество
+      qualityOrBetter: '{quality}+'
+      qualityExact: До {quality}
+      orBetter: Или лучше
+      exactly: Строго это качество
+      exactlyOff: Лучшее качество считается тоже
+      exactlyOn: Считается только это качество
+      asMany: Настолько много сколько возможно
+      untilLevel: До уровня {level}
   cooldowns:
     phrases:
       followingMustBeTrueToTick: 'Чтобы время перезарядки уменьшилось, необходимы
@@ -1800,6 +1814,7 @@ singulars:
       currentActivity: Текущая активность
       title: Титул
       idle: Сохранение шагов... (ожидание)
+      username: Имя
   titles:
     info:
       secret: Играйте дальше — откроете титул.
@@ -1933,13 +1948,32 @@ singulars:
     phrases:
       bank: Банк
       inventorySize: Размер инвентаря
+      goal: Цель
     steps:
       pet: Питомец
       choosePet: Выбрать питомца
       consumable: Расходник
       input: Ресурс
+      traveling: Цель
     problems:
       requirementsNotMet: Не выполнены требования.
+    outcome:
+      steps: Шаги
+      xp: Опыт
+    plan:
+      level: '{skill} уровень'
+    metrics:
+      doubleRewards: Двойные награды
+      workEfficiency: Эффективность
+      doubleAction: Двойное действие
+      short:
+        xpPerStep: за шаг
+        stepsPerAction: за действие
+    goals:
+      betterQuality:
+        name: Лучшее качество
+    helpPage:
+      bankTitle: Банк
 plurals:
   inventory:
     info:
@@ -2078,6 +2112,22 @@ plurals:
         many: <hl>{}</hl> выбрано
         other: <hl>{}</hl> выбрано
         zero: <hl>{}</hl> выбрано
+  crafting:
+    goals:
+      quality:
+        zero: До {} {quality} или лучше
+        one: До {} {quality} или лучше
+        two: До {} {quality} или лучше
+        few: До {} {quality} или лучше
+        many: До {} {quality} или лучше
+        other: До {} {quality} или лучше
+      qualityExact:
+        zero: До {} {quality}
+        one: До {} {quality}
+        two: До {} {quality}
+        few: До {} {quality}
+        many: До {} {quality}
+        other: До {} {quality}
 maps:
   shop:
     phrases:

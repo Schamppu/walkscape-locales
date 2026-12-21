@@ -3,6 +3,9 @@ singulars:
   other: Other
   # At the top of an entry not found yet that a shared link opened.
   revealed: "Temporarily visible due to being opened from an external link"
+  # At the top of an item not found yet opened as a preview (a crafting
+  # result, a job's ask): sources, uses and contents stay hidden.
+  previewed: "Temporarily visible as a preview until you find it"
   kinds:
     skill: Skills
     item: Items
@@ -54,9 +57,7 @@ singulars:
     facts: Facts
     unlocks: Unlocks
     contents: Contents
-    growth: Levels
     egg: Egg
-    makes: Makes
     materials: Materials
     rewards: Rewards
     earnedFrom: Unlocked by
@@ -84,6 +85,14 @@ singulars:
   facts:
     value: Value
     stepsPerAction: Steps per action
+    # The player's own steps, with the gear worn when the page opened.
+    yourStepsPerAction: Steps per action with your gear now
+    # Its shorter words, on the chips; pressed, the longer ones above and below.
+    baseSteps: Base steps
+    yourSteps: Your steps
+    perAction: Per action
+    perStep: Per step
+    maxEfficiency: Max efficiency
     actionsDone: Actions done
     stepsWalked: Steps walked
     bankDeposit: Deposit only
@@ -108,8 +117,10 @@ singulars:
     toNextLevel: To next level
     toMaxLevel: To level 99
     # A skill's XP from an action, under the skill's name.
-    xpPerAction: Per action
-    xpPerStep: Per step
+    xpPerAction: XP per action
+    xpPerStep: XP per step
+    stepsToNext: Steps to next level
+    stepsToMax: Steps to level 99
     toLevel: Experience to level {level}
     eggsFound: Eggs found
     rareEggsFound: Rare eggs found
@@ -203,11 +214,24 @@ singulars:
     consumed: Used
     opened: Opened
     dropped: Dropped
+    # An ability's uses; the actions finished wearing a piece whose bonus
+    # rolls a table.
+    used: Used
+    actionsWorn: Actions worn
+    # The XP an ability that gives XP by level gave the player.
+    experienceGained: Experience gained
     ofQuality: "{count} {quality}"
     notYet: N/A
   sources:
     notYet: None yet
     sold: Sold here
+  # The XP an ability gives by its skill's level (a memosphere's), in a
+  # table of levels.
+  levelXp:
+    # {xp} is a number; {skill} is complete markup (the skill's tag).
+    each: "{xp} XP for each {skill} level."
+    # On the chip by the player's own level.
+    you: You
   unknown:
     achievement: Not unlocked yet
     # How many achievements or titles a list leaves out, not unlocked (plan D).
@@ -252,27 +276,38 @@ singulars:
     mainHelp: "Main drops come from the activity itself, rolled each time you finish an action."
     secondary: Secondary drops
     secondaryHelp: "Secondary drops are rolled separately from the main ones. Some attributes can make these easier to find."
+    # What an ability's use rolls: {count} rolls (2 or more), {name} the
+    # ability's name. Under the line, what the player's rate counts.
+    eachUse: "Each use: {count} rolls"
+    eachUseOnce: "Each use: 1 roll"
+    eachUseHelp: "Each use of {name} rolls this table {count} times. The chances below are for one use."
+    eachUseOnceHelp: "Each use of {name} rolls this table once. The chances below are for one use."
+    uses: Uses
+    # What a worn piece's bonus rolls: {chance} its chance an action (1%),
+    # {name} the piece's name.
+    eachAction: "Each action: {chance} chance"
+    eachActionHelp: "While you wear the {name}, each action has a {chance} chance to roll this table. The chances below are for one action."
   # What a goal's next step asks for, by the goal's id. {step} is the step
   # itself: a number, a quality, a tier.
   goalNext:
     found: Find it
     crafted: Craft it once
-    earned: Finish it and claim it
+    earned: Earn it and claim it
     fine: Get one as Fine
     rareEgg: Find its rare egg
     everyQuality: Craft it at {step} quality
     level99: Reach level {step}
-    everyDrop: Find a drop you have not had from it
+    everyDrop: Find the drops you're missing
     everyActivity: Do an activity here for the first time
     # A place's activities goal, {step} an activity's name.
     everyActivityNamed: "Do {step} once"
     doneOnce: Do it once
     usedOnce: Use it once
-    placesFound: Find another place in this realm
-    everyRumour: Hear another rumour from the people here
+    placesFound: Discover a new place here
+    everyRumour: Hear a new rumour
     everyBuilding: Go inside another building here
     visited: Go inside
-    maxLevel: Grow one to level {step}
+    maxLevel: Level one up to {step}
     bothForms: See its rare form
     bothFormsNormal: See its normal form
     timesCrafted: Craft it once
@@ -385,33 +420,45 @@ singulars:
     unread: "Not read"
     openMap: "Open map"
     wear: "Apply"
-    worn: "Worn"
+    worn: "Applied"
     recentEmpty: "Pages you open show up here."
     logEmpty: "Your finds will be listed here."
     recentSearches: "Recent searches"
     searchEmptyTitle: "Search all of WalkPedia"
     searchEmptyText: "Only what you have found shows up."
-    searchNoResultsText: "Try fewer letters, or another name."
+    searchNoResultsText: "Try another name"
     sections: "Sections"
     sort: "Sort"
     asGrid: "Show as a grid"
     jumpTo: "Go to a section"
     jumpItem: "{section} ({done})"
     emptyFilterTitle: "Nothing to show"
-    emptyFilterText: "No entry of this category matches the filter."
+    emptyFilterText: "No entries match the filter"
     showAll: "Show all"
     clearSearch: "Clear search"
-    onlyFoundSearched: "Only what you have found is searched."
+    onlyFoundSearched: "Search only shows what you've found"
     rumours: "Hints"
     nextDrop: "Next drop to find"
     nextDropChance: "About 1 in {actions} actions"
     nextDropSteps: "About 1 in {actions} actions, ~{steps} steps"
     noDropFound: "No drop found yet"
-    noDropFoundText: "Every drop here is still to find."
+    noDropFoundText: "Found drops will show up here"
     gained: "Got {count} here"
     perAction: "Per action"
     gameRate: "Game rate"
     yourRate: "Your rate"
+    # WalkPedia's settings, opened from the gear beside search.
+    settings: "Settings"
+    # The settings page's section, as the game's Settings page's "Gameplay".
+    preferences: "Preferences"
+    # The switch that shows drop chances as odds ("1/250") in place of percents ("0.4%").
+    # {odds} and {percent}: one drop's chance both ways ("1/250", "0.4%").
+    oddsInsteadOfExample: "Show {odds} instead of {percent} for drop chances"
+    # A drop chance as odds; {count} is how many tries one takes on average ("250", "13.5k").
+    oddsOf: "1/{count}"
+    # A big number made short: {count} thousand ("13.5k"), {count} million ("1.2M").
+    thousandsShort: "{count}k"
+    millionsShort: "{count}M"
     actionsDone: "Actions"
     chestsOpened: "Opened"
     bestNow: "Best now"
@@ -421,7 +468,7 @@ singulars:
     ownedOf: "{done} of {total} owned"
     noSources: "No activity drops its egg."
     copySummary: "Copy a link to share"
-    moreNotDone: "{count} more you have not done"
+    moreNotDone: "{count} you haven't done"
     moreRows: "{count} more"
     moreNotFound: "{count} not found yet"
     unlocksAt: "Unlocks at level {level}"
@@ -430,7 +477,7 @@ singulars:
     logCompleted: "Completed"
     logLevels: "Levels"
     logEmptyTitle: "Nothing found yet"
-    logEmptyText: "Walk, gather and explore: every first find is written here."
+    logEmptyText: "Walk, gather and explore to fill this log"
     logKindEmpty: "Nothing of this kind yet"
     logDiscoveredAt: "Discovered at {place}"
     logFirstTime: "Done for the first time"
@@ -449,7 +496,7 @@ singulars:
     logNewCount: "{count} new"
     goalFound: "Found"
     goalFine: "Got as Fine"
-    goalEveryQuality: "Crafted at every quality"
+    goalEveryQuality: "Crafted at Great or better"
     goalRareEgg: "Got the rare egg"
     goalEveryDrop: "Every drop found"
     goalEveryActivity: "Every activity done"
