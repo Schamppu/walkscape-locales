@@ -10,22 +10,282 @@ singulars:
   itemEquipped:
     text: Tenha o item <item id="{item}"/> equipado.
   totalSteps:
-    text: Tenha <numberProgress current="{current}" max="{max}" /> passos dados no
-      total.
+    text: Tenha <numberProgress current="{current}" max="{max}" /> passos dados 
+      no total.
   characterLevel:
-    text: Tenha o nível <numberProgress current="{current}" max="{max}" /> do personagem.
+    text: Tenha o nível <numberProgress current="{current}" max="{max}" /> do 
+      personagem.
   unlocked:
     text: Ter desbloqueado <object id="{obj}" alwaysShow="true" />.
   achievementPointsPercent:
-    text: Tenha <icon i="achievement point"/> <numberProgress current="{current}"
-      max="{max}" /> pontos de conquista ({percentage}% do total).
+    text: Tenha <icon i="achievement point"/> <numberProgress 
+      current="{current}" max="{max}" /> pontos de conquista ({percentage}% do 
+      total).
   itemInInventory:
     text: Tenha o item <item id="{item}"/> no seu inventário.
   itemAnywhere:
     text: Tenha o item <item id="{item}"/>.
   distinctItemsEquippedKeyword:
-    text: Tenha <numberProgress current="{current}" max="{max}" /> de <object id="{obj}"
-      /> equipado.
+    text: Tenha <numberProgress current="{current}" max="{max}" /> de <object 
+      id="{obj}" /> equipado.
   achievementPoints:
-    text: Tenha <icon i="achievement point"/> <numberProgress current="{current}"
-      max="{max}" /> pontos de conquista.
+    text: Tenha <icon i="achievement point"/> <numberProgress 
+      current="{current}" max="{max}" /> pontos de conquista.
+  keywordWithLevelEquipped:
+    text: Tenha <object id="{obj}" /> equipado que exija pelo menos nível 
+      <numberProgress current="{current}" max="{max}" /> em <skill 
+      skill="{skill}"/>.
+  itemQualityEquipped:
+    text: Tenha pelo menos <numberProgress current="{current}" max="{max}" /> 
+      itens <itemQuality quality="{quality}" type="{type}"/> equipados.
+    withoutType: Tenha pelo menos <numberProgress current="{current}" 
+      max="{max}" /> itens <itemQuality quality="{quality}" type="crafted"/> ou 
+      <itemQuality quality="{quality}" type="loot"/> equipados.
+  levelUpSkills:
+    text: Suba o nível das suas habilidades <numberProgress current="{current}" 
+      max="{max}" /> vezes.
+  mainSkillType:
+    text: Ao fazer habilidades de <skillType type="{type}"/>.
+  keywordEquipped:
+    text: Tenha <object id="{obj}" /> equipado.
+  distinctKeywordItemInInventory:
+    text: Tenha <numberProgress current="{current}" max="{max}" /> <object 
+      id="{obj}" /> no seu inventário.
+  haveCoins:
+    text: Tenha <icon i="money small"/> <numberProgress current="{current}" 
+      max="{max}" /> moedas.
+  minimumSkillLevel:
+    text: Tenha cada habilidade com pelo menos nível <numberProgress 
+      current="{current}" max="{max}" />.
+  haveItemStack:
+    text: Tenha uma pilha do item <object id="{obj}" alwaysShow="true" /> com 
+      tamanho de <numberProgress current="{current}" max="{max}" />.
+  totalSkillLevel:
+    text: Tenha <numberProgress current="{current}" max="{max}" /> de nível 
+      total de habilidades.
+  activityType:
+    singleKeyword: Ao fazer a atividade <object id="{obj}" />.
+  recipeType:
+    text: Ao fazer receitas de <object id="{obj}" />.
+  overencumbered:
+    text: Tenha seu inventário acima do limite (sobrecarregado).
+  haveBankStacks:
+    text: Tenha <numberProgress current="{current}" max="{max}" /> pilhas de 
+      itens no seu banco.
+  service:
+    text: Precisa de serviço <serviceTier tier="{tier}" /> de <object id="{obj}"
+      /> ou melhor.
+  exploreRealm:
+    text: Explore <object id="{obj}" alwaysShow="true" /> completamente. 
+      <numberProgress current="{current}" max="{max}" />.
+  serviceKeywords:
+    text: Precisa de serviço <serviceTier tier="{tier}" /> de {objects} ou 
+      melhor.
+  petHighestLevel:
+    text: Tenha um mascote com pelo menos nível <numberProgress 
+      current="{current}" max="{max}" />.
+  petTotalLevels:
+    text: Tenha um total de <numberProgress current="{current}" max="{max}" /> 
+      níveis de mascote entre todos os mascotes.
+  currentService:
+    text: Precisa de serviço <serviceTier tier="{tier}" /> de <object id="{obj}"
+      /> ou melhor. Você não pode usar <object id="{currentObj}" icon="false" 
+      />.
+  currentServiceKeywords:
+    text: Precisa de serviço <serviceTier tier="{tier}" /> de {objects} ou 
+      melhor. Você não pode usar <object id="{currentObj}" icon="false" />.
+  petWithKeyword:
+    textDistinct: Tenha mascotes <object id="{obj}" /> únicos. <numberProgress 
+      current="{current}" max="{max}" />.
+    text: Tenha mascotes <object id="{obj}" />. <numberProgress 
+      current="{current}" max="{max}" />.
+  realm:
+    text: Enquanto estiver na área de <realm realm="{realm}" />.
+  locationHasKeywords:
+    text: Enquanto estiver em um local <object id="{obj}" />.
+  petAmount:
+    text: Tenha <numberProgress current="{current}" max="{max}" /> mascotes.
+  hasPet:
+    text: Tenha um mascote <object id="{obj}" />.
+  abilityAvailable:
+    text: Com a habilidade <object id="{obj}" /> disponível.
+  workEfficiencyAt:
+    text: Com eficiência de trabalho de pelo menos <numberProgress 
+      current="{current}" max="{max}" />%.
+    textMaximum: Com eficiência de trabalho máxima <numberProgress 
+      current="{current}" max="{max}" />.
+  skillTypeLevel:
+    textRelative: Tenha {percent}% rumo ao nível máximo em <skillType 
+      type="{type}"/> <numberProgress current="{current}" max="{max}" />.
+    text: Tenha <numberProgress current="{current}" max="{max}" /> de nível 
+      total em <skillType type="{type}"/>.
+  craftingType:
+    textSkill: Ao fabricar com a habilidade <skill skill="{skill}" /> 
+      <numberProgress current="{current}" max="{max}" />.
+    text: Ao fabricar <object id="{obj}" /> <numberProgress current="{current}" 
+      max="{max}" />.
+  itemsWithKeywordCrafted:
+    text: Tenha itens <object id="{obj}" /> fabricados. <numberProgress 
+      current="{current}" max="{max}" />.
+  itemsGained:
+    text: Obtenha <object id="{obj}" />. <numberProgress current="{current}" 
+      max="{max}" />.
+  never:
+    text: Indisponível (desativado temporariamente - será retrabalhado).
+  ironfoot:
+    text: Apenas Ironfoot
+  earnedWealth:
+    text: Tenha <icon i="money small"/> <numberProgress current="{current}" 
+      max="{max}" /> de riqueza ganha.
+  collectiblesOwned:
+    text: Obtenha <icon i="Collectible" /> colecionáveis <numberProgress 
+      current="{current}" max="{max}" />.
+  notIronfoot:
+    text: Não Ironfoot
+  creditRating:
+    text: Tenha pelo menos uma classificação de crédito {rating}.
+  petsHatched:
+    text: Tenha qualquer <object id="pet_egg" /> <numberProgress 
+      current="{current}" max="{max}" />.
+  supporterTier:
+    text: Apoie o WalkScape como {tier} ou superior.
+  totalWealth:
+    text: Tenha <icon i="money small"/> <numberProgress current="{current}" 
+      max="{max}" /> de riqueza total.
+  statValueAt:
+    text: Com {stat} de pelo menos <numberProgress current="{current}" 
+      max="{max}" />.
+  lifetimeSupporter:
+    text: Ter apoiado o WalkScape.
+  closedBetaTester:
+    text: Participou do beta fechado.
+  uniques:
+    beginnerCrossCountry: Complete a atividade <object 
+      id="activity-cross-country_skiing_(beginner)-fc421940-d63a-402f-aa50-26cc2efea4d3"
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    notUnderwater: Não em um local <object id="location_underwater" />.
+    smeltRecipe: Ao fazer receitas de <object id="recipe_smelting" />.
+    intermediateCrossCountry: Complete a atividade <object 
+      id="activity-cross-country_skiing_(intermediate)-42788047-6cc3-4711-88be-999e9504fc2a"
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    firewoodMaking: Complete a atividade <object 
+      id="activity-firewood_making-407263a4-4ee1-4383-a624-2a7ed70c4b10" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    woodCarving: Complete a atividade <object 
+      id="activity-wood_carving-af675674-c972-4e2e-80fe-1501b972e353" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    searchTeam: Complete a atividade <object 
+      id="activity-black_eye_peak_search_team-d1ad835f-0898-4fc7-8f0a-4b0626d95306"
+      alwaysShow="true" /> do Pico do Olho Negro em <object 
+      id="location-horn_of_respite-1661d247-11f1-49eb-b927-6e59c8fd7774" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    trellinDumpster: Complete a atividade <object 
+      id="activity-dumpster_diving-d087c88a-d857-4d91-83ac-fc77e3956886" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    intermediateShipRepair: Complete a atividade <object 
+      id="activity-ship_repair_(intermediate)-44f2f2e7-bef1-437f-ac35-bf64b97cc249"
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    wraithwaterBankRebuild: <object id="2808f754-9d31-4243-a711-7214a2a1c7b7" 
+      alwaysShow="true" />.
+    wreckDiving: Complete a atividade <object 
+      id="activity-wreck_diving-12e980cd-058a-42c4-8358-ba7afe1c319c" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    notAgility: Sem fazer <skill skill="agility"/>.
+    arrowsInInventory: Tenha <object id="arrows" /> no seu inventário.
+    cookingRecipe: Ao fazer uma <object id="recipe_cooking" />.
+    litterLooting: Complete a atividade <object 
+      id="activity-litter_looting-41fbf4b2-2e61-405e-beb1-c223d22ac156" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    erdwiseDumpster: Complete a atividade <object 
+      id="activity-dumpster_diving-ec967851-8cee-44a6-bf25-1e70be61fda7" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    gain100kOre: Obtenha <object id="ore" /> (não por troca) <numberProgress />
+  hasTitle:
+    text: Possua o título {title}.
+  supporterLifetimeMonths:
+    text: Ter apoiado o WalkScape por <numberProgress current="{current}" 
+      max="{max}" /> meses.
+  highestSupporterTier:
+    text: Ter apoiado o WalkScape como {tier} ou superior.
+  supporterLifetimeValue:
+    text: Ter apoiado o WalkScape com <numberProgress current="{current}" 
+      max="{max}" /> USD.
+  gear:
+    swimmingExpert: Complete a atividade <object 
+      id="activity-swimming_(expert)-95a78afb-79f0-431c-b7aa-062659d9ec87" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    beginnerSkydisc: Complete a atividade <object 
+      id="activity-frisbee_golfing_(beginner)-0fb41f4d-f46b-4a6d-acdf-f2525654c714"
+      alwaysShow="true" /> em <object 
+      id="location-barbantok-018aaeeb-5b51-4043-94b7-28fa7dcb7b7a" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    iceSculpting: Complete a atividade <object 
+      id="activity-ice_sculpting-2b0be0f5-69d5-4205-922d-c5a02c056cab" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes em <object 
+      id="location-frusenholm-5ddb0735-4582-4858-80a0-7489f1b043a2" 
+      alwaysShow="true" />
+    intermediateSkydisc: Complete a atividade <object 
+      id="activity-frisbee_golfing_(intermediate)-ecbf8887-6555-4d43-b044-e8e05eac556c"
+      alwaysShow="true" /> em <object 
+      id="location-bilgemont_port-3487fbca-62e3-4a6c-8f91-ceacdc6ea382" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    underwaterBasketweaving: Complete a atividade <object 
+      id="activity-underwater_basket_weaving-7ba725a2-d147-437c-98bf-5a9f58d68b65"
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes em <object 
+      id="location-fertile_shallows-6561e4b5-fce3-4307-a641-86ca5aee36d6" 
+      alwaysShow="true" />
+    kelpGear: Complete a atividade <object 
+      id="activity-merfolk_dancing-7973376d-80f3-4680-aca6-14cc0d1873c3" 
+      alwaysShow="true" /> <numberProgress current="{current}" max="{max}" /> 
+      vezes.
+    tinkering: Complete a atividade <object 
+      id="activity-tinkering-cb2a8773-06d0-4661-9708-2bef5768119e" /> 
+      <numberProgress current="{current}" max="{max}" /> vezes em <object 
+      id="location-barbantok-018aaeeb-5b51-4043-94b7-28fa7dcb7b7a" 
+      alwaysShow="true" />
+    twophointohHunt: Complete a atividade <object 
+      id="7da101b7-a9f3-423c-82f9-e381f40ca9e8" alwaysShow="true" /> 
+      <numberProgress current="{current}" max="{max}" /> vezes.
+    thicketing: Ao fazer a atividade <object 
+      id="f48af776-232d-4df7-8e06-935faeed5864" />.
+    sledding: Ao fazer a atividade <object 
+      id="activity-sledding-290bfd6c-3bb1-47c6-bf60-880c1d4a5148" />.
+  maps:
+    jarvoniaMap: Possua <object 
+      id="item-map_of_jarvonia-86ba96b3-a845-4f5c-a054-04ec5146fb25" />.
+    syrenthiaMap: Possua <object id="65979ee2-f98a-41c3-9f12-8858000017a3" />.
+    trellinMap: Possua <object 
+      id="item-map_of_gdte-b28951b2-2cac-4e53-b6f1-bc2030590433" />.
+    erdwiseMap: Possua <object id="fa277527-585b-4a1d-bc73-a25fe1195017" />.
+    halflingMap: Possua <object id="f1a9e370-fd69-4a49-92c0-c83475a896ab" />.
+  factionReputations:
+    syrenthiaReputation: Tenha <numberProgress current="{current}" max="{max}" 
+      /> de reputação da facção <realm 
+      realm="faction-syrenthia-6e9359fa-597b-4448-9df5-cc3fff9a5108" />.
+    jarvoniaReputation: Tenha <numberProgress current="{current}" max="{max}" />
+      de reputação da facção <realm 
+      realm="faction-jarvonia-1b061315-a63d-4dc1-a8ba-10902a83c5db" />.
+    erdwiseReputation: Tenha <numberProgress current="{current}" max="{max}" /> 
+      de reputação da facção <realm 
+      realm="faction-erdwise-697ae8a6-491e-46fd-8a05-4b744f9630eb" />.
+    trellinReputation: Tenha <numberProgress current="{current}" max="{max}" /> 
+      de reputação da facção <realm 
+      realm="faction-trellin-239a0ad8-3812-4f2a-9c11-1c312490249b" />.
+    halflingRebelsReputation: Tenha <numberProgress current="{current}" 
+      max="{max}" /> de reputação da facção <realm 
+      realm="faction-halfling_rebels-394eaff8-2749-4473-949c-80da531a415e" />.
