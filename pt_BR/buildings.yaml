@@ -1,16 +1,224 @@
 {"maps": {"buildingActions(map)": {"guidance": "Orientação "}, "buildingTypes(map)": {
-"activityShop": "Loja de atividades ", "animalShelter": "Abrigo de animais", "castle": "Castelo",
-"fishingStore": "Loja de pesca", "house": "Casa", "marketStall": "Vendinha", "tavern": "Taverna",
-"temple": "Templo"}}, "singulars": {"buildings": {"gdte": {"animalShelter": {"name": "Pelos
-& Bigodes"}, "bilgemontCastle": {"name": "Castelo de Bilgemont"}, "bogsideBankOfProsperity": {
-"name": "Banco da Prosperidade de Bogside"}, "fishMarketStall": {"name": "Vendinha
-de pescados"}, "foodMarketStall": {"name": "Vendinha de comidas"}, "maritimeFortuneBank": {
-"name": "Banco da Fortuna Marítima"}, "toolMarketStall": {"name": "Lojinha de Ferramentas"}},
-"jarvonia": {"bigloo": {"name": "Bigloo"}, "icyGoblet": {"desc": "Na Taverna do Cálice
-Gelado, as lendas transformam-se em realidade à medida que as bebidas geladas descem
-as goelas e o ar é preenchido com o riso dos aventureiros que partilham as suas peripécias
-congeladas.", "name": "O Cálice Gelado"}, "templeOfAzurazera": {"name": "Templo de
-Azurazera"}, "woodcuttersCabin": {"name": "Cabine do Lenhador"}}, "kallaheim": {"frostyFinds": {
-"desc": "Vende todo tipo de bens gerais que viajantes podem precisar nas suas aventuras.",
-"name": "Achados Gelados de Kallaheim"}, "frozenCapital": {"name": "Banco da Capital
-Congelada"}, "icyGoblet": {"name": "O Cálice Gelado"}}}}}
+      "activityShop": "Loja de atividades ", "animalShelter": "Abrigo de animais",
+      "castle": "Castelo", "fishingStore": "Loja de pesca", "house": "Casa", "marketStall": "Vendinha",
+      "tavern": "Taverna", "temple": "Templo"}, buildingTypes: {'fishingStore': 
+        Loja de pesca, 'generalStore': Loja geral, 'tavern': Taverna, 'animalShelter': 
+        Abrigo de animais, 'marketStall': Banca de mercado, 'bank': Banco, 'temple': 
+        Templo, 'house': Casa, 'activityShop': Loja de atividades, 'castle': 
+        Castelo, 'outpost': Posto avançado, 'clothingShop': Loja de roupas, 'barber': 
+        Barbearia}, buildingActions: {'buy': Comprar itens, 'rumors': Rumores, 'buySpecial': 
+        Compra especial, 'barber': Barbeiro, 'talk': Conversar, 'sell': Vender 
+        itens, 'deposit': Depositar, 'withdraw': Retirar, 'guidance': Orientação}},
+  "singulars": {"buildings": {"gdte": {"animalShelter": {"name": "Pelos & Bigodes",
+          desc: 'A loja está cheia de animais de todo tipo, alguns com uma variedade
+            de cores no pelo ou nas escamas. Uma placa em uma das paredes explica
+            que muitos desses bichinhos foram resgatados do pântano depois de serem
+            abandonados ou se perderem.'}, "bilgemontCastle": {"name": "Castelo de
+            Bilgemont", desc: 'O grande castelo é opulento e quase impecável. Não
+            há rachaduras na pedra nem marcas de queimado de incêndio algum. Os governantes
+            que moram aqui são conhecidos por suas joias finas e riquezas; o lugar
+            parece quase desabitado, de tão bem conservado que é o grande castelo.'},
+        "bogsideBankOfProsperity": {"name": "Banco da Prosperidade de Bogside", 
+            desc: 'Ao entrar, o chão do banco tem um tapete cor de musgo que faz um
+            barulho molhado quando você pisa nele. Várias rãs parecem se esconder
+            nas vigas, mantendo os mosquitos longe. Um dos atendentes cumprimenta
+            com um leve aceno de cabeça. De vez em quando, uma rã também aparece por
+            baixo do chapéu do atendente, só para abocanhar uma mariposa grande que
+            voa por ali.'}, "fishMarketStall": {"name": "Vendinha de pescados", 
+            desc: 'Uma mulher parece cuidar da banca de peixes, onde uma quantidade
+            transbordante de peixes grandes e postas de peixe repousa sobre o gelo.
+            Também há cestos cheios de vários outros peixes inteiros, e até alguns
+            baldes de isca.'}, "foodMarketStall": {"name": "Vendinha de comidas",
+          desc: 'Um aroma maravilhoso de pães e doces frescos enche o ar em volta
+            da Banca de Comidas. Também parece haver uma infinidade de conservas e
+            picles à venda. Felizmente, não parece haver nenhum Surströmming disponível.'},
+        "maritimeFortuneBank": {"name": "Banco da Fortuna Marítima", desc: 'Acabamentos
+            dourados, piso de mármore e até um lustre enorme pendurado no teto, aparentemente
+            feito de ouro e algumas gemas que refletem suas cores naturais através
+            de uma pequena chama. Até as campainhas para chamar os funcionários são
+            de ouro.'}, "toolMarketStall": {"name": "Lojinha de Ferramentas", 
+            desc: 'A banca de ferramentas é coberta por uma velha lona de couro, com
+            as ferramentas dispostas numa ordem aparentemente bem específica. Algumas
+            lanternas pendem do alto da banca, e outras ferramentas balançam acima
+            da cabeça do mercador, presas por cordas bem amarradas e dentro de cestos.'},
+        bureauOfMoss: {name: Bureau do Musgo, desc: 'As paredes da taverna são cobertas
+            de musgo e de decoração com tema de pântano, exceto a louça. Um pequeno
+            lago fica no canto, ao lado da lareira, e várias rãs parecem estar se
+            divertindo nele. Um menestrel toca uma melodia suave em um instrumento
+            estranho; soa como um violão, mas com água dentro.'}, 
+          mossyMerchantsBreezeMart: {name: Mercadinho Brisa do Mercador Musgoso, 
+            desc: 'O Mercadinho Brisa do Mercador Musgoso tem várias janelas abertas,
+            e o vento atravessa a loja devagar, trazendo a brisa e os sons da rua.
+            Muitas das prateleiras estão cheias de itens interessantes e únicos.'},
+        bogAndBlade: {desc: 'A Brejo & Navalha oferece cortes de cabelo de especialista
+            em Salsfirth. Barbeiros de galochas até a cintura prestam um cuidado de
+            primeira, com uma pitada de humor. Relaxe em poltronas confortáveis e
+            aproveite uma xícara de chá enquanto cuidam do seu cabelo.', name: 
+            Brejo & Navalha}, quagmireCouture: {name: Alta-Costura do Lamaçal, 
+            desc: 'A Alta-Costura do Lamaçal é uma butique de moda em Salsfirth especializada
+            em roupas inspiradas no pântano. Confira uma coleção de peças estilosas,
+            perfeitas para qualquer ocasião.'}, halfmawOutpost: {name: Posto 
+            Pantanoso da Guilda dos Aventureiros, desc: 'A filial da Guilda dos Aventureiros
+            que tenta manter a Halfmaw sob controle. As principais diferenças desta
+            são o nome próprio, um layout um pouco redecorado com um grande baú de
+            banco, e o fato de ser bem mais verde e caindo aos pedaços do que a de
+            Jarvonia. E, bem, sabe como é, o pântano.'}, witchsHut: {name: 
+            Cabana da Bruxa, desc: 'A cabana foi feita dentro de uma grande árvore,
+            e o interior está cheio de ervas e poções. Um caldeirão borbulha no centro,
+            e uma rã bem grande está sentada ao lado, abocanhando as moscas curiosas.
+            A própria bruxa parece ocupada entre ler e, de vez em quando, mexer o
+            caldeirão.'}, goldnGrailBilgemont: {name: Graal Dourado de Bilgemont,
+          desc: 'A popular rede de tavernas do Porto de Bilgemont, que serve suas
+            famosas comidas e bebidas em graais dourados. Esta cheira ao ar salgado
+            ao redor, mesmo por cima dos perfumes caros com que os clientes se disfarçam.'},
+        goldnGrailEverhaven: {desc: 'A popular rede de tavernas de Everhaven, que
+            serve suas famosas comidas e bebidas em graais dourados. Esta, por algum
+            motivo, cheira um pouco mais a queijo que as outras.', name: Graal 
+            Dourado de Everhaven}, goldnGrailBlackspell: {name: Graal Dourado de
+            Blackspell, desc: 'A popular rede de tavernas do Porto de Blackspell,
+            que serve suas famosas comidas e bebidas em graais dourados. Esta tem
+            aquele cheiro de fedor, que fede, fedorento?'}}, "jarvonia": {"bigloo": {
+          "name": "Bigloo", desc: 'O Bigloo, um iglu surpreendentemente espaçoso,
+            abriga uma coleção eclética de artefatos gelados e uma hospitalidade calorosa,
+            tudo cuidado por um charmoso pinguim lojista conhecido por sua gravata-borboleta
+            e seu andar gingado e alegre.'}, "icyGoblet": {"desc": "Na Taverna do
+            Cálice Gelado, as lendas transformam-se em realidade à medida que as bebidas
+            geladas descem as goelas e o ar é preenchido com o riso dos aventureiros
+            que partilham as suas peripécias congeladas.", "name": "O Cálice Gelado"},
+        "templeOfAzurazera": {"name": "Templo de Azurazera", desc: 'O grande templo
+            está repleto de incensários fumegantes e do murmúrio de palavras sagradas;
+            muitos se aproximam da enorme pedra azul cintilante e parecem rezar. A
+            grande pedra parece ir do chão até muito acima, ameaçando perfurar o próprio
+            céu. Mesmo assim, sua superfície é completamente lisa e pulsa de poder.'},
+        "woodcuttersCabin": {"name": "Cabine do Lenhador", desc: 'Uma cabana feita
+            de árvores derrubadas fica em uma pequena clareira no meio da floresta
+            densa, com o chão coberto de tocos. Vários montinhos de galhos e gravetos
+            parecem cuidadosamente organizados perto de cada toco, ou bem amarrados
+            com barbante.'}, fortofPermafrost: {desc: 'O gigantesco forte se ergue
+            à sua frente, entre Jarvonia e o Grão-Ducado de Trellin-Erdwise. Dizem
+            que esta poderosa fortaleza exige que se jogue uma partida antes de entrar
+            nas terras congeladas de Jarvonia.', name: Forte do Gelo Eterno}, 
+          frosthookEmporium: {name: Empório Anzol Gélido, desc: "Uma pirata experiente
+            cumprimenta você com um leve aceno de cabeça. Uma perna de pau ressoa
+            no assoalho de madeira enquanto ela passa para trás do balcão. Uma infinidade
+            de artigos de pesca enche as paredes e prateleiras. Surpreendentemente,
+            a cabeça de um tubarão gigante está pendurada em uma das paredes, e uma
+            plaquinha logo abaixo diz 'Bruce'."}, polarPruning: {name: Poda 
+            Polar, desc: 'A Poda Polar é uma barbearia aconchegante no coração de
+            Azurazera. Entre e deixe um barbeiro habilidoso esculpir e aparar seu
+            cabelo com precisão. As paredes são decoradas, e o ar é preenchido pelo
+            aroma refrescante de pinho.'}, tutorialCabin: {name: Cabana de 
+            Herbert Prestativo, desc: 'Uma casinha humilde fica na Floresta Desencantada,
+            com vários tocos de árvore e um homem sentado a uma mesa ao ar livre com
+            duas cadeiras. Ele parece estar analisando um tabuleiro de xadrez sobre
+            a mesa.'}, frostyFinds: {name: Achados Gelados de Kallaheim, desc: 
+            Vende todo tipo de mercadoria geral de que um viajante possa 
+            precisar em suas aventuras.}, jarvoJoy: {name: JarvoJoy, desc: 'Um anão
+            baixo e corpulento parece estar de pé sobre um banquinho atrás do balcão.
+            Seu rosto tem várias cicatrizes ainda cicatrizando, e sua barba também
+            parece bem chamuscada. Ao redor dele há uma variedade de esquis, skydiscs
+            e muitos outros tipos de equipamentos esportivos.'}, frozenCapital: {
+          name: Banco Capital Congelado, desc: Um banco conhecido e influente de
+            Jarvonia. O Capital Congelado mantém suas coisas em segurança.}, 
+          northstarMercantile: {name: Mercantil Estrela do Norte, desc: 'O Mercantil
+            Estrela do Norte prospera em sua localização atual; há sempre muita gente
+            chegando e partindo. A lareira na parede do fundo crepita suavemente,
+            e as mercadorias à venda estão bem arrumadas nas prateleiras.'}, 
+          tundraTrends: {name: Tendências da Tundra, desc: 'A Tendências da Tundra
+            oferece o que há de mais novo na moda de inverno, com um toque divertido.
+            Confira cachecóis vibrantes, chapéus descolados e casacos coloridos que
+            chamam a atenção na neve.'}, hornOfRespiteOutpost: {name: Posto 
+            Avançado da Guilda dos Aventureiros, desc: 'O Posto Avançado da Guilda
+            dos Aventureiros é um lugar onde os aventureiros se reúnem para trocar
+            histórias, buscar orientação e se preparar para a próxima jornada. As
+            paredes são decoradas com mapas, armas e troféus de expedições passadas.'},
+        azurazeraBank: {name: Câmara Fria do Compromisso, desc: 'Um banco muito limpo
+            que, de algum jeito, se mantém livre da neve lá de fora. Você juraria
+            estar olhando por lentes azuladas, já que até as tochas daqui queimam
+            em azul. Só quem é muito respeitado pelos jarvonianos pode entrar num
+            lugar assim.'}, watchtowerOfWinter: {desc: 'Uma torre de vigia que fica
+            na parte mais quente de Jarvonia, mas que mesmo assim se mantém fria por
+            dentro e quase deserta. A escadaria ameaça mandar quem estiver nela de
+            volta para baixo, de tão escorregadia que fica. Dizem que a vista do topo
+            é o mirante perfeito de Wallisia.', name: Torre de Vigia do Inverno},
+        notAShop: {name: Não é uma Loja, desc: 'Um prédio curioso se destaca do resto
+            da vila. Ao entrar, os visitantes são recebidos com um pote de salmiakki
+            para saborear. Uma faixa com os dizeres "WalkScape" está pendurada na
+            parede, embora seu significado continue incerto. O interior parece ser
+            um escritório, com um quadro Kanban, uma mesa de trabalho em pé e uma
+            esteira de caminhada novinha de Galeforge.'}, stoneSlingersTents: {
+            name: Tendas dos Atiradores de Pedra, desc: 'A área parece estranhamente
+            silenciosa para um acampamento de bandidos. Talvez seja melhor agradecer
+            a sorte e seguir em frente rápido, antes que alguém perceba você bisbilhotando
+            as coisas deles.'}}, "kallaheim": {"frostyFinds": {"desc": "Vende todo
+            tipo de bens gerais que viajantes podem precisar nas suas aventuras.",
+          "name": "Achados Gelados de Kallaheim"}, "frozenCapital": {"name": "Banco
+            da Capital Congelada"}, "icyGoblet": {"name": "O Cálice Gelado"}}, 
+        wallisia: {brokenSpiritSavings: {name: Poupança Espírito Partido, desc: 'Os
+            restos destruídos de um banco. Pode ter sido um orgulhoso local de armazenamento
+            em seus dias de glória, mas hoje é pouco mais que uma casca que nem serve
+            para guardar itens, já que os fantasmas não têm muita utilidade para moedas.'},
+        restoredSpiritSavings: {name: Poupança Espírito Restaurado, desc: 'Com o necessário
+            para um banco restaurado, o prédio volta a funcionar como local de armazenamento
+            e guarda. Ele ainda está se desfazendo, mas seus reparos devolveram um
+            pouco de espírito ao estabelecimento.'}, lostSoulsourcing: {desc: 'Uma
+            loja caindo aos pedaços por fora e... igualmente caindo aos pedaços por
+            dentro, na verdade, mas o que esperar de uma cidade literalmente fantasma?
+            Há rastros de ectoplasma deixados pelos moradores fantasmas que entram
+            e saem deste entreposto comercial.', name: Almoxarifado das Almas 
+            Perdidas}, innerPeaceEats: {name: Comidinhas Paz Interior, desc: 'Um bastião
+            de esperança para quem vive em Blackrane. A pequena casa de comida dá
+            tudo de si para oferecer boa comida e devolver um pouco de alegria aos
+            moradores deprimidos. Ainda não parece um lugar ótimo, mas há sinais claros
+            de que estão se esforçando.'}, theFinalDeposit: {name: O Depósito 
+            Final, desc: 'Você se pergunta se seus objetos de valor estariam seguros
+            num lugar assim. A única coisa que tranquiliza você é o cofre enferrujado
+            no canto, em meio às tentativas de disfarçar o estado precário do próprio
+            banco.'}, spireOfSummer: {name: Pináculo do Verão, desc: 'Um pináculo
+            que fica na parte mais fria de Wallisia, mas que mesmo assim continua
+            bem quente e cercado de vida. A escadaria convida qualquer um a subir
+            até o topo, com brisas quentes soprando às costas. Dizem que a vista do
+            topo é o mirante perfeito de Jarvonia.'}}, syrenthia: {
+          vastalumeClothingShop: {desc: 'Muitos syrenthianos preferem roupas feitas
+            de conchas, então este lugar vive bem vazio. Há poucos tecidos e roupas
+            na loja. A maioria dos visitantes vem atrás do famoso vestido de dança
+            do povo-sereia.', name: Moda Barbatástica}, casbrantsSunkenShip: {
+            desc: 'O mastro principal do navio se partiu por inteiro. O naufrágio
+            está crivado de buracos e tábuas quebradas, de onde sobem inúmeras bolhinhas
+            de ar. Parece haver outra presença aqui, observando e esperando.', 
+            name: Navio Naufragado de Casbrant}, vastalumeGeneralStore: {desc: 
+            Uma âncora enferrujada está caída na areia. A lojinha tem algumas 
+            prateleiras e barris de mercadorias. Bolhas sobem de buracos e 
+            fendas nas paredes. Você acha que reconhece as montanhas retratadas 
+            no quadro da parede., name: Âncora Afundada}, vastalumeBarber: {desc: 
+            Esta barbearia apertada tem várias estações de corte de cabelo. O 
+            fluxo constante de clientes indo e vindo indica que é um lugar 
+            popular para cortar o cabelo em Vastalume., name: Barbearia Deixa a 
+            Maré Levar}, vastalumeTavern: {name: Pérola do Mar, desc: 'O chão inteiro
+            é coberto de areia. Atrás do balcão, um polvo laranja prepara drinques
+            e enche copos. No canto da sala fica a maior pérola que você já viu.'},
+        throneOfTheNeverdrown: {name: Trono do Inafogável, desc: 'Um polvo atento
+            guarda a entrada. Um tapete azul-real leva até o trono, adornado com vários
+            tentáculos que se mexem. A sala do trono inteira tem uma atmosfera sinistra,
+            e parece que até o caranguejo inofensivo está observando você.'}, 
+          vastalumeSpecializedStore: {desc: 'Um estandarte de Syrenthia fica logo
+            na entrada, indicando que só quem tem a confiança dos syrenthianos pode
+            entrar. Aqui dentro há um pouco de tudo: uma área de descanso, ferramentas
+            presas na parede e até um bonsai subaquático.', name: Subcorrente}, 
+          vastalumeBank: {name: Banco Onda de Thalassa, desc: 'Uma cobra grande, amarelo-vivo,
+            desliza pelo chão de areia. Nas paredes de rocha submarinas há uma porta
+            circular com um buraco de fechadura enorme, que leva a um cofre.'}}, 
+        wrentmark: {cactiOutpost: {name: Posto Miragem da Guilda dos 
+            Aventureiros, desc: 'Esta filial da Guilda dos Aventureiros fica no fundo
+            do cânion, parecendo uma miragem em meio a todos os cactos ao redor, sob
+            um calor escaldante. Ela tem o básico de todas as filiais da Guilda dos
+            Aventureiros, o que a faz se destacar tão bem neste ambiente hostil. Não
+            seria uma aventura muito boa sem um pouco de risco e perigo.'}, 
+          jeweledOasisBank: {name: Banco Oásis Cravejado, desc: 'O luxuoso banco da
+            capital de Wrentmark fica quase como o centro das atenções da cidade.
+            Há até gemas na própria estrutura, e muitos guardas para garantir que
+            continuem lá. Sem dúvida, seus objetos de valor estariam seguros aqui.'},
+        southernGem: {name: Joia do Sul, desc: 'É neste lugar de aparência bizarra
+            que acontece boa parte das operações comerciais de Wrentmark. Ele oferece
+            todo tipo de mercadoria à venda, útil em várias situações. Só de passar
+            por ali, você sente sua carteira ficando mais leve.'}}}}}

@@ -1491,8 +1491,8 @@ singulars:
       notAffectingTraveling: (seyahat verimi etkilenmez)
       options: Seçenekler
       rewards: Ödüller
-      startActivity: Faaliyete başla
-      queueActivity: Faaliyeti sıraya koy
+      startActivity: Başla
+      queueActivity: Sıraya ekle
       requirementsNotMet: Gereksinimler karşılanmıyor
       noActivitiesInLocation: <object id="{location}"/> konumunda faaliyet 
         bulunmuyor.
@@ -1500,8 +1500,8 @@ singulars:
         faaliyetler
       guideTip: Günlük ipucu
       requirements: Gereksinimler
-      cantStartActivity: Faaliyete başlanamıyor
-      travelAndStartActivity: Seyahat edip faaliyete başla
+      cantStartActivity: Başlanamaz
+      travelAndStartActivity: Seyahat edip başla
       locationIsUnknown: Konum bilinmiyor. Bu konumu keşfedince buradaki 
         faaliyetleri görebilirsin.
       levelActivity: <c>{level}</c> seviye <object id="{skill}"/> faaliyeti
@@ -1542,15 +1542,19 @@ singulars:
       inputAttributes: <object id="{item}"/> kullanmanın faydaları
       allAttributes: Bütün nitelikleri göster
       activeEffects: Aktif etkiler
+      cantTravelThere: Buradan oraya seyahat edilemez
+      cantTravel: Seyahat edilemez
+      requirementsNotMetTravel: Oraya seyahat edecek ancak gereksinimlerini 
+        karşılayana kadar faaliyete başlayamayacaksın.
     info:
-      consumablesUsage: Faaliyet yaparken kullanmak için birer <c>yiyecek</c> ve
-        <c>iksir</c> seçebilirsin.
+      consumablesUsage: Faaliyet yaparken kullanmak için bir <c>yiyecek</c> 
+        seçebilirsin.
       noActivity: Şu anda seçilmiş bir faaliyet bulunmuyor. <hl>Aşağıdakilerden 
         birini seçebilir</hl> veya sola kaydırarak bu konumda mevcut olan her 
         şeyi görebilirsin.
       savedSteps: Attığın adımların ziyan olmamasını sağlayan birikmiş adımlar, 
         aktif bir faaliyette bulunmadığın zamanlar kaydedilirler. Yeniden bir 
-        faaliyete başladığında ise adımlarını ikiye katlayarak harcanırlar.
+        faaliyete başladığında ise adımlarını ikiye katlamak için harcanırlar.
     rewards:
       experience: <bp /><c>{xp} </c><object id="{skill}"/> tecrübesi
       collectibles: <bp /><icon i="Collectibles"/> <c>{count} koleksiyonluk</c> 
@@ -1566,6 +1570,11 @@ singulars:
     options:
       completeUntilActions: Belirli sayıda eylem tamamla
       numberOfActions: Eylem sayısı
+    guidesPrompt:
+      title: Burada yeni misin?
+      text: Nasıl oynayacağına emin değilsen rehberlere bir göz at.
+      open: Rehberleri aç
+      dismiss: Bugünlük gizle
   settings:
     categories:
       gameplay:
