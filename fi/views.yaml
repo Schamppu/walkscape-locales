@@ -527,6 +527,11 @@ singulars:
       bankNeedBagMakes: Ilman pankkia reppusi tarpeista syntyy <c>{count}</c>
       bankNeedTravel: '{travelAndStart} nostaa ne pankista'
       bankNeedTurnOn: Valitse {useBank} nostaaksesi ne
+      noRecipesMatch: Ei soveltuvia reseptejä.
+      useBankHint: Ottaa materiaaleja pankista ja tallettaa valmistamasi ja 
+        löytämäsi esineet, sijainneissa joissa on pankki.
+      useBankResultsHint: Tallettaa valmistamasi ja löytämäsi esineet 
+        sijainneissa joissa on pankki.
     errors:
       notSameQuality: Kaikkien materiaalien on oltava joko oivia tai normaaleja
       noService: Palveluvaatimus ei täyty
@@ -902,6 +907,7 @@ singulars:
       levelTooLow: Nouse korkeammalle tasolle työtehtävätaulun ryhmittymässä, 
         jotta voit ottaa vastaan työtehtävän {job}.
       expired: '{job} on ohittanut palautuspäivänsä, joten se on vedetty pois.'
+      noBank: Täällä ei ole pankkia, josta nostaa esineet työtehtävääsi ({job}).
     help:
       title: Miten työtehtävät toimivat
       intro: Työtehtävätauluille ilmestyy uusia tehtäviä joka viikko. Vastaanota
@@ -1129,17 +1135,66 @@ singulars:
         tehdä tässä paikassa.
     rewards:
       experience: <bp /><c>{xp} </c><object id="{skill}"/>kokemusta
-      collectibles: <bp /><icon i="Collectibles"/> <c>{count} 
-        keräilyesinettä</c>, jotka on mahdollista löytää
+      collectibles:
+        zero: <bp /><icon i="Collectibles"/><c>{count} keräilyesinettä</c> jota 
+          sinulla ei vielä ole
+        one: <bp /><icon i="Collectibles"/> <c>{count} keräilyesine</c> jota 
+          sinulla ei vielä ole
+        two: <bp /><icon i="Collectibles"/> <c>{count} keräilyesinettä</c> joita
+          sinulla ei vielä ole
+        few: <bp /><icon i="Collectibles"/> <c>{count} keräilyesinettä</c> joita
+          sinulla ei vielä ole
+        many: <bp /><icon i="Collectibles"/> <c>{count} keräilyesinettä</c> 
+          joita sinulla ei vielä ole
+        other: <bp /><icon i="Collectibles"/> <c>{count} keräilyesinettä</c> 
+          joita sinulla ei vielä ole
       reputation: <bp /><object id="{faction}" /> mainetta <c>+{amount}</c>
-      lore: <bp /><icon i="Lore item"/> <c>{count} tarinaesinettä</c> 
-        löydettävissä
-      petEggs: <bp /><icon i="Pet egg"/> <c>{count} lemmikkimunia</c> joita 
-        sinulla ei vielä ole
-      cosmetics: <bp /><icon i="Wardrobe action"/> <c>{count} kosmeettisia</c> 
-        saaliita löydettävissä
-      rarePetEggs: <bp /><icon i="Pet egg"/> <c>{count} x harvinainen 
-        lemmikkimuna</c> joita sinulla ei vielä ole
+      lore:
+        zero: <bp /><icon i="Lore item"/> <c>{count} tarinaesinettä</c> joita 
+          sinulla ei vielä ole
+        one: <bp /><icon i="Lore item"/> <c>{count} tarinaesine</c> jota sinulla
+          ei vielä ole
+        two: <bp /><icon i="Lore item"/> <c>{count} tarinaesinettä</c> joita 
+          sinulla ei vielä ole
+        few: <bp /><icon i="Lore item"/> <c>{count} tarinaesinettä</c> joita 
+          sinulla ei vielä ole
+        many: <bp /><icon i="Lore item"/> <c>{count} tarinaesinettä</c> joita 
+          sinulla ei vielä ole
+        other: <bp /><icon i="Lore item"/> <c>{count} tarinaesinettä</c> joita 
+          sinulla ei vielä ole
+      petEggs:
+        zero: <bp /><icon i="Pet egg"/> <c>{count} uutta lemmikinmunaa</c>
+        one: <bp /><icon i="Pet egg"/> <c>{count} uusi lemmikinmuna</c>
+        two: <bp /><icon i="Pet egg"/> <c>{count} uutta lemmikinmunaa</c>
+        few: <bp /><icon i="Pet egg"/> <c>{count} uutta lemmikinmunaa</c>
+        many: <bp /><icon i="Pet egg"/> <c>{count} uutta lemmikinmunaa</c>
+        other: <bp /><icon i="Pet egg"/> <c>{count} uutta lemmikinmunaa</c>
+      cosmetics:
+        zero: <bp /><icon i="Wardrobe action"/> <c>{count} kosmeettista</c> 
+          vielä löytämättä
+        one: <bp /><icon i="Wardrobe action"/> <c>{count} kosmeettinen</c> vielä
+          löytämättä
+        two: <bp /><icon i="Wardrobe action"/> <c>{count} kosmeettista</c> vielä
+          löytämättä
+        few: <bp /><icon i="Wardrobe action"/> <c>{count} kosmeettista</c> vielä
+          löytämättä
+        many: <bp /><icon i="Wardrobe action"/> <c>{count} kosmeettista</c> 
+          vielä löytämättä
+        other: <bp /><icon i="Wardrobe action"/> <c>{count} kosmeettista</c> 
+          vielä löytämättä
+      rarePetEggs:
+        zero: <bp /><icon i="Pet egg"/> <c>{count} uutta harvinaista 
+          lemmikinmunaa</c>
+        one: <bp /><icon i="Pet egg"/> <c>{count} uusi harvinainen 
+          lemmikinmuna</c>
+        two: <bp /><icon i="Pet egg"/> <c>{count} uutta harvinaista 
+          lemmikinmunaa</c>
+        few: <bp /><icon i="Pet egg"/> <c>{count} uutta harvinaista 
+          lemmikinmunaa</c>
+        many: <bp /><icon i="Pet egg"/> <c>{count} uutta harvinaista 
+          lemmikinmunaa</c>
+        other: <bp /><icon i="Pet egg"/> <c>{count} uutta harvinaista 
+          lemmikinmunaa</c>
     options:
       completeUntilActions: Toista tietty määrä kertoja
       numberOfActions: Toimintojen määrä
@@ -1487,8 +1542,8 @@ singulars:
       information: Tiedot
       routeRequirementsNotMet: 'Valitulla reitillä on polkuja joiden vaatimukset eivät
         toteudu:'
-      youHaveNotExplored: Et ole vielä tutkinut tätä paikkaa. Näet tietoa tästä 
-        paikasta, kun olet käynyt siellä kerran.
+      youHaveNotExplored: Et ole vielä tutkinut tätä paikkaa. Näet lisätietoa, 
+        kun olet käynyt siellä kerran.
       changeRouteWarning: Reitin vaihtaminen peruuttaa nykyisen matkasi ja 
         palauttaa sinut aikaisempaan paikkaan. Oletko varma?
       youAreInspectingFromMap: <c>Tutkit tätä kohdetta maailmankartalta</c> 
@@ -1531,7 +1586,7 @@ singulars:
   tutorial:
     phrases:
       noMoreMessages: Piilota ohjeistusviestit jatkossa
-      youWillGain: Saat seuraavat esineet mikäli valitset tämän vaihtoehdon.
+      youWillGain: Valitse tämä saadaksesi nämä esineet.
   mainMenu:
     phrases:
       support: Tue peliä
@@ -2256,17 +2311,15 @@ singulars:
       noGearSetsList: Sinulla ei ole vielä ainuttakaan varustesettiä. Paina <c 
         i=0>Hallitse</c> painiketta luodaksesi tai tuodaksesi uusia 
         varustesettejä.
-      gearSetsListDesc: Voit hallinnoida varustesettejäsi täällä. Jos haluat <c 
-        i=0>luoda uuden</c>, paina painiketta alapuolelta. Voit myös <c 
-        i=1>kopioida tämähetkiset varusteesi</c> luodessasi uutta varustesettiä.
+      gearSetsListDesc: Hallinnoi varustesettejäsi täällä. <c i=0>Luo uusi</c> 
+        aloittaa uuden tyhjästä, tai voit <c i=1>kopioida tämähetkiset 
+        varusteesi</c> uudeksi setiksi.
       gearSetsDescription: Varustesetit auttavat sinua vaihtamaan nopeasti eri 
         varusteiden välillä.
       noGearSetsManage: Et ole vielä luonut ainuttakaan varustesettiä. Luo 
         ensimmäinen varustesettisi painamalla alhaalta <c i=0>Luo uusi</c> 
         painiketta.
-      youDontHaveAnyItems: Ei esineitä. Sinulla ei joko ole tai hahmosi ei tiedä
-        ainuttakaan tämän tyyppistä esinettä, tai suodattimesi ei palauttanut 
-        yhtäkään esinettä.
+      youDontHaveAnyItems: Ei esineitä. Tarkista hakusi ja suodattimet.
       noGearSets: Et ole luonut vielä yhtään varustesettiä.
       gearSetManageShortDesc: Paina <c i=0>Hallinnoi</c>-nappia luodaksesi, 
         muokataksesi ja viedäksesi varustesettejäsi.
@@ -2988,6 +3041,10 @@ singulars:
       noStatsHere: Ei anna täällä mitään.
       craftStack: +1 pino
       emptySlot: Tyhjä
+      advanced: Edistyneet asetukset
+      bankLocked: Ei voi aloittaa ennen pankkikäyntiä
+      useBankHint: Nostaa varusteet, ruokaa ja materiaaleja pankista, ja 
+        tallettaa tehdyt esineet
     helpPage:
       title: Miten "Pue ja aloita" toimii
       intro: '"Pue ja aloita" valitsee parhaat omistamasi varusteet aktiviteettiin
@@ -3030,6 +3087,18 @@ singulars:
     niches:
       fasterWalk:
         name: Varusteet nopeampaan matkantekoon
+      keepBagSpace:
+        name: Säilytä repun tila
+        desc: Älä päästä reppua nykyistä pienemmäksi, ja salli sen kasvattaminen
+          jos mikään muu ei erottele varusteita paremmuusjärjestykseen.
+      fewerSwaps:
+        name: Vähemmän vaihtoja
+        desc: Pitää varusteet, jotka ovat nyt ylläsi, ellei vaihto auta yli 5%.
+      pickConsumable:
+        name: Valitse hyödyke
+      unmet:
+        keepBagSpace: Varusteesi eivät voi pitää reppuasi näin suurena, joten 
+          tämä suunnitelmakaan ei.
     help:
       focus: Miten varusteesi optimoidaan. "Tasapainotettu" sopii suurimpaan 
         osaan aktiviteeteista, muut keskittyvät omistamiesi varusteiden 
@@ -3070,11 +3139,20 @@ singulars:
         inputs: Toimintoja kunnes syötteet loppuvat
       xpAtLeast: '{skill}kokemusta, vähintään'
       level: '{skill}taso'
+      title: Suunnitelma
+      route: Reitti
+      steps: '{steps} askelta'
+      savedSteps: -{steps} askelta
+      stepsRange: '{low} - {high}, riippuen tuplatoiminnoista'
+      luck: Onnekkaasta huono-onniseen projektiin, riippuen tuplatoiminnoista
+      endless: Tämän toiminnon palkkiot eivät täytä reppuasi, joten tehtävä 
+        pyörii kunnes pysäytät sen.
     outcome:
       items: Esineitä tehdään
       qualities: Laatutodennäköisyydet
       steps: Askelta
       xp: KP
+      saved: Reseptit jotka eivät käytä materiaaleja
     problems:
       unknown: Varusteiden laskeminen ei onnistunut.
       targetGone: Tätä ei voi enää tehdä.
@@ -3153,6 +3231,33 @@ singulars:
         collectibles: Keräilyesineitä per toiminto
       expectedQuality: Keskimääräinen laatu
       noMaterialsConsumed: Materiaaleja ei kuluteta
+    goal:
+      ends:
+        bagFull: Kunnes reppusi täyttyy
+        actions: Toteuta toimintoja
+        steps: Lopeta tietyn askelmäärän jälkeen
+        consumables: Kunnes hyödykkeet loppuvat
+      short:
+        bagFull: Kunnes täynnä
+        actions: Toiminnot
+        steps: Askeleet
+        consumables: Kunnes loppuu
+      consumable:
+        none: Ei hyödykettä
+        title: Hyödyke
+        auto: Paras optimointitavoitteellesi
+        autoDesc: Valitsee parhaan, joka sopii optimointitavoitteeseesi
+        autoNone: Mikään omistamasi ei auta tässä
+        amount: Kuinka monta
+      endsCount:
+        actions: Tee {count} toimintoa
+        steps: Lopeta {count} askeleen jälkeen
+      actionsAbout: ~{actions} toimintoa
+      fillsFirst: Reppusi täyttyy noin {actions} toiminnon jälkeen. Aktiviteetti
+        jatkuu, koska repun täyttymiseen lopettamista ei ole asetettu.
+      fullFirst: Reppusi täyttyy noin {actions} toiminnon jälkeen, mikä päättää 
+        aktiviteetin ensimmäisenä.
+      inputsFirst: Syötteitä riittää noin {actions} toimintoon.
   wrapped:
     bubble: '{year} paketissa'
     savedToDownloads: Tallennettu ladattuihin tiedostoihin
@@ -3167,7 +3272,7 @@ singulars:
     busiestLine: '{month} oli vauhdikkain kuukautesi.'
     bestDayLead: Isoin päiväsi tänä vuonna
     bestDayCaption: askelta yhdessä päivässä
-    bestDayLine: '{day}. Saappaasi puhuvat siitä vieläkin.'
+    bestDayLine: '{day} Saappaasi puhuvat siitä vieläkin.'
     skillLead: 'Taito johon toistuvasti palasit:'
     xp: +{xp} KP
     skillXp: '{skill} {xp}'
