@@ -202,3 +202,141 @@ singulars:
         oikeassa maailmassa saavat sen toiminnot valmiiksi. Pääset alkuun näillä
         ensiaskelilla.
       stepsTitle: Ensiaskeleet
+    steps:
+      title: Miten askelet lasketaan
+      summary: Mistä askeleesi tulevat?
+      sourcesTitle: Askellähteet
+      savedTitle: Säästetyt askeleet
+      stateIdle: <bold>Ei aktiviteettia:</bold> jokainen ottamasi askel 
+        säästetään.
+      stateActive: <bold>Aktiviteetti käynnissä:</bold> kukin aktiviteetti ottaa
+        puolet askelistaan säästetyistä askeleistasi.
+      stateFull: <bold>Täysi:</bold> askeleita ei säästetä yli rajasi.
+      limitsLevel: Hahmon taso
+      limitsSteps: Säästettyjen askelten yläraja
+    activities:
+      title: Aktiviteetit ja toiminnot
+      summary: Mitä hahmosi tekee sillä välin, kun kävelet?
+      note3: Toiminto vaatii aina vähintään <hl>10</hl> askelta.
+    skills:
+      title: Taidot ja tasot
+      summary: Miten taidot ja niiden tasot toimivat?
+      levelsTitle: Mitä taitotasot tekevät
+      xpLevel: Taso
+      xpSkill: Taidon kokemus
+      xpCharacter: Hahmon askeleet
+    gear:
+      title: Varusteet, työkalut ja ominaisuudet
+      summary: Mitä varusteet ja työkalut tekevät?
+      slotsTitle: Työkalupaikat
+      slotsLevel: Hahmon taso
+      slotsCount: Paikkoja
+      slotsSteps: Askelta
+      attributesTitle: Kaikki ominaisuudet
+      attributesText: Kaikki ominaisuudet ja mitä ne tekevät, sen mukaan missä 
+        ne auttavat.
+      attrSteps: Askeleet ja nopeus
+      attrRewards: Palkkiot
+      attrCrafting: Esineiden valmistaminen
+      attrFinding: Löytäminen
+      attrOther: Muut
+    qualities:
+      title: Esineiden laatu ja oivat asiat
+      summary: Miten laatu ja "oivat" asiat toimivat?
+      betterTitle: Paremman laadun metsästys
+      fineTitle: Oiva
+    crafting:
+      title: Esineiden valmistaminen ja palvelut
+      summary: Miten reseptit ja palvelut toimivat?
+      pointsTitle: Miten esineiden valmistaminen toimii
+      pointsText: Hyötytietoa ennen kuin ryhdyt käsitöihin.
+      basic: Simppeleiden työkalujen valmistaminen ei vaadi palvelua.
+      servicesTitle: Palvelut
+    bank:
+      title: Pankki ja reppu
+      summary: Miten reppusi ja pankki toimivat?
+      pointsTitle: Esineiden kantaminen
+      pointsText: Jotkin asiat muuttavat sitä, miten paljon voit kantaa tavaraa 
+        mukanasi.
+      space: <stat s="inventorySpace"/> lisää tilaa.
+      stacksTitle: Montako esinettä mahtuu yhteen tilaan
+      stacksKind: Esineen tyyppi
+      stacksCount: Tilaan mahtuu
+      keywordsTitle: Painon avainsanat
+      keywordsText: Jotkin avainsanat vaikuttavat siihen, montako esinettä 
+        mahtuu yhteen tilaan.
+      keywordsKind: Avainsana
+      note3: Tallelokero ottaa vastaan vain talletuksia, ei nostoja.
+    pets:
+      title: Lemmikit ja munat
+      summary: Miten munat kuoriutuvat ja lemmikit kasvavat?
+      stepsTitle: Munasta lemmikiksi
+      step1: Löydä muna aktiviteetteja tehdessäsi.
+      step3: Valitse muna, jonka haluat hautoa, ja kävele kunnes se kuoriutuu.
+      xpTitle: Kokemus
+      eggXp: Munan hautomiskokemus
+      petXp: Lemmikin kokemus
+      note1: Lemmikki saa uusia ominaisuuksia ja kykyjä, kun sen tasot nousevat.
+      note2: Noin yksi muna kymmenestä on <itemTag tag="rareEgg"/> muna.
+      note3: Kuoriutumisvalmis muna lakkaa keräämästä lisäaskelia, kunnes nostat
+        sen kuoriutumaan.
+      note4: Munan adoptointi vaatii toimivan verkkoyhteyden.
+    consumables:
+      title: Hyödykkeet ja kyvyt
+      summary: Miten ruoka ja kyvyt toimivat?
+      pointsTitle: Miten kauan ne kestävät
+      pointsText: Hyödyke kestää aikansa, ja sitten loppuu.
+      lasts: Hyödyke kestää tietyn askelmäärän. Tuplatoiminnot eivät käytä sitä 
+        enempää.
+      pause: Voit laittaa hyödykkeen tauolle vaihtaessasi aktiviteettia, ja 
+        käynnistää sen uudelleen, kun palaat.
+      abilitiesTitle: Kyvyt
+    jobs:
+      title: Miten työtehtävät toimivat
+      summary: Miten työtehtävätaulut toimivat?
+      stepsTitle: Perusasiat
+      factsTitle: Hyvä tietää
+      factsText: Jokainen työtehtävä seuraa tiettyjä perussääntöjä.
+      once: Voit toimittaa kunkin yksittäisen työtehtävän kerran viikossa.
+      weeks: Vastaanottamasi työtehtävä voidaan toimittaa 4 viikon kuluessa sen 
+        saatavillaoloviikon päätyttyä.
+      note2: <itemTag tag="fine"/> esine kelpuutetaan vain työtehtävään joka 
+        pyytää oivaa versiota esineestä.
+      note3: '"Ohita" työtehtävä piilottaaksesi sen listalta. Voit palauttaa sen näkyviin
+        työtehtävätaulun asetuksista.'
+    factions:
+      title: Ryhmittymät ja maine
+      summary: Miten maine toimii?
+      pointsTitle: Palkkiot
+      pointsText: Maineesi kasvaminen tietyssä ryhmittymässä on palkitsevaa.
+      tiers: Jokaisesta mainetasosta saa palkintoja, ja <action 
+        id="title">tittelin</action> jonka voit antaa hahmollesi.
+      repeating: Ryhmittyvät antavat myös toistuvia palkintoja jokaista 
+        <hl>3</hl> mainepistettä vastaan, ryhmittymän arkkuina.
+      listText: Näistä ryhmittymistä voit kerätä mainetta. Avaa yksi nähdäksesi 
+        sen tasot ja palkinnot.
+      listTitle: Ryhmittymät
+      note2: Aktiviteeteista voi saada vain vähän lisämainetta toimintoa kohti. 
+        Työtehtävät kasvattavat mainetta eniten.
+    achievements:
+      title: Saavutukset ja tittelit
+      summary: Miten saavutukset ja tittelit toimivat?
+      pointsTitle: Saavutuspisteet
+      pointsDifficulty: Vaikeustaso
+      pointsPoints: Pisteet
+      titlesTitle: Tittelit
+      titlesUnlocked: Omistettu
+      titlesFactions: Ryhmittymät
+      titlesExclusive: Tukijat
+      titlesExclusiveText: WalkScapen tukemisesta tai erikoistapahtumista. Pidät
+        tittelin niin kauan kuin täytät sen vaatimukset.
+      note2: Keräilyesineiden pisteitä ei tarvitse erikseen vastaanottaa.
+      note3: Jotkin tittelit ovat salaisia kunnes saat ne.
+    trading:
+      title: Kaupankäynti ja posti
+      summary: Miten käydä kauppaa muiden pelaajien kanssa?
+      stepsTitle: Vaihtokauppa
+      step1: Valitse hahmo Yhteisöt- tai Tulostaulu-sivuilta lähettääksesi 
+        kutsun vaihtokauppaan.
+      step3: Molemmat pelaajat hyväksyvät tarjouksen. Jos kumpikaan muuttaa 
+        tarjousta, molemmat hyväksyvät sen uudelleen.
