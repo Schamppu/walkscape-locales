@@ -103,6 +103,17 @@ maps:
       "showConnectionIndicator": Näytä yhteyden laadun mittari
       "haptics": Haptinen värinävaste
       "askBeforeDownloads": Kysy ennen päivitysten lataamista
+      "craftingUncategorizedList": Luokattomien luettelo
+      "autoGearVisitBank": '"Pue ja aloita" vierailee ensin pankissa'
+      "autoGearDepositInventory": '"Pue ja aloita" tallettaa reppusi esineet'
+      "autoGearDepositGear": '"Pue ja aloita" tallettaa myös varusteet ja työkalut'
+      "autoGearKeepBagSpace": '"Pue ja aloita" säilyttää repun tilan'
+      "autoGearFewerSwaps": '"Pue ja aloita" vaihtaa vähemmän varusteita'
+      "autoGearFasterWalk": '"Pue ja aloita" vaihtaa parempiin varusteihin nopeampaa
+        matkustusta varten'
+      "autoGearAdvanced": '"Pue ja aloita" näyttää kaikki valinnat'
+      "autoGearPickConsumable": '"Pue ja aloita" valitsee hyödykkeen'
+      "guidesAllRead": Kaikki oppaat luettu
     leaderboardFilter:
       'everyone': Kaikki
       'friends': Kaverit
@@ -124,6 +135,9 @@ maps:
       "jobProtectKeepCount": Varannon koko
       "jobQualityChoice": Kun useat laatutasot sopivat
       "achievementFilter": Näytä saavutukset
+      "autoGearActivityGoal": '"Pue ja aloita" -tavoite aktiviteeteille'
+      "autoGearRecipeGoal": '"Pue ja aloita" -tavoite resepteille'
+      "autoGearFindFocus": '"Pue ja aloita" -löytöjä ensin etsittäväksi'
     custom:
       'dataSource': Askelten lähde
     leaderboardType:
@@ -160,6 +174,9 @@ maps:
       'hourly': Askeleet tunneittain
       'daily': Askeleet päivittäin
       'monthly': Askeleet kuukausittain
+    stepGraph:
+      average: Keskiarvo {steps}
+      best: Paras {steps}
   shop:
     phrases:
       itemType:
@@ -358,6 +375,54 @@ plurals:
         few: '-'
         many: '-'
         other: <hl>{}</hl> valittu
+  crafting:
+    phrases:
+      bankNeededFor:
+        zero: Pankki tarvitaan <c>{}</c> materiaalille
+        one: Pankki tarvitaan <c>{}</c> materiaalille
+        two: Pankki tarvitaan <c>{}</c> materiaalille
+        few: Pankki tarvitaan <c>{}</c> materiaalille
+        many: Pankki tarvitaan <c>{}</c> materiaalille
+        other: Pankki tarvitaan <c>{}</c> materiaalille
+    menu:
+      recipesWord:
+        zero: reseptiä
+        one: resepti
+        two: reseptiä
+        few: reseptiä
+        many: reseptiä
+        other: reseptiä
+    goals:
+      quality:
+        zero: Vähintään laatuun {} {quality}
+        one: Vähintään laatuun {} {quality}
+        two: Vähintään laatuun {} {quality}
+        few: Vähintään laatuun {} {quality}
+        many: Vähintään laatuun {} {quality}
+        other: Vähintään laatuun {} {quality}
+      qualityExact:
+        zero: Laatuun {} {quality}
+        one: Laatuun {} {quality}
+        two: Laatuun {} {quality}
+        few: Laatuun {} {quality}
+        many: Laatuun {} {quality}
+        other: Laatuun {} {quality}
+  jobs:
+    phrases:
+      handInAllTitle:
+        zero: Toimitetaanko {count} työtä?
+        one: Toimitetaanko {count} työ?
+        two: Toimitetaanko {count} työtä?
+        few: Toimitetaanko {count} työtä?
+        many: Toimitetaanko {count} työtä?
+        other: Toimitetaanko {count} työtä?
+      withdrawAllTitle:
+        zero: Nostetaanko {count} työtehtävän esineet?
+        one: Nostetaanko {count} työtehtävän esineet?
+        two: Nostetaanko {count} työtehtävän esineet?
+        few: Nostetaanko {count} työtehtävän esineet?
+        many: Nostetaanko {count} työtehtävän esineet?
+        other: Nostetaanko {count} työtehtävän esineet?
 singulars:
   achievements:
     info:
@@ -431,12 +496,88 @@ singulars:
       requiresService: Vaatii palvelun.
       allSkills: Kaikki taidot
       specialRecipes: Erikoisreseptejä
+      pageTitle: Käsityö
+      otherFolder: Muu
+      openInCrafting: Avaa valmistusnäkymässä
+      filters: Suodattimet
+      resetFilters: Tyhjennä
+      showCraftable: Valmistettavissa
+      showReadyHere: Paikalla
+      sortLabel: Järjestä
+      sortName: Nimi
+      sortHeld: Eniten aineksia
+      readyCount: '{count} valmiina'
+      or: tai
+      max: Maksimi
+      materialsNeeded: Materiaaleja tarvitaan
+      materialDetails: Katso yksityiskohdat
+      swappableHeading: Vaihdettavissa
+      craftedFirstHeading: Valmistettu ensin
+      heldCount: x{count}
+      gainedFromActivity: Aktiviteetista
+      gainedFromRecipe: Saatu reseptistä
+      perCraft: '{count} per valmistuminen'
+      foundAt: Löytyy paikasta {place}
+      anyOneOf: Mikä tahansa näistä
+      travelAndStart: Matkusta ja aloita
+      addToQueue: Jonoon
+      useBank: Käytä pankkia
+      resultsToBank: Tulokset menevät pankkiisi
+      queueStartsAt: Jonosi jälkeen paikassa {place}
+      bankNeedBagMakes: Ilman pankkia reppusi tarpeista syntyy <c>{count}</c>
+      bankNeedTravel: '{travelAndStart} nostaa ne pankista'
+      bankNeedTurnOn: Valitse {useBank} nostaaksesi ne
     errors:
       notSameQuality: Kaikkien materiaalien on oltava joko oivia tai normaaleja
       noService: Palveluvaatimus ei täyty
       noMaterials: Käsityömateriaaleja puuttuu
       skillRequirementsNotMet: Taitovaatimukset eivät täyty
       recipeNotUnlocked: Tätä reseptiä ei ole vielä löydetty
+    menu:
+      searchRecipes: Etsi resepteistä
+      searchMaterials: Etsi materiaaleista
+      results: Tulokset
+      level: Taso {level}
+      sortCrafts: Eniten esineitä
+      recent: Viimeisin
+      view: Näkymä
+      list: Luettelo
+      grid: Ruudukko
+      categories: Kategoriat
+      bank: Pankki
+      noMaterialsMatch: Mitkään materiaalit eivät täsmää.
+      searchResults: Hakutulos
+      usesMaterial: Käyttää
+    goals:
+      amount: Valittu määrä
+      quality: Kunnes {laatu} tai parempi
+      consumable: Kunnes hyödyke loppuu
+      qualityPick: Laatu
+      untilQuality: Kunnes laatutaso
+      making: Määrä
+      qualityOrBetter: '{quality}+'
+      qualityExact: Kunnes {quality}
+      orBetter: Tai parempi
+      exactly: Tarkalleen tämä laatu
+      exactlyOff: Myös paremmat laadut lasketaan
+      exactlyOn: Vain tämä laatu lasketaan
+      asMany: Niin monta kuin mahdollista
+      untilLevel: Tasolle {level}
+    planProblems:
+      gone: Tämä resepti ei ole enää pelissä.
+      hidden: Et täytä tämän reseptin vaatimuksia vielä.
+      hiddenBlueprint: Sinun täytyy ensin oppia {blueprint}.
+      hiddenRequirements: Et täytä tämän reseptin vaatimuksia vielä.
+      level: Tasosi ei ole riittävän korkealla tätä reseptiä varten.
+      station: Et pääse täältä työpisteelle jota resepti vaatii.
+      materials: Materiaalisi eivät riitä, edes pankin ja valmistamisen 
+        yhdistelmällä.
+      materialsHeld: Materiaalit eivät riitä.
+      fine: Oivat materiaalit eivät riitä yhteenkään esineeseen.
+    queueProblems:
+      materialsHeld: Jonossa oleva valmistusprojekti kuluttaa näitä 
+        materiaaleja.
+      full: Jonosi on täynnä.
   inventory:
     info:
       noItemEquipped: Ei esinettä puettuna. \n\n Voit pukea esineen valitsemalla
@@ -494,6 +635,8 @@ singulars:
       claimBlueprint: Avaa piirrokset
       claimCosmeticDrop: Avaa kosmeettinen saalis
       recipeLearned: Uusi resepti opittu
+      stepsKeptFromBefore: +{steps} säilötty aiemmalta
+      noEffectFor: <object id="{action}"/> on vaikutuksetta
     options:
       showConsumables: Näytä hyödykkeet
       consenseInventory: Tiivistä reppunäkymä
@@ -768,8 +911,8 @@ singulars:
       step1: Ota työtehtävä vastaan miltä tahansa työtehtävätaululta, jonka 
         luona olet käynyt. Sinulla voi olla <c>{count}</c> työtehtävää 
         kerrallaan.
-      step2: Kerää esineet. Kanna ne mukanasi, tai kokoa ne pankkiin, jos 
-        työtehtävätaulun sijainnissakin on pankki.
+      step2: Kerää esineet. Kanna ne mukanasi, tai kokoa ne pankkiin ja nosta 
+        koko setti kun niitä on riittävästi.
       step3: Mene työtehtävätaulun sijaintiin ja toimita esineet 
         vastaanottaaksesi palkkion.
       cardTitle: Työtehtävän lukeminen
@@ -824,9 +967,8 @@ singulars:
         muutosten vahvistamista, sinulta kysytään, haluatko vahvistaa muutoksesi
         vai perua ne.
       example: Esimerkki
-      cardLabel: Työn pyytämä laatu, tai <itemTag tag="fine"/> jos se pyytää 
-        oivaa esinettä. Muita laatuja ei lasketa, paitsi parempilaatuisia 
-        esineitä, joita työhön kelpuutetaan korvaavina toimituksina.
+      cardLabel: Haluttu laatu, tai <itemTag tag="fine"/> jos se tarvitaan oiva 
+        esine. Laskee vain tämän tai tätä paremman, jonka työ kelpuuttaa.
       cardBank: Montako esinettä pankissasi on. Napauta numeroa nähdäksesi, mitä
         omistat, vaadittu laatutaso, ja kaikki mahdolliset korvaavat laatutasot.
       cardStrip: Vihreä reunus tarkoittaa, että työtehtävä on valmis; saat sen 
@@ -856,6 +998,7 @@ singulars:
         ruokana.
       markFavorite: Suosikki. Työtehtävää varten toimitus kysyy varmistuksen 
         ensin.
+      cardBag: Montako sinulla on repussasi.
     protection:
       warnTitle: Toimitetaanko suojamerkittyjä esineitä?
       handInAnyway: Toimita niistä huolimatta
@@ -879,10 +1022,9 @@ singulars:
       title: Työtauluasetukset
       protectTitle: Suojaa esineet, kun niitä toimitetaan tai nostetaan
       chooseTitle: Esineiden valinta
-      qualityLevelInfo: Suojaa valmistettuja korkean laadun esineitä ja muita 
-        korkean harvinaisuuden esineitä työtehtäviin toimittamiselta tai 
-        pankista työtehtäviä varten nostamiselta. "Kysy ensin" kysyy ennen kuin 
-        esine toimitetaan, "Aina" varmistaa, ettei niitä toimiteta.
+      qualityLevelInfo: Suojaa korkean laadun ja harvinaisia esineitäsi 
+        työtehtäviin toimittamiselta. "Kysy ensin" kysyy ennen kuin esine 
+        toimitetaan, "Aina" varmistaa, ettei niitä toimiteta.
       qualityFromInfo: Valmistetut esineet, jotka ovat valittua laatutasoa tai 
         sitä parempia, suojataan työtehtäviin tarjoamiselta ylläolevan asetuksen
         mukaisesti. Tämä vaikuttaa myös töihin, jotka vaativat tätä tiettyä 
@@ -1022,10 +1164,10 @@ singulars:
       stepsToNextLevel: 'Askelia seuraavalle tasolle: <c>{steps}</c>'
       level: 'Hahmon taso: <c>{level}</c>'
       savePictureDialogTitle: Tallenna hahmon kuva
+      levelUpChip: Hahmo {level}
     info:
-      skillBreakdown: Tässä on hahmosi matkan aikana saavutettujen taitojen 
-        kokonaisjakauma. Voit napauttaa mitä tahansa taidoista nähdäksesi niistä
-        lisätietoja ja mitä ne avaavat.
+      skillBreakdown: Taitosi ja niiden tasot. Napauta taitoa nähdäksesi enemmän
+        ja mihin se avaa pääsyn.
       eachLevelIncreasesStepBank: Jokainen hahmon taso tason <c>{level}</c> 
         jälkeen lisää säästettyjen askelten maksimimäärää <c>{amount}</c> 
         askeleen verran.
@@ -1068,10 +1210,9 @@ singulars:
         painanut <c>Yhdistä Health Connectiin</c> -nappia yllä ja antanut tälle 
         sovellukselle oikeudet lukea Health Connectin tietoja.
       connectSamsungHealth: Yhdistä Samsung Healthiin
-      connectHealthConnectExplanation: Sinun tulee yhdistää Google Connectiin, 
-        jotta voimme lukea kellosi mittaamat askeleesi, ja jotta yhdistämäsi 
-        laitteet näkyvät. Jos pelaat WalkScapea ensimmäistä kertaa, sinulta 
-        pyydetään tässä yhteydessä lupaa lukea tietoja Google Connectin kautta.
+      connectHealthConnectExplanation: Yhdistä Health Connectiin käyttääksesi 
+        kelloasi askellähteenä. Sinulta pyydetään lupaa tähän ensimmäisellä 
+        kerralla.
       installHealthConnect: Asenna Health Connect
       installHealthConnectExplanation: Health Connect vaaditaan, jotta askelia 
         voidaan lukea päälle puettavista laitteista. Sinun pitää asentaa Health 
@@ -1164,8 +1305,8 @@ singulars:
       holdToUse: Pidä pohjassa käyttääksesi
       alreadyHere: Nykysijaintisi on jo <object id="{location}"/>. Et voi 
         käyttää kykyä tänne matkustamiseen.
-      cannotUseMore: Et voi käyttää tätä kykyä. Kyvyn vaikutus saattaa olla 
-        sinulla jo aktiivisena, ja kertautuisi kestämään liian pitkään.
+      cannotUseMore: Et voi käyttää tätä nyt. Yhdellä lisää kyvyn vaikutus 
+        kestäisi liian kauan.
       lastsFor: 'Vaikutuksen kesto:'
       holdToUseAll: Pidä pohjassa käyttääksesi kaikki
       useAll: Käytä kaikki
@@ -1180,6 +1321,9 @@ singulars:
       effectFull: Vaikutuksen kesto on jo pisimmillään. Käytä kykyä uudelleen, 
         kunhan sen vauhti on ensin vähän hidastunut.
       noCharges: Latauksia ei ole jäljellä. Lataa kyky voidaksesi käyttää sitä.
+      pausedUntilPet: Tauolla kunnes {pet} palaa
+      pausedEffects: Tauolla olevat vaikutukset
+      pausedMore: +{count} tauolla
   cooldowns:
     phrases:
       followingMustBeTrueToTick: 'Seuraavien täytyy olla totta jotta palautumisaika
@@ -1326,7 +1470,7 @@ singulars:
       updateAvailableSources: Päivitä saatavilla olevat lähteet
       lastCloudSave: 'Viimeisin tallennus palvelimella: {lastSave}'
       manageSupport: Pelin tukemisen asetukset
-      exported: Hahmon tiedot on kopioitu leikepöydälle.
+      exported: Hahmon tiedot on kopioitu leikepöydälle
   worldMap:
     phrases:
       activities: Aktiviteetit
@@ -1396,8 +1540,8 @@ singulars:
       chooseCharacter: Valitse hahmosi tai luo uusi hahmo.
       pleaseWait: Odota...
       deletingCharacter: Hahmosi poistaminen on <hl>peruuttamattomissa</hl>.
-      areYouAbsolutelySure: Oletko aivan varma? Tämän vaiheen jälkeen menetät 
-        hahmosi pysyvästi.
+      areYouAbsolutelySure: Oletko aivan varma? Hahmosi tiedot poistetaan 
+        pysyvästi.
       iAmSure: Olen varma
       createCharacter: Luo uusi hahmo
       downloadingLocalisations: Ladataan päivitettyjä lokalisaatioita
@@ -1408,7 +1552,7 @@ singulars:
       areYouSureYouWantToDelete: Haluatko varmasti poistaa <hl>{name}</hl>?
       dontDoIt: Älä tee sitä, jos et ole varma.
       ifYouAreSure: Jos olet varma, kirjoita kenttään <c>DELETE</c> ja paina 
-        Jatka.
+        Poista-nappia.
       deleteWord: DELETE
       downloadingContent: Ladataan uutta pelisisältöä
       email: S-posti / Käyttäjänimi
@@ -1520,7 +1664,7 @@ singulars:
       resendNeedsEmail: Kirjaudu sisään sähköpostiosoitteellasi lähettääksesi 
         uuden linkin.
       resetTitle: Vaihda salasana
-      resetBody: Kirjoita tilisi sähköpostiosoite, ja lähetämme sinulle linkin, 
+      resetBody: Anna tilisi sähköpostiosoite, ja lähetämme sinulle linkin, 
         josta voit asettaa uuden salasanan.
       sendLink: Lähetä linkki
       resetSent: Lähetimme linkin osoitteeseen {email}. Linkki on voimassa 
@@ -1610,6 +1754,9 @@ singulars:
           joinedTitle: Olet liittynyt jonotuslistalle
           joinedBody: Saat sähköpostia, kun sinut on hyväksytty suljetun betan 
             testaajien joukkoon.
+          card: <bold>Pelaat ilmaiseksi</bold> kun paikkoja avautuu suljettuun 
+            betaan, yleensä 1-4 viikon kuluessa. Lähetämme sinulle sähköpostia, 
+            kun sinut lisätään testaajaksi.
         supporterBenefits: Tukijan edut
         benefits:
           instantAccess: Välitön pääsy pelaamaan
@@ -1617,6 +1764,21 @@ singulars:
             tittelit
           discord: Tukijoiden oma Discord-kanava
           studio: Tuet indie-pelistudiota Suomesta
+          keepAccess: Pidät pääsysi vaikka peruisit myöhemmin
+        none:
+          body: Liity odotuslistalle <bold>pelataksesi ilmaiseksi</bold> kun 
+            paikkoja avautuu suljettuun betaan, yleensä 1-4 viikon kuluessa. 
+            Lähetämme sinulle sähköpostia kun sinut lisätään testaajaksi.
+        expired:
+          body: Liity odotuslistalle uudelleen <bold>pelataksesi 
+            ilmaiseksi</bold> kunhan paikkoja aukeaa suljettuun betaan, yleensä 
+            1-4 viikon sisään. Lähetämme sinulle sähköpostia, kun sinut on 
+            lisätty testaajaksi.
+        supportBody: Jos haluat <bold>päästä pelaamaan välittömästi</bold>, tue 
+          peliä. WalkScape on täysin yhteisönsä rahoittama, ja saat pitää 
+          pääsysi peliin vaikka lopettaisit tukemisen myöhemmin.
+        thanks: Kaikki raha käytetään WalkScapen kehitykseen, eikä peliä olisi 
+          olemassa ilman sen tukijoita. Kiitos siitä, arvostamme panostasi!
       support:
         body: Tukeminen pitää WalkScapen kävelemässä. Valitse taso ja tukimaksun
           tilitys kuukausittain tai vuosittain.
@@ -1649,8 +1811,8 @@ singulars:
         devices: Laitteet
         devicesLook: Päivitä saatavilla olevat askelten lähteet nähdäksesi 
           laitteet, joista sillä on askelia.
-        devicesNone: Laitteita ei löytynyt. Tarkista, että kellosi lähettää 
-          askeleet Health Connectille, ja päivitä sitten uudelleen.
+        devicesNone: Laitteita ei löytynyt. Lähetä kellosi askeleet Health 
+          Connectille, ja napauta sitten "Päivitä saatavilla olevat lähteet".
       deletionConsequences:
         characters: Kaikki hahmot ja niiden edistyminen
         purchases: Tukijatasosi. Tilin poistaminen ei peruuta Google Play 
@@ -1759,10 +1921,8 @@ singulars:
         petEggs: Lemmikkimunat
         curiosity: Kuriositeetit
     multiSelect:
-      moveHint: Monivalintatilassa voit valita useita erilaisia esineitä yhtä 
-        aikaa napauttamalla. Voit raahata niitä järjestääksesi ne 
-        muokkaustilassa, tai painaa kontekstivalikkoa luokan otsikkopalkissa 
-        siirtääksesi ne eri luokkaan.
+      moveHint: Napauta esineitä valitaksesi useita. Liikuta niitä kategorian 
+        otsikkovalikon avulla tai raahaa niitä muokkaustilassa.
       selectedCount: '{count} valittu'
       withdrawSelected: Nosta
       depositSelected: Talleta
@@ -1830,9 +1990,9 @@ singulars:
         automaattijärjestäminen järjestääksesi esineitä
       applyWithdrawals: Valmis
       withdrawNotAtBank: Et voi nostaa esineitä, kun et ole pankin lähellä
-      narrowedDragHint: Voit raahata esineitä muihin luokkiin ja välilehtiin. 
-        Tyhjennä haku, suodattimet ja järjestäminen jos haluat siirrellä 
-        esineitä luokan sisällä.
+      narrowedDragHint: Raahaa esineitä muihin luokkiin tai välilehtiin. 
+        Tyhjennä haku, suodattimet ja automaattinen järjestäminen jos haluat 
+        järjestellä esineitä käsin.
       changesSaved: Muutoksesi on tallennettu
       itemsReassigned: Esineet järjestettiin uudelleen suodattimiesi mukaan
       filterAttributeNames:
@@ -1869,7 +2029,7 @@ singulars:
       withdrawComplete: Esineet nostettiin reppuusi
       depositComplete: Esineet, jotka talletettiin pakkiisi
       depositedAll: Talletettiin kaikki esineet
-      processing: "Käsitellään ja tallennetaan tulos pilveen\n\nOdota hetki..."
+      processing: "Tallennetaan pankkisi tiedot.\n\nOdota hetki..."
       slotsFull: Ulkoasuvaihtoehtoja on jo maksimimäärä. Poista yksi tehdäksesi 
         tilaa uusille.
       layoutCreated: Ulkoasu luotu
@@ -1966,16 +2126,16 @@ singulars:
       addCategory: Lisää luokka
       newCategory: Uusi luokka
       noItemsYet: Ei esineitä (vielä)
-      emptyTab: Täällä ei ole vielä esineitä. Näet ne jahka olet tallettanut 
-        jotakin.
+      emptyTab: Täällä ei ole vielä esineitä. Talleta jotakin, ja näet sen 
+        ilmestyvän tänne.
       emptyBank: Pankkisi on tyhjä
       editTab: Muokkaa välilehteä
       deleteTab: Poista välilehti
       options: Valinnat
       editCategory: Muokkaa luokkaa
       discardChangesTitle: Hylkää muutokset?
-      discardChangesBody: Sinulla on tallentamattomia muutoksia pankkisi 
-        ulkoasuun. Jos poistut nyt, muutokset peruuntuvat.
+      discardChangesBody: Pankkisi ulkoasun muutokset ovat vielä tallentamatta. 
+        Jos poistut nyt, muutokset peruuntuvat.
       exitWithdrawTitle: Poistu nostamatta?
       exitWithdrawBody: Sinulla on esineitä jonossa nostettavaksi, mutta niitä 
         ei ole vielä nostettu. Jos poistut nyt, ne palaavat pankkiisi.
@@ -2090,9 +2250,9 @@ singulars:
       keywordError: 'Varustesetissä on jo: <object id="{keyword}" />'
       duplicateItem: Esine on jo varustesetissä
     info:
-      gearSetManageDesc: Valitse varustesetti minkä haluat pukea alapuolelta. 
-        Luodaksesi, tuodaksesi tai muokkaaksesi varustesettejä paina <c 
-        i=0>Hallitse</c> painiketta.
+      gearSetManageDesc: Valitse varustesetti puettavaksi. Napauta <c 
+        i=0>Hallitse</c>-painiketta luodaksesi, tuodaksesi tai muokataksesi 
+        niitä.
       noGearSetsList: Sinulla ei ole vielä ainuttakaan varustesettiä. Paina <c 
         i=0>Hallitse</c> painiketta luodaksesi tai tuodaksesi uusia 
         varustesettejä.
@@ -2139,6 +2299,10 @@ singulars:
       switchedToImportedGearSet: Vaihdettiin tuotuun varustesettiin
       stepsWhileYouWereAway: Poissaollessasi kertyneet askeleet
       swapConverted: Muunnettu
+      autoGearSwitched: Pue ja aloita muutti <c>{count}</c> esinettä (<object 
+        id="{target}"/>)
+      chargeGained: Saatiin lataus kykyyn <object id="{ability}"/>
+      banked: Talletettu pankkiin
   queue:
     phrases:
       queuedActions: Jonossa odottavat toiminnot
@@ -2251,14 +2415,13 @@ singulars:
       noPetSelected: Yhtään lemmikkiä ei ole valittuna
       noPetsFound: Hakua vastaavia lemmikkejä ei löytynyt.
       hatching: Hautomo
-      noEggIsHatching: Tällä hetkellä et haudo yhtään lemmikkimunaa. Valitse 
-        lemmikkimuna aloittaaksesi <c>hautomisen</c>!
+      noEggIsHatching: Et haudo mitään. Valitse lemmikkimuna aloittaaksesi 
+        <c>sen hautomisen</c>!
       claimPet: Adoptoi lemmikki
       petEggs: Lemmikkimunat
       chooseEgg: Valitse muna
-      noPetSummoned: Yhtään lemmikkiä ei tällä hetkellä ole kutsuttu. <c>Kutsu 
-        lemmikki</c> seuraamaan sinua retkilläsi ja auttamaan sinua kyvyillä ja 
-        ominaisuuksillaan!
+      noPetSummoned: Yhtään lemmikkiä ei ole kutsuttu. <c>Kutsu lemmikki</c> 
+        auttamaan sinua kyvyillä ja ominaisuuksillaan!
       currentlyHatching: Tällä hetkellä haudottavana
       summonedPet: Kutsuttu lemmikki
       level: Taso <c>{level}</c>
@@ -2359,9 +2522,8 @@ singulars:
       overlevelingFromAgility: <object id="agility" />tasosta <c>{level}</c>.
       overlevelingWithNumber: Taidon taso on <c>+{level}</c> yli vaaditun.
       noAttributes: Ei aktiivisia ominaisuuksia.
-      noAttributesTip: Sinulla ei ole aktiivisia ominaisuuksia varusteista, 
-        työkaluista tai muista lähteistä, tai valitsemasi suodattimet eivät osu 
-        sopiviin tuloksiin.
+      noAttributesTip: Ei aktiivisia ominaisuuksia. Hakusi tai suodattimesi 
+        saattavat piilottaa ne.
       andMoreItems: <bp />ja <c>{count}</c> lisää
     options:
       showInactiveAttributes: Näytä ominaisuudet, jotka eivät ole aktiivisia
@@ -2374,9 +2536,8 @@ singulars:
       alreadyClaimed: Vastaanotettu
       notAtMailbox: Et ole postilaatikon luona
     info:
-      notAtMailbox: Et tällä hetkellä ole paikassa, jossa olisi postilaatikko. 
-        Voit vastaanottaa postia vain postilaatikon luona. Kaikissa pankeissa on
-        postilaatikko.
+      notAtMailbox: Voit vastaanottaa postia vain postilaatikon luona. Kaikissa 
+        pankeissa on postilaatikko.
     messages:
       birthday2:
         subject: Hyvää toista syntymäpäivää!
@@ -2738,7 +2899,7 @@ singulars:
       summary: Tiivistelmä
       next: Seuraava
       summaryButton: Tarkista
-      focusInfo: Mihin tarkoitukseen varusteesi valitaan. 'Tasapainoinen' sopii 
+      focusInfo: Mihin tarkoitukseen varusteesi valitaan. 'Tasapainotettu' sopii
         monenlaiseen aktiviteettiin.
       useGearSet: Käytä varustesettiä
       useGearSetDesc: Vaihtaa päälle yhden varusteseteistäsi juuri sellaisenaan
@@ -2808,3 +2969,287 @@ singulars:
       retry: Yritä uudelleen
       visitBank: Käy ensin pankissa
       bankRequired: Jotkin esineet, joita tarvitset, ovat pankissa.
+      bankRoute: 'Lähin pankki: <object id="{location}"/> <steps n="{steps}" sign="+"/>'
+      bankOnTheWay: 'Lähin pankki: <object id="{location}"/>, matkasi varrella'
+      atBank: Olet pankin luona, joten esineet tulevat suoraan sieltä.
+      noBank: Et yllä täältä pankkiin tällä hetkellä.
+      nothingFromBank: Et tarvitse mitään pankista, joten sitä kautta ei 
+        tarvitse kiertää.
+      depositInventory: Talleta repun tavarat
+      replacesQueue: Tämä korvaa tehtäväjonosi.
+      fromBank: Pankista
+      craftAmount: Valmistuskerrat
+      craftsLimitedByBag: Reppuusi mahtuu vain <c>{count}</c>.
+      craftsLimitedByMaterials: Materiaaleistasi saa tehtyä <c>{count}</c>.
+      bagOverflow: Jos valmistat näin monta, reppusi täyttyy yli äyräidensä. 
+        Olet silloin ylikuormittunut ja hitaampi, kunnes teet lisää tilaa.
+      inventorySize: Repun koko
+      otherSources: Muut lähteet
+      noStatsHere: Ei anna täällä mitään.
+      craftStack: +1 pino
+      emptySlot: Tyhjä
+    helpPage:
+      title: Miten "Pue ja aloita" toimii
+      intro: '"Pue ja aloita" valitsee parhaat omistamasi varusteet aktiviteettiin
+        tai valmistukseen, ottaa ne käyttöön ja aloittaa. Se kerää tarvittavat asiat
+        pankista matkan varrelta, ja matkustaa sinne varusteissa joita reitti tarvitsee.'
+      stepsTitle: Mitä se tekee
+      step1: Valitse aktiviteetti tai resepti, ja paina "Pue ja aloita" sen 
+        aloitusvaihtoehtojen alta.
+      step2: Se valitsee varusteet yltäsi, repustasi ja pankistasi valitsemaasi 
+        optimointia silmälläpitäen.
+      step3: Kun jokin esine löytyy vain pankista, se matkaa lähimpään pankkiin 
+        ensin, ja nostaa sen.
+      step4: Se matkaa paikan päälle, ottaa varusteet käyttöön ja aloittaa. Näet
+        kunkin vaiheen jonossa.
+      focusTitle: Optimoinnit
+      focusText: '"Tasapainotettu" sopii useimpiin aktiviteetteihin. Muut yrittävät
+        keskittyä yksittäisiin asioihin siinä määrin kuin tarvikkeesi sallivat, kuten
+        nopeampiin toimintoihin, lisäpalkkioihin tai -kokemukseen. Tiivistelmä näyttää,
+        miten uudet varusteet vaikuttavat.'
+      bankTitle: Pankki
+      bankText: '"Käy pankissa" nostaa ensin varusteet ja esineet, joita suunnitelma
+        tarvitsee. Voit myös jättää muun repuntäytteesi sinne vapauttaaksesi tilaa.
+        Jos touhuat pankin luona, esineet nousevat sieltä suoraan.'
+      wayTitle: Varusteet reitille
+      wayText: Joillakin reiteillä tarvitaan tietynlaista varustusta, kuten 
+        valonlähteitä pimeään tai sukellusvälineitä veden alle. "Pue ja aloita" 
+        pukee tarvittavat matkatarvikkeet repustasi tai pankista, ja vaihtaa 
+        takaisin parhaisiin varusteisiin saapuessasi. Jos valitset "Varusteet 
+        nopeampaan matkantekoon", puetaan ylle myös varusteet, jotka vähentävät 
+        matkan vaatimia askelia.
+      travelTitle: Matkustaminen
+      travelText: Maailmankartan matkustamisnappi avaa saman valikon matkalle. 
+        Paina "Matkusta" lähteäksesi nykyvarusteissasi, tai ota yllesi reitin 
+        vaatimat varusteet.
+      modesTitle: Yksinkertainen ja Edistynyt
+      modesText: Yksinkertaisessa näkymässä on optimointi, yhden rivin 
+        tiivistelmä ja nappi. Edistynyt näkymä näyttää kaikki vaihteohdot, kuten
+        aktiviteetin lopetusperusteen, pankin, ja lisäsäännöt varusteiden 
+        valintaan. Valintasi muistetaan.
+    niches:
+      fasterWalk:
+        name: Varusteet nopeampaan matkantekoon
+    help:
+      focus: Miten varusteesi optimoidaan. "Tasapainotettu" sopii suurimpaan 
+        osaan aktiviteeteista, muut keskittyvät omistamiesi varusteiden 
+        puitteissa yksittäisiin tavoitteisiin.
+      additionalOptions: Erikoissäännöt varusteiden valintaan. Useimmat pelaajat
+        eivät tarvitse näitä.
+      visitBank: Pysähtyy pankissa matkalla nostaakseen varusteita ja 
+        suunnitelman tarvitsemia esineitä.
+    plan:
+      legSteps: +{steps} askelta
+      through: '{count} välietapin kautta'
+      inGearNow: Varusteissa, jotka sinulla on nyt ylläsi
+      inNewGear: Uusissa varusteissasi
+      travelGear: Yllä matkatessa
+      swapHere: Matkustusvarusteet vaihtuvat tässä
+      wayGearOff: Pue varusteet aktiviteettia varten
+      arrivalSwap: pahaat varusteesi vaihtuvat ylle
+      routeStart: Aloitat täältä
+      routeBank: Pankki
+      routeEnd: Reitin loppu
+      routeEndWalk: Minne olet menossa
+      visit: Pankkivierailu
+      visitRow: Vieraile pankissa
+      bankAt: Pankki (<object id="{location}"/>)
+      intoBank: Pankkiin
+      outOfBank: Pankista
+      nothing: Ei mitään
+      bagAfter: Reppusi jälkeen
+      estimate: Arvio
+      stepsAverage: askelta keskimäärin
+      stops: Välietappeja matkalla
+      ends:
+        crafts: Valmistetaan
+        actions: Toimintoja
+        steps: Toimintoja näillä askelilla
+        consumables: Toimintoja kunnes eväs loppuu
+        bagFull: Toimintoja kunnes reppu on täynnä
+        inputs: Toimintoja kunnes syötteet loppuvat
+      xpAtLeast: '{skill}kokemusta, vähintään'
+      level: '{skill}taso'
+    outcome:
+      items: Esineitä tehdään
+      qualities: Laatutodennäköisyydet
+      steps: Askelta
+      xp: KP
+    problems:
+      unknown: Varusteiden laskeminen ei onnistunut.
+      targetGone: Tätä ei voi enää tehdä.
+      requirementsNotMet: Et täytä tämän vaatimuksia.
+      targetUnreachable: Et voi matkustaa tänne paikasta, jossa olet.
+      missingGear: Sinulla ei ole tämän vaatimia varusteita.
+      missingInputs: Sinulla ei ole tämän käyttämiä syötteitä.
+      missingMaterials: Sinulla ei ole tähän tarvittavia materiaaleja.
+      noBankReachable: Tarvittavat asiat ovat pankissasi, eikä täältä pääse 
+        pankkiin.
+      bagFull: Repussasi ei ole tilaa materiaaleille.
+      gearSetCantDo: Tämä varustesetti ei pysty tähän.
+    findGoals:
+      chests:
+        name: Arkkujen löytäminen
+        desc: Löydä enemmän arkkuja
+      gems:
+        name: Jalokivien löytäminen
+        desc: Löydä enemmän jalokiviä
+      birdNests:
+        name: Linnunpesien löytäminen
+        desc: Löydä enemmän linnunpesiä
+      collectibles:
+        name: Keräilyesineiden löytäminen
+        desc: Löydä sinulta puuttuvat keräilyesineet nopeammin.
+    goals:
+      balanced:
+        name: Tasapainotettu
+        desc: Tavoittelee ensin täyttä työtehokkuutta, sitten vähän sitä sun 
+          tätä. Valitse tämä, jos et ole varma.
+      fasterActions:
+        name: Nopeammat toiminnot
+        desc: Toiminnot valmistuvat pienemmällä askelmäärällä.
+      moreLoot:
+        name: Enemmän saalista
+        desc: Maksimoi saaliin määrä suhteessa askeliin.
+        craftName: Enemmän esineitä
+        craftDesc: Maksimoi valmistettujen esineiden määrä suhteessa askeliin.
+      moreXp:
+        name: Enemmän kokemusta
+        desc: Nouse tasoja ylöspäin nopeammin.
+      fineMaterials:
+        name: Oivat materiaalit
+        desc: Löydä enemmän oivia materiaaleja.
+      finds:
+        name: Löydöt
+        desc: Löydä enemmän arkkuja, jalokiviä, linnunpesiä ja keräilyesineitä.
+      betterQuality:
+        name: Parempi laatu
+        desc: Valmista korkeamman laadun esineitä.
+      saveMaterials:
+        name: Säästä materiaaleja
+        desc: Käytä vähemmän materiaaleja.
+    metrics:
+      stepsPerAction: Askelia toimintoa kohden
+      workEfficiency: Työtehokkuus
+      doubleAction: Tuplatoiminnot
+      doubleRewards: Tuplapalkkiot
+      xpPerStep: Kokemus per askel
+      fineChance: Oivien todennäköisyys
+      findsPerThousandSteps: Löytöjä 1.000 askelta kohti
+      short:
+        stepsPerAction: per toiminto
+        xpPerStep: per askel
+      findsPer:
+        chests: Arkkuja 1.000 askelta kohti
+        gems: Jalokiviä 1.000 askelta kohti
+        birdNests: Linnunpesiä 1.000 askelta kohti
+        collectibles: Löydä keräilyesineitä
+      findsPerAction: Löytöjä toimintoa kohti
+      rewardsPer100Steps: Palkkio 100 askelta kohti
+      perAction:
+        chests: Arkkuja per toiminto
+        gems: Jalokiviä per toiminto
+        birdNests: Linnunpesiä per toiminto
+        collectibles: Keräilyesineitä per toiminto
+      expectedQuality: Keskimääräinen laatu
+      noMaterialsConsumed: Materiaaleja ei kuluteta
+  wrapped:
+    bubble: '{year} paketissa'
+    savedToDownloads: Tallennettu ladattuihin tiedostoihin
+    pictureFailed: Kuvaa ei voitu luoda. Yritä uudelleen.
+    introLead: Vuosi {year} WalkScapessa, yksi askeleesi kerrallaan
+    introTitle: Katsotaanpa mitä tuli tehtyä, {name}.
+    introHint: Napauta aloittaaksesi
+    stepsLead: Tänä vuonna otit
+    stepsCaption: askelta
+    km: ≈ {km} km
+    mi: ≈ {mi} mi
+    busiestLine: '{month} oli vauhdikkain kuukautesi.'
+    bestDayLead: Isoin päiväsi tänä vuonna
+    bestDayCaption: askelta yhdessä päivässä
+    bestDayLine: '{day}. Saappaasi puhuvat siitä vieläkin.'
+    skillLead: 'Taito johon toistuvasti palasit:'
+    xp: +{xp} KP
+    skillXp: '{skill} {xp}'
+    mostDoneLead: Ja yhtä aktiviteettia teit enemmän kuin kukaan muu
+    timesCaption: toistoa
+    recipeLead: Lempireseptisi oli
+    crafted: Valmistettu {count} kertaa
+    placesLead: Karttasi kasvoi tänä vuonna
+    placesCaption: uusia paikkoja löydetty
+    routeLead: Eniten matkaamasi reitti
+    routeSteps: '{steps} askelta kuljettu sen varrella'
+    findsLead: Aarteita suorastaan satoi niskaasi, missä kuljitkin
+    chestsCaption: arkkua avattu
+    rarestFind: Harvinaisin löytösi
+    milestonesLead: Muutama tähtihetki vuodeltasi
+    walkerLead: Kaiken kaikkiaan, kävelijätyyppisi on…
+    landmarksLead: Askeleet tosiaan tuppaavat kertymään
+    landmarksCaption: Se on jokseenkin yhtä pitkä matka kuin
+    marathonTimes: '{times} maratonia'
+    marathonPart: '{percent}% maratonista'
+    finlandTimes: '{times}× Suomen pituus'
+    finlandPart: '{percent}% Suomen pituudesta'
+    usaTimes: '{times}× Pohjois-Amerikan poikki'
+    usaPart: '{percent}% matkasta Pohjois-Amerikan poikki'
+    greatWallTimes: '{times}× Kiinan muurin pituus'
+    greatWallPart: '{percent}% Kiinan muurin pituudesta'
+    earthTimes: '{times}× maapallon ympäri 365 päivässä'
+    earthPart: '{percent}% matkasta maapallon ympäri 365 päivässä'
+    moonTimes: '{times}× Maasta Kuuhun'
+    moonPart: '{percent}% matkasta täältä Kuuhun'
+    marathonOnce: Kokonainen maratoni
+    finlandOnce: Suomen pituus
+    usaOnce: Matka Pohjois-Amerikan poikki
+    greatWallOnce: Koko Kiinan muurin pituus
+    earthOnce: Maailman ympärysmitta
+    moonOnce: Koko matka Maasta Kuuhun
+    quizLead: Seuraavaksi pikainen tietovisa
+    quizQuestion: Mitä taitoa olet harjoittanut eniten?
+    quizRight: Aivan oikein! {skill} on ollut lähinnä sydäntäsi koko ajan.
+    quizWrong: Ei ihan. {skill} hiipi huipulle kuin varkain.
+    trailLead: Vuotesi kartalla
+    trailCaption: Uusia paikkoja, löytämisjärjestyksessä
+    trailMore: +{count} lisää
+    wanderer: Vaeltaja
+    wandererLine: Ei vietä kovin kauan yhdessä paikassa. Koko kartta on kotisi.
+    gatherer: Korpikuiskaaja
+    gathererLine: Jos se kasvaa jossain, olet poiminut sen. Todennäköisesti 
+      kahdesti.
+    artisan: Artesaani
+    artisanLine: Onnellisimmillaan työpajassaan valmistusmateriaaliläjän 
+      vieressä.
+    adventurer: Suuri seikkailija
+    adventurerLine: Jossain on aina yksi arkku lisää, ja sinähän löydät sen.
+    collector: Kuraattori
+    collectorLine: Yksi kaikkea, kiitos. Ehkä kaksi, jos ne ovat kiiltäviä.
+    marathoner: Maratoonari
+    marathonerLine: Saappaasi ovat kulkeneet pidemmän matkaa kuin monet rattaat.
+    merchant: Kaupparatsu
+    merchantLine: Tiedät kaiken hinnan, ja kauppiaat tietävät nimesi.
+    beastTamer: Laumanjohtaja
+    beastTamerLine: Ei koskaan kulje yksin. Mukana on aina vähintäänkin yksi 
+      lemmikki.
+    hardWorker: Työmyyrä
+    hardWorkerLine: Onko taululla tehtävä? Homma hoidossa.
+    summaryLead: Tässä oli vuosi {year} sinun osaltasi
+    summaryOutro: Jatka kävelyä ja muista nesteytys myös ensi vuonna {next}.
+    steps: Askeleet
+    bestDay: Paras päivä
+    newPlaces: Uudet paikat
+    chests: Arkkuja
+    bestDayOn: Paras päivä, {day}
+    dailyAverage: Päiväkeskiarvo
+    explored: Tutkittu
+    percent: '{n}%'
+    titles: Tittelit
+    collectibles: Keräilyesineet
+    pickAchievement: Saavutus
+    pickTitle: Titteli
+    pickCollectible: Keräilyesine
+    next: Seuraava
+    progress: Vuotesi
+    thousands: .
+    decimal: ','
+    thousandShort: '{n}K'
+    millionShort: '{n}M'
