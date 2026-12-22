@@ -84,6 +84,7 @@ maps:
       'toggleAgilityXp': Seyahat ederken Çeviklik TP'si kazanmayı devre dışı 
         bırak
       "showConnectionIndicator": Bağlantı kalitesi göstergesini göster
+      "haptics": Dokunsal geri bildirim
     languages:
       'pt': Portekizce
       'de': Almanca
@@ -168,6 +169,9 @@ maps:
       'hourly': Saatlik adım
       'daily': Günlük adım
       'monthly': Aylık adım
+    stepGraph:
+      average: Ortalama {steps}
+      best: En iyi {steps}
   cooldown:
     time:
       'hours': '{hours}<c>sa</c>'
@@ -738,6 +742,7 @@ singulars:
       stepsToNextLevel: 'Seviye atlamaya kalan adım: <c>{steps}</c>'
       savePicture: Resmi kaydet
       savePictureDialogTitle: Karakter Resmini Kaydet
+      levelUpChip: Karakter {level}
   characterCreation:
     info:
       rememberSwipe: Karakter oluşturma sırasında önceki seçimlerini değiştirmek
@@ -768,12 +773,35 @@ singulars:
       requiresService: Hizmet gerekli.
       allSkills: Tüm beceriler
       specialRecipes: Özel tarifler
+      otherFolder: Diğer
+      filters: Filtreler
+      resetFilters: Sıfırla
+      showCraftable: Üretilebilir
+      sortName: İsim
+      or: veya
+      max: Azami
+      heldCount: ×{count}
+      addToQueue: Sıra
+      materialsNeeded: Gerekli malzemeler
+      materialDetails: Detayları görüntüle
     errors:
       notSameQuality: Malzemelerin tamamı ya iyi ya normal olmalı
       noService: Hizmet gereksinimi karşılanmıyor
       noMaterials: Üretim malzemeleri eksik
       skillRequirementsNotMet: Beceri gereksinimleri karşılanmıyor
       recipeNotUnlocked: Bu tarif henüz açılmamış
+    menu:
+      results: Sonuçlar
+      bank: Banka
+      categories: Kategoriler
+      searchRecipes: Tariflerde ara
+      searchMaterials: Malzemelerde ara
+      level: '{level} svy'
+      searchResults: Arama sonuçları
+    goals:
+      qualityPick: Kalite
+      qualityOrBetter: '{quality}+'
+      amount: Seçili kalite
   gear:
     phrases:
       combatModifiers: Savaş nitelikleri
@@ -855,6 +883,7 @@ singulars:
       mail: Posta
       claimBlueprint: Şablonu al
       claimCosmeticDrop: Kozmetik eşyayı al
+      recipeLearned: Yeni tarif öğrenildi
   leaderboards:
     phrases:
       first: İlk
@@ -974,6 +1003,65 @@ singulars:
     isolates:
       mainIsolate: Ana Isolate
       workerIsolate: Çalışan Isolate
+    newMenu:
+      play: Oyna
+      emailOnly: E-posta
+      username: Kullanıcı adı
+      translatedPercent: '%{percent}'
+      access:
+        monthly: Aylık
+        yearly: Yıllık
+        supporterBenefits: Destekçi kazançları
+        waitlist:
+          title: Bekleme listesine katıl
+        benefits:
+          instantAccess: Hemen oyna
+      stepSource:
+        connected: Bağlandı
+        devices: Cihazlar
+      news:
+        name: Haberler
+        important: Önemli
+        read: Oku
+        months:
+          "1": Oca
+          "2": Şub
+          "3": Mar
+          "4": Nis
+          "5": May
+          "6": Haz
+          "7": Tem
+          "8": Ağu
+          "9": Eyl
+          "10": Eki
+          "11": Kas
+          "12": Ara
+        older: Daha eski haberler
+        readMore: Daha fazla oku
+        date: '{day} {month} {year}'
+      downloadSpeed: '{speed}/s'
+      loadingCharacter: '{name} yükleniyor...'
+      steps: '{steps} adım'
+      deleteCharacter: "{name}'i sil"
+      readTerms: Oku
+      createAccount: Hesap oluştur
+      tryAgain: Tekrar dene
+      managePurchases: Abonelikleri yönet
+      deleteAccount: Hesabı sil
+      downloadStatus:
+        finishing: Tamamlanıyor…
+      noAccount: Henüz bir hesabın yok mu?
+      forgotPassword: Parolanı mı unuttun?
+      verifyTitle: E-postanı kontrol et
+      resend: Tekrar gönder
+      resetTitle: Parolanı sıfırla
+      applyForBeta: Bekleme listesine katıl
+      redeemCode: Bir kod kullan
+      deleteAccountTitle: Hesabın silinsin mi?
+      languageApplying: '{language} hazırlanıyor...'
+      languageDownloaded: Bu cihazda
+      downloadSize: '{done} / {total}'
+      downloadJoin: '{first} · {second}'
   permissions:
     phrases:
       pedometerPermission: Adım sayacı izni
@@ -1516,7 +1604,7 @@ singulars:
       fromServices: Hizmet bonusu
       fromCollectibles: Koleksiyonluklar
       fromConsumables: Tüketimlikler
-      changeActivity: Faaliyeti değiştir
+      changeActivity: Değiştir
       abilities: Yetenekler
       baseEfficiency: Esas verim
       fromOverencumbered: Envanter dolup taşmış
@@ -1673,6 +1761,8 @@ singulars:
       useAll: Tümünü kullan
       useAllInfo: Taşıdığın bütün <object id="{keyword}"/> topluca kullanılır.
       useAllCompleted: Daha becerikli hissediyorsun.
+      effectLeft: 'Kalan etki:'
+      pausedEffects: Durdurulmuş etkiler
   faction:
     phrases:
       openFaction: Diyara bak
@@ -1843,6 +1933,8 @@ singulars:
       cancelSummonPet:
         desc: Bu eylem için bir evcilini çağırmaktan vazgeçer.
         text: Evcilini çağırmaktan vazgeç
+      cancelDeposit:
+        text: Yatırmayı iptal et
     suggestions:
       activity:
         onceInventoryIsFull: Envanterin dolunca bir şey yapmak ister misin?
@@ -2212,6 +2304,14 @@ singulars:
       reconnecting: Sunucuya yeniden bağlanılıyor…
       offline: Sunucuya bağlanılamadı.
       turnOff: Bağlantı kalitesi göstergesini ayarlardan kapatabilirsin.
+    short:
+      unknown: Kontrol ediliyor
+      good: İyi
+      degraded: Yavaş
+      reconnecting: Yeniden bağlanılıyor
+      offline: Çevrim dışı
+      poor: Çok yavaş
+    latency: '{ms} ms'
   titles:
     tiers:
       walker: Yürüyen
@@ -2364,3 +2464,79 @@ singulars:
     neededTitle: Güncelleme gerekli
     neededText: Bu güncelleme (<c>{size}</c>) oyunu oynamak için gerekli. Devam 
       etmek için indir.
+  markdown:
+    callouts:
+      important: Önemli
+      warning: Uyarı
+      caution: Dikkat
+  autoGear:
+    steps:
+      traveling: Hedef
+      extras: Hazırlık
+      next: Sonraki
+      consumable: Tüketimlik
+      pet: Evcil
+      changes: Değişiklikler
+      petOut: Zaten çağırılmış
+      xp: '{skill} TP'
+      choosePet: Bir evcil seç
+    phrases:
+      advanced: Gelişmiş
+      goal: Hedef
+      bank: Banka
+      attributes: Nitelikler
+      items: Eşyalar
+      craftAmount: Üretimler
+      emptySlot: Boş
+      additionalOptions: Ek seçenekler
+      retry: Tekrar dene
+      depositInventory: Envanteri yatır
+      inventorySize: Envanter boyutu
+      otherSources: Diğer kaynaklar
+      equipAndStart: Kuşanıp başla
+      equipAndTravel: Kuşanıp seyahat et
+      depositGear: Teçhizat ve aletler
+    helpPage:
+      travelTitle: Seyahat
+      bankTitle: Banka
+      modesTitle: Basit ve Gelişmiş
+    goal:
+      short:
+        actions: Eylemler
+        steps: Adımlar
+        bagFull: Envanter dolana kadar
+      consumable:
+        title: Tüketimlik
+      actionsAbout: ~{actions} eylem
+    plan:
+      route: Rota
+      ends:
+        actions: Eylemler
+      steps: '{steps} adım'
+      savedSteps: -{steps} adım
+      legSteps: +{steps} adım
+      routeBank: Banka
+      level: '{skill} seviyesi'
+    outcome:
+      steps: Adımlar
+      xp: TP
+    goals:
+      balanced:
+        name: Dengeli
+    metrics:
+      workEfficiency: Verim
+      doubleAction: Çifte eylem
+      doubleRewards: Çifte ödül
+      expectedQuality: Ortalama kalite
+  wrapped:
+    collectibles: Koleksiyonluklar
+    pickAchievement: Başarım
+    pickTitle: Ünvan
+    pickCollectible: Koleksiyonluk
+    next: Sonraki
+    thousands: .
+    decimal: ','
+    thousandShort: '{n}B'
+    millionShort: '{n}M'
+    xp: +{xp} TP
+    skillXp: '{skill} {xp}'
