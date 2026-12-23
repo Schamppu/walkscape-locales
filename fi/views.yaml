@@ -1074,8 +1074,8 @@ singulars:
       requirementsNotMet: Vaatimuksia on täyttämättä
       noActivitiesInLocation: Kohteessa <object id="{location}"/> ei ole 
         aktiviteetteja.
-      locationIsUnknown: Sijainti on tuntematon. Kun olet käynyt tässä paikassa,
-        voit nähdä siellä saatavilla olevat aktiviteetit.
+      locationIsUnknown: Et ole käynyt tässä paikassa vielä. Vieraile paikassa 
+        nähdäksesi sen aktiviteetit.
       savedStepsUsed: Säästettyjä askeleita käytetty
       inputs: Syötteet
       workEfficiency: Työtehokkuus
@@ -1126,13 +1126,11 @@ singulars:
       inputInBankNamed: '{name} on pankissa'
     info:
       consumablesUsage: Voit valita <c>ruoan</c> käytettäväksi aktiviteettiin.
-      savedSteps: Jos keräät askelia kun sinulla ei ole mitään tehtävää 
-        käynnissä, askeleesi eivät mene hukkaan vaan ne säästetään. Kun valitset
-        hahmollesi taas aktiviteetin tehtäväksi, kaikki askeleesi lasketaan 
-        kaksinkertaisina kunnes säästetyt askeleet on kulutettu loppuun.
-      noActivity: Et ole valinnut mitään aktiviteettia. <hl>Valitse jokin alla 
-        olevista</hl>, tai pyyhkäise vasemmalle nähdäksesi kaiken mitä voit 
-        tehdä tässä paikassa.
+      savedSteps: Jos kävelet ilman valittua aktiviteettia, askelesi säästetään.
+        Kun aktiviteetti on valittuna, askelesi tuplautuvat kunnes säästetyt 
+        askeleet kuluvat loppuun.
+      noActivity: <hl>Valitse aktiviteetti alta</hl>, tai pyyhkäise vasemmalle 
+        nähdäksesi kaikki mahdolliset.
     rewards:
       experience: <bp /><c>{xp} </c><object id="{skill}"/>kokemusta
       collectibles:
@@ -1547,8 +1545,7 @@ singulars:
       changeRouteWarning: Reitin vaihtaminen peruuttaa nykyisen matkasi ja 
         palauttaa sinut aikaisempaan paikkaan. Oletko varma?
       youAreInspectingFromMap: <c>Tutkit tätä kohdetta maailmankartalta</c> 
-        käsin. Jotta voit tehdä jotain täällä oikeasti, avaa kohde 
-        Sijainti-näkymästä ollessasi siellä.
+        käsin. Voit käyttää kauppaa kun olet läsnä.
     options:
       hideAll: Piilota kaikki
       regions: Näytä alueet
@@ -3087,6 +3084,11 @@ singulars:
     niches:
       fasterWalk:
         name: Varusteet nopeampaan matkantekoon
+        desc: Pukee myös varusteet jotka vähentävät matkustukseen kuluvia 
+          askelia, eikä tyydy reitin minimivaatimuksiin. Tällöin mukanasi on 
+          enemmän kannettavaa, ja varusteet vaihdetaan perillä. Ruoka, jolla voi
+          välttää sukellusvälineet, otetaan mukaan jos sinulla on sitä 
+          reippaasti.
       keepBagSpace:
         name: Säilytä repun tila
         desc: Älä päästä reppua nykyistä pienemmäksi, ja salli sen kasvattaminen
@@ -3096,6 +3098,9 @@ singulars:
         desc: Pitää varusteet, jotka ovat nyt ylläsi, ellei vaihto auta yli 5%.
       pickConsumable:
         name: Valitse hyödyke
+        desc: Käyttää hyödykettä, joka tukee optimointitavoitettasi parhaiten, 
+          niin paljon kuin mitä projekti vaatii. Napauta riviä sen alapuolella 
+          valitaksesi hyödykkeen itse.
       unmet:
         keepBagSpace: Varusteesi eivät voi pitää reppuasi näin suurena, joten 
           tämä suunnitelmakaan ei.
@@ -3107,6 +3112,21 @@ singulars:
         eivät tarvitse näitä.
       visitBank: Pysähtyy pankissa matkalla nostaakseen varusteita ja 
         suunnitelman tarvitsemia esineitä.
+      depositInventory: Jättää reppusi esineet pankkiin tehdäkseen tilaa. 
+        Aktiviteetin käyttämät ja lukitut esineet, varusteet ja työkalut pysyvät
+        kyydissäsi.
+      depositGear: Myös varusteet ja työkalut menevät pankkiin, kuten ne mistä 
+        vaihdat pois. Asiat mitä aktiviteetin vaatimukset kaipaavat pysyvät 
+        mukanasi.
+      summary: Kuinka uudet varusteet muuttavat aktiviteetia. Sen ominaisuudet, 
+        askelia toimintoa kohti, kokemus askelta kohti, ja esineet jotka 
+        muuttuivat.
+      goal: Kun aktiviteetti päättyy, ja hyödyke sen aikana käytettäväksi.
+      plan: Pue ja aloita laittaa kaikki projektin vaiheet järjestyksessä 
+        jonoon, vaiheen vaatimien askelten kera. Napauta vaihetta nähdäksesi 
+        lisää.
+      craftAmount: Montako valmistetaan. Materiaalit, joita ei ole repussasi, 
+        vedetään pankista.
     plan:
       legSteps: +{steps} askelta
       through: '{count} välietapin kautta'
