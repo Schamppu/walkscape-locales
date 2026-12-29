@@ -158,6 +158,11 @@ singulars:
     items: Items and crafting
     world: Game mechanics
     wiki: WalkPedia
+  # Under an article's buttons, what the player has to do with it now: it
+  # waits in the queue, or it is the place being travelled to.
+  now:
+    queued: "In your queue"
+    onTheWay: "You're on your way here"
   # A guide's buttons that name a page the game has no word for.
   guideActions:
     worldMap: World map
@@ -287,10 +292,6 @@ singulars:
     # {name} the piece's name.
     eachAction: "Each action: {chance} chance"
     eachActionHelp: "While you wear the {name}, each action has a {chance} chance to roll this table. The chances below are for one action."
-    # The same for one of several finds of a piece, each for its own skill.
-    # {skill} is the skill's icon and name; in the help, its name.
-    eachSkillAction: "Each {skill} action: {chance} chance"
-    eachSkillActionHelp: "While you wear the {name}, each {skill} action has a {chance} chance to roll this table. The chances below are for one {skill} action."
   # What a goal's next step asks for, by the goal's id. {step} is the step
   # itself: a number, a quality, a tier.
   goalNext:
@@ -370,6 +371,11 @@ singulars:
     sortGame: "Default"
     totalLevel: "Total level"
     sortDistance: "Distance"
+    # Order a list by the player's own numbers: how often it was done, the
+    # steps walked, the XP it gave. Short: it stands in a narrow dropdown.
+    sortActions: "Actions"
+    sortSteps: "Steps"
+    sortXp: "XP"
     # Order a mixed list by type: items, activities, recipes together.
     sortKind: "Type"
     unknown: "Not found yet"
@@ -400,7 +406,6 @@ singulars:
     seeMore: "See more"
     seeLess: "See less"
     seeAll: "See all"
-    openRealm: "Realm"
     back: "Back"
     close: "Close"
     items: "Items"
