@@ -300,6 +300,9 @@ singulars:
       optionsOn: "{count} more options on"
       itemsChange: "{count} items change"
       bankNeeded: What this needs is in the bank, so a bank visit comes first.
+      # {item} is complete markup (its tag and the item as a link).
+      foodStaysBanked: "Turn on to take {item} ×{count} with you."
+      foodFromBank: "{item} ×{count} comes from the bank."
       bankLocked: Can't start without a bank visit
       useBankHint: Takes gear, food and materials from the bank, and stores what you make
       gearForTheWay: The way there asks for other gear. It is put on for travelling and swapped back when you arrive.
@@ -335,7 +338,8 @@ singulars:
       replacesQueue: This replaces your queue.
       fromBank: From the bank
       craftAmount: Crafts
-      craftsLimitedByBag: Only <c>{count}</c> fit in your bag.
+      # {count} is how many crafts the bag carries the materials for: "Your bag has room for 63".
+      bagRoomFor: "Your bag has room for {count}"
       craftsLimitedByMaterials: You have materials for <c>{count}</c>.
       bagOverflow: Crafting this many may fill your bag past its space. You'd be overencumbered and slower until you make room.
       inventorySize: Inventory size
@@ -463,7 +467,7 @@ singulars:
       targetUnreachable: You can't travel there from where you are.
       missingGear: You don't have the gear this needs.
       missingInputs: You don't have what this uses.
-      missingMaterials: You don't have the materials.
+      missingMaterials: Not enough materials for one craft.
       noBankReachable: What you need is in the bank, and no bank can be reached from here.
       bagFull: Your bag has no room for the materials.
       gearSetCantDo: This gear set can't do this.
@@ -882,6 +886,8 @@ singulars:
       hiddenRequirements: You don't meet this recipe's requirements yet.
       level: Your level is too low for this recipe.
       station: No station for this recipe is in reach.
+      # Gear the player has would open the station where they stand.
+      stationGear: The station here needs gear you aren't wearing.
       materials: Not enough materials, even with the bank and crafting.
       materialsHeld: Not enough materials.
       fine: Not enough Fine materials for one craft.
@@ -1438,6 +1444,9 @@ singulars:
       depositComplete: Items deposited to your bank
       depositedAll: Deposited all items
       applyComplete: Bank transactions applied
+      applyExceptInUse: Everything moved except items in use
+      inUseByCrafting: In use by your crafting
+      applyIncomplete: Not everything could be moved
       depositAvailable: "{count} in inventory"
       depositStaged: "{count} staged"
       depositNotAtBank: You cannot deposit items while not at a bank
@@ -2284,6 +2293,14 @@ plurals:
         few: "Bank needed for <c>{}</c> materials"
         many: "Bank needed for <c>{}</c> materials"
         other: "Bank needed for <c>{}</c> materials"
+      # {count} is how many crafts a material you can choose covers: "45 crafts".
+      craftsCovered:
+        zero: "{count} crafts"
+        one: "{count} craft"
+        two: "{count} crafts"
+        few: "{count} crafts"
+        many: "{count} crafts"
+        other: "{count} crafts"
     menu:
       recipesWord:
         zero: recipes
@@ -2398,6 +2415,13 @@ plurals:
         few: "-"
         many: "-"
         other: Steps remaining in total
+      stepsToFinishQueue:
+        zero: "-"
+        one: Step to finish queue
+        two: Steps to finish queue
+        few: "-"
+        many: "-"
+        other: Steps to finish queue
       actionsToLevelUp:
         zero: "-"
         one: Action to level up
