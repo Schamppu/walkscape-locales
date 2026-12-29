@@ -317,6 +317,13 @@ plurals:
         few: '-'
         many: '-'
         other: Työtehokkuus
+      stepsToFinishQueue:
+        zero: '-'
+        one: Askel jonon valmistumiseen
+        two: Askelta jonon valmistumiseen
+        few: '-'
+        many: '-'
+        other: Askelta jonon valmistumiseen
   achievements:
     phrases:
       achievementPoint:
@@ -384,6 +391,13 @@ plurals:
         few: Pankki tarvitaan <c>{}</c> materiaalille
         many: Pankki tarvitaan <c>{}</c> materiaalille
         other: Pankki tarvitaan <c>{}</c> materiaalille
+      craftsCovered:
+        zero: '{count} valmistuskertaa'
+        one: '{count} valmistuskerta'
+        two: '{count} valmistuskertaa'
+        few: '{count} valmistuskertaa'
+        many: '{count} valmistuskertaa'
+        other: '{count} valmistuskertaa'
     menu:
       recipesWord:
         zero: reseptiä
@@ -579,6 +593,8 @@ singulars:
         yhdistelmällä.
       materialsHeld: Materiaalit eivät riitä.
       fine: Oivat materiaalit eivät riitä yhteenkään esineeseen.
+      stationGear: Täällä oleva palvelu vaatii varusteita, joita sinulla ei ole 
+        ylläsi.
     queueProblems:
       materialsHeld: Jonossa oleva valmistusprojekti kuluttaa näitä 
         materiaaleja.
@@ -874,6 +890,7 @@ singulars:
       ready: Valmis
       dismiss: Ohita
       withdrawAllTitle: Nosta {count} työtehtävää varten?
+      enoughForJobs: Riittää {count} / {total} työtehtävään
     dialogs:
       abandonJob:
         title: Hylkää työtehtävä
@@ -2229,6 +2246,9 @@ singulars:
       rememberLeaveAndSave: Tallenna aina kysymättä erikseen
       rememberLeaveAndTransfer: Siirrä aina kysymättä erikseen
       filterHighestQuality: Vain korkein laatutaso
+      applyExceptInUse: Kaikki siirretty, poislukien käytössä olevat esineet
+      inUseByCrafting: Käytössä valmistusprosessissa
+      applyIncomplete: Kaikkea ei voitu siirtää
   leaderboards:
     phrases:
       show: Näytä
@@ -3042,6 +3062,9 @@ singulars:
       bankLocked: Ei voi aloittaa ennen pankkikäyntiä
       useBankHint: Nostaa varusteet, ruokaa ja materiaaleja pankista, ja 
         tallettaa tehdyt esineet
+      foodStaysBanked: Valitse ottaaksesi mukaan {item} ×{count}.
+      foodFromBank: '{item} ×{count} nostetaan pankista.'
+      bagRoomFor: Reppuusi mahtuu {count}
     helpPage:
       title: Miten "Pue ja aloita" toimii
       intro: '"Pue ja aloita" valitsee parhaat omistamasi varusteet aktiviteettiin
@@ -3180,7 +3203,8 @@ singulars:
       targetUnreachable: Et voi matkustaa tänne paikasta, jossa olet.
       missingGear: Sinulla ei ole tämän vaatimia varusteita.
       missingInputs: Sinulla ei ole tämän käyttämiä syötteitä.
-      missingMaterials: Sinulla ei ole tähän tarvittavia materiaaleja.
+      missingMaterials: Sinulla ei ole tarvittavia materiaaleja edes yhteen 
+        valmistuskertaan.
       noBankReachable: Tarvittavat asiat ovat pankissasi, eikä täältä pääse 
         pankkiin.
       bagFull: Repussasi ei ole tilaa materiaaleille.
