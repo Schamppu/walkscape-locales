@@ -36,26 +36,25 @@ singulars:
     stepsNotCountedRealTime:
       title: Askelia ei lasketa reaaliajassa
       textIOS: Kun käytät askeleiden lähteenä muuta kuin <icon i="Phone small" 
-        /><c>puhelinta</c>, askeleitasi ei lasketa reaaliajassa. Riippuen 
-        älyrannekkeestasi voit joutua synkronoimaan askeleesi toisesta 
-        applikaatiosta tai avaamaan <c>Apple Healthin</c>. Tämä ilmoitus katoaa 
-        kun olet synkronoinut vähintään <c>5000</c> askeleesta 
-        älyrannekkeestasi. Voit vaihtaa askeleiden lähteen <icon i="Phone small"
-        /><c>puhelimeen</c> pelin <c>Asetuksista</c>.
+        /><c>puhelinta</c>, askeleitasi ei lasketa reaaliajassa. Avaa <c>Apple 
+        Health</c> tai laitteesi sovellus lähettääksesi askeleet. Tämä ilmoitus 
+        katoaa kun olet synkronoinut vähintään <c>5000</c> askeletta, tai 
+        vaihdat lähteeksi <icon i="Phone small" /><c>puhelimen</c> pelin 
+        <c>Asetuksista</c>.
       textAndroid: Jos käytät muuta kuin <icon i="Phone small" /> 
         <c>Puhelinta</c> askelten lähteenä, askeleitasi ei lasketa reaaliajassa.
         Mittauslaitteestasi riippuen voit joutua tuomaan askeleesi käsin 
-        <c>toisesta sovelluksesta</c> saadaksesi ne näkyviin pelissä. Tämä 
-        viesti katoaa, kun olet saanut onnistuneesti tuotua vähintään 
-        <c>5000</c> askelta laitteeltasi. Voit muuttaa <icon i="Phone small" 
-        /><c>Puhelimen</c> askellähteeksesi <c>Asetuksista</c>.
+        <c>toisesta sovelluksesta</c> . Tämä viesti katoaa, kun olet saanut 
+        onnistuneesti tuotua vähintään <c>5000</c> askelta laitteeltasi tai 
+        vaihdat askellähteeksi <icon i="Phone small" /><c>Puhelimen</c> pelin 
+        <c>Asetuksista</c>.
       textSamsungHealth: Jos käytät muuta kuin <icon i="Phone small" /> 
         <c>Puhelinta</c> askelten lähteenä, askeleitasi ei lasketa reaaliajassa.
         Voit joutua avaamaan <c>Samsung Health</c> -sovelluksesi tuodaksesi 
-        askeleesi Walkscapen aataville, ja askeleet voivat tallentua viiveellä. 
-        Tämä viesti katoaa, kun olet saanut onnistuneesti tuotua vähintään 
-        <c>5000</c> askelta mittalaitteeltasi. Voit muuttaa <icon i="Phone 
-        small" /><c>Puhelimen</c> askellähteeksesi <c>Asetuksista</c>.
+        askeleesi Walkscapen saataville. Tämä viesti katoaa, kun olet saanut 
+        onnistuneesti tuotua vähintään <c>5000</c> askelta mittalaitteeltasi, 
+        tai kun vaihdat askellähteeksesi <icon i="Phone small" 
+        /><c>Puhelimen</c> pelin <c>Asetuksista</c>.
   popups:
     achievementUnlocked:
       achievementUnlocked: '{achievement} saavutus avattu'
@@ -144,9 +143,9 @@ singulars:
       noInternetConnection:
         title: WalkScapen palvelimeen ei saatu yhteyttä
         text: Yhteyden muodostus pelin palvelimeen epäonnistui. Tämä voi 
-          tarkoittaa ettei sinulla ole toimivaa internet-yhteyttä, palvelin on 
-          rikki, tai että palomuuri esti yhteytesi. Tarkista internet-yhteytesi 
-          ja yritä uudelleen.
+          tarkoittaa ettei sinulla ole toimivaa internet-yhteyttä, tai että 
+          palomuuri esti yhteytesi. Tarkista internet-yhteytesi ja yritä 
+          uudelleen.
       serverOffline:
         title: WalkScape-palvelin on offline-tilassa
         text: Pelipalvelin on tällä hetkellä offline-tilassa. Tämä saattaa 
@@ -198,10 +197,10 @@ singulars:
           verkkohäiriöstä. Ole hyvä ja käynnistä peli yrittääksesi uudelleen.
       saveDesync:
         title: Tallennetut tiedot eivät täsmää palvelimen tietoihin
-        text: "Tämänhetkiset tiedot hahmostasi (viimeisin päivitys <c i=0>{clientLastUpdate}</c>)
-          eivät täsmää palvelimen tietoihin (viimeisin päivitys <c i=0>{serverLastUpdate}</c>).
+        text: "Hahmosi tällä laitteella (viimeisin päivitys <c i=0>{clientLastUpdate}</c>)
+          ei täsmää palvelimen versioon (viimeisin päivitys <c i=0>{serverLastUpdate}</c>).
           Käynnistä peli uudelleen korvataksesi paikallisesti tallennetut tiedot uusimmilla
-          tiedoilla palvelimelta. \nLähde: {reason}\n"
+          tiedoilla palvelimelta. \n({reason})"
       alreadyLoggedIn:
         title: Uusi laite havaittu
         text: "Tämä laite ei ole valittuna pääasialliseksi askeltesi lähteeksi.\n\
@@ -215,10 +214,9 @@ singulars:
           ota yhteyttä kehittäjiin Discord-palvelimella tai sähköpostitse.
       initializingGameFailed:
         title: Pelin käynnistys epäonnistui
-        text: Pelisovelluksen käynnistys epäonnistui. Ole hyvä ja ilmoita tästä 
-          ongelmasta pelin Discord-palvelimella kertoen virheestäsi ja mitä 
-          laitetta käytät pelaamiseen. Voit myös yrittää käynnistää pelin 
-          uudelleen.
+        text: Pelin käynnistys epäonnistui. Avaa peli uudelleen, tai kerro 
+          meille Discordissa, minkä virheen sait ja mitä laitetta käytät 
+          pelaamiseen.
       stepLoadingFailed:
         title: Askelten lataaminen epäonnistui
         text: Askelten lataaminen epäonnistui. Ole hyvä ja ilmoita tästä 
@@ -227,8 +225,8 @@ singulars:
           uudelleen.
       stepsNotLoadedDueToBan:
         title: Askelia ei ladattu, koska pelaamisesi on estetty
-        text: Askeliasi ei ladattu koska pelaamisesi WalkScapessa oli estetty. 
-          Tästä eteenpäin askelesi lasketaan tavalliseen tapaan.
+        text: Askeliasi ei ladattu siltä ajalta kun pelaamisesi WalkScapessa oli
+          estetty. Tästä eteenpäin askelesi lasketaan tavalliseen tapaan.
       stepLoadingInterruped:
         title: Askelten lataaminen keskeytyi
         text: Peli keskeytettiin tai siirrettiin taustalle askelia ladattaessa. 
@@ -239,10 +237,9 @@ singulars:
         text: Pelisovellus ei saanut noudettua palvelimen aikaa. Ole hyvä ja 
           tarkista internetyhteytesi toimivuus, ja yritä sitten uudelleen.
       gameAssetUpdateFailed:
-        text: Pelisovellus ei saanut ladattua aineistoa palvelimelta. Ole hyvä 
-          ja yritä käynnistää peli uudelleen ja tarkista, latautuvatko aineistot
-          uudella yrittämällä, Tarkista Discordista, onko ongelmasta annettu jo 
-          tiedote, jos pelin uudelleenkäynnistyskään ei auta.
+        text: Peli ei saanut ladattua tuoreita tiedostoja palvelimelta. Yritä 
+          käynnistää peli uudelleen. Jos sekään ei auta, tarkista Discordista, 
+          onko ongelmasta annettu jo tiedote.
         title: Pelin aineiston päivitys epäonnistui
       gameAssetsUpdated:
         text: Pelin aineistoon, esimerkiksi kuviin ja käännöksiin, on ladattu 
@@ -264,9 +261,7 @@ singulars:
       neverSyncedText: Askeleita ei ole koskaan synkronoitu.
     editCurrentRouteAndResetQueue:
       title: Muokataanko nykyistä reittiä ja tyhjennetäänkö jono?
-      text: Haluatko muokata tämänhetkistä matkustusreittiäsi valittuun 
-        kohteeseen ja poistaa kaikki sitä seuraavat aktiviteetit, jotka olet 
-        lisännyt jonoon?
+      text: Haluatko vaihtaa reittisi tänne ja tyhjentää loput jonostasi?
     doYouWantToClaimExperience:
       title: Oletko varma, että haluat ottaa vastaan kokemuspalkinnon?
       text: Sinulla on valittuna asetus "näytä varoitus ennen kokemuksen 
@@ -286,14 +281,12 @@ singulars:
       title: Valitse ja lataa kieli?
     toggleAgilityXp:
       title: Estetäänkö ketteryyskokemuksen kertyminen matkustamisesta?
-      text: Haluatko varmasti estää ketteryyskokemuksen kertymisen 
-        matkustamisesta? Voit poistaa eston myöhemmin asetuksista. Tämä asetus 
-        on tarkoitettu ihmisille, jotka luovat hyvin erikoistuneita hahmoja 
-        jotka yrittävät välttää ketteryyskokemuksen kertymisen.
+      text: Et saa ketteryyskokemusta matkustamisesta. Voit kääntää sen takaisin
+        päälle asetuksista.
     droppingHighValueItems:
       title: Pudotetaanko arvoesine?
       text: Olet <c>pudottamassa arvotavaraa mikä saattaa kaduttaa 
-        jälkeenpäin</c>! Oletko varma, että haluat pudottaa nämä?
+        jälkeenpäin</c>! Oletko varma?
     sellHighValueItems:
       title: Myydäänkö arvotavaraa?
       text: Aiot <c>myydä arvoesineitä, mikä voi kaduttaa jälkeenpäin</c>! 
@@ -330,8 +323,7 @@ singulars:
     game:
       importGearSetFailed:
         title: Varustesetin tuonti epäonnistui
-        text: Varustesetin tuonti epäonnistui. Varustesetti on joko virheellinen
-          tai korruptoitunut.
+        text: Varustesetin tuonti epäonnistui. Varustesetti saattaa olla rikki.
       importGearSetTooManyTools:
         title: Varustesetissä on liikaa työkaluja
         text: Varustesetissä on sallittua määrää enemmän työkaluja.

@@ -202,3 +202,460 @@ singulars:
         oikeassa maailmassa saavat sen toiminnot valmiiksi. Pääset alkuun näillä
         ensiaskelilla.
       stepsTitle: Ensiaskeleet
+      step1: Napauta punaisen karttamerkin takaa <action 
+        id="building/building-helpful_herbert's_hut-0ed43eaa-cf25-4452-b915-c07e4f4eac86">Avuliaan
+        Herbertin mökki - vieraile</action> ja paina nappia <hl>Ohjeistus</hl>. 
+        Hänellä on sinulle lahja, jolla pääset alkuun.
+      step2: Valitse aktiviteetti, jonka <location 
+        id="location-disenchanted_forest-bbaede29-74fb-4536-9c08-0693ffb0267d"/>
+        sallii, ja aloita käveleminen. Esimerkiksi <skill skill="woodcutting"/> 
+        vaatii kaatokirveen, jotta työ etenee alkuunkaan.
+      step3: Voit rakentaa minkä tahansa simppelin työkalun keräämistäsi 
+        materiaaleista, tai materiaaleista joita saat Herbertin mökistä. 
+        Simppelien työkalujen valmistaminen ei aadi <action 
+        id="guide/crafting">palveluita</action>.
+      step4: Kun koet olevasi valmis, napauta pientä karttaa oikeassa 
+        yläkulmassa avataksesi maailmankartan, ja <action 
+        id="guide/travelling">matkusta</action> seuraavaan paikkaan, jota 
+        mielesi tekee tutkia!
+      tip: Kun kävelet ilman että olet valinnut aktiviteettia, askeleesi 
+        säästetään tiettyyn henkilökohtaiseen rajaan asti.
+    steps:
+      title: Miten askelet lasketaan
+      summary: Mistä askeleesi tulevat?
+      sourcesTitle: Askellähteet
+      savedTitle: Säästetyt askeleet
+      stateIdle: <bold>Ei aktiviteettia:</bold> jokainen ottamasi askel 
+        säästetään.
+      stateActive: <bold>Aktiviteetti käynnissä:</bold> kukin aktiviteetti ottaa
+        puolet askelistaan säästetyistä askeleistasi.
+      stateFull: <bold>Täysi:</bold> askeleita ei säästetä yli rajasi.
+      limitsLevel: Hahmon taso
+      limitsSteps: Säästettyjen askelten yläraja
+      intro: Peli lukee askeleesi puhelimeltasi tai tuetusta älykellosta, ja 
+        muuttaa ne <action id="guide/activities">toiminnoiksi</action> kun avaat
+        pelin.
+      sourcesText: Voit valita, mistä askeleesi tulevat, ja vaihtaa lähdettä 
+        milloin vain pelin asetuksista.
+      sourcePhoneText: Oletus. Askeleet päivittyvät reaaliajassa, ja joudut 
+        kantamaan puhelintasi mukanasi.
+      sourceAppleText: Kellosi kopioi askeleesi Apple Healthiin silloin tällöin,
+        joten askeleet saattavat saapua myöhässä.
+      sourceWatchText: Lukee askeleet ennen kuin kellosi puhuu Apple Healthille.
+        Jotkin kellot tarvitsevat toisen sovelluksen lukeakseen askelia.
+      sourceHealthConnectText: Vaatii sovelluksen, joka kopioi kellosi askeleet 
+        Health Connectiin, kuten Garmin Connectin.
+      sourceSamsungText: Lukee askeleet, joita Samsung Health raportoi.
+      statesText: Askeleet, joita otat valitsematta aktiviteettia, päätyvät 
+        säästetyiksi askeliksi, tiettyyn henkilökohtaiseen rajaan asti. Kun 
+        sinulla on säästettyjä askeleita, ne käytetään kaksinkertaistamassa 
+        ottamasi askeleet sitten, kun olet taas valinnut jonkinlaisen 
+        aktiviteetin.
+      limitsText: Säästettyjen askeleidesi yläraja kasvaa <action 
+        id="guide/skills">hahmosi tason</action> mukaan, tasolta 10 lähtien. 
+        Jokainen uusi taso nostaa ylärajaa <hl>1.000</hl> askeleella.
+      saved3: Aktiviteetin vaihtaminen tai lopettaminen tallettaa sen kesken 
+        jääneen toiminnon askeleet säästetyiksi askeliksi.
+      note1: Askeleet, joita otit pelin ollessa suljettuna, latautuvat kun avaat
+        pelin jälleen, ja tiivistelmä näyttää mitä niistä tapahtui.
+      note2: Jokainen askel jota otat kasvattaa hahmotasoasi kertaalleen, oli se
+        säästetty tai ei.
+    activities:
+      title: Aktiviteetit ja toiminnot
+      summary: Mitä hahmosi tekee sillä välin, kun kävelet?
+      note3: Toiminto vaatii aina vähintään <hl>10</hl> askelta.
+      intro: <action id="activity">Aktiviteetti</action> on jotain mitä hahmosi 
+        on tekemässä kun kävelet. Jokainen toiminto vaatii tietyn määrän 
+        askelia. Kun toiminto on valmis, siitä saa <icon 
+        path="assets/icons/text/general_icons/experience.png"/><action 
+        id="guide/skills">kokemusta</action>, ja se saattaa pudottaa <icon 
+        path="assets/icons/text/general_icons/materials.png"/> esineitä 
+        palkintona.
+      runs1: Aktiviteetteja toistetaan, kunnes lopetat ne, tai kunnes <action 
+        id="guide/bank">reppusi on täynnä</action> (oletuksena). <action 
+        id="guide/crafting">Valmistaminen</action> ja <action 
+        id="guide/travelling">matkustaminen</action> loppuvat, kun työ on tehty,
+        esimerkiksi kun materiaalit loppuvat tai saavut kohteseesi.
+      runs2: <stat s="workEfficiency"/> saa toiminnon viemään vähemmän askelia, 
+        kunnes aktiviteetin maksimitehokkuus on saavutettu.
+      needs: Aktiviteetti saattaa vaatia tiettyä taidon tasoa, työkalua tai 
+        jonkinlaista esinettä.
+      note1: Jos taitosi taso on korkeammalla kuin aktiviteetin minimivaatimus, 
+        lisätasoista tulee <hl>+1,25%</hl> <stat s="workEfficiency"/>bonus, 
+        maksimissaan <hl>20 lisätasoon</hl> asti.
+      note2: Jos reppusi sisältö ylittää <action id="guide/bank">repun 
+        tilan</action>, kaikki toimintosi paitsi matkustaminen hidastuvat.
+    skills:
+      title: Taidot ja tasot
+      summary: Miten taidot ja niiden tasot toimivat?
+      levelsTitle: Mitä taitotasot tekevät
+      xpLevel: Taso
+      xpSkill: Taidon kokemus
+      xpCharacter: Hahmon askeleet
+      intro: Taitoo kasvaa tekemällä siihen liittyviä aktiviteetteja ja 
+        valmistamalla sen reseptejä. Maksimitaso on <hl>99</hl>.
+      levelsText: Kun taitojesi tasot nousevat, lisää peliä avautuu 
+        ulottuvillesi.
+      levels1: Saat pääsyn uusiin <action 
+        id="activity">aktiviteetteihin</action>.
+      levels2: Voit valmistaa uusia <action id="recipe">reseptejä</action>.
+      levels3: Voit käyttää <action id="item">varusteita ja työkaluja</action> 
+        jotka tarvitsevat taitoja.
+      levels4: Vaatimukset ylittävät taidon tasot antavat <stat 
+        s="workEfficiency"/>bonuksia aktiviteettiin, ja reseptejä valmistaessa 
+        <stat s="qualityOutcome"/>bonuksia.
+      levels5: Joillakin reiteillä ja joihinkin titteleihin tarvitaan myös 
+        taitoa.
+      groupsText: Taidot kuuluvat keräilyn, luovuuden ja muiden taitojen 
+        kategorioihin. Napauta taitoa nähdäksesi mitä sen tasot avaavat.
+      xpTitle: Kokemus tasolle nousemiseksi
+      xpText: Jokainen taso vaatii enemmän kokemusta kuin aiempi. Taulukko 
+        näyttää kokemuksen, jota taidon kyseinen taso vaatii, ja askeleet joita 
+        hahmosi tarvitsee tasolle nousemiseksi.
+      character: Hahmosi taso nousee jokaisella ottamallasi askeleella. Sen 
+        kautta aukeaa lisää työkalutilaa, ja mahdollisuus säästää enemmän 
+        askelia.
+      note1: Jotkin varusteet ja lemmikit vaikuttavat käytössä kuin lisätasot 
+        taidossa.
+      note2: <skill skill="agility"/> on ainoa taito muiden taitojen 
+        kategoriassa. Se nopeuttaa <action 
+        id="guide/travelling">matkustamista</action>.
+    gear:
+      title: Varusteet, työkalut ja ominaisuudet
+      summary: Mitä varusteet ja työkalut tekevät?
+      slotsTitle: Työkalupaikat
+      slotsLevel: Hahmon taso
+      slotsCount: Paikkoja
+      slotsSteps: Askelta
+      attributesTitle: Kaikki ominaisuudet
+      attributesText: Kaikki ominaisuudet ja mitä ne tekevät, sen mukaan missä 
+        ne auttavat.
+      attrSteps: Askeleet ja nopeus
+      attrRewards: Palkkiot
+      attrCrafting: Esineiden valmistaminen
+      attrFinding: Löytäminen
+      attrOther: Muut
+      intro: Varusteet ja työkalut antavat tukevia ominaisuuksia, kuten <stat 
+        s="workEfficiency"/> tai <stat s="chestFind"/>. Esineet toimivat vain 
+        kun ne ovat yllä tai käytössä.
+      slots: Aloitat <hl>3</hl> työkalutilalla, ja niitä aukeaa lisää hahmosi 
+        tasojen noustessa. Taulukossa näkyy hahmotaso jolla lisätilat avautuvat,
+        ja tason vaatimien askelten määrä.
+      when: Monet ominaisuudet aktivoituvat vain tiettyjen edellytysten 
+        täyttyessä. Esimerkiksi kaatokirveen <stat s="workEfficiency"/> toimii, 
+        kun sitä käytetään <skill skill="woodcutting"/>työkaluna.
+      others: Myös jotkin <action 
+        id="guide/achievements">keräilyesineet</action>, <action 
+        id="guide/crafting">palvelut</action>, <action 
+        id="guide/pets">lemmikit</action>, <action 
+        id="guide/consumables">hyödykkeet</action>, <action 
+        id="guide/skills">taitotasot</action> ja kyvyt vaikuttavat 
+        ominaisuuksiin.
+      note1: Prosenttiluku lisää pohjatodennäköisyyttä kertoimen kautta. 
+        <hl>10%</hl> lisäys ominaisuuteen <stat s="fineMaterialFind"/> muuttaa 
+        <hl>1 oiva 100:sta</hl> <hl>1,1 oivaksi 100:sta</hl>.
+      note2: Parempi esineen <action id="guide/qualities">laatu</action> 
+        parantaa sen ominaisuuksia.
+    qualities:
+      title: Esineiden laatu ja oivat asiat
+      summary: Miten laatu ja "oivat" asiat toimivat?
+      betterTitle: Paremman laadun metsästys
+      fineTitle: Oiva
+      intro: 'Valmistetut varusteet ja työkalut voivat olla kuutta eri laatutasoa:
+        <itemQuality quality="common" type="crafted" onlyQuality="true"/>, <itemQuality
+        quality="uncommon" type="crafted" onlyQuality="true"/>, <itemQuality quality="rare"
+        type="crafted" onlyQuality="true"/>, <itemQuality quality="epic" type="crafted"
+        onlyQuality="true"/>, <itemQuality quality="legendary" type="crafted" onlyQuality="true"/>
+        tai <itemQuality quality="ethereal" type="crafted" onlyQuality="true"/>. Paremmanlaatuisen
+        esineen ominaisuudet paranevat. Muut esineet ovat tasalaatuisia.'
+      betterText: Esineen laatu määräytyy, kun valmistat sen. Kolme asiaa 
+        vaikuttaa todennäköisyyteen, että lopputulos on laadukkaampi.
+      better1: Jokaista <action id="recipe">reseptin</action> minimivaatimuksen 
+        ylittävää taitotasoa kohden <stat s="qualityOutcome"/> paranee.
+      better2: <stat s="qualityOutcome"/> voi parantaa todennäköisyyttä, että 
+        lopputulos on laadukkaampi.
+      better3: <itemTag tag="fine"/> valmistusmateriaali parantaa 
+        korkealaatuisemman lopputuloksen todennäköisyyttä reippaasti.
+      fine: <itemTag tag="fine"/> materiaali ja hyödyke on saman asian parempi 
+        versio. Keräilytaidoilla löydät lähtökohtaisesti <hl>1 100:sta</hl> 
+        oivana, ja <stat s="fineMaterialFind"/> parantaa tätä todennäköisyyttä. 
+        <li>Jatkojalostettu materiaali, joka tehdään oivista materiaaleista, on 
+        myös oivaa.</li><li>Oivia ja tavallisia materiaaleja ei voi käyttää 
+        sekaisin yhdessä valmistuksessa.</li>
+    crafting:
+      title: Esineiden valmistaminen ja palvelut
+      summary: Miten reseptit ja palvelut toimivat?
+      pointsTitle: Miten esineiden valmistaminen toimii
+      pointsText: Hyötytietoa ennen kuin ryhdyt käsitöihin.
+      basic: Simppeleiden työkalujen valmistaminen ei vaadi palvelua.
+      servicesTitle: Palvelut
+      intro: Voit valmistaa esineistä toisia esineitä <action 
+        id="recipe">reseptien</action> avulla. Useimpien reseptien valmistukseen
+        tarvitaan <action id="service">palvelu</action>, kuten <action 
+        id="service/service-basic_forge-0eeda0aa-614d-4ce9-a5b4-0e5c4ea17d33">ahjo</action>
+        tai <action 
+        id="service/service-basic_kitchen-084de2eb-c5ce-4c05-8958-9817def4975c">keittiö</action>.
+        Eri palveluita voi löytää eri <action id="location">paikoista</action>.
+      tiers: Palveluita on eritasoisia, kuten <serviceTier tier="basic"/> tai 
+        <serviceTier tier="advanced"/>. Palvelun ikonin reunus maailmankartalla 
+        kertoo sen tason.
+      steps: Reseptit esineiden valmistamiseen vaativat muiden aktiviteettien 
+        tapaan askelia. Valmistus loppuu, kun valitsemasi määrä esineitä on 
+        tehty tai materiaalit loppuvat.
+      servicesText: Tässä ovat joka tyypin simppelit palvelut. Avaa ne 
+        nähdäksesi reseptit ja mistä palvelun löytää.
+      page: Reseptin WalkPedia-sivu kertoo mitä se tarvitsee, mitä sillä 
+        valmistetaan ja mistä löytää tarvittavan palvelun.
+      note1: Valitse <hl>Käytä pankkia</hl> valmistussivulla, jolloin 
+        materiaalit otetaan pankista jos sijainnissa on sellainen.
+    bank:
+      title: Pankki ja reppu
+      summary: Miten reppusi ja pankki toimivat?
+      pointsTitle: Esineiden kantaminen
+      pointsText: Jotkin asiat muuttavat sitä, miten paljon voit kantaa tavaraa 
+        mukanasi.
+      space: <stat s="inventorySpace"/> lisää tilaa.
+      stacksTitle: Montako esinettä mahtuu yhteen tilaan
+      stacksKind: Esineen tyyppi
+      stacksCount: Tilaan mahtuu
+      keywordsTitle: Painon avainsanat
+      keywordsText: Jotkin avainsanat vaikuttavat siihen, montako esinettä 
+        mahtuu yhteen tilaan.
+      keywordsKind: Avainsana
+      note3: Tallelokero ottaa vastaan vain talletuksia, ei nostoja.
+      intro: Repussasi on <bold>28 paikkaa</bold>. Pankissa tilaa on 
+        rajattomasti, mutta sen sisältöön pääsee käsiksi vain sijainneissa, 
+        joissa on pankki.
+      noSpace: Arkut ja keräilyesineet eivät vie tilaa repussa. Arkut avataan 
+        repun kautta löytyvästä valikosta, ja keräilyesineitäsi voit ihastella 
+        Saavutukset-sivun erikoisesineosion kautta.
+      stacks: Samantyyppiset esineet kertyvät yhteen paikkaan tiettyyn rajaan 
+        asti. Tämä raja riippuu esinetyypistä.
+      note1: Yksi repun tilan ylittävä pino alkaa haitata toimintojesi 
+        suoritusnopeutta matkustusta lukuunottamatta, ja <action 
+        id="guide/activities">aktiviteetit</action> lopetetaan oletuksena.
+      note2: Erilaatuiset esineet ja oivat esineet eivät läjäydy yhteen 
+        keskenään.
+    pets:
+      title: Lemmikit ja munat
+      summary: Miten munat kuoriutuvat ja lemmikit kasvavat?
+      stepsTitle: Munasta lemmikiksi
+      step1: Löydä muna aktiviteetteja tehdessäsi.
+      step3: Valitse muna, jonka haluat hautoa, ja kävele kunnes se kuoriutuu.
+      xpTitle: Kokemus
+      eggXp: Munan hautomiskokemus
+      petXp: Lemmikin kokemus
+      note1: Lemmikki saa uusia ominaisuuksia ja kykyjä, kun sen tasot nousevat.
+      note2: Noin yksi muna kymmenestä on <itemTag tag="rareEgg"/> muna.
+      note3: Kuoriutumisvalmis muna lakkaa keräämästä lisäaskelia, kunnes nostat
+        sen kuoriutumaan.
+      note4: Munan adoptointi vaatii toimivan verkkoyhteyden.
+      intro: Lemmikit kuoriutuvat munista, joita löydät kävellessäsi. Voit 
+        kutsua <action id="pet">lemmikin</action> saadaksesi sen ominaisuudet ja
+        kyvyt käyttöösi. Munasta kutsumisvalmiiksi pääseminen vaatii muutaman 
+        askeleen.
+      step2: Avaa muna ja adoptoi se itsellesi. Lemmikki on tällöin sidottu 
+        hahmoosi, eikä sillä voi <action id="guide/trading">käydä 
+        kauppaa</action>.
+      step4: Kun muna on kuoriutunut, kutsu lemmikki saadaksesi sen kyvyt ja 
+        ominaisuudet käyttöösi. Yksi lemmikki voi olla kutsuttuna kerrallaan.
+      eggXpText: Adoptoidun ja haudontaan valitun munan kehitys etenee minkä 
+        tahansa valmistuneen toiminnon askeleista.
+      petXpText: Kutsuttu lemmikkisi saa myös kokemusta valmiiksi tulleista 
+        toiminnoistasi, kun sen kokemuksen kertymisen edellytykset täyttyvät.
+    consumables:
+      title: Hyödykkeet ja kyvyt
+      summary: Miten ruoka ja kyvyt toimivat?
+      pointsTitle: Miten kauan ne kestävät
+      pointsText: Hyödyke kestää aikansa, ja sitten loppuu.
+      lasts: Hyödyke kestää tietyn askelmäärän. Tuplatoiminnot eivät käytä sitä 
+        enempää.
+      pause: Voit laittaa hyödykkeen tauolle vaihtaessasi aktiviteettia, ja 
+        käynnistää sen uudelleen, kun palaat.
+      abilitiesTitle: Kyvyt
+      intro: Hyödykkeistä saa väliaikaisia ominaisuuksia. Sinulla voi olla yksi 
+        <icon path="assets/icons/text/general_icons/food.png"/> ruoka käytössä 
+        kerrallaan aktiviteettien aikana.
+      abilities: Kyvyt ovat erikoistoimintoja, joiden vaikutus on välitön. Kun 
+        olet käyttänyt kykyä, sinun tulee odottaa sen palautumisajan verran tai 
+        ladata se.
+      note1: Varusteet, lemmikit ja jotkin aktiviteetit mahdollistavat kykyjä.
+      note2: Samantyyppiset kyvyt jakavat palautumisaikansa, eikä niitä voi 
+        käyttää päällekkäin. Et esimerkiksi voi ladata saman esineen kopioita ja
+        käyttää niitä erillään toisistaan.
+      note3: Ruokaa käytetään, kun saat toimintoja valmiiksi, eli jos säästät 
+        askelia tekemättä mitään, se ei kulu.
+    jobs:
+      title: Miten työtehtävät toimivat
+      summary: Miten työtehtävätaulut toimivat?
+      stepsTitle: Perusasiat
+      factsTitle: Hyvä tietää
+      factsText: Jokainen työtehtävä seuraa tiettyjä perussääntöjä.
+      once: Voit toimittaa kunkin yksittäisen työtehtävän kerran viikossa.
+      weeks: Vastaanottamasi työtehtävä voidaan toimittaa 4 viikon kuluessa sen 
+        saatavillaoloviikon päätyttyä.
+      note2: <itemTag tag="fine"/> esine kelpuutetaan vain työtehtävään joka 
+        pyytää oivaa versiota esineestä.
+      note3: '"Ohita" työtehtävä piilottaaksesi sen listalta. Voit palauttaa sen näkyviin
+        työtehtävätaulun asetuksista.'
+      intro: Työtauluille ilmestyy uusia töitä joka viikko. Vastaanota työ, tuo 
+        sen vaatimat asiat työtaulun sijaintiin, ja saat palkkiosi. Työtehtävän 
+        toimitus seuraa näitä askelia.
+      step1: Vastaanota työtehtävä joltakin <action 
+        id="board">työtehtävätaululta</action>, jonka luona olet käynyt. Voit 
+        varata <hl>5</hl> tehtävää kerrallaan.
+      step2: Kerää esineet. Ota ne mukaasi, tai kerää ne <action 
+        id="guide/bank">pankkiisi</action> ja nosta ne, kun toimitus on kasassa.
+      step3: Matkaa työtehtävätaulun luo, ja toimita esineet vastaanottaaksesi 
+        palkkiosi.
+      pays: Työtehtävien toimittamisesta saa palkinnoksi arkkuja ja ryhmittymien
+        mainetta.
+      levels: Kun maineesi kasvaa työtehtävätaulun <action 
+        id="guide/factions">ryhmittymässä</action>, sinulle tarjotaan useampia 
+        tehtäviä.
+      note1: Työtehtävä, joka pyytää valmistettuja esineitä, kelpuuttaa myös 
+        korkeamman <action id="guide/qualities">laadun</action> esineitä. Yhteen
+        tehtävään palautetaan vain yhden laatuluokan esineitä kerrallaan.
+    factions:
+      title: Ryhmittymät ja maine
+      summary: Miten maine toimii?
+      pointsTitle: Palkkiot
+      pointsText: Maineesi kasvaminen tietyssä ryhmittymässä on palkitsevaa.
+      tiers: Jokaisesta mainetasosta saa palkintoja, ja <action 
+        id="title">tittelin</action> jonka voit antaa hahmollesi.
+      repeating: Ryhmittyvät antavat myös toistuvia palkintoja jokaista 
+        <hl>3</hl> mainepistettä vastaan, ryhmittymän arkkuina.
+      listText: Näistä ryhmittymistä voit kerätä mainetta. Avaa yksi nähdäksesi 
+        sen tasot ja palkinnot.
+      listTitle: Ryhmittymät
+      note2: Aktiviteeteista voi saada vain vähän lisämainetta toimintoa kohti. 
+        Työtehtävät kasvattavat mainetta eniten.
+      intro: Maine kuvaa asemaasi ryhmittymässä. <action 
+        id="guide/jobs">Työtehtävät</action> ja jotkin aktiviteetit voivat 
+        kasvattaa mainettasi.
+      note1: Arkut eivät vie tilaa repussasi. Voit avata ne repun alakulman 
+        <action id="guide/bank">Arkut-näkymästä</action>.
+    achievements:
+      title: Saavutukset ja tittelit
+      summary: Miten saavutukset ja tittelit toimivat?
+      pointsTitle: Saavutuspisteet
+      pointsDifficulty: Vaikeustaso
+      pointsPoints: Pisteet
+      titlesTitle: Tittelit
+      titlesUnlocked: Omistettu
+      titlesFactions: Ryhmittymät
+      titlesExclusive: Tukijat
+      titlesExclusiveText: WalkScapen tukemisesta tai erikoistapahtumista. Pidät
+        tittelin niin kauan kuin täytät sen vaatimukset.
+      note2: Keräilyesineiden pisteitä ei tarvitse erikseen vastaanottaa.
+      note3: Jotkin tittelit ovat salaisia kunnes saat ne.
+      intro: Kun täytät <action id="achievement">saavutuksen</action> 
+        vaatimukset, saat sen vlamiiksi. Tästä palkittavat <achievementPoints/> 
+        jotka saat muiden mahdollisten palkintojen ohella. Kun saavutat 
+        pisteillä palkintopalkin tietyn tason, saat lisäpalkintoja.
+      pointsText: Kukin saavutus antaa saavutuspisteitä vaikeustasonsa mukaan. 
+        Saat pisteet kun saavutuksen palkinnot on vastaanotettu. Kustakin 
+        löytämästäsi keräilyesineestä myönnetään myös <achievementPoints 
+        points="1"/>, jonka voi vastaanottaa vain kerran kustakin.
+      titles: <action id="title">Tittelisi</action> näytetään nimesi yhteydessä 
+        sinulle ja muille pelaajille, ja sen väri värjää myös nimesi. Titteleitä
+        on kolmenlaisia.
+      titlesUnlockedText: Kerran saavutetut saat pitää pysyvästi. Kun saavutat 
+        tason 99 jossain taidossa, otat monta askelta, keräät esineitä tai saat 
+        tiettyjä saavutuksia valmiiksi.
+      titlesFactionsText: Yhden kutakin saavuttamaasi <action 
+        id="guide/factions">ryhmittymän</action> mainetasoa kohden.
+      note1: Saavutuspisteistä kertyvien palkintojen kertymistä voi seurata 
+        palkintopalkin tola -sivulta.
+    trading:
+      title: Kaupankäynti ja posti
+      summary: Miten käydä kauppaa muiden pelaajien kanssa?
+      stepsTitle: Vaihtokauppa
+      step1: Valitse hahmo Yhteisöt- tai Tulostaulu-sivuilta lähettääksesi 
+        kutsun vaihtokauppaan.
+      step3: Molemmat pelaajat hyväksyvät tarjouksen. Jos kumpikaan muuttaa 
+        tarjousta, molemmat hyväksyvät sen uudelleen.
+      step4: Vastaanottamasi tavarat menevät postilaatikkoosi.
+      mailTitle: Posti
+      note1: Sinulla voi olla kunkin hahmon kanssa kerrallaan auki vain yksi 
+        vaihtokauppa.
+      note3: Adoptoituja lemmikkejä ja joitakin esineitä ei voi myydä.
+      note4: Vaihtokaupat ja posti eivät vaikuta varallisuutesi laskemiseen.
+      note5: Vaihtokauppa vaatii toimivan internetyhteyden.
+      intro: Voit vaihtaa esineitä ja kolikoita toisen pelaajan kautta. Sekä 
+        <socialPage/> että <leaderboardsPage/> käyvät vaihtokauppaan 
+        kutsumiseen, jonka jälkeen voit tehdä tarjouksesi esineistä, joita on 
+        <action id="guide/bank">pankissasi</action>. Vaihtokauppa etenee 
+        seuraavasti.
+      step2: Lisää esineitä ja kolikoita tarjoukseesi. Tarjoukseen mahtuu 
+        korkeintaan <hl>6</hl> esinepinoa.
+      mail: Esineet, kolikot ja kosmeettiset esineet vaihtokaupoista, 
+        tapahtumista ja WalkScape-tiimiltä menevät postilaatikkoosi. Voit 
+        vastaanottaa ne missä tahansa sijainnissa, jossa on postilaatikko. 
+        Jokaisessa pankissa on myös postilaatikko.
+      note2: Tarjoamasi esineet poistuvat pankistasi. Jos vaihtokauppa perutaan 
+        tai sitä ei hyväksytä, ne palautetaan postilaatikkoosi.
+    travelling:
+      title: Matkustaminen
+      summary: Miten päästä paikasta toiseen?
+      intro: Matkustat kävelemällä. Napauta yläkulman pientä karttaa avataksesi 
+        maailmankartan, valitse paikka, ja askeleesi kantavat sinut reittiä 
+        pitkin.
+      points: <li>Pidempi reitti vaatii enemmän askelia.</li><li><skill 
+        skill="agility"/>tasot nopeuttavat matkustamista.</li><li>Repun 
+        ylitäyttyminen ei hidasta matkustamista.</li><li>Voit vaihtaa matkan 
+        varrella kohdettasi.</li><li>Paikkoja, joissa et ole vielä käynyt, 
+        merkitsee kartalla <icon 
+        path="assets/icons/location_badges/unexplored_badge.png" 
+        size="16"/><hl>Tuntematon</hl>-merkki, ja huhuista kuulemaasi paikkaa 
+        merkitään <icon path="assets/icons/location_badges/rumor_badge.png" 
+        size="16"/><hl>Huhuttu</hl>-ikonilla.</li><li>Jotkin reitit vaativat 
+        jotakin kulkemiseen, kuten esineen tai taidon tason. Reitti näyttää, 
+        mitä sen kulkeminen vaatii.</li>
+    locations:
+      title: Sijainnit ja rakennukset
+      summary: Mitä kukin paikka voi tarjota?
+      offersTitle: Mitä sieltä voi löytää
+      offersText: Useimmissa sijainneissa on joitakin näistä.
+      banks: Pankit
+      shops: Kaupat
+      boards: Työtehtävätaulut
+      services: Palvelut
+      mailbox: Postilaatikko
+      mailboxText: Jokaisessa pankissa on postilaatikko postillesi.
+      looks: Parturit ja vaatekaapit
+      looksText: Parturit ja vaatekaapit muuttavat hahmosi ulkonäköä.
+      people: Hahmot
+      peopleText: Monet hahmot kertovat sinulle huhuja, jotka auttavat uusien 
+        asioiden löytämisessä.
+      note1: Jotkin rakennukset tulevat näkyviin vasta, kun täytät niiden 
+        vaatimukset.
+      intro: Jokaisessa sijainnissa on <action 
+        id="activity">aktiviteetteja</action>, <action 
+        id="building">rakennuksia</action> ja <action 
+        id="service">palveluja</action>. Sijainti-sivu näyttää, mitä tässä 
+        paikassa on saatavilla.
+      banksText: Pankit säilyttävät esineitäsi. Talletuslokero voi vain 
+        vastaanottaa niitä, ei palauttaa.
+      shopsText: Kaupat myyvät ja ostavat esineitä.
+      boardsText: Työtehtävätauluilla on viikottaisia tehtäviä, joista saa 
+        palkkioita ja mainetta.
+      servicesText: Palvelut, kuten ahjot, keittiöt ja työpajat, mahdollistavat 
+        eri asioiden valmistamisen.
+    completion:
+      title: WalkPedian täyttäminen
+      summary: Mitä lasketaan tehdyksi WalkPediassa?
+      intro: WalkPedia laskee mitä olet löytänyt ja tehnyt. Jokaisella kohdalla 
+        on tavoitteita, ja jokaiseen tavoitteeseen pääsee pienin askelin.
+      goalsText: Jokaisessa kohdassa on omat tavoitteensa. Tavoite, johon kuuluu
+        useita vaiheita, luettelee ne nimensä jälkeen.
+      goalsKind: Tyyppi
+      goalsGoal: Tavoite
+      goalSteps: '{goal} ({steps})'
+      note1: Voit kiinnittää sivun, jolloin se pysyy näkyvissä WalkPedian 
+        etusivulla.
+      stepsTitle: Askeleet tavoitteeseen
+      progress: Avaa <action id="completion">Valmistuminen</action>-näkymä 
+        Walkpedian etusivulla nähdäksesi, paljonko kutakin kirjan osiota on 
+        täytetty. <action id="log">Löytöloki</action> listaa mitä olet löytänyt 
+        eri päivinä.
