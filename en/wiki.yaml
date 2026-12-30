@@ -1,10 +1,7 @@
 singulars:
   home: WalkPedia
   other: Other
-  # At the top of an entry not found yet that a shared link opened.
   revealed: "Temporarily visible due to being opened from an external link"
-  # At the top of an item not found yet opened as a preview (a crafting
-  # result, a job's ask): sources, uses and contents stay hidden.
   previewed: "Temporarily visible as a preview until you find it"
   kinds:
     skill: Skills
@@ -27,7 +24,6 @@ singulars:
     cosmetic: Cosmetics
     rumour: Rumours
     guide: Guides
-  # What one entry is, for a kind the game has no word of its own for.
   one:
     recipe: Recipe
     service: Service
@@ -38,19 +34,12 @@ singulars:
     item: Item
     keyword: Keyword
     guide: Guide
-  # How many entries a kind has, in its own words, for a kind with nothing
-  # to find.
   kindCounts:
     skill: "{count} skills"
-  # A page's headings. A list of one kind takes the kind's name (kinds.*);
-  # the views' own words (Hints, Drops, Collected) are under words.
   blocks:
     sources: Sources
-    # A keyword's page: what asks for the keyword, and what gives a bonus
-    # with it (counts as having it, or holds while it is worn).
     needsKeyword: Needs this keyword
     keywordBonuses: Bonuses with it
-    # A pet's needs to hatch, beside the game's "XP requirements".
     hatchNeeds: Hatching requirements
     usedIn: Used in
     counts: Your stats
@@ -70,24 +59,17 @@ singulars:
     about: About
     stations: Crafting stations
     map: Map
-    # A building's inside, its picture to pan round (round 22).
     inside: Inside
-    # A guide's way to the game's pages it is about: the map, the bank.
     links: Links
-  # The line under an entry's name in a list: the level its skill needs
-  # (after the skill's icon), how many of the item a recipe takes.
   rows:
     level: "Lv {level}"
     takes: "Needs {count}"
-    # How many times the player did or made it, at a list row's end.
     times: "{count}×"
     here: You are here
   facts:
     value: Value
     stepsPerAction: Steps per action
-    # The player's own steps, with the gear worn when the page opened.
     yourStepsPerAction: Steps per action with your gear now
-    # Its shorter words, on the chips; pressed, the longer ones above and below.
     baseSteps: Base steps
     yourSteps: Your steps
     perAction: Per action
@@ -116,7 +98,6 @@ singulars:
     experience: "{count} experience"
     toNextLevel: To next level
     toMaxLevel: To level 99
-    # A skill's XP from an action, under the skill's name.
     xpPerAction: XP per action
     xpPerStep: XP per step
     stepsToNext: Steps to next level
@@ -142,11 +123,8 @@ singulars:
     readyJobs: Ready to hand in
     coinsSpent: Coins spent here
     coinsEarned: Coins earned here
-    # A special currency's name (Adventurer's Guild Token).
     currencySpent: "{currency} spent here"
     currencyEarned: "{currency} earned here"
-  # The titles list's groups where the titles page's tab word means
-  # something else here: its Unlocked tab, beside "Unlocked" for one had.
   titleGroups:
     unlocked: General
   factionTypes:
@@ -158,12 +136,9 @@ singulars:
     items: Items and crafting
     world: Game mechanics
     wiki: WalkPedia
-  # Under an article's buttons, what the player has to do with it now: it
-  # waits in the queue, or it is the place being travelled to.
   now:
     queued: "In your queue"
     onTheWay: "You're on your way here"
-  # A guide's buttons that name a page the game has no word for.
   guideActions:
     worldMap: World map
   stats:
@@ -219,48 +194,35 @@ singulars:
     consumed: Used
     opened: Opened
     dropped: Dropped
-    # An ability's uses; the actions finished wearing a piece whose bonus
-    # rolls a table.
     used: Used
     actionsWorn: Actions worn
-    # The XP an ability that gives XP by level gave the player.
     experienceGained: Experience gained
     ofQuality: "{count} {quality}"
     notYet: N/A
   sources:
     notYet: None yet
     sold: Sold here
-  # The XP an ability gives by its skill's level (a memosphere's), in a
-  # table of levels.
   levelXp:
-    # {xp} is a number; {skill} is complete markup (the skill's tag).
     each: "{xp} XP for each {skill} level."
-    # On the chip by the player's own level.
     you: You
   unknown:
     achievement: Not unlocked yet
-    # How many achievements or titles a list leaves out, not unlocked (plan D).
     moreNotUnlocked: "{count} not unlocked yet"
     achievementHint: Meet its requirements and claim it to see what it is.
     title: Secret title
     titleHint: Earn it to see what it is.
     rumourHint: Talk to people around the world to hear it.
-  # What a step of a track takes.
   track:
     reputation: "{count} reputation"
   tracks:
     heading: Point rewards
-    # The two parts of the point rewards, each by value.
     byShare: By share of all points
     byPoints: By points
     points: "{count} achievement points"
     share: "{count}% of all achievement points"
     progress: "You have <numberProgress current=\"{current}\" max=\"{max}\" /> of the achievement points it needs."
-  # One reward of any kind (plan D): words for those with no page, and
-  # each kind's name.
   rewards:
     coins: "{count} coins"
-    # A reward's name after its quantity chip (D1-9).
     named:
       points: Achievement points
       coins: Coins
@@ -274,26 +236,18 @@ singulars:
       xp: XP
       reputation: Reputation
       unlock: Unlocks
-  # An activity's drops in two groups, each heading with a "?" saying what
-  # it is (DGR1 A). Never say a kind of drop has a bonus: some have none.
   dropGroups:
     main: Main drops
     mainHelp: "Main drops come from the activity itself, rolled each time you finish an action."
     secondary: Secondary drops
     secondaryHelp: "Secondary drops are rolled separately from the main ones. Some attributes can make these easier to find."
-    # What an ability's use rolls: {count} rolls (2 or more), {name} the
-    # ability's name. Under the line, what the player's rate counts.
     eachUse: "Each use: {count} rolls"
     eachUseOnce: "Each use: 1 roll"
     eachUseHelp: "Each use of {name} rolls this table {count} times. The chances below are for one use."
     eachUseOnceHelp: "Each use of {name} rolls this table once. The chances below are for one use."
     uses: Uses
-    # What a worn piece's bonus rolls: {chance} its chance an action (1%),
-    # {name} the piece's name.
     eachAction: "Each action: {chance} chance"
     eachActionHelp: "While you wear the {name}, each action has a {chance} chance to roll this table. The chances below are for one action."
-  # What a goal's next step asks for, by the goal's id. {step} is the step
-  # itself: a number, a quality, a tier.
   goalNext:
     found: Find it
     crafted: Craft it once
@@ -304,7 +258,6 @@ singulars:
     level99: Reach level {step}
     everyDrop: Find the drops you're missing
     everyActivity: Do an activity here for the first time
-    # A place's activities goal, {step} an activity's name.
     everyActivityNamed: "Do {step} once"
     doneOnce: Do it once
     usedOnce: Use it once
@@ -319,19 +272,14 @@ singulars:
     tiers: Reach {step}
     jobsDone: Hand in {step} here
     bought: Buy anything from this shop
-    # {step} is an item's name, or goalStep.sold.
     sold: Sell {step} to this shop
-  # One step of a goal that counts, by the goal's id: {step} is its number.
   goalStep:
     jobsDone: "{step} jobs"
-    # A shop's one Sold step, put in goalNext.sold.
     sold: any item
-  # A shop's wares and what it buys.
   trade:
     stock: "{count} in stock"
     sold: "Sold {count}"
     anything: Buys anything you can sell
-  # The wiki views' own words: one per field of WikiStrings, by its name.
   words:
     wiki: "WalkPedia"
     home: "Home"
@@ -371,12 +319,9 @@ singulars:
     sortGame: "Default"
     totalLevel: "Total level"
     sortDistance: "Distance"
-    # Order a list by the player's own numbers: how often it was done, the
-    # steps walked, the XP it gave. Short: it stands in a narrow dropdown.
     sortActions: "Actions"
     sortSteps: "Steps"
     sortXp: "XP"
-    # Order a mixed list by type: items, activities, recipes together.
     sortKind: "Type"
     unknown: "Not found yet"
     unknownHint: "Find it in the world to learn more."
@@ -397,7 +342,6 @@ singulars:
     copyLink: "Copy link"
     openAsPage: "Open as page"
     linkCopied: "Link copied"
-    # A link from outside the game that names no page.
     linkFailed: "Couldn't open the link {link}"
     discoveryLog: "Discovery log"
     discoveredOn: "Discovered on {date}"
@@ -456,16 +400,10 @@ singulars:
     perAction: "Per action"
     gameRate: "Game rate"
     yourRate: "Your rate"
-    # WalkPedia's settings, opened from the gear beside search.
     settings: "Settings"
-    # The settings page's section, as the game's Settings page's "Gameplay".
     preferences: "Preferences"
-    # The switch that shows drop chances as odds ("1/250") in place of percents ("0.4%").
-    # {odds} and {percent}: one drop's chance both ways ("1/250", "0.4%").
     oddsInsteadOfExample: "Show {odds} instead of {percent} for drop chances"
-    # A drop chance as odds; {count} is how many tries one takes on average ("250", "13.5k").
     oddsOf: "1/{count}"
-    # A big number made short: {count} thousand ("13.5k"), {count} million ("1.2M").
     thousandsShort: "{count}k"
     millionsShort: "{count}M"
     actionsDone: "Actions"

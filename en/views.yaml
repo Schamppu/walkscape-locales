@@ -117,10 +117,8 @@ singulars:
       requirementsNotMetTravel: "You'll travel there, but the activity won't start until you meet its requirements."
       requirementsNotMetQueue: "It goes into your queue, but won't start until you meet its requirements."
       inputsNotMet: "Input requirements not met"
-      # {input}: a bare keyword or item id.
       inputNoneOwned: 'You have no <object id="{input}"/> in your bag or bank'
       inputInBank: 'Your <object id="{input}"/> is in the bank. Equip & Start takes it.'
-      # {name}: the input's name as plain words (WalkPedia's one-line chip, its art beside it).
       inputNoneOwnedNamed: "No {name} in your bag or bank"
       inputInBankNamed: "Your {name} is in the bank"
       noActivitiesInLocation: 'There are no activities in <object id="{location}"/>.'
@@ -156,7 +154,6 @@ singulars:
       activeEffects: 'Active effects'
     rewards:
       experience: '<bp /><c>{xp} </c><object id="{skill}"/> experience'
-      # {count} is how many, by plural form: "1 collectible", "2 collectibles". The same for lore, cosmetics, petEggs and rarePetEggs.
       collectibles:
         zero: '<bp /><icon i="Collectibles"/> <c>{count} collectibles</c> that can be found'
         one: '<bp /><icon i="Collectibles"/> <c>{count} collectible</c> that can be found'
@@ -273,7 +270,6 @@ singulars:
       petOut: Already summoned
       petNeededTravel: Needed to travel there
       petNeededActivity: Needed for this activity
-      # {ability}, {pet}: plain names.
       petEffectPauses: "{ability} pauses until {pet} is back."
       petChargesBack: "{amount} charges go back."
       travelConsumable: Travel consumable
@@ -300,7 +296,6 @@ singulars:
       optionsOn: "{count} more options on"
       itemsChange: "{count} items change"
       bankNeeded: What this needs is in the bank, so a bank visit comes first.
-      # {item} is complete markup (its tag and the item as a link).
       foodStaysBanked: "Turn on to take {item} ×{count} with you."
       foodFromBank: "{item} ×{count} comes from the bank."
       bankLocked: Can't start without a bank visit
@@ -338,7 +333,6 @@ singulars:
       replacesQueue: This replaces your queue.
       fromBank: From the bank
       craftAmount: Crafts
-      # {count} is how many crafts the bag carries the materials for: "Your bag has room for 63".
       bagRoomFor: "Your bag has room for {count}"
       craftsLimitedByMaterials: You have materials for <c>{count}</c>.
       bagOverflow: Crafting this many may fill your bag past its space. You'd be overencumbered and slower until you make room.
@@ -841,11 +835,8 @@ singulars:
       useBankHint: Takes materials from the bank and puts what you craft and find in it, at stations with a bank.
       useBankResultsHint: Puts what you craft and find in the bank, at stations with a bank.
       queueStartsAt: "After your queue, at {place}"
-      # {count} is how many crafts the bag alone makes: "Without the bank, your bag makes 20".
       bankNeedBagMakes: "Without the bank, your bag makes <c>{count}</c>"
-      # {travelAndStart} is the button's own label, "Travel & start".
       bankNeedTravel: "{travelAndStart} takes them from the bank"
-      # {useBank} is the switch's own label, "Use the bank".
       bankNeedTurnOn: "Turn on \"{useBank}\" to take them"
     menu:
       searchRecipes: Search recipes
@@ -869,7 +860,6 @@ singulars:
       qualityPick: Quality
       untilQuality: Until quality
       making: Quantity
-      # {quality} is a quality's name: "Perfect+" reads "Perfect or better".
       qualityOrBetter: "{quality}+"
       qualityExact: "Until {quality}"
       orBetter: Or better
@@ -881,12 +871,10 @@ singulars:
     planProblems:
       gone: This recipe isn't in the game any more.
       hidden: You don't meet this recipe's requirements yet.
-      # {blueprint} is the blueprint's name: "Learn the Bubble berries blueprint first."
       hiddenBlueprint: "Learn the {blueprint} first."
       hiddenRequirements: You don't meet this recipe's requirements yet.
       level: Your level is too low for this recipe.
       station: No station for this recipe is in reach.
-      # Gear the player has would open the station where they stand.
       stationGear: The station here needs gear you aren't wearing.
       materials: Not enough materials, even with the bank and crafting.
       materialsHeld: Not enough materials.
@@ -924,7 +912,6 @@ singulars:
       effectPaused: Paused until this pet is back.
       effectPausedReturned: "Paused until this pet is back. Charges returned: {amount}"
       chargesReturned: "Charges returned: {amount}"
-      # {pet}: a plain name.
       pausedUntilPet: "Paused until {pet} is back"
       pausedEffects: Paused effects
       pausedMore: "+{count} paused"
@@ -1237,9 +1224,7 @@ singulars:
       allSkills: All skills
       duration: Duration
       durationInSteps: Active for <c>{steps}</c> <icon i="Steps" /> steps
-      # {steps}: a number, the steps kept from a food eaten partway.
       stepsKeptFromBefore: +{steps} steps kept from before
-      # {action}: a bare id (an activity or recipe), drawn as its tag.
       noEffectFor: No effect for <object id="{action}"/>
       inUse: In use
       disableWhenChanging: Disable when changing activity
@@ -2286,7 +2271,6 @@ singulars:
 plurals:
   crafting:
     phrases:
-      # {} is how many materials the bag lacks that the bank holds: "Bank needed for 2 materials".
       bankNeededFor:
         zero: "Bank needed for <c>{}</c> materials"
         one: "Bank needed for <c>{}</c> material"
@@ -2294,7 +2278,6 @@ plurals:
         few: "Bank needed for <c>{}</c> materials"
         many: "Bank needed for <c>{}</c> materials"
         other: "Bank needed for <c>{}</c> materials"
-      # {count} is how many crafts a material you can choose covers: "45 crafts".
       craftsCovered:
         zero: "{count} crafts"
         one: "{count} craft"
@@ -2311,7 +2294,6 @@ plurals:
         many: recipes
         other: recipes
     goals:
-      # {} is how many, {quality} a quality's name: "Until 2 Perfect or better".
       quality:
         zero: "Until {} {quality} or better"
         one: "Until {} {quality} or better"
@@ -2319,7 +2301,6 @@ plurals:
         few: "Until {} {quality} or better"
         many: "Until {} {quality} or better"
         other: "Until {} {quality} or better"
-      # {} is how many, {quality} a quality's name: "Until 2 Perfect".
       qualityExact:
         zero: "Until {} {quality}"
         one: "Until {} {quality}"
@@ -2329,7 +2310,6 @@ plurals:
         other: "Until {} {quality}"
   jobs:
     phrases:
-      # {count} is how many jobs are ticked; at none the title is handInAllLabel.
       handInAllTitle:
         zero: "Hand in {count} jobs?"
         one: "Hand in {count} job?"
@@ -2337,7 +2317,6 @@ plurals:
         few: "Hand in {count} jobs?"
         many: "Hand in {count} jobs?"
         other: "Hand in {count} jobs?"
-      # {count} is how many jobs are ticked; at none the title is withdrawAllLabel.
       withdrawAllTitle:
         zero: "Withdraw for {count} jobs?"
         one: "Withdraw for {count} job?"
