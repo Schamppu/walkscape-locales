@@ -570,19 +570,21 @@ singulars:
       bank: Банк
       searchRecipes: Поиск рецептов
     goals:
-      quality: До {quality} или лучше
+      quality: До качества {quality} или лучше
       consumable: Пока расходники не закончатся
       qualityPick: Качество
       untilQuality: До качества
       making: Количество
       qualityOrBetter: '{quality}+'
-      qualityExact: До {quality}
+      qualityExact: До качества {quality}
       orBetter: Или лучше
       exactly: Строго это качество
       exactlyOff: Лучшее качество считается тоже
       exactlyOn: Считается только это качество
       asMany: Настолько много сколько возможно
       untilLevel: До уровня {level}
+    planProblems:
+      fine: Не хватает «качественных» материалов на одно изготовление.
   cooldowns:
     phrases:
       followingMustBeTrueToTick: 'Чтобы время перезарядки уменьшилось, необходимы
@@ -968,6 +970,8 @@ singulars:
       actionKeepEditing: Продолжить редактирование
       rememberLeaveAndSave: Всегда сохранять без запроса
       rememberLeaveAndTransfer: Всегда переносить в/из банка без запроса
+      defaultName: По умолчанию
+      createFromDefaultHint: Копия расположения по умолчанию
   trade:
     phrases:
       trade: ПРИНЯТЬ
@@ -1978,6 +1982,7 @@ singulars:
     outcome:
       steps: Шаги
       xp: Опыт
+      items: Предметов изготовлено
     plan:
       level: '{skill} уровень'
     metrics:
@@ -1987,9 +1992,23 @@ singulars:
       short:
         xpPerStep: за шаг
         stepsPerAction: за действие
+      findsPer:
+        chests: Сундуков на 1000 шагов
+        gems: Самоцветов на 1000 шагов
+        birdNests: Птичьих гнёзд на 1000 шагов
+      findsPerThousandSteps: Находок на 1000 шагов
+      xpPerStep: ХР за шаг
     goals:
       betterQuality:
         name: Лучшее качество
+      moreXp:
+        name: Больше опыта
+      finds:
+        desc: Найти больше сундуков, самоцветов, птичьих гнёзд и коллекционных 
+          предметов.
+      fineMaterials:
+        name: Качественные материалы
+        desc: Найти больше качественных материалов.
     helpPage:
       bankTitle: Банк
       title: Как работает Надеть & начать
@@ -2003,6 +2022,10 @@ singulars:
         title: Расходник
       endsCount:
         steps: Остановиться через {count} шагов
+    findGoals:
+      chests:
+        name: Поиск сундуков
+        desc: Найти больше сундуков
 plurals:
   inventory:
     info:
@@ -2145,18 +2168,18 @@ plurals:
     goals:
       quality:
         zero: До {} {quality} или лучше
-        one: До {} {quality} или лучше
-        two: До {} {quality} или лучше
-        few: До {} {quality} или лучше
-        many: До {} {quality} или лучше
-        other: До {} {quality} или лучше
+        one: До {} шт. качества {quality} или лучше
+        two: До {} шт. качества {quality} или лучше
+        few: До {} шт. качества {quality} или лучше
+        many: До {} шт. качества {quality} или лучше
+        other: До {} шт. качества {quality} или лучше
       qualityExact:
-        zero: До {} {quality}
-        one: До {} {quality}
-        two: До {} {quality}
-        few: До {} {quality}
-        many: До {} {quality}
-        other: До {} {quality}
+        zero: До {} шт. качества {quality}
+        one: До {} шт. качества {quality}
+        two: До {} шт. качества {quality}
+        few: До {} шт. качества {quality}
+        many: До {} шт. качества {quality}
+        other: До {} шт. качества {quality}
     phrases:
       bankNeededFor:
         zero: 'Требуется банк для материалов: <c>{}</c>'
