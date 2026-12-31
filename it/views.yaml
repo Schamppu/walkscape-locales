@@ -163,6 +163,7 @@ maps:
       "autoGearAdvanced": Equipaggia e inizia mostra tutte le opzioni
       "autoGearPickConsumable": Equipaggia e inizia sceglie un consumabile
       "guidesAllRead": Tutte le guide lette
+      "craftingUncategorizedList": Elenco senza categorie
     leaderboardFilter:
       "everyone": Tutti
       "friends": Amici
@@ -331,6 +332,13 @@ plurals:
         few: '-'
         many: '-'
         other: Efficienza lavorativa
+      stepsToFinishQueue:
+        zero: Passi per finire la coda
+        one: Passo per finire la coda
+        two: Passi per finire la coda
+        few: Passi per finire la coda
+        many: Passi per finire la coda
+        other: Passi per finire la coda
   location:
     phrases:
       playersDoingActivity:
@@ -396,6 +404,52 @@ plurals:
         few: ricette
         many: ricette
         other: ricette
+    phrases:
+      bankNeededFor:
+        zero: Serve la banca per <c>{}</c> materiali
+        one: Serve la banca per <c>{}</c> materiale
+        two: Serve la banca per <c>{}</c> materiali
+        few: Serve la banca per <c>{}</c> materiali
+        many: Serve la banca per <c>{}</c> materiali
+        other: Serve la banca per <c>{}</c> materiali
+      craftsCovered:
+        zero: '{count} creazioni'
+        one: '{count} creazione'
+        two: '{count} creazioni'
+        few: '{count} creazioni'
+        many: '{count} creazioni'
+        other: '{count} creazioni'
+    goals:
+      quality:
+        zero: Fino a {} {quality} o superiore
+        one: Fino a {} {quality} o superiore
+        two: Fino a {} {quality} o superiore
+        few: Fino a {} {quality} o superiore
+        many: Fino a {} {quality} o superiore
+        other: Fino a {} {quality} o superiore
+      qualityExact:
+        zero: Fino a {} {quality}
+        one: Fino a {} {quality}
+        two: Fino a {} {quality}
+        few: Fino a {} {quality}
+        many: Fino a {} {quality}
+        other: Fino a {} {quality}
+  jobs:
+    phrases:
+      handInAllTitle:
+        zero: Consegnare {count} incarichi?
+        one: Consegnare {count} incarico?
+        two: Consegnare {count} incarichi?
+        few: Consegnare {count} incarichi?
+        many: Consegnare {count} incarichi?
+        other: Consegnare {count} incarichi?
+      withdrawAllTitle:
+        zero: Prelevare per {count} incarichi?
+        one: Prelevare per {count} incarico?
+        two: Prelevare per {count} incarichi?
+        few: Prelevare per {count} incarichi?
+        many: Prelevare per {count} incarichi?
+        other: Prelevare per {count} incarichi?
 singulars:
   achievements:
     info:
@@ -499,10 +553,14 @@ singulars:
       addToQueue: Metti in coda
       useBank: Usa la banca
       resultsToBank: I risultati vanno in banca
-      useBankHint: Prende i materiali dalla banca e ci mette ciò che crei, nelle
-        postazioni con una banca.
-      useBankResultsHint: Mette in banca ciò che crei, nelle postazioni con una 
-        banca.
+      useBankHint: Prende i materiali dalla banca e ci mette ciò che crei e 
+        trovi, nelle postazioni con una banca.
+      useBankResultsHint: Mette in banca ciò che crei e trovi, nelle postazioni 
+        con una banca.
+      queueStartsAt: Dopo la coda, in {place}
+      bankNeedBagMakes: Senza la banca, con l'inventario ne crei <c>{count}</c>
+      bankNeedTravel: '{travelAndStart} li preleva dalla banca'
+      bankNeedTurnOn: Attiva "{useBank}" per prelevarli
     errors:
       notSameQuality: I materiali devono essere tutti pregiati o tutti normali
       noService: Requisiti di servizio non soddisfatti
@@ -523,6 +581,7 @@ singulars:
       noMaterialsMatch: Nessun materiale corrisponde.
       searchResults: Risultati della ricerca
       usesMaterial: Usi
+      categories: Categorie
     helpPage:
       title: Come funziona la creazione
       intro: 'Scegli una ricetta, indica quante volte crearla e parti da ciò che hai.
@@ -577,20 +636,34 @@ singulars:
       qualityPick: Qualità
       untilQuality: Fino alla qualità
       making: Quantità
+      qualityOrBetter: '{quality}+'
+      qualityExact: Fino a {quality}
+      orBetter: O superiore
+      exactly: Esattamente questa qualità
+      exactlyOff: Contano anche le qualità superiori
+      exactlyOn: Conta solo questa qualità
+      asMany: Il più possibile
+      untilLevel: Fino al livello {level}
     planProblems:
       gone: Questa ricetta non è più nel gioco.
-      hidden: Non hai sbloccato questa ricetta.
+      hidden: Non soddisfi ancora i requisiti di questa ricetta.
       level: Il tuo livello è troppo basso per questa ricetta.
       station: Nessuna postazione per questa ricetta è raggiungibile.
       materials: Materiali insufficienti, anche contando la banca e la 
         creazione.
       materialsHeld: Materiali insufficienti.
       fine: Materiali pregiati insufficienti per una creazione.
+      hiddenBlueprint: Prima impara il {blueprint}.
+      hiddenRequirements: Non soddisfi ancora i requisiti di questa ricetta.
+      stationGear: La postazione qui richiede equipaggiamento che non indossi.
     info:
       viewDescription: Scegli una ricetta da creare. Quelle <c>verdi</c> puoi 
         crearle proprio qui, quelle <c>beige</c> sono raggiungibili con la coda 
         (viaggiando, passando in banca o creando prima i materiali), quelle 
         <c>rosse</c> non puoi ancora crearle.
+    queueProblems:
+      materialsHeld: Una creazione in coda usa questi materiali.
+      full: La coda è piena.
   inventory:
     info:
       noItemEquipped: Nessun oggetto equipaggiato.\n\nÈ possibile equipaggiare 
@@ -650,6 +723,8 @@ singulars:
       claimCosmeticDrop: Riscatta cosmetico
       claimBlueprint: Riscatta progetto
       recipeLearned: Nuova ricetta imparata
+      stepsKeptFromBefore: +{steps} passi conservati da prima
+      noEffectFor: Nessun effetto per <object id="{action}"/>
     options:
       expandInventory: Espandi l'inventario
       showMaterials: Mostra materiali
@@ -712,12 +787,10 @@ singulars:
     info:
       consumablesUsage: Puoi scegliere un <c>cibo</c> da usare mentre svolgi le 
         attività.
-      noActivity: Nessuna attività attualmente selezionata. <hl>Scegline una 
-        sotto</hl>, oppure scorri a sinistra per vedere tutto ciò che è 
-        disponibile in questa località.
-      savedSteps: I passi salvati impediscono che i passi vengano sprecati e si 
-        accumulano camminando quando non è attiva alcuna attività. Si consumano 
-        raddoppiando i passi che fai quando selezioni di nuovo un'attività.
+      noActivity: <hl>Scegli un'attività qui sotto</hl>, oppure scorri a 
+        sinistra per vederle tutte.
+      savedSteps: Camminando senza un'attività salvi i passi. Quando un'attività
+        è attiva, raddoppiano i passi che fai finché non si esauriscono.
     phrases:
       consumables: Consumabili
       noActivity: Nessuna attività
@@ -725,8 +798,8 @@ singulars:
       inventoryIsOverLimit: L'inventario è pieno!
       notAffectingTraveling: (non ha effetto sull'efficienza di viaggio)
       options: Opzioni
-      locationIsUnknown: La posizione è sconosciuta. Una volta esplorata questa 
-        posizione, potrai vedere le attività che si svolgono qui.
+      locationIsUnknown: Non hai ancora visitato questo luogo. Visitalo per 
+        vederne le attività.
       requirements: Requisiti
       rewards: Premi
       startActivity: Inizia
@@ -783,19 +856,80 @@ singulars:
         finché non ne soddisfi i requisiti.
       requirementsNotMetQueue: Viene messa in coda, ma non inizierà finché non 
         ne soddisfi i requisiti.
+      inputNoneOwned: Non hai <object id="{input}"/> né nell'inventario né in 
+        banca
+      inputInBank: Hai <object id="{input}"/> in banca. Equipaggia e inizia 
+        preleva ciò che serve.
+      inputNoneOwnedNamed: Non hai {name} né nell'inventario né in banca
+      inputInBankNamed: Hai {name} in banca
     rewards:
-      collectibles: <bp /><icon i="Collectibles"/> <c>{count} Collezionabili</c>
-        che possono essere trovati
+      collectibles:
+        zero: <bp /><icon i="Collectibles"/> <c>{count} collezionabili</c> da 
+          trovare
+        one: <bp /><icon i="Collectibles"/> <c>{count} collezionabile</c> da 
+          trovare
+        two: <bp /><icon i="Collectibles"/> <c>{count} collezionabili</c> da 
+          trovare
+        few: <bp /><icon i="Collectibles"/> <c>{count} collezionabili</c> da 
+          trovare
+        many: <bp /><icon i="Collectibles"/> <c>{count} collezionabili</c> da 
+          trovare
+        other: <bp /><icon i="Collectibles"/> <c>{count} collezionabili</c> da 
+          trovare
       experience: <bp /><c>{xp} </c><object id="{skill}"/> esperienza
       reputation: <bp /><object id="{faction}" /> reputazione <c>+{amount}</c>
-      lore: <bp /><icon i="Lore item"/> <c>{count} oggetti della storia </c> che
-        si possono trovare
-      petEggs: <bp /><icon i="Pet egg"/> <c>{count} uova di animali 
-        domestici</c> con un nuovo animale domestico
-      cosmetics: <bp /><icon i="Wardrobe action"/> <c>{count} cosmetici</c> che 
-        possono essere trovati
-      rarePetEggs: <bp /><icon i="Pet egg"/> <c>{count} uova rare di animali 
-        domestici</c> con un nuovo animale domestico
+      lore:
+        zero: <bp /><icon i="Lore item"/> <c>{count} oggetti della storia</c> da
+          trovare
+        one: <bp /><icon i="Lore item"/> <c>{count} oggetto della storia</c> da 
+          trovare
+        two: <bp /><icon i="Lore item"/> <c>{count} oggetti della storia</c> da 
+          trovare
+        few: <bp /><icon i="Lore item"/> <c>{count} oggetti della storia</c> da 
+          trovare
+        many: <bp /><icon i="Lore item"/> <c>{count} oggetti della storia</c> da
+          trovare
+        other: <bp /><icon i="Lore item"/> <c>{count} oggetti della storia</c> 
+          da trovare
+      petEggs:
+        zero: <bp /><icon i="Pet egg"/> <c>{count} uova di animali domestici</c>
+          con un nuovo animale domestico
+        one: <bp /><icon i="Pet egg"/> <c>{count} uovo di animale domestico</c> 
+          con un nuovo animale domestico
+        two: <bp /><icon i="Pet egg"/> <c>{count} uova di animali domestici</c> 
+          con un nuovo animale domestico
+        few: <bp /><icon i="Pet egg"/> <c>{count} uova di animali domestici</c> 
+          con un nuovo animale domestico
+        many: <bp /><icon i="Pet egg"/> <c>{count} uova di animali domestici</c>
+          con un nuovo animale domestico
+        other: <bp /><icon i="Pet egg"/> <c>{count} uova di animali 
+          domestici</c> con un nuovo animale domestico
+      cosmetics:
+        zero: <bp /><icon i="Wardrobe action"/> <c>{count} cosmetici</c> da 
+          trovare
+        one: <bp /><icon i="Wardrobe action"/> <c>{count} cosmetico</c> da 
+          trovare
+        two: <bp /><icon i="Wardrobe action"/> <c>{count} cosmetici</c> da 
+          trovare
+        few: <bp /><icon i="Wardrobe action"/> <c>{count} cosmetici</c> da 
+          trovare
+        many: <bp /><icon i="Wardrobe action"/> <c>{count} cosmetici</c> da 
+          trovare
+        other: <bp /><icon i="Wardrobe action"/> <c>{count} cosmetici</c> da 
+          trovare
+      rarePetEggs:
+        zero: <bp /><icon i="Pet egg"/> <c>{count} uova rare di animali 
+          domestici</c> con un nuovo animale domestico
+        one: <bp /><icon i="Pet egg"/> <c>{count} uovo raro di animale 
+          domestico</c> con un nuovo animale domestico
+        two: <bp /><icon i="Pet egg"/> <c>{count} uova rare di animali 
+          domestici</c> con un nuovo animale domestico
+        few: <bp /><icon i="Pet egg"/> <c>{count} uova rare di animali 
+          domestici</c> con un nuovo animale domestico
+        many: <bp /><icon i="Pet egg"/> <c>{count} uova rare di animali 
+          domestici</c> con un nuovo animale domestico
+        other: <bp /><icon i="Pet egg"/> <c>{count} uova rare di animali 
+          domestici</c> con un nuovo animale domestico
     options:
       completeUntilActions: Completa per una serie di azioni
       numberOfActions: Numero di azioni
@@ -905,11 +1039,10 @@ singulars:
       level: 'Livello del personaggio: <c>{level}</c>'
       stepsToNextLevel: Passi per il livello successivo <c>{steps}</c>
       savePictureDialogTitle: Salva immagine del personaggio
+      levelUpChip: Personaggio {level}
     info:
-      skillBreakdown: Ecco l'elenco completo di tutte le abilità che il tuo 
-        personaggio ha potenziato durante il tuo viaggio. Tocca una qualsiasi 
-        delle abilità per visualizzare informazioni più dettagliate su di essa e
-        su cosa sblocca.
+      skillBreakdown: Le tue abilità e i loro livelli. Tocca un'abilità per 
+        saperne di più e vedere cosa sblocca.
       eachLevelIncreasesStepBank: Ogni livello personaggio dopo il livello 
         <c>{level}</c> aumenta la quantità massima di passi salvati di 
         <c>{amount}</c>.
@@ -957,11 +1090,9 @@ singulars:
         pulsante <c>Connetti ad Apple Health</c> sopra e di aver concesso 
         l'autorizzazione a leggere i dati di Apple Health.
       installHealthConnect: Installa Health Connect
-      connectHealthConnectExplanation: È necessario connettersi a Google Connect
-        per consentirci di leggere i passi sincronizzati dall'orologio e vedere 
-        quali dispositivi sono stati collegati. Se è la prima volta che utilizzi
-        WalkScape, ti verrà richiesta l'autorizzazione a leggere i dati da 
-        Google Connect.
+      connectHealthConnectExplanation: Collegati a Health Connect per usare i 
+        passi del tuo smartwatch. La prima volta ti verrà chiesta 
+        l'autorizzazione.
       pedometerPermissionExplanation: Abbiamo bisogno di questa autorizzazione 
         per utilizzare i dati del contapassi del tuo dispositivo.
       youNeedToGivePermissions: Per poter procedere con il gioco è necessario 
@@ -1107,8 +1238,8 @@ singulars:
       noAction: Nessuna azione
       holdToCast: Tieni premuto per lanciare
       lastsFor: "La durata dell'effetto è di:"
-      cannotUseMore: Non puoi usare questa abilità. Potresti essere già sotto 
-        l'effetto di questa abilità e supereresti la durata massima.
+      cannotUseMore: 'Ora non puoi usarla: un altro utilizzo porterebbe il suo effetto
+        oltre la durata massima.'
       holdToUseAll: Tieni premuto per usarli tutti
       useAll: Usa tutti
       useAllInfo: Usa in una volta sola ogni <object id="{keyword}"/> che porti 
@@ -1122,6 +1253,9 @@ singulars:
       effectFull: L'effetto ha già la durata massima. Usa di nuovo l'abilità 
         quando si sarà un po' esaurito.
       noCharges: Nessuna carica rimasta. Ricarica l'abilità per usarla.
+      pausedUntilPet: In pausa finché {pet} non torna
+      pausedEffects: Effetti in pausa
+      pausedMore: +{count} in pausa
     info:
       youHaveNoAbilities: <hl>Non hai abilità</hl>. Alcuni equipaggiamenti nel 
         gioco possono conferirti abilità che puoi usare per ottenere benefici 
@@ -1169,15 +1303,13 @@ singulars:
       duplicateItem: L'oggetto è già presente nel set di equipaggiamento
       keywordError: 'Il set di equipaggiamento ha già : <object id="{keyword}" />'
     info:
-      gearSetsListDesc: Qui puoi gestire i tuoi set di equipaggiamento. Se 
-        desideri <c i=0>crearne uno nuovo</c>, clicca sul pulsante sottostante. 
-        Quando crei un nuovo set di equipaggiamento, puoi anche <c i=1>copiare 
-        l'equipaggiamento attualmente equipaggiato</c>.
+      gearSetsListDesc: Qui gestisci i tuoi set di equipaggiamento. <c i=0>Crea 
+        nuovo</c> ne crea uno, e puoi <c i=1>copiarci l'equipaggiamento che 
+        indossi</c>.
       gearSetsDescription: I set di equipaggiamento consentono di passare 
         rapidamente da un equipaggiamento all'altro.
-      gearSetManageDesc: Scegli di seguito il set di equipaggiamento che 
-        desideri equipaggiare. Per creare, importare o modificare i tuoi set di 
-        equipaggiamento, puoi premere <c i=0>Gestisci</c>.
+      gearSetManageDesc: Scegli un set di equipaggiamento da equipaggiare. Tocca
+        <c i=0>Gestisci</c> per creare, importare o modificare i set.
       gearSetManageShortDesc: Per creare, importare o modificare i tuoi set di 
         equipaggiamenti, puoi premere <c i=0>Gestisci</c>.
       noGearSetsManage: Non hai ancora creato alcun set di equipaggiamento. Crea
@@ -1187,9 +1319,8 @@ singulars:
       noGearSets: Non hai ancora creato alcun set di equipaggiamento.
       noGearSetsList: Non hai ancora alcun set di equipaggiamento. Seleziona <c 
         i=0>Gestisci</c> per creare o importare nuovi set di ingranaggi.
-      youDontHaveAnyItems: Nessun elemento. O non conosci o non possiedi 
-        elementi di questo tipo, oppure i tuoi filtri e la tua ricerca non hanno
-        restituito alcun risultato corrispondente.
+      youDontHaveAnyItems: Nessun oggetto da mostrare. Controlla la ricerca e i 
+        filtri.
   rewards:
     phrases:
       alreadyClaimed: Già rivendicato
@@ -1386,6 +1517,7 @@ singulars:
       rewardNameCoins: Monete
       handInAllTitle: Consegnare {count} incarichi?
       withdrawAllTitle: Prelevare per {count} incarichi?
+      enoughForJobs: Sufficienti per {count} incarichi su {total}
     dialogs:
       abandonJob:
         title: Abbandona l'incarico
@@ -1445,10 +1577,9 @@ singulars:
       title: Impostazioni della bacheca degli incarichi
       protectTitle: Proteggi gli oggetti durante la consegna o il prelievo
       chooseTitle: Scelta degli oggetti
-      qualityLevelInfo: Impedisce che gli oggetti creati di alta qualità, e gli 
-        altri oggetti di alta rarità, vengano consegnati o prelevati per gli 
-        incarichi. Chiedi prima chiede conferma prima di usarne uno; Sempre li 
-        esclude del tutto.
+      qualityLevelInfo: Protegge dagli incarichi gli oggetti di alta qualità e 
+        di alta rarità. Chiedi prima chiede conferma prima di usarne uno. Sempre
+        li esclude.
       qualityFromInfo: Gli oggetti creati della qualità scelta e di tutte quelle
         superiori non vengono consegnati per gli incarichi, come impostato 
         sopra. Vale anche per gli incarichi che richiedono esattamente quella 
@@ -1484,9 +1615,8 @@ singulars:
       cardAsk: L'oggetto richiesto dall'incarico. Toccalo per vedere dove 
         trovarlo.
       cardCount: Quanti ne hai, rispetto a quanti ne richiede l'incarico.
-      cardLabel: La qualità richiesta dall'incarico, oppure <itemTag 
-        tag="fine"/> quando richiede un oggetto pregiato. Le altre qualità non 
-        contano, tranne quelle superiori che l'incarico accetta come sostituti.
+      cardLabel: La qualità richiesta, oppure <itemTag tag="fine"/> per 
+        Pregiato. Conta solo quella, o una superiore che l'incarico accetta.
       cardBank: Quanti ne contiene la tua banca. Toccalo per vedere quanti ne 
         possiedi della qualità richiesta e di ogni sostituto.
       cardRewards: Cosa offre l'incarico. Tocca l'incarico per vedere tutte le 
@@ -1546,6 +1676,7 @@ singulars:
         prelevato per un incarico.
       markInUse: In uso per la creazione, l'attività o il cibo attuali.
       markFavorite: Preferito. L'incarico chiede conferma prima di consegnarlo.
+      cardBag: Quanti ne porti nell'inventario.
   mainMenu:
     loadingStates:
       awaitingForRemoveConfig: In attesa di configurazione remota
@@ -1601,13 +1732,13 @@ singulars:
       downloadingLocalisations: Scaricare le localizzazioni aggiornate
       accountPage: Pagina dell'account
       testFlight: È possibile scaricare l'ultima versione da <c>TestFlight</c>.
-      areYouAbsolutelySure: Sei assolutamente sicuro? Dopo questo passaggio, 
-        perderai definitivamente il tuo personaggio.
+      areYouAbsolutelySure: Sei assolutamente sicuro? Il tuo personaggio sparirà
+        per sempre.
       logOut: Disconnetti
       areYouSureYouWantToDelete: Sei sicuro di voler eliminare <hl>{name}</hl>?
       dontDoIt: Non farlo se non sei sicuro.
-      ifYouAreSure: Se sei sicuro, scrivi <c>CANCELLA</c> nel campo e premi 
-        continua.
+      ifYouAreSure: Se sei sicuro, scrivi <c>CANCELLA</c> nella casella e premi 
+        Elimina.
       deleteWord: CANCELLA
       deletingCharacter: L'eliminazione del tuo personaggio è 
         <hl>irreversibile</hl>.
@@ -1665,7 +1796,7 @@ singulars:
       resendNeedsEmail: Accedi con il tuo indirizzo e-mail per ricevere un nuovo
         link.
       resetTitle: Reimposta la password
-      resetBody: Scrivi l'e-mail del tuo account e ti invieremo un link per 
+      resetBody: Inserisci l'e-mail del tuo account e ti invieremo un link per 
         impostare una nuova password.
       sendLink: Invia il link
       resetSent: Abbiamo inviato un link a {email}. È valido per un'ora.
@@ -1799,9 +1930,9 @@ singulars:
         devices: Dispositivi
         devicesLook: Aggiorna le fonti disponibili per vedere da quali 
           dispositivi arrivano i passi.
-        devicesNone: Nessun dispositivo trovato. Controlla che l'app dello 
-          smartwatch sincronizzi i passi con Health Connect, poi aggiorna di 
-          nuovo.
+        devicesNone: Nessun dispositivo trovato. Sincronizza i passi dello 
+          smartwatch con Health Connect, poi tocca Aggiorna sorgenti 
+          disponibili.
       deletionConsequences:
         characters: Tutti i personaggi e i loro progressi
         purchases: "Il tuo stato di sostenitore. Eliminare l'account non annulla l'abbonamento
@@ -1980,10 +2111,9 @@ singulars:
         drinks: Bevande
         petEggs: Uova di animali domestici
     multiSelect:
-      moveHint: In modalità selezione multipla puoi toccare per selezionare più 
-        oggetti diversi contemporaneamente. Puoi trascinarli per organizzarli in
-        modalità modifica, oppure usare il menu contestuale sulle intestazioni 
-        delle categorie per spostarli in un'altra categoria.
+      moveHint: Tocca gli oggetti per selezionarne più di uno. Spostali con il 
+        menu dell'intestazione di una categoria, oppure trascinali in modalità 
+        modifica.
       selectedCount: '{count} selezionati'
       withdrawSelected: Preleva
       depositSelected: Deposita
@@ -2071,7 +2201,7 @@ singulars:
       settingShowPlaceholders: Mostra segnaposto in modalità modifica
       settingAlwaysSaveTransactions: Conferma automaticamente le operazioni 
         all'uscita
-      processing: "Elaborazione e salvataggio sul cloud\n\nAttendere..."
+      processing: "Salvataggio della banca\n\nAttendere..."
       cannotDeletePrimaryTabBody: Questa è la scheda predefinita in cui 
         finiscono gli oggetti non ordinati. Non può essere eliminata.
       settingsConfirmationsTitle: Conferme
@@ -2088,9 +2218,8 @@ singulars:
       filterHighestQuality: Solo qualità più alta
       filterRareEgg: Uovo raro
       filterMiscTitle: Varie
-      narrowedDragHint: Puoi trascinare gli oggetti in altre categorie e schede.
-        Cancella ricerca, filtri e ordinamento per riordinarli all'interno di 
-        una stessa categoria.
+      narrowedDragHint: Trascina gli oggetti in un'altra categoria o scheda. 
+        Cancella ricerca, filtri e ordinamento per riordinarli.
       changesSaved: Le modifiche sono state salvate
       inventoryTitle: Inventario
       inventoryEmpty: Il tuo inventario è vuoto
@@ -2099,7 +2228,7 @@ singulars:
       applyNotAtBank: Devi essere in una banca per prelevare
       applyNotAtBankDeposit: Devi essere in una banca per depositare
       withdrawAvailable: '{count} in banca'
-      withdrawLimit: Puoi prelevarne al massimo {count} alla volta
+      withdrawLimit: Puoi prelevarne fino a {count} alla volta
       withdrawNotAtBank: Non puoi prelevare oggetti se non sei in una banca
       inspectEmpty: Nessun oggetto in attesa
       inspectWithdrawing: In prelievo
@@ -2109,8 +2238,7 @@ singulars:
       addTab: Aggiungi scheda
       newTab: Nuova scheda
       noItemsYet: Ancora nessun oggetto
-      emptyTab: Qui non ci sono ancora oggetti. Li vedrai qui dopo aver 
-        depositato qualcosa.
+      emptyTab: Ancora nessun oggetto. Deposita qualcosa per vederlo qui.
       emptyBank: La tua banca è vuota
       filters:
         add: Aggiungi filtro
@@ -2182,8 +2310,8 @@ singulars:
       editTab: Modifica scheda
       deleteTab: Elimina scheda
       options: Opzioni
-      discardChangesBody: Hai modifiche non salvate al layout della banca. Se 
-        esci ora, andranno perse.
+      discardChangesBody: Le modifiche al layout della banca non sono salvate. 
+        Se esci ora, andranno perse.
       exitWithdrawTitle: Uscire senza prelevare?
       exitWithdrawBody: Hai oggetti in attesa di prelievo che non sono ancora 
         stati prelevati. Se esci ora, torneranno nella tua banca.
@@ -2236,6 +2364,9 @@ singulars:
       settingSwapTapActions: Inverti tocco e pressione prolungata
       settingAlwaysStartCollapsed: Mostra sempre compresso all'avvio
       settingAnimateCollapse: Anima la compressione
+      applyExceptInUse: Spostato tutto tranne gli oggetti in uso
+      inUseByCrafting: In uso per le tue creazioni
+      applyIncomplete: Non è stato possibile spostare tutto
   shop:
     phrases:
       sold: Venduto
@@ -2321,18 +2452,16 @@ singulars:
       routeFromTo: <location i="{fromID}"/> a <location i="{toID}"/>
       changeRouteWarning: Modificando il percorso, il viaggio corrente verrà 
         annullato e tornerai alla posizione precedente. Sei sicuro?
-      youAreInspectingFromMap: Stai <c>esplorando dalla mappa del mondo</c>. Per
-        interagire, devi trovarti nella posizione stessa e aprire questa dalla 
-        vista principale della posizione.
+      youAreInspectingFromMap: Stai <c>guardando dalla mappa del mondo</c>. 
+        Viaggia fin qui per usare questo negozio.
       pointsOfInterest: Punti di interesse
       afterExploring: Dopo aver esplorato la località, potrai vedere i punti di 
         interesse di questa località.
       information: Informazioni
       routeRequirementsNotMet: 'I percorsi nel percorso selezionato presentano requisiti
         che non sono soddisfatti:'
-      youHaveNotExplored: Non hai ancora esplorato questa località. Potrai 
-        visualizzare le informazioni relative a questa località dopo averla 
-        visitata almeno una volta.
+      youHaveNotExplored: Non hai ancora visitato questo luogo. Visitalo una 
+        volta per saperne di più.
       currentLocation: Posizione attuale
       noActivities: Non ci sono attività disponibili in questa località.
     options:
@@ -2368,7 +2497,7 @@ singulars:
   tutorial:
     phrases:
       noMoreMessages: Messaggi tutorial terminati
-      youWillGain: Selezionando questa opzione otterrai i seguenti oggetti.
+      youWillGain: Scegli questa opzione per ottenere questi oggetti.
   social:
     phrases:
       manageFriends: Gestione social
@@ -2382,9 +2511,8 @@ singulars:
       playersNotLoaded: Non è stato possibile caricare i giocatori.
   pets:
     phrases:
-      noPetSummoned: Al momento non è stato evocato alcun animale domestico. 
-        <c>Evoca un animale domestico</c> affinché ti segua ovunque e ti 
-        conferisca i suoi attributi e le sue abilità!
+      noPetSummoned: Nessun animale domestico evocato. <c>Evoca un animale 
+        domestico</c> per ottenerne gli attributi e le abilità!
       hatch: Schiudersi
       requirementsToGainXPNeeded: 'Per ottenere XP, <c>{name}</c> deve soddisfare
         i seguenti requisiti:'
@@ -2398,9 +2526,8 @@ singulars:
       claimPet: Riscatta animale domestico
       petEggs: Uova di animali domestici
       chooseEgg: Scegli l'uovo
-      noEggIsHatching: Al momento non ci sono uova di animali domestici in fase 
-        di schiusa. Seleziona un uovo di animale domestico per iniziare a 
-        <c>schiuderlo</c>!
+      noEggIsHatching: Nessun uovo di animale domestico in schiusa. Selezionane 
+        uno per iniziare a <c>schiuderlo</c>!
       currentlyHatching: Attualmente in fase di schiusa
       summonedPet: Animale domestico evocato
       level: Liv. <c>{level}</c>
@@ -2485,8 +2612,8 @@ singulars:
       ownedCurrency: Valuta posseduta
       sellingPrice: '{rarity} prezzo di vendita'
       buyingPrice: '{rarity} prezzo di acquisto'
-      totalSellingPrice: Totale per la vendita di <c>{amount}</c> x oggetti
-      totalBuyingPrice: Totale per l'acquisto di <c>{amount}</c> x oggetti
+      totalSellingPrice: Totale per la vendita di <c>{amount}</c> oggetti
+      totalBuyingPrice: Totale per l'acquisto di <c>{amount}</c> oggetti
       sell: Vendere
       buy: Comprare
       buyItems: Comprare oggetti
@@ -2509,18 +2636,17 @@ singulars:
       overlevelingFromAgility: Dal livello <c>{level}</c> di <object 
         id="agility" />.
       noAttributes: Nessun attributo attivo.
-      noAttributesTip: Non hai attributi attivi provenienti da equipaggiamento, 
-        strumenti o altre fonti, oppure i tuoi filtri non hanno restituito alcun
-        attributo corrispondente.
+      noAttributesTip: Nessun attributo attivo. La ricerca o i filtri potrebbero
+        nasconderli.
       andMoreItems: <bp />e altri <c>{count}</c>
     options:
       showInactiveAttributes: Mostra gli attributi inattivi
   party:
     phrases:
-      members: I membri del gruppo
-      askToJoin: Chiedi di unirti al gruppo
+      members: Membri del party
+      askToJoin: Chiedi di unirti al party
       cancelJoinRequest: Annulla richiesta di adesione
-      playersWantToJoin: Ci sono giocatori che vogliono unirsi al tuo gruppo
+      playersWantToJoin: Ci sono giocatori che vogliono unirsi al tuo party
       pullDownToRefresh: Scorri verso il basso per aggiornare
       timeRemaining: 'Tempo rimanente: {time}'
   activityHistory:
@@ -2586,9 +2712,8 @@ singulars:
           <action id="receipt">Visualizza ricevuta</action>\n\nNon hai ricevuto 
           nulla in cambio.
     info:
-      notAtMailbox: Al momento non ti trovi in un luogo con una casella di 
-        posta. Puoi riscattare la tua posta solo quando ti trovi in un luogo che
-        ne ha una. Tutte le banche hanno una casella di posta.
+      notAtMailbox: Puoi riscattare la posta solo presso una casella di posta. 
+        Ogni banca ne ha una.
   creditRating:
     tiers:
       b: B
@@ -2909,8 +3034,10 @@ singulars:
         steps: Si ferma quando hai fatto i passi che hai impostato.
         consumables: Continua finché non finisce il consumabile che hai scelto.
         quantity: Si ferma quando hai creato la quantità che hai impostato.
-        quality: Continua a creare finché non ottieni la qualità scelta o una 
-          migliore, o finché non finiscono i materiali.
+        quality: Continua a creare finché non ottieni la quantità impostata 
+          della qualità scelta, o finché non finiscono i materiali.
+      petEffectPauses: '{ability} va in pausa finché {pet} non torna.'
+      petChargesBack: Vengono restituite {amount} cariche.
     phrases:
       equipAndStart: Equipaggia e inizia
       equipAndTravel: Equipaggia e viaggia
@@ -2967,6 +3094,16 @@ singulars:
       noStatsHere: Qui non dà niente.
       craftStack: +1 pila
       emptySlot: Vuoto
+      equipAndQueue: Equipaggia e metti in coda
+      travelQueuedAsk: Metti in coda aggiunge questo viaggio dopo la coda. 
+        Inizia sostituisce la coda.
+      afterQueue: Dopo la coda
+      foodStaysBanked: Attiva per portare con te {item} ×{count}.
+      foodFromBank: '{item} ×{count} viene preso dalla banca.'
+      bankLocked: Impossibile iniziare senza passare in banca
+      useBankHint: Prende equipaggiamento, cibo e materiali dalla banca, e ci 
+        deposita ciò che crei
+      bagRoomFor: Nell'inventario c'è spazio per {count}
     helpPage:
       title: Come funziona Equipaggia e inizia
       intro: Equipaggia e inizia sceglie il miglior equipaggiamento che possiedi
@@ -3134,7 +3271,7 @@ singulars:
       targetUnreachable: Da dove ti trovi non puoi viaggiare fin lì.
       missingGear: Non hai l'equipaggiamento necessario.
       missingInputs: Non hai ciò che serve per questo.
-      missingMaterials: Non hai i materiali.
+      missingMaterials: Materiali insufficienti per una creazione.
       noBankReachable: Ciò che ti serve è in banca, e da qui non si può 
         raggiungere nessuna banca.
       bagFull: Nell'inventario non c'è spazio per i materiali.
@@ -3142,13 +3279,13 @@ singulars:
     findGoals:
       chests:
         name: Trova forzieri
-        desc: Trova più forzieri, e poi gli altri ritrovamenti.
+        desc: Trova più forzieri
       gems:
         name: Trova gemme
-        desc: Trova più gemme, e poi gli altri ritrovamenti.
+        desc: Trova più gemme
       birdNests:
         name: Trova nidi d'uccello
-        desc: Trova più nidi d'uccello, e poi gli altri ritrovamenti.
+        desc: Trova più nidi d'uccello
       collectibles:
         name: Trova collezionabili
         desc: Trova prima i collezionabili che ti mancano.
@@ -3198,6 +3335,13 @@ singulars:
         collectibles: Ritrovamento di collezionabili
       expectedQuality: Qualità media
       noMaterialsConsumed: Nessun materiale usato
+      findsPerAction: Ritrovamenti per azione
+      rewardsPer100Steps: Ricompense ogni 100 passi
+      perAction:
+        chests: Forzieri per azione
+        gems: Gemme per azione
+        birdNests: Nidi d'uccello per azione
+        collectibles: Collezionabili per azione
   wrapped:
     bubble: Riepilogo {year}
     savedToDownloads: Salvato in Download
@@ -3298,3 +3442,4 @@ singulars:
     decimal: ','
     thousandShort: '{n}K'
     millionShort: '{n} Mln'
+    pictureFailed: Non è stato possibile creare l'immagine. Riprova.
