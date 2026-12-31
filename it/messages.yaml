@@ -26,32 +26,24 @@ singulars:
       text: Questo contenuto <hl>non è disponibile</hl> nella versione attuale 
         di WalkScape.
     stepsNotCountedRealTime:
-      textSamsungHealth: Quando si utilizza una fonte di passi diversa da <icon 
-        i="Phone small" /> <c>Telefono</c>, i passi non vengono conteggiati in 
-        tempo reale. Potrebbe essere necessario aprire <c>Samsung Health</c> per
-        sincronizzare i passi con il gioco, e i passi potrebbero essere 
-        visualizzati con un ritardo. Questo messaggio scomparirà dopo aver 
-        sincronizzato almeno <c>5000</c> passi dal dispositivo indossabile. Puoi
-        passare a <icon i="Phone small" /> <c>Phone</c> come fonte dei tuoi 
-        passi da <c>Impostazioni</c>.
+      textSamsungHealth: Con una fonte dei passi diversa da <icon i="Phone 
+        small" /> <c>Telefono</c>, i passi arrivano quando vengono 
+        sincronizzati, a volte in ritardo. Apri <c>Samsung Health</c> per 
+        sincronizzarli. Questo messaggio sparisce dopo <c>5000</c> passi 
+        sincronizzati, oppure passa a <icon i="Phone small" /> <c>Telefono</c> 
+        nelle <c>Impostazioni</c>.
       title: I passi non vengono conteggiati in tempo reale
-      textIOS: Se utilizzi una fonte diversa da <icon i="Phone small" /> 
-        <c>Telefono</c> come fonte dei tuoi passi, questi non verranno 
-        conteggiati in tempo reale. A seconda del tuo dispositivo indossabile, 
-        potrebbe essere necessario sincronizzare manualmente i tuoi passi da 
-        un'altra applicazione o aprire <c>Apple Health</c> per sincronizzare i 
-        tuoi passi con il gioco. Questo messaggio scomparirà dopo aver 
-        sincronizzato almeno <c>5000</c> passi dal tuo dispositivo indossabile. 
-        È possibile passare a <icon i="Phone small" /> <c>Phone</c> come fonte 
-        dei passi da <c>Impostazioni</c>.
-      textAndroid: Se utilizzi una fonte diversa da <icon i="Phone small" /> 
-        <c>Telefono</c> come fonte dei tuoi passi, questi non verranno 
-        conteggiati in tempo reale. A seconda del tuo dispositivo indossabile, 
-        potrebbe essere necessario sincronizzare manualmente i tuoi passi da 
-        <c>un'altra applicazione</c> per sincronizzarli con il gioco. Questo 
-        messaggio scomparirà dopo aver sincronizzato almeno <c>5000</c> passi 
-        dal tuo dispositivo indossabile. È possibile passare a <icon i="Phone 
-        small" /> <c>Phone</c> come fonte dei passi da <c>Impostazioni</c>.
+      textIOS: Con una fonte dei passi diversa da <icon i="Phone small" /> 
+        <c>Telefono</c>, i passi arrivano quando vengono sincronizzati. Apri 
+        <c>Apple Health</c> o l'app del tuo dispositivo indossabile per 
+        sincronizzarli. Questo messaggio sparisce dopo <c>5000</c> passi 
+        sincronizzati, oppure passa a <icon i="Phone small" /> <c>Telefono</c> 
+        nelle <c>Impostazioni</c>.
+      textAndroid: Con una fonte dei passi diversa da <icon i="Phone small" /> 
+        <c>Telefono</c>, i passi arrivano quando vengono sincronizzati. Potresti
+        doverli sincronizzare da <c>un'altra applicazione</c>. Questo messaggio 
+        sparisce dopo <c>5000</c> passi sincronizzati, oppure passa a <icon 
+        i="Phone small" /> <c>Telefono</c> nelle <c>Impostazioni</c>.
     disabled:
       title: Disabilitato
       text: Questa funzione è stata <hl>temporaneamente disabilitata</hl>. Per 
@@ -71,9 +63,8 @@ singulars:
         passi siano sincronizzati prima di modificare la fonte.
     editCurrentRouteAndResetQueue:
       title: Modificare il percorso corrente e reimpostare la coda?
-      text: Vuoi modificare il tuo attuale itinerario di viaggio verso la 
-        località selezionata e rimuovere tutte le azioni successive che hai in 
-        coda?
+      text: Vuoi cambiare il percorso verso questo luogo e svuotare il resto 
+        della coda?
     doYouWantToClaimExperience:
       title: Sei sicuro di voler richiedere il premio esperienza?
       text: Hai attivato l'impostazione “Mostra avviso prima di richiedere 
@@ -93,17 +84,15 @@ singulars:
         tornerai alla posizione precedente. Sei sicuro?
     droppingHighValueItems:
       title: Lasciare cadere oggetti di grande valore?
-      text: Stai per <c>eliminare oggetti di grande valore di cui potresti 
-        pentirti</c>! Sei sicuro di voler eliminare questi oggetti?
+      text: Stai per <c>abbandonare oggetti di grande valore che potresti 
+        pentirti di perdere</c>. Sei sicuro?
     sellHighValueItems:
       title: Vendere oggetti di alto valore?
       text: Stai per <c>vendere oggetti di grande valore di cui potresti 
         pentirti</c>! Sei sicuro di voler vendere questi oggetti?
     toggleAgilityXp:
-      text: Sei sicuro di voler disattivare l'acquisizione di esperienza di 
-        agilità durante i viaggi? Puoi riattivarla in seguito dalle 
-        impostazioni. Questa impostazione è pensata per chi desidera creare 
-        personaggi specializzati che non acquisiscono esperienza di agilità.
+      text: Non otterrai più ESP di agilità dai viaggi. Puoi riattivarli nelle 
+        Impostazioni.
       title: Disabilitare il guadagno di XP agilità dal viaggio?
     destroyEgg:
       text: Stai per distruggere un uovo. Distruggendo un uovo, lo eliminerai 
@@ -184,9 +173,8 @@ singulars:
           caricare i passaggi.
         title: Caricamento dei passi interrotto
       stepsNotLoadedDueToBan:
-        text: I tuoi passi non sono stati caricati perché sei stato bannato da 
-          WalkScape. Da questo momento in poi, i tuoi passi verranno conteggiati
-          normalmente.
+        text: I passi fatti durante il ban non sono stati contati. I nuovi passi
+          vengono contati normalmente.
         title: Passaggi non caricati a causa del tuo ban
       couldNotGetServerTime:
         title: Impossibile ottenere l'ora del server
@@ -199,16 +187,11 @@ singulars:
           riavviare il gioco.
       gameAssetUpdateFailed:
         title: Aggiornamento delle risorse di gioco non riuscito
-        text: Il client di gioco non è riuscito ad aggiornare le risorse del 
-          gioco. Prova a riaprire il gioco per verificare se le risorse sono 
-          state scaricate correttamente. Se riaprire il gioco non risolve il 
-          problema, controlla su Discord eventuali annunci relativi a questo 
-          problema.
+        text: Il gioco non è riuscito a scaricare i file più recenti. Prova a 
+          riaprirlo. Se non funziona, controlla le novità su Discord.
       initializingGameFailed:
-        text: Il client di gioco non è riuscito a inizializzarsi. Segnalalo agli
-          sviluppatori su Discord fornendo i dettagli dell'errore e del 
-          dispositivo. Puoi anche provare a riaprire il gioco per vedere se si 
-          carica correttamente.
+        text: Qualcosa è andato storto all'avvio del gioco. Riaprilo, oppure 
+          scrivici su Discord indicando l'errore e il dispositivo.
         title: Impossibile inizializzare il gioco
       loadingPlayerFailed:
         title: Impossibile caricare il lettore
@@ -259,10 +242,10 @@ singulars:
           nuovamente l'accesso.
       noInternetConnection:
         title: Impossibile connettersi al server WalkScape
-        text: Impossibile stabilire una connessione al server WalkScape. Ciò 
-          potrebbe significare che non disponi di una connessione Internet, che 
-          il server è inattivo o che la connessione è stata bloccata da un 
-          firewall. Controlla la tua connessione Internet e riprova.
+        text: Connessione al server di WalkScape non riuscita. Potresti essere 
+          offline, il server potrebbe essere inattivo o un firewall potrebbe 
+          bloccare la connessione. Controlla la connessione a Internet e 
+          riprova.
       serverOffline:
         title: Il server WalkScape è offline
         text: Il server di gioco è attualmente offline. Ciò potrebbe essere 
@@ -296,10 +279,9 @@ singulars:
           nuovo aggiornamento.
       saveDesync:
         title: Dati di salvataggio non sincronizzati
-        text: "I dati attuali del personaggio (da <c i=0>{clientLastUpdate}</c>) non
-          sono sincronizzati con il server (<c i=0>{serverLastUpdate}</c>). Riavvia
-          il gioco per sostituire il salvataggio locale con i dati più recenti del
-          server.\nOrigine: {reason}\n"
+        text: "Il personaggio su questo dispositivo (del <c i=0>{clientLastUpdate}</c>)
+          non corrisponde a quello del server (<c i=0>{serverLastUpdate}</c>). Riavvia
+          il gioco per sostituirlo con il salvataggio del server.\n({reason})"
       alreadyLoggedIn:
         title: Rilevato un nuovo dispositivo
         text: "Questo dispositivo non è impostato come fonte principale dei passi.\n\
@@ -328,8 +310,8 @@ singulars:
     game:
       importGearSetFailed:
         title: Impossibile importare il set di equipaggiamento
-        text: Errore durante l'importazione del set di equipaggiamento. I dati 
-          del set di ingranaggi potrebbero essere danneggiati o non validi.
+        text: Qualcosa è andato storto durante l'importazione. I dati del set di
+          equipaggiamento potrebbero essere danneggiati.
       changingActivityFailed:
         title: Impossibile modificare l'attività
         text: Impossibile modificare l'attività. O la stai già svolgendo oppure 
@@ -360,8 +342,8 @@ singulars:
           Completa o annulla alcune azioni prima di metterne in coda altre.
       equipGearSetSomeFailed:
         text: Alcuni oggetti del set di equipaggiamento non possono essere 
-          equipaggiati. Il set di equipaggiamento potrebbe non essere valido 
-          oppure non soddisfi i requisiti per equipaggiare alcuni oggetti.
+          equipaggiati. Il set potrebbe non essere valido, oppure non soddisfi i
+          requisiti di alcuni oggetti.
         title: Impossibile equipaggiare gli oggetti nel set di equipaggiamento
       equipGearSetFailed:
         title: Impossibile equipaggiare un set di equipaggiamento
