@@ -37,6 +37,7 @@ singulars:
     rumour: Rumour
     item: Item
     keyword: Keyword
+    lore: Lore entry
     guide: Guide
   # How many entries a kind has, in its own words, for a kind with nothing
   # to find.
@@ -68,6 +69,7 @@ singulars:
     references: Related to
     gainReputation: How to gain reputation
     about: About
+    heard: Where you heard it
     stations: Crafting stations
     map: Map
     # A building's inside, its picture to pan round (round 22).
@@ -82,6 +84,8 @@ singulars:
     # How many times the player did or made it, at a list row's end.
     times: "{count}×"
     here: You are here
+    partsKnown: "{done} of {total} parts known"
+    saying: "“{text}”"
   facts:
     value: Value
     stepsPerAction: Steps per action
@@ -245,6 +249,16 @@ singulars:
     title: Secret title
     titleHint: Earn it to see what it is.
     rumourHint: Talk to people around the world to hear it.
+    loreNotTold: Nobody has told you this yet
+    moreNotHeard: "{count} more to hear of"
+  subjects:
+    cult: Cult
+    faction: Faction
+    place: Place
+    event: Event
+    person: Person
+    creature: Creature
+    legend: Legend
   # What a step of a track takes.
   track:
     reputation: "{count} reputation"
@@ -319,6 +333,7 @@ singulars:
     tiers: Reach {step}
     jobsDone: Hand in {step} here
     bought: Buy anything from this shop
+    partsKnown: Hear the rest of it
     # {step} is an item's name, or goalStep.sold.
     sold: Sell {step} to this shop
   # One step of a goal that counts, by the goal's id: {step} is its number.
@@ -427,6 +442,7 @@ singulars:
     entriesCount: "{count} entries"
     pinnedEmpty: "Pin an entry to keep it here."
     unread: "Not read"
+    newlyTold: "New"
     openMap: "Open map"
     wear: "Apply"
     worn: "Applied"
@@ -524,6 +540,7 @@ singulars:
     goalJobsDone: "Jobs handed in"
     goalBought: "Bought from"
     goalSold: "Sold to"
+    goalPartsKnown: "Parts known"
     more: "More to find"
     guides: "Guides"
     guidesCount: "{count} guides"
